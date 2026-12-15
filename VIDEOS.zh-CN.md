@@ -2,9 +2,9 @@
 
 [← 返回案例库](README.zh-CN.md) · [英文阅读](READING.zh-CN.md) · [English](VIDEOS.md)
 
-**84 条原片** / [YouTube · 31](#youtube) / [一分钟内 · 30](#short) / [长视频 · 23](#long)
+**93 条原片** / [🤖 机器人 · 10](#robotics) / [YouTube · 31](#youtube) / [其他 X 短片 · 30](#short) / [长视频 · 22](#long)
 
-点击 YouTube 章节直达对应操作。作者旁标注原片总时长，X 短片在原帖中播放。
+点击 YouTube 章节直达对应操作。X 链接打开原帖，同帖有多段视频时按标注的序号播放。时长为整段原片的长度。
 
 <a name="realtime"></a>
 
@@ -15,8 +15,35 @@
 | **[🎙️ 抓口头禅](https://x.com/altryne/status/2132623111292145728)**<br>X · 0:45 | 首次标错人。Alex 说，隔了 13 分钟，中间还玩了场游戏，他一说“嗯”又触发了标注。 |
 | **[🎥 弹幕互动](https://x.com/altryne/status/2132623132573958642)**<br>X · 0:35 | 观众发弹幕质疑它能不能用。Skydive 读到这条评论，借助 ElevenLabs 当场语音回应。 |
 | **[✊ 实时裁判](https://www.macstories.net/stories/openais-skydive-redefines-computer-use-again/)**<br>MacStories 报道 | OpenAI 演示中，两人对着镜头玩石头剪刀布，画面上逐轮显示比分和判定理由。 [DLO 发布会回看 · 13:07](https://www.youtube.com/watch?v=1vI-rvDVx7o&t=787s) |
+| **[🤖 临时换黄块](https://x.com/aravindr93/status/2132662449820336511)**<br>X · 1:56 | 1:17 仿真机械臂已经夹住红块，操作者改口要黄色。1:23 它放回红块，1:43 黄块已在塔上。 |
 | **[🎧 人机打碟](https://x.com/_julianschiavo/status/2132605618137727013)**<br>X · 2:50 | DJ 和 Skydive 共用一套打碟台，音乐不停。留意两边的波形和曲名变化。 |
 | **[🎮 星际争霸](https://www.youtube.com/watch?v=2lDQHLyMngI&t=40s)**<br>YT ↗ 0:40 | Peter Yang 展示了《星际争霸 II》的胜局。他说困难难度下，微操仍然吃亏。 |
+
+<a name="robotics"></a>
+
+## 🤖 机器人与具身智能 · 10
+
+[查看机器人案例与结果](README.zh-CN.md#robotics)
+
+### 真机 · 3
+
+| 时长 | 视频与作者 |
+|---:|---|
+| 1:06 | [▶ 松开夹爪，让橙色积木落进纸盒](https://x.com/joshgruenstein/status/2132690652102037679)<br>*joshgruenstein* · `SD-219` |
+| 2:00 | [▶ 用两条机械臂装圣诞礼盒](https://x.com/nikhilabm/status/2132725993974743377)<br>*nikhilabm* · `SD-226` |
+| 0:32 | [▶ 让机械臂在纸上画象鼻](https://x.com/runtimesi/status/2132733325467082883)<br>*runtimesi* · `SD-227` |
+
+### 仿真 · 7
+
+| 时长 | 视频与作者 |
+|---:|---|
+| 1:07 | [▶ 让 G1 把红瓶搬到绿色平台](https://x.com/Shi_Soul/status/2132712395860762666)<br>*Shi\_Soul* · 第 2 段 · `SD-078` |
+| 1:56 | [▶ 0:00 挑出圆柱，放进棕色盒子](https://x.com/aravindr93/status/2132662449820336511) · `SD-234`<br>[▶ 0:52 红块已经夹起来了，临时改口要黄色](https://x.com/aravindr93/status/2132662449820336511) · `SD-228`<br>*aravindr93* |
+| 1:00 | [▶ 装好服务器后，自检报错再重试](https://x.com/YusenTheBot/status/2132692381476753865)<br>*YusenTheBot* · `SD-229` |
+| 2:42 | [▶ 先放积木，再把球装进同一个盒子](https://x.com/DJiafei/status/2132760093397492181)<br>*DJiafei* · `SD-230` |
+| 1:10 | [▶ 把绿块叠在红块上](https://x.com/PLUS_W8VE/status/2132810554477867477)<br>*PLUS\_W8VE* · 第 1 段 · `SD-231` |
+| 1:28 | [▶ 把杯子放在杯垫中央](https://x.com/PLUS_W8VE/status/2132810554477867477)<br>*PLUS\_W8VE* · 第 2 段 · `SD-232` |
+| 0:50 | [▶ 拉开抽屉，再把方块放进去](https://x.com/PLUS_W8VE/status/2132810554477867477)<br>*PLUS\_W8VE* · 第 3 段 · `SD-233` |
 
 <a name="moments"></a>
 
@@ -297,7 +324,6 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 | 时长 | 视频与作者 |
 |---:|---|
 | 1:00 | [▶ 够不着铁傀儡时，临时翻背包](https://x.com/ValsAI/status/2132614118645612799)<br>*ValsAI* · `SD-144` |
-| 1:06 | [▶ 把夹住的物体移到纸盒上方](https://x.com/joshgruenstein/status/2132690652102037679)<br>*joshgruenstein* · `SD-219` |
 | 1:15 | [▶ 穿过移动的蓝点阵](https://x.com/sir_lemmings/status/2132713458151903379)<br>*sir\_lemmings* · `SD-129` |
 | 2:21 | [▶ 用手机掐表连续换游戏](https://x.com/pallavmac/status/2132662892088418518)<br>*pallavmac* · `SD-142` |
 | 3:16 | [▶ 隔着 iPhone 镜像口述打牌](https://x.com/ishuagra02/status/2132622712229310728)<br>*ishuagra02* · `SD-132` |

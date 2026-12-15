@@ -6,12 +6,14 @@ import json
 import re
 from collections import Counter
 from html import escape
+from itertools import zip_longest
 from pathlib import Path
 from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parents[1]
 TOPICS = {
     "live": ("Live monitoring", "实时跟随"),
+    "robotics": ("🤖 Robotics & Embodied AI", "🤖 机器人与具身智能"),
     "guidance": ("On-screen guidance", "指点与教学"),
     "design": ("Design and diagrams", "设计与制图"),
     "media": ("Audio and video", "音视频制作"),
@@ -21,6 +23,10 @@ TOPICS = {
     "development": ("Development and testing", "开发与测试"),
     "desktop": ("Desktop workflows", "桌面操作"),
     "games": ("Games and spatial control", "游戏与操控"),
+}
+ENVIRONMENTS = {
+    "hardware": ("Real robots", "真机"),
+    "simulation": ("Simulation", "仿真"),
 }
 OUTCOMES = {
     "reported": ("Reported done", "自述完成"),
@@ -40,9 +46,11 @@ def load():
     seen = set()
     for i, line in enumerate((ROOT / "data/cases.jsonl").read_text(encoding="utf-8").splitlines(), 1):
         item = json.loads(line)
-        require(
-            set(item) == {"id", "category", "apps", "status", "en", "zh", "source"}, f"Fields on line {i}"
-        )
+        fields = {"id", "category", "apps", "status", "en", "zh", "source"}
+        if item.get("category") == "robotics":
+            fields.add("environment")
+            require(item.get("environment") in ENVIRONMENTS, f"Robot environment on line {i}")
+        require(set(item) == fields, f"Fields on line {i}")
         code = item["id"]
         require(re.fullmatch(r"SD-[0-9]{3,}", code) and code not in records, f"Invalid or repeated ID {code}")
         require(item["category"] in TOPICS and item["status"] in OUTCOMES, code)
@@ -78,6 +86,11 @@ PICKS = {
     "SD-074": ("Play StarCraft II", "星际争霸"),
     "SD-147": ("Ask for a draft first", "先看草图"),
 }
+ROBOT_PICKS = {
+    "SD-226": ("Pack a gift box", "双臂装礼盒"),
+    "SD-228": ("Switch to yellow", "改口换黄块"),
+    "SD-229": ("Retry a failed boot", "自检失败再重试"),
+}
 MOMENTS = {
     "SD-073": (8, "A wine glass becomes an hourglass", "酒杯变沙漏"),
     "SD-002": (17, "Arrows follow the narration", "箭头跟着旁白走"),
@@ -102,6 +115,12 @@ REALTIME = {
         "At an OpenAI demo, two people play rock-paper-scissors on camera. Skydive overlays the score and explains each round.",
         "OpenAI 演示中，两人对着镜头玩石头剪刀布，画面上逐轮显示比分和判定理由。",
     ),
+    "SD-228": (
+        "🤖 Switch blocks",
+        "🤖 临时换黄块",
+        "At 1:17 the simulated arm has the red block. The operator asks for yellow instead. Watch it put red back at 1:23 and add yellow to the tower by 1:43.",
+        "1:17 仿真机械臂已经夹住红块，操作者改口要黄色。1:23 它放回红块，1:43 黄块已在塔上。",
+    ),
     "SD-127": (
         "🎧 DJ duet",
         "🎧 人机打碟",
@@ -123,6 +142,7 @@ READING_SECTIONS = {
 # Put two distinctive examples in view. The rest are one click away.
 LEADS = {
     "live": ("SD-002", "SD-113"),
+    "robotics": ("SD-226", "SD-228", "SD-229", "SD-078"),
     "guidance": ("SD-006", "SD-109"),
     "design": ("SD-128", "SD-147"),
     "media": ("SD-127", "SD-136"),
@@ -146,7 +166,8 @@ def video_url(code, records, videos):
 
 
 def watch(url, second=0):
-    return url + (f"&t={second}s" if second else "")
+    # Only YouTube supports these chapter links.
+    return url + (f"&t={second}s" if second and video_platform(url) == "YouTube" else "")
 
 
 def length(seconds):
@@ -179,25 +200,32 @@ def load_videos(records):
     seen = set()
     covered = set()
     for code, media in videos.items():
-        require(code in records and set(media) <= {"seconds", "poster", "chapters", "url", "credit"}, code)
+        require(code in records and set(media) <= {"seconds", "poster", "chapters", "url", "credit", "attachment"}, code)
         require(type(media["seconds"]) is int and media["seconds"] > 0, code)
         url = video_url(code, records, videos)
         yt = re.fullmatch(r"https://www\.youtube\.com/watch\?v=([A-Za-z0-9_-]{11})", url)
         if yt:
-            require("chapters" in media and code in media["chapters"], code)
+            require("chapters" in media and "attachment" not in media, code)
             require(("url" in media) == ("credit" in media), code)
             if "url" in media:
                 require(records[code]["source"]["platform"] != "YouTube" and bool(media["credit"]), code)
-            for child, start in media["chapters"].items():
-                require(child in records and child not in covered, child)
-                require(source_group(records[code]) == source_group(records[child]), child)
-                require(child == code or records[child]["source"]["url"] == url, child)
-                require(type(start) is int and 0 <= start < media["seconds"], child)
-                covered.add(child)
         else:
-            require(set(media) <= {"seconds", "poster"} and records[code]["source"]["platform"] == "X", code)
-        require(url not in seen, f"Repeated video source for {code}")
-        seen.add(url)
+            source = records[code]["source"]
+            require(source["platform"] == "X" and "credit" not in media, code)
+            author = re.fullmatch(r"https://x\.com/([A-Za-z0-9_]+)/status/[0-9]+", url)
+            require(author and ("@" + author[1]).lower() == source["credit"].lower(), code)
+        chapters = media.get("chapters", {code: 0})
+        require(code in chapters, code)
+        for child, start in chapters.items():
+            require(child in records and child not in covered, child)
+            require(source_group(records[code]) == source_group(records[child]), child)
+            require(child == code or records[child]["source"]["url"] == url, child)
+            require(type(start) is int and 0 <= start < media["seconds"], child)
+            covered.add(child)
+        attachment = media.get("attachment", 1)
+        require(type(attachment) is int and attachment > 0, code)
+        require((url, attachment) not in seen, f"Repeated video source for {code}")
+        seen.add((url, attachment))
         if "poster" in media:
             if yt:
                 require(media["poster"] == f"https://i.ytimg.com/vi/{yt[1]}/mqdefault.jpg", code)
@@ -209,7 +237,9 @@ def load_videos(records):
     featured = set()
     for code, (t, _, _) in MOMENTS.items():
         require(0 <= t < videos[code]["seconds"] and "poster" in videos[code], code)
-    for code in PICKS:
+    for code in [*PICKS, *ROBOT_PICKS]:
+        if code in ROBOT_PICKS:
+            require(records[code]["category"] == "robotics", code)
         key, _ = clip_for(code, videos)
         require(key not in featured and "poster" in videos.get(key, {}), f"Check featured video for {code}")
         featured.add(key)
@@ -225,22 +255,32 @@ def clip_for(code, videos):
     return code, 0
 
 
-def gallery(records, videos, n):
+def clip_label(video, cn):
+    number = video.get("attachment")
+    if not number:
+        return ""
+    return f"第 {number} 段" if cn else f"Clip {number}"
+
+
+def gallery(records, videos, n, picks=PICKS):
     result = ["<table>"]
-    codes = list(PICKS)
+    codes = list(picks)
     for row in range(0, len(codes), 3):
         result.append("<tr>")
         for code in codes[row : row + 3]:
-            title = escape(PICKS[code][n])
+            title = escape(picks[code][n])
             key, start = clip_for(code, videos)
             video = videos[key]
             url = video_url(key, records, videos)
             href = escape(watch(url, start))
             credit = escape(video.get("credit", records[code]["source"]["credit"]))
             poster = escape(video["poster"])
-            runtime = length(start or video["seconds"])
-            icon = "↗" if start else "▶"
-            label = "" if start else " " + video_platform(url)
+            seek = start and video_platform(url) == "YouTube"
+            runtime = length(start if seek else video["seconds"])
+            icon = "↗" if seek else "▶"
+            label = "" if seek else " " + video_platform(url)
+            if records[code]["category"] == "robotics":
+                label += " · " + ENVIRONMENTS[records[code]["environment"]][n]
             result.extend(
                 [
                     '<td width="33%" valign="top">',
@@ -259,7 +299,7 @@ def realtime_demos(records, videos, cn):
     lines = [
         '<a name="realtime"></a>',
         "",
-        "## 环境不会停下来等模型思考" if cn else "## Five demos where timing matters",
+        "## 环境不会停下来等模型思考" if cn else "## Demos where timing matters",
         "",
         "| 实时演示 | 现场发生了什么 |" if cn else "| Live demo | What to watch for |",
         "|---|---|",
@@ -279,7 +319,7 @@ def realtime_demos(records, videos, cn):
         else:
             key, start = clip_for(code, videos)
             url = watch(video_url(key, records, videos), start)
-            if start:
+            if video_platform(url) == "YouTube":
                 credit = f"YT ↗ {length(start)}"
             else:
                 credit = f"X · {length(videos[key]['seconds'])}"
@@ -301,25 +341,20 @@ def render(records, videos, cn, reading):
         return zh if cn else en
 
     issue = "https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml"
-    chapters = {
-        child: (code, time) for code, m in videos.items() for child, time in m.get("chapters", {}).items()
-    }
 
     def case_link(r):
         code = r["id"]
         title = r[lang]["title"]
         link = r["source"]["url"]
-        if code in chapters and r["source"]["platform"] == "YouTube":
-            _, t = chapters[code]
-            link = watch(link, t)
-            title = "▶ " + title
-        elif code in videos and code not in chapters:
-            title = "▶ " + title
-        extra = ""
-        if code in chapters and r["source"]["platform"] != "YouTube":
-            clip, t = chapters[code]
-            extra = " · [▶ " + p("Watch", "视频") + "](" + watch(video_url(clip, records, videos), t) + ")"
-        return f"**[{title}]({link})**" + extra
+        clip, t = clip_for(code, videos)
+        if clip not in videos:
+            return f"**[{title}]({link})**"
+        url = video_url(clip, records, videos)
+        label = clip_label(videos[clip], cn)
+        if url != link:
+            return f"**[{title}]({link})** · [▶ {label or p('Watch', '视频')}]({watch(url, t)})"
+        suffix = " · " + label if label else ""
+        return f"**[▶ {title}]({watch(url, t)})**" + suffix
 
     def topic(k):
         return f"[{TOPICS[k][n]}](#{k}) · {counts[k]}"
@@ -350,7 +385,7 @@ def render(records, videos, cn, reading):
         p(
             f"**[{len(rows)} cases]({nav})** · **[{len(videos)} videos]({index})** · **[{len(reading)} reads]({articles})** · [{len(blocked)} failures](#blocked)",
             f"**[案例 {len(rows)}]({nav})** · **[视频 {len(videos)}]({index})** · **[文章 {len(reading)}]({articles})** · [遇阻 {len(blocked)}](#blocked)",
-        ),
+        ) + p(" · [🤖 Robotics](#robotics)", " · [🤖 机器人与具身智能](#robotics)"),
         "",
         *realtime_demos(records, videos, cn),
         p(
@@ -405,12 +440,14 @@ def render(records, videos, cn, reading):
         "",
         p("## Browse by task", "## 按任务浏览"),
         "",
-        "| " + p("Create and collaborate | Research and control", "互动与创作 | 研究与操作") + " |",
+        "| " + p("Interact and create | Research and control", "互动与创作 | 研究与操作") + " |",
         "|---|---|",
     ]
     keys = list(TOPICS)
-    for a, b in zip(keys[:5], keys[5:]):
-        out.append(f"| {topic(a)} | {topic(b)} |")
+    middle = (len(keys) + 1) // 2
+    for a, b in zip_longest(keys[:middle], keys[middle:]):
+        right = topic(b) if b else p("[How we select cases](#method)", "[收录方法](#method)")
+        out.append(f"| {topic(a)} | {right} |")
     out += [
         "",
         "　".join(MEDIUM[k] + " " + v[n] for k, v in OUTCOMES.items()),
@@ -432,21 +469,33 @@ def render(records, videos, cn, reading):
     for cat, titles in TOPICS.items():
         here = [r for r in rows if r["category"] == cat]
         leads = LEADS[cat]
-        rest = [r for r in reversed(here) if r["id"] not in leads]
         section(cat, titles[n] + f" · {len(here)}")
-        for k in leads:
-            out.append(line(records[k]))
-        if rest:
-            text = p(f"Explore {len(rest)} more cases", f"展开其余 {len(rest)} 个案例")
-            out += ["", "<details>", f"<summary><strong>{text}</strong></summary>", ""]
-            out.extend(line(r) for r in rest)
-            out += ["", "</details>"]
+        if cat == "robotics":
+            out += gallery(records, videos, n, ROBOT_PICKS) + [""]
+        environments = ENVIRONMENTS if cat == "robotics" else [None]
+        for env in environments:
+            group = [r for r in here if r.get("environment") == env]
+            if not group:
+                continue
+            if env:
+                out += [f"### {ENVIRONMENTS[env][n]} · {len(group)}", ""]
+            ordered = group if env else reversed(group)
+            rest = [r for r in ordered if r["id"] not in leads]
+            out.extend(line(records[k]) for k in leads if records[k].get("environment") == env)
+            if env and len(rest) <= 2:
+                out.extend(line(r) for r in rest)
+            else:
+                text = p(f"Explore {len(rest)} more cases", f"展开其余 {len(rest)} 个案例")
+                out += ["", "<details>", f"<summary><strong>{text}</strong></summary>", ""]
+                out.extend(line(r) for r in rest)
+                out += ["", "</details>"]
+            out.append("")
+        video_section = "#robotics" if cat == "robotics" else ""
         out += [
-            "",
             p("[↑ Categories]", "[↑ 返回分类]")
             + f"({nav}) · "
             + p("[Video index]", "[视频索引]")
-            + f"({index})",
+            + f"({index}{video_section})",
             "",
         ]
     section("method", p("How we select cases", "收录方法"))
@@ -495,7 +544,9 @@ def video_index(records, videos, cn, reading):
         return zh if cn else en
 
     yt = [k for k in videos if video_platform(video_url(k, records, videos)) == "YouTube"]
-    clips = [k for k in videos if k not in yt]
+    x_clips = [k for k in videos if k not in yt]
+    robots = [k for k in x_clips if records[k]["category"] == "robotics"]
+    clips = [k for k in x_clips if k not in robots]
     short = [k for k in clips if videos[k]["seconds"] < 60]
     long = [k for k in clips if videos[k]["seconds"] >= 60]
 
@@ -511,17 +562,53 @@ def video_index(records, videos, cn, reading):
         ),
         "",
         p(
-            f"**{len(videos)} original videos** / [{len(yt)} on YouTube](#youtube) / [{len(short)} under a minute](#short) / [{len(long)} longer clips](#long)",
-            f"**{len(videos)} 条原片** / [YouTube · {len(yt)}](#youtube) / [一分钟内 · {len(short)}](#short) / [长视频 · {len(long)}](#long)",
+            f"**{len(videos)} original videos** / [🤖 Robotics · {len(robots)}](#robotics) / [YouTube · {len(yt)}](#youtube) / [Other X shorts · {len(short)}](#short) / [Longer clips · {len(long)}](#long)",
+            f"**{len(videos)} 条原片** / [🤖 机器人 · {len(robots)}](#robotics) / [YouTube · {len(yt)}](#youtube) / [其他 X 短片 · {len(short)}](#short) / [长视频 · {len(long)}](#long)",
         ),
         "",
         p(
-            "Click a YouTube chapter to jump in. Times beside creators are full runtimes. X clips open at the original post.",
-            "点击 YouTube 章节直达对应操作。作者旁标注原片总时长，X 短片在原帖中播放。",
+            "YouTube chapters jump to the action. X links open the original post. Where a post has several clips, use the clip number. Durations cover the full video.",
+            "点击 YouTube 章节直达对应操作。X 链接打开原帖，同帖有多段视频时按标注的序号播放。时长为整段原片的长度。",
         ),
         "",
     ]
     out += realtime_demos(records, videos, cn)
+    readme = "README.zh-CN.md" if cn else "README.md"
+
+    def block(codes, show_topic=False):
+        out.extend([p("| Length | Video and creator |", "| 时长 | 视频与作者 |"), "|---:|---|"])
+        for code in codes:
+            r = records[code]
+            video = videos[code]
+            url = video_url(code, records, videos)
+            label = clip_label(video, cn)
+            credit = md(r["source"]["credit"].lstrip("@"))
+            tasks = []
+            for child, start in video.get("chapters", {code: 0}).items():
+                title = records[child][lang]["title"]
+                when = length(start) + " " if "chapters" in video else ""
+                task = f"[▶ {when}{title}]({url})"
+                if "chapters" in video:
+                    task += f" · `{child}`"
+                tasks.append(task)
+            by = f"*{credit}*"
+            if label:
+                by += f" · {label}"
+            if "chapters" not in video:
+                by += f" · `{code}`"
+            if show_topic:
+                by += f" · [{TOPICS[r['category']][n]}]({readme}#{r['category']})"
+            out.append(f"| {length(video['seconds'])} | {'<br>'.join(tasks)}<br>{by} |")
+        out.append("")
+
+    sec("robotics", TOPICS["robotics"][n] + f" · {len(robots)}")
+    out += [p(f"[All robot cases and outcomes]({readme}#robotics)", f"[查看机器人案例与结果]({readme}#robotics)"), ""]
+    for env, labels in ENVIRONMENTS.items():
+        group = [k for k in robots if records[k]["environment"] == env]
+        if not group:
+            continue
+        out += [f"### {labels[n]} · {len(group)}", ""]
+        block(group)
     sec("moments", p("Three moments to watch", "再看这三个瞬间"))
     out += [
         p(
@@ -562,28 +649,14 @@ def video_index(records, videos, cn, reading):
             )
         out.append("")
 
-    def block(codes, show_topic=False):
-        out.extend([p("| Length | Video and creator |", "| 时长 | 视频与作者 |"), "|---:|---|"])
-        for code in sorted(codes, key=lambda k: videos[k]["seconds"]):
-            r = records[code]
-            title = r[lang]["title"]
-            url = r["source"]["url"]
-            credit = md(r["source"]["credit"].lstrip("@"))
-            topic = f" · [{TOPICS[r['category']][n]}]({readme}#{r['category']})" if show_topic else ""
-            out.append(
-                f"| {length(videos[code]['seconds'])} | [▶ {title}]({url})<br>*{credit}* · `{code}`{topic} |"
-            )
-        out.append("")
-
-    readme = "README.zh-CN.md" if cn else "README.md"
     sec("short", p("X · under one minute", "X · 一分钟内短片"))
-    block(short, show_topic=True)
+    block(sorted(short, key=lambda k: videos[k]["seconds"]), show_topic=True)
     sec("long", p("X · longer demos by task", "X · 按任务看长视频"))
     for key, name in TOPICS.items():
         codes = [code for code in long if records[code]["category"] == key]
         if codes:
             out += [f"### [{name[n]}]({readme}#{key})", ""]
-            block(codes)
+            block(sorted(codes, key=lambda k: videos[k]["seconds"]))
     out += [
         p(
             "Video lengths come from platform metadata. Chapters use creator-provided times where available. We sampled selected clips. Other summaries rely on creator descriptions, chapters and original posts.",
@@ -672,7 +745,7 @@ def main():
                 )
             else:
                 path.write_text(output, encoding="utf-8")
-    print(f"{len(records)} cases · {len(videos)} videos · {len(PICKS)} featured · {len(reading)} reads")
+    print(f"{len(records)} cases · {len(videos)} videos · {len(PICKS) + len(ROBOT_PICKS)} featured · {len(reading)} reads")
 
 
 if __name__ == "__main__":

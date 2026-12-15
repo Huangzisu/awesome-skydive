@@ -4,7 +4,7 @@
 
 [OpenAI Skydive](https://openai.com/index/meet-skydive/) 社区案例库，收录用户实测、原始演示和英文博客。
 
-**[案例 225](#topics)** · **[视频 84](VIDEOS.zh-CN.md)** · **[文章 17](READING.zh-CN.md)** · [遇阻 12](#blocked)
+**[案例 234](#topics)** · **[视频 93](VIDEOS.zh-CN.md)** · **[文章 17](READING.zh-CN.md)** · [遇阻 12](#blocked) · [🤖 机器人与具身智能](#robotics)
 
 <a name="realtime"></a>
 
@@ -15,6 +15,7 @@
 | **[🎙️ 抓口头禅](https://x.com/altryne/status/2132623111292145728)**<br>X · 0:45 | 首次标错人。Alex 说，隔了 13 分钟，中间还玩了场游戏，他一说“嗯”又触发了标注。 |
 | **[🎥 弹幕互动](https://x.com/altryne/status/2132623132573958642)**<br>X · 0:35 | 观众发弹幕质疑它能不能用。Skydive 读到这条评论，借助 ElevenLabs 当场语音回应。 |
 | **[✊ 实时裁判](https://www.macstories.net/stories/openais-skydive-redefines-computer-use-again/)**<br>MacStories 报道 | OpenAI 演示中，两人对着镜头玩石头剪刀布，画面上逐轮显示比分和判定理由。 [DLO 发布会回看 · 13:07](https://www.youtube.com/watch?v=1vI-rvDVx7o&t=787s) |
+| **[🤖 临时换黄块](https://x.com/aravindr93/status/2132662449820336511)**<br>X · 1:56 | 1:17 仿真机械臂已经夹住红块，操作者改口要黄色。1:23 它放回红块，1:43 黄块已在塔上。 |
 | **[🎧 人机打碟](https://x.com/_julianschiavo/status/2132605618137727013)**<br>X · 2:50 | DJ 和 Skydive 共用一套打碟台，音乐不停。留意两边的波形和曲名变化。 |
 | **[🎮 星际争霸](https://www.youtube.com/watch?v=2lDQHLyMngI&t=40s)**<br>YT ↗ 0:40 | Peter Yang 展示了《星际争霸 II》的胜局。他说困难难度下，微操仍然吃亏。 |
 
@@ -86,10 +87,11 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 | 互动与创作 | 研究与操作 |
 |---|---|
 | [实时跟随](#live) · 13 | [检索与核对](#research) · 15 |
-| [指点与教学](#guidance) · 12 | [数据与分析](#data) · 14 |
-| [设计与制图](#design) · 32 | [开发与测试](#development) · 18 |
-| [音视频制作](#media) · 24 | [桌面操作](#desktop) · 27 |
-| [办公与通信](#office) · 28 | [游戏与操控](#games) · 42 |
+| [🤖 机器人与具身智能](#robotics) · 11 | [数据与分析](#data) · 14 |
+| [指点与教学](#guidance) · 12 | [开发与测试](#development) · 18 |
+| [设计与制图](#design) · 32 | [桌面操作](#desktop) · 27 |
+| [音视频制作](#media) · 24 | [游戏与操控](#games) · 40 |
+| [办公与通信](#office) · 28 | [收录方法](#method) |
 
 🟢 自述完成　🟡 部分完成　🔴 遇阻　⚪ 结果未明
 
@@ -137,6 +139,55 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 </details>
 
 [↑ 返回分类](#topics) · [视频索引](VIDEOS.zh-CN.md)
+
+<a name="robotics"></a>
+
+## 🤖 机器人与具身智能 · 11
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/nikhilabm/status/2132725993974743377" title="@nikhilabm"><img src="https://pbs.twimg.com/amplify_video_thumb/2132725800466280448/img/_cQFP7l9UsDveGau.jpg" alt="双臂装礼盒 · @nikhilabm" width="300"></a><br>
+<a href="https://x.com/nikhilabm/status/2132725993974743377" title="@nikhilabm"><strong>▶ 双臂装礼盒</strong></a><br>
+<code>2:00</code> X · 真机
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/aravindr93/status/2132662449820336511" title="@aravindr93"><img src="https://pbs.twimg.com/amplify_video_thumb/2132662273659539456/img/kMQVcTLRrQF3yRQo.jpg" alt="改口换黄块 · @aravindr93" width="300"></a><br>
+<a href="https://x.com/aravindr93/status/2132662449820336511" title="@aravindr93"><strong>▶ 改口换黄块</strong></a><br>
+<code>1:56</code> X · 仿真
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/YusenTheBot/status/2132692381476753865" title="@YusenTheBot"><img src="https://pbs.twimg.com/amplify_video_thumb/2132691009842941952/img/klsT4dNJxVJTxLGY.jpg" alt="自检失败再重试 · @YusenTheBot" width="300"></a><br>
+<a href="https://x.com/YusenTheBot/status/2132692381476753865" title="@YusenTheBot"><strong>▶ 自检失败再重试</strong></a><br>
+<code>1:00</code> X · 仿真
+</td>
+</tr>
+</table>
+
+### 真机 · 3
+
+- **[▶ 用两条机械臂装圣诞礼盒](https://x.com/nikhilabm/status/2132725993974743377)** · 🟢 自述完成<br>0:53 腕部相机拍到夹爪前的糖果。1:44 两臂伸向系着丝带的盒盖，1:58 盖子已盖上。Nikhil Abraham 说 Skydive 中途还纠正了一次错误。<br>Dual-arm robot · *X · nikhilabm* · `SD-226`
+- **[▶ 松开夹爪，让橙色积木落进纸盒](https://x.com/joshgruenstein/status/2132690652102037679)** · 🟢 自述完成<br>四路相机画面和机械臂控制按钮都在同一屏。1:04 夹爪停在盒口上方，最后一秒张开，积木落入盒内。Josh Gruenstein 称这是首次尝试的原速录像。<br>Sonny · 6-DOF control · *X · joshgruenstein* · `SD-219`
+- **[▶ 让机械臂在纸上画象鼻](https://x.com/runtimesi/status/2132733325467082883)** · 🟢 自述完成<br>0:16 字幕说明机械臂根据反馈修改轮廓，0:30 纸上能看到两道轮廓。Runtime 报告实际用时 106 秒，32 秒的剪辑中有一段加速到 50 倍。<br>Runtime · robot arm · *X · runtimesi* · `SD-227`
+
+### 仿真 · 8
+
+- **[▶ 红块已经夹起来了，临时改口要黄色](https://x.com/aravindr93/status/2132662449820336511)** · 🟢 自述完成<br>1:17 夹爪还拿着红块，操作者改口要黄色。1:23 红块被放回，1:43 黄块已经叠到塔上。作者说明语音交互段为原速，其余画面为两倍速。<br>Panda Bench · *X · aravindr93* · `SD-228`
+- **[▶ 装好服务器后，自检报错再重试](https://x.com/YusenTheBot/status/2132692381476753865)** · 🟢 自述完成<br>仿真器提供预设装配动作。0:50 开机自检提示 B 路电源断开，0:54 再检查时两路都已接通。0:59 全部 17 项检查通过，GPU 上线。<br>Robot Use · Server assembly · *X · YusenTheBot* · `SD-229`
+- **[让 G1 把红瓶搬到绿色平台](https://x.com/Shi_Soul/status/2132712541721854301)** · [▶ 第 2 段](https://x.com/Shi_Soul/status/2132712395860762666) · 🟢 自述完成<br>仿真 G1 在 0:24 抓住红瓶，1:06 瓶子已经立在绿色平台上。作者说最初几次尝试失败，过程中给过示范。行走和手部动作由底层控制器执行。<br>Unitree G1 · *X · Shi\_Soul* · `SD-078`
+
+<details>
+<summary><strong>展开其余 5 个案例</strong></summary>
+
+- **[▶ 先放积木，再把球装进同一个盒子](https://x.com/DJiafei/status/2132760093397492181)** · 🟢 自述完成<br>任务指定了顺序。1:12 左夹爪正在搬运积木，2:21 已有一件入箱，另一只夹爪拿着球。2:40 仿真器显示 2/2，判定完成。<br>MolmoAct2 · YAM · *X · DJiafei* · `SD-230`
+- **[▶ 把绿块叠在红块上](https://x.com/PLUS_W8VE/status/2132810554477867477)** · 第 1 段 · 🟢 自述完成<br>右臂夹起绿块，1:03 对准下方的红块。片尾 RoboTwin 判定堆叠成功。作者也提到其他尝试中有失败。<br>RoboTwin 2.0 · *X · PLUS\_W8VE* · `SD-231`
+- **[▶ 把杯子放在杯垫中央](https://x.com/PLUS_W8VE/status/2132810554477867477)** · 第 2 段 · 🟢 自述完成<br>1:18 正面视角能看到杯子悬在杯垫上方，1:26 杯底落在杯垫上。1:28 RoboTwin 判定完成。<br>RoboTwin 2.0 · *X · PLUS\_W8VE* · `SD-232`
+- **[▶ 拉开抽屉，再把方块放进去](https://x.com/PLUS_W8VE/status/2132810554477867477)** · 第 3 段 · 🟡 部分完成<br>0:33 一只机械臂已拉开抽屉。到 0:49，方块仍在抽屉外。片段在倒计时结束前收尾，未展示后续结果。<br>RoboTwin 2.0 · *X · PLUS\_W8VE* · `SD-233`
+- **[▶ 挑出圆柱，放进棕色盒子](https://x.com/aravindr93/status/2132662449820336511)** · 🟡 部分完成<br>0:17 盒内已有紫色圆柱，0:48 机械臂又放入橙色圆柱。0:52 操作者改让它堆塔，画面没有给出分拣总数。<br>Panda Bench · *X · aravindr93* · `SD-234`
+
+</details>
+
+[↑ 返回分类](#topics) · [视频索引](VIDEOS.zh-CN.md#robotics)
 
 <a name="guidance"></a>
 
@@ -414,16 +465,15 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 <a name="games"></a>
 
-## 游戏与操控 · 42
+## 游戏与操控 · 40
 
 - **[▶ 随画面逐步成形修正猜测](https://x.com/altryne/status/2132623125582164135)** · 🟢 自述完成<br>0:08 输入的是酒杯。两秒后，画面多了几笔，答案改成沙漏。0:12 游戏显示答对。<br>Drawize · *X · altryne* · `SD-073`
 - **[▶ 穿过移动的蓝点阵](https://x.com/sir_lemmings/status/2132713458151903379)** · 🔴 遇阻<br>要把红色方块送到另一端。约 1:06，失败次数已到五次。作者说这次一直没过第一关。<br>The World’s Hardest Game · *X · sir\_lemmings* · `SD-129`
 
 <details>
-<summary><strong>展开其余 40 个案例</strong></summary>
+<summary><strong>展开其余 38 个案例</strong></summary>
 
 - **[试玩谷歌小恐龙](https://www.xiaohongshu.com/explore/6b20d460000000000401b6c6)** · ⚪ 结果未明<br>Zager 觉得 Skydive 玩小恐龙的效果不太好，未给出分数，也未说明具体卡在哪一步。<br>Chrome Dino · *Xiaohongshu · Zager* · `SD-225`
-- **[▶ 把夹住的物体移到纸盒上方](https://x.com/joshgruenstein/status/2132690652102037679)** · 🟢 自述完成<br>夹爪把橙色物体移到纸盒上方。Josh Gruenstein 说团队搭建了控制面板，视频按原速记录了听到语音指令后的首次尝试。<br>Sonny · 6-DOF control · *X · joshgruenstein* · `SD-219`
 - **[连续点击变换位置的圆靶](https://www.xiaohongshu.com/explore/6b20e051000000000d00574b)** · ⚪ 结果未明<br>同一段录屏里，剩余目标数从 16 降到 1。作者未在正文中给出最终平均用时。<br>Human Benchmark · Aim Trainer · *Xiaohongshu · Rain.* · `SD-217`
 - **[等画面变绿再点击](https://www.xiaohongshu.com/explore/6b20e051000000000d00574b)** · ⚪ 结果未明<br>Rain. 用 Skydive 做变色反应测试，评论中说没有开启快速模式。作者提到网络延迟，正文未列出反应时间。<br>Human Benchmark · Reaction Time · *Xiaohongshu · Rain.* · `SD-216`
 - **[▶ 语音指挥玩小猫找星星网页游戏](https://www.youtube.com/watch?v=w_qSAdzX8Xw&t=562s)** · ⚪ 结果未明<br>作者用语音一边指挥，一边让它玩一款小猫找星星的网页小游戏。简介没有说明是否通关。<br>Browser game · *YouTube · NiceKate AI* · `SD-215`
@@ -455,7 +505,6 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 - **[▶ 在对局中要求放慢操作](https://www.youtube.com/watch?v=2YJkQ2wXHXE&t=55s)** · 🟡 部分完成<br>Every 设计师 Tyler Nishida 担心操作太快引起账号限制，主动要求减速。作者没有提供减速前后的测量值。<br>Hearthstone · *YouTube · Every* · `SD-086`
 - **[从菜单启动指定游戏并录下首局](https://www.reddit.com/r/singularity/comments/1yl2rsv/chatgpt_skydive_doing_the_craziest_shit_ive_ever/)** · 🟢 自述完成<br>发帖人称选定阵营与困难难度后首场获胜，公开视频截去了开始菜单。<br>Rome: Total War Remastered · *Reddit · post · Julii* · `SD-080`
 - **[限时移动并读取终盘](https://bluesnyaiper.com/chatgpt-skydive-guide/)** · 🟢 自述完成<br>一轮记录到 832 分、最大块 128。复测画面为 1896 分、最大块 256。<br>2048 · *Blog · ぶるすな* · `SD-079`
-- **[看示范后把瓶子移进绿区](https://x.com/Shi_Soul/status/2132712541721854301)** · 🟢 自述完成<br>作者明确给过少量示范，最初几次失败，之后能完成放置。<br>G1 interface · *X · Shi\_Soul* · `SD-078`
 - **[途中学习自动跑并沿路停靠](https://x.com/mattkelly1983/status/2132718836684349545)** · 🟢 自述完成<br>用户说从暴风城走到闪金镇，起初转向不稳，教了自动跑之后改善。<br>World of Warcraft · *X · mattkelly1983* · `SD-077`
 - **[▶ 在地形变化时寻找钻石](https://x.com/EthanClinick/status/2132602105131311249)** · 🔴 遇阻<br>作者说它一直向下挖，掉进洞穴导致角色死亡，未找到目标。<br>Minecraft · *X · EthanClinick* · `SD-076`
 - **[跨难度对弈](https://x.com/dnk115wtk/status/2132735128762036677)** · 🟡 部分完成<br>作者称大胜中级电脑、输给高级电脑。<br>Reversi · *X · dnk115wtk* · `SD-075`

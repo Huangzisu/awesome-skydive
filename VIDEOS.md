@@ -2,21 +2,48 @@
 
 [← All cases](README.md) · [Reading list](READING.md) · [简体中文](VIDEOS.zh-CN.md)
 
-**84 original videos** / [31 on YouTube](#youtube) / [30 under a minute](#short) / [23 longer clips](#long)
+**93 original videos** / [🤖 Robotics · 10](#robotics) / [YouTube · 31](#youtube) / [Other X shorts · 30](#short) / [Longer clips · 22](#long)
 
-Click a YouTube chapter to jump in. Times beside creators are full runtimes. X clips open at the original post.
+YouTube chapters jump to the action. X links open the original post. Where a post has several clips, use the clip number. Durations cover the full video.
 
 <a name="realtime"></a>
 
-## Five demos where timing matters
+## Demos where timing matters
 
 | Live demo | What to watch for |
 |---|---|
 | **[🎙️ Catch “um”](https://x.com/altryne/status/2132623111292145728)**<br>X · 0:45 | It tags the wrong speaker first. Alex says it caught his “um” 13 minutes later, even after a game. |
 | **[🎥 Live replies](https://x.com/altryne/status/2132623132573958642)**<br>X · 0:35 | A viewer doubts the demo works. Skydive spots that very comment and answers aloud through ElevenLabs. |
 | **[✊ Keep score](https://www.macstories.net/stories/openais-skydive-redefines-computer-use-again/)**<br>MacStories report | At an OpenAI demo, two people play rock-paper-scissors on camera. Skydive overlays the score and explains each round. [DLO launch replay · 13:07](https://www.youtube.com/watch?v=1vI-rvDVx7o&t=787s) |
+| **[🤖 Switch blocks](https://x.com/aravindr93/status/2132662449820336511)**<br>X · 1:56 | At 1:17 the simulated arm has the red block. The operator asks for yellow instead. Watch it put red back at 1:23 and add yellow to the tower by 1:43. |
 | **[🎧 DJ duet](https://x.com/_julianschiavo/status/2132605618137727013)**<br>X · 2:50 | The DJ and Skydive share the decks. Watch the two waveforms and track names change as the music plays. |
 | **[🎮 StarCraft II](https://www.youtube.com/watch?v=2lDQHLyMngI&t=40s)**<br>YT ↗ 0:40 | Peter Yang shows a win against the computer. He reports losses on hard difficulty and points to weak control of individual units. |
+
+<a name="robotics"></a>
+
+## 🤖 Robotics & Embodied AI · 10
+
+[All robot cases and outcomes](README.md#robotics)
+
+### Real robots · 3
+
+| Length | Video and creator |
+|---:|---|
+| 1:06 | [▶ Drop an orange block into a cardboard box](https://x.com/joshgruenstein/status/2132690652102037679)<br>*joshgruenstein* · `SD-219` |
+| 2:00 | [▶ Pack a Christmas gift box with two arms](https://x.com/nikhilabm/status/2132725993974743377)<br>*nikhilabm* · `SD-226` |
+| 0:32 | [▶ Draw an elephant’s trunk on paper](https://x.com/runtimesi/status/2132733325467082883)<br>*runtimesi* · `SD-227` |
+
+### Simulation · 7
+
+| Length | Video and creator |
+|---:|---|
+| 1:07 | [▶ Carry a bottle to the green platform](https://x.com/Shi_Soul/status/2132712395860762666)<br>*Shi\_Soul* · Clip 2 · `SD-078` |
+| 1:56 | [▶ 0:00 Sort cylinders into the brown tray](https://x.com/aravindr93/status/2132662449820336511) · `SD-234`<br>[▶ 0:52 Switch from red to yellow mid-grasp](https://x.com/aravindr93/status/2132662449820336511) · `SD-228`<br>*aravindr93* |
+| 1:00 | [▶ Recover from a failed server boot](https://x.com/YusenTheBot/status/2132692381476753865)<br>*YusenTheBot* · `SD-229` |
+| 2:42 | [▶ Pack the brick first, then the ball](https://x.com/DJiafei/status/2132760093397492181)<br>*DJiafei* · `SD-230` |
+| 1:10 | [▶ Stack green on red](https://x.com/PLUS_W8VE/status/2132810554477867477)<br>*PLUS\_W8VE* · Clip 1 · `SD-231` |
+| 1:28 | [▶ Center a cup on a coaster](https://x.com/PLUS_W8VE/status/2132810554477867477)<br>*PLUS\_W8VE* · Clip 2 · `SD-232` |
+| 0:50 | [▶ Open a drawer and put a cube inside](https://x.com/PLUS_W8VE/status/2132810554477867477)<br>*PLUS\_W8VE* · Clip 3 · `SD-233` |
 
 <a name="moments"></a>
 
@@ -297,7 +324,6 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 | Length | Video and creator |
 |---:|---|
 | 1:00 | [▶ Adapt to a target outside reach](https://x.com/ValsAI/status/2132614118645612799)<br>*ValsAI* · `SD-144` |
-| 1:06 | [▶ Move a gripped object over a box](https://x.com/joshgruenstein/status/2132690652102037679)<br>*joshgruenstein* · `SD-219` |
 | 1:15 | [▶ Cross a field of moving dots](https://x.com/sir_lemmings/status/2132713458151903379)<br>*sir\_lemmings* · `SD-129` |
 | 2:21 | [▶ Change games with a stopwatch running](https://x.com/pallavmac/status/2132662892088418518)<br>*pallavmac* · `SD-142` |
 | 3:16 | [▶ Direct a phone game from the Mac](https://x.com/ishuagra02/status/2132622712229310728)<br>*ishuagra02* · `SD-132` |

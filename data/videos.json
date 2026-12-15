@@ -129,6 +129,11 @@
     "seconds": 7,
     "poster": "https://pbs.twimg.com/amplify_video_thumb/2132600454605656065/img/0sRxD8GnsP_QQWFI.jpg"
   },
+  "SD-078": {
+    "seconds": 67,
+    "url": "https://x.com/Shi_Soul/status/2132712395860762666",
+    "attachment": 2
+  },
   "SD-081": {
     "seconds": 551,
     "chapters": {
@@ -413,5 +418,39 @@
   },
   "SD-219": {
     "seconds": 66
+  },
+  "SD-226": {
+    "seconds": 120,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132725800466280448/img/_cQFP7l9UsDveGau.jpg"
+  },
+  "SD-227": {
+    "seconds": 32
+  },
+  "SD-228": {
+    "seconds": 116,
+    "chapters": {
+      "SD-234": 0,
+      "SD-228": 52
+    },
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132662273659539456/img/kMQVcTLRrQF3yRQo.jpg"
+  },
+  "SD-229": {
+    "seconds": 60,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132691009842941952/img/klsT4dNJxVJTxLGY.jpg"
+  },
+  "SD-230": {
+    "seconds": 162
+  },
+  "SD-231": {
+    "seconds": 70,
+    "attachment": 1
+  },
+  "SD-232": {
+    "seconds": 88,
+    "attachment": 2
+  },
+  "SD-233": {
+    "seconds": 50,
+    "attachment": 3
   }
 }

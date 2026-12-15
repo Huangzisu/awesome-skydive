@@ -28,6 +28,12 @@ python3 tools/render.py --check
 
 Commit the data and any changed reading lists or video indexes together. To correct a record, update it in place and cite the evidence in the pull request. To request removal, file an issue with the case ID only. Please avoid repeating sensitive material.
 
+## Robotics & Embodied AI · 机器人与具身智能
+
+Use `category: robotics` when Skydive directs a robot. Set `environment` to `hardware` for a physical robot or `simulation` for a virtual one. Describe what the robot actually did and mention any demonstrations, preset actions or human corrections. Include the time of the key action when possible.
+
+Skydive 操控机器人的案例归入 `robotics`。真机的 `environment` 填 `hardware`，仿真填 `simulation`。请写清机器人做到了哪一步，注明示范、预设动作或人工纠正，并尽量标出关键时间点。
+
 ## Video notes · 视频收录
 
 Use one entry per original video in [data/videos.json](data/videos.json). The key is the first case ID. Record the full runtime in whole seconds. For X, confirm that the post actually has a video attachment. For YouTube, use the canonical watch URL without a time parameter in the case record. Map each task to its chapter start in seconds under `chapters`. Use 0 when the author gives no chapter time. See SD-081 through SD-084 for one film with four tasks.
@@ -35,6 +41,10 @@ Use one entry per original video in [data/videos.json](data/videos.json). The ke
 If an author publishes both a written case and a video of the same session, keep the written source and attach the video URL and creator credit to the existing case in the video index. SD-015 is an example. Use only the public preview URL for a featured image. Keep the title and credit visible when a preview cannot load.
 
 视频按原片去重。多任务视频以首个案例编号为键，`seconds` 填整片时长，`chapters` 填各案例的章节起点，单位均为秒。作者没给时间点时填 0。文字和视频记录同一次操作时，只给原案例补视频链接和署名。请注明作者描述、媒体现场记录和官方演示之间的区别。
+
+For X posts with multiple videos, set `attachment` to the clip number starting at 1 (SD-231–233). For multiple tasks in one clip, use one entry with `chapters` (SD-228 and SD-234). X timestamps are reading aids. When the video is in a different post by the same author, put its URL in the video entry (SD-078).
+
+同一条 X 帖子有多段原片时，按顺序填写 `attachment`，从 1 开始。单段原片有多个任务时，用 `chapters` 合并索引。X 的时间点供手动定位。如果原片在同一作者的另一条帖子里，可在视频记录中填写原片的 `url`。
 
 ## Reading list · 英文阅读
 

@@ -4,17 +4,18 @@
 
 A community collection of [OpenAI Skydive](https://openai.com/index/meet-skydive/) use cases, demos and firsthand reports.
 
-**[225 cases](#topics)** · **[84 videos](VIDEOS.md)** · **[17 reads](READING.md)** · [12 failures](#blocked)
+**[234 cases](#topics)** · **[93 videos](VIDEOS.md)** · **[17 reads](READING.md)** · [12 failures](#blocked) · [🤖 Robotics](#robotics)
 
 <a name="realtime"></a>
 
-## Five demos where timing matters
+## Demos where timing matters
 
 | Live demo | What to watch for |
 |---|---|
 | **[🎙️ Catch “um”](https://x.com/altryne/status/2132623111292145728)**<br>X · 0:45 | It tags the wrong speaker first. Alex says it caught his “um” 13 minutes later, even after a game. |
 | **[🎥 Live replies](https://x.com/altryne/status/2132623132573958642)**<br>X · 0:35 | A viewer doubts the demo works. Skydive spots that very comment and answers aloud through ElevenLabs. |
 | **[✊ Keep score](https://www.macstories.net/stories/openais-skydive-redefines-computer-use-again/)**<br>MacStories report | At an OpenAI demo, two people play rock-paper-scissors on camera. Skydive overlays the score and explains each round. [DLO launch replay · 13:07](https://www.youtube.com/watch?v=1vI-rvDVx7o&t=787s) |
+| **[🤖 Switch blocks](https://x.com/aravindr93/status/2132662449820336511)**<br>X · 1:56 | At 1:17 the simulated arm has the red block. The operator asks for yellow instead. Watch it put red back at 1:23 and add yellow to the tower by 1:43. |
 | **[🎧 DJ duet](https://x.com/_julianschiavo/status/2132605618137727013)**<br>X · 2:50 | The DJ and Skydive share the decks. Watch the two waveforms and track names change as the music plays. |
 | **[🎮 StarCraft II](https://www.youtube.com/watch?v=2lDQHLyMngI&t=40s)**<br>YT ↗ 0:40 | Peter Yang shows a win against the computer. He reports losses on hard difficulty and points to weak control of individual units. |
 
@@ -83,13 +84,14 @@ OpenAI’s [original computer-using agent](https://openai.com/index/computer-usi
 
 ## Browse by task
 
-| Create and collaborate | Research and control |
+| Interact and create | Research and control |
 |---|---|
 | [Live monitoring](#live) · 13 | [Research and verification](#research) · 15 |
-| [On-screen guidance](#guidance) · 12 | [Data analysis](#data) · 14 |
-| [Design and diagrams](#design) · 32 | [Development and testing](#development) · 18 |
-| [Audio and video](#media) · 24 | [Desktop workflows](#desktop) · 27 |
-| [Office and communication](#office) · 28 | [Games and spatial control](#games) · 42 |
+| [🤖 Robotics & Embodied AI](#robotics) · 11 | [Data analysis](#data) · 14 |
+| [On-screen guidance](#guidance) · 12 | [Development and testing](#development) · 18 |
+| [Design and diagrams](#design) · 32 | [Desktop workflows](#desktop) · 27 |
+| [Audio and video](#media) · 24 | [Games and spatial control](#games) · 40 |
+| [Office and communication](#office) · 28 | [How we select cases](#method) |
 
 🟢 Reported done　🟡 Partial　🔴 Blocked　⚪ Unclear
 
@@ -137,6 +139,55 @@ Outcomes come from the original authors. Open a title for the source. Expand a s
 </details>
 
 [↑ Categories](#topics) · [Video index](VIDEOS.md)
+
+<a name="robotics"></a>
+
+## 🤖 Robotics & Embodied AI · 11
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/nikhilabm/status/2132725993974743377" title="@nikhilabm"><img src="https://pbs.twimg.com/amplify_video_thumb/2132725800466280448/img/_cQFP7l9UsDveGau.jpg" alt="Pack a gift box · @nikhilabm" width="300"></a><br>
+<a href="https://x.com/nikhilabm/status/2132725993974743377" title="@nikhilabm"><strong>▶ Pack a gift box</strong></a><br>
+<code>2:00</code> X · Real robots
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/aravindr93/status/2132662449820336511" title="@aravindr93"><img src="https://pbs.twimg.com/amplify_video_thumb/2132662273659539456/img/kMQVcTLRrQF3yRQo.jpg" alt="Switch to yellow · @aravindr93" width="300"></a><br>
+<a href="https://x.com/aravindr93/status/2132662449820336511" title="@aravindr93"><strong>▶ Switch to yellow</strong></a><br>
+<code>1:56</code> X · Simulation
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/YusenTheBot/status/2132692381476753865" title="@YusenTheBot"><img src="https://pbs.twimg.com/amplify_video_thumb/2132691009842941952/img/klsT4dNJxVJTxLGY.jpg" alt="Retry a failed boot · @YusenTheBot" width="300"></a><br>
+<a href="https://x.com/YusenTheBot/status/2132692381476753865" title="@YusenTheBot"><strong>▶ Retry a failed boot</strong></a><br>
+<code>1:00</code> X · Simulation
+</td>
+</tr>
+</table>
+
+### Real robots · 3
+
+- **[▶ Pack a Christmas gift box with two arms](https://x.com/nikhilabm/status/2132725993974743377)** · 🟢 Reported done<br>At 0:53 a wrist camera shows candy just ahead of the gripper. At 1:44 the arms reach for the lid. By 1:58 the lid is on the box. Nikhil Abraham says Skydive corrected a mistake along the way.<br>Dual-arm robot · *X · nikhilabm* · `SD-226`
+- **[▶ Drop an orange block into a cardboard box](https://x.com/joshgruenstein/status/2132690652102037679)** · 🟢 Reported done<br>Four camera views share a screen with the arm controls. At 1:04 the gripper holds the block over the box. In the last second it opens and the block lands inside. Josh Gruenstein describes this as the first attempt at normal speed.<br>Sonny · 6-DOF control · *X · joshgruenstein* · `SD-219`
+- **[▶ Draw an elephant’s trunk on paper](https://x.com/runtimesi/status/2132733325467082883)** · 🟢 Reported done<br>At 0:16 a caption describes a correction after feedback. Two outlines are visible by 0:30. Runtime reports a 106-second run. Part of this 32-second edit plays at 50×.<br>Runtime · robot arm · *X · runtimesi* · `SD-227`
+
+### Simulation · 8
+
+- **[▶ Switch from red to yellow mid-grasp](https://x.com/aravindr93/status/2132662449820336511)** · 🟢 Reported done<br>At 1:17 the operator asks for yellow while the arm is holding red. It puts red down at 1:23. By 1:43 yellow is on the tower. The author says voice exchanges play at normal speed and other footage at 2×.<br>Panda Bench · *X · aravindr93* · `SD-228`
+- **[▶ Recover from a failed server boot](https://x.com/YusenTheBot/status/2132692381476753865)** · 🟢 Reported done<br>The simulator offers preset assembly actions. At 0:50 the power-on test flags a disconnected lead. Both connections register at 0:54. At 0:59 all 17 checks pass and the GPU is online.<br>Robot Use · Server assembly · *X · YusenTheBot* · `SD-229`
+- **[Carry a bottle to the green platform](https://x.com/Shi_Soul/status/2132712541721854301)** · [▶ Clip 2](https://x.com/Shi_Soul/status/2132712395860762666) · 🟢 Reported done<br>The simulated G1 grips the red bottle at 0:24. At 1:06 the bottle stands upright on the green platform. The author mentions giving examples and several failed attempts. Separate controllers handle walking and hand motion.<br>Unitree G1 · *X · Shi\_Soul* · `SD-078`
+
+<details>
+<summary><strong>Explore 5 more cases</strong></summary>
+
+- **[▶ Pack the brick first, then the ball](https://x.com/DJiafei/status/2132760093397492181)** · 🟢 Reported done<br>The task specifies the order. The left gripper carries the brick at 1:12. At 2:21 one item is in the box and the other gripper holds the ball. At 2:40 the simulator shows 2/2 and marks the task complete.<br>MolmoAct2 · YAM · *X · DJiafei* · `SD-230`
+- **[▶ Stack green on red](https://x.com/PLUS_W8VE/status/2132810554477867477)** · Clip 1 · 🟢 Reported done<br>The right arm lifts the green block and aligns it over the red one at 1:03. RoboTwin confirms the stack in the final frame. The author also reports failed attempts.<br>RoboTwin 2.0 · *X · PLUS\_W8VE* · `SD-231`
+- **[▶ Center a cup on a coaster](https://x.com/PLUS_W8VE/status/2132810554477867477)** · Clip 2 · 🟢 Reported done<br>The front view shows the cup hovering above the coaster at 1:18. It touches down at 1:26. RoboTwin confirms placement at 1:28.<br>RoboTwin 2.0 · *X · PLUS\_W8VE* · `SD-232`
+- **[▶ Open a drawer and put a cube inside](https://x.com/PLUS_W8VE/status/2132810554477867477)** · Clip 3 · 🟡 Partial<br>One arm opens the drawer by 0:33. At 0:49 the cube is still outside. The clip ends with time left on the clock.<br>RoboTwin 2.0 · *X · PLUS\_W8VE* · `SD-233`
+- **[▶ Sort cylinders into the brown tray](https://x.com/aravindr93/status/2132662449820336511)** · 🟡 Partial<br>At 0:17 the tray already holds a purple cylinder. The arm places an orange one at 0:48. The request switches to stacking at 0:52 without a final count of the cylinders.<br>Panda Bench · *X · aravindr93* · `SD-234`
+
+</details>
+
+[↑ Categories](#topics) · [Video index](VIDEOS.md#robotics)
 
 <a name="guidance"></a>
 
@@ -414,16 +465,15 @@ Outcomes come from the original authors. Open a title for the source. Expand a s
 
 <a name="games"></a>
 
-## Games and spatial control · 42
+## Games and spatial control · 40
 
 - **[▶ Guess as a sketch develops](https://x.com/altryne/status/2132623125582164135)** · 🟢 Reported done<br>At 0:08 the typed guess is a wine glass. Two seconds later the extra strokes suggest an hourglass, and the guess changes. By 0:12 the game accepts it.<br>Drawize · *X · altryne* · `SD-073`
 - **[▶ Cross a field of moving dots](https://x.com/sir_lemmings/status/2132713458151903379)** · 🔴 Blocked<br>The task is to steer the red square between moving obstacles. The failure count reaches five by 1:06. The creator says the agent never cleared level one.<br>The World’s Hardest Game · *X · sir\_lemmings* · `SD-129`
 
 <details>
-<summary><strong>Explore 40 more cases</strong></summary>
+<summary><strong>Explore 38 more cases</strong></summary>
 
 - **[Try the Chrome dinosaur game](https://www.xiaohongshu.com/explore/6b20d460000000000401b6c6)** · ⚪ Unclear<br>Zager said Skydive struggled with the dinosaur game. The post gives no score or description of where it went wrong.<br>Chrome Dino · *Xiaohongshu · Zager* · `SD-225`
-- **[▶ Move a gripped object over a box](https://x.com/joshgruenstein/status/2132690652102037679)** · 🟢 Reported done<br>The gripper carries an orange object over a box. Josh Gruenstein says his team built the control panel and filmed the first attempt at normal speed after a spoken instruction.<br>Sonny · 6-DOF control · *X · joshgruenstein* · `SD-219`
 - **[Click targets as they change position](https://www.xiaohongshu.com/explore/6b20e051000000000d00574b)** · ⚪ Unclear<br>In the same recording, the remaining target count drops from 16 to 1. The author gave no final average in the caption.<br>Human Benchmark · Aim Trainer · *Xiaohongshu · Rain.* · `SD-217`
 - **[Wait for the screen to turn green](https://www.xiaohongshu.com/explore/6b20e051000000000d00574b)** · ⚪ Unclear<br>Rain. tried the color-change test with Fast mode off. The author noted network delay and gave no numerical result in the post text.<br>Human Benchmark · Reaction Time · *Xiaohongshu · Rain.* · `SD-216`
 - **[▶ Coach the agent through a cat-and-stars web game](https://www.youtube.com/watch?v=w_qSAdzX8Xw&t=562s)** · ⚪ Unclear<br>By voice, the creator directed the agent as it played a web game in which a kitten looks for stars. The description does not say whether it finished the level.<br>Browser game · *YouTube · NiceKate AI* · `SD-215`
@@ -455,7 +505,6 @@ Outcomes come from the original authors. Open a title for the source. Expand a s
 - **[▶ Ask a fast player to slow down](https://www.youtube.com/watch?v=2YJkQ2wXHXE&t=55s)** · 🟡 Partial<br>Every designer Tyler Nishida asked Skydive to slow its play because he worried about account restrictions. The description gives no before-and-after timing.<br>Hearthstone · *YouTube · Every* · `SD-086`
 - **[Start a campaign and record the first battle](https://www.reddit.com/r/singularity/comments/1yl2rsv/chatgpt_skydive_doing_the_craziest_shit_ive_ever/)** · 🟢 Reported done<br>The player reported a win in the first battle on hard difficulty. The posted recording omitted the opening menu.<br>Rome: Total War Remastered · *Reddit · post · Julii* · `SD-080`
 - **[Compare short runs](https://bluesnyaiper.com/chatgpt-skydive-guide/)** · 🟢 Reported done<br>The tester recorded a maximum tile of 128 on one run and 256 on another. The two observations had different timing.<br>2048 · *Blog · ぶるすな* · `SD-079`
-- **[Move a bottle into a target area](https://x.com/Shi_Soul/status/2132712541721854301)** · 🟢 Reported done<br>The demonstrator reported success after a few examples and failed attempts. The agent had to learn an unfamiliar keyboard layout.<br>G1 interface · *X · Shi\_Soul* · `SD-078`
 - **[Teach auto-run during a journey](https://x.com/mattkelly1983/status/2132718836684349545)** · 🟢 Reported done<br>The player reported reaching Goldshire from Stormwind, with steering improving after a lesson on auto-run.<br>World of Warcraft · *X · mattkelly1983* · `SD-077`
 - **[▶ Search for diamonds](https://x.com/EthanClinick/status/2132602105131311249)** · 🔴 Blocked<br>The agent dug down, fell into a cave and lost the character before finding the target.<br>Minecraft · *X · EthanClinick* · `SD-076`
 - **[Try intermediate and advanced opponents](https://x.com/dnk115wtk/status/2132735128762036677)** · 🟡 Partial<br>The author reported a decisive win at intermediate level and a heavy loss at advanced level.<br>Reversi · *X · dnk115wtk* · `SD-075`
