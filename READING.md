@@ -1,8 +1,8 @@
 # Reading about Skydive
 
-[← All cases](README.md) · [Videos](VIDEOS.md) · [简体中文](READING.zh-CN.md)
+[← All cases](README.md) · [Browse by app](APPS.md) · [Videos](VIDEOS.md) · [简体中文](READING.zh-CN.md)
 
-**18 English sources.** Each link describes what to look for. Several writers attended the same briefing. Analysis and untested tutorials are excluded from the case count.
+**19 English sources.** Each link describes what to look for. Several writers attended the same briefing. Analysis and untested tutorials are excluded from the case count.
 
 [Firsthand accounts and press demos](#field) / [How the interaction changes](#analysis) / [Build notes and walkthroughs](#practice)
 
@@ -23,6 +23,8 @@
 **[Sketch the explanation as it happens](https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/)** · TechCrunch · Tim Fernholz<br>During the launch, engineers explain the product while it diagrams what they say. The report also covers the motivation behind the accessibility work.
 
 **[How does it know who is speaking to it?](https://venturebeat.com/orchestration/openai-unveils-skydive-a-persistent-audio-visual-agent-that-controls-your-entire-computer-by-voice-in-near-realtime)** · VentureBeat · Carl Franzen<br>Another account of the same press briefing. Follow the questions about nearby conversation, permissions and data handling.
+
+**[One hour in Baldur’s Gate 3](https://gist.github.com/mtklein/2f0c84c25202bc872beb7d8a2af04ba0)** · mtklein · GitHub Gist<br>The player reconstructs requests, corrections and replies from a GeForce NOW session. The order is approximate and many silent actions are missing.
 
 <a name="analysis"></a>
 

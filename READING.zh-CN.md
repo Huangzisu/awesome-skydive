@@ -1,8 +1,8 @@
 # Skydive 英文阅读
 
-[← 案例库](README.zh-CN.md) · [视频](VIDEOS.zh-CN.md) · [English](READING.md)
+[← 案例库](README.zh-CN.md) · [按应用查找](APPS.zh-CN.md) · [视频](VIDEOS.zh-CN.md) · [English](READING.md)
 
-**18 篇英文原文**。下方标题概括各篇看点。多家媒体可能报道了同一场演示，分析文章和未实测的教程不计入案例数。
+**19 篇英文原文**。下方标题概括各篇看点。多家媒体可能报道了同一场演示，分析文章和未实测的教程不计入案例数。
 
 [亲历记录与媒体演示](#field) / [交互方式与技术分析](#analysis) / [开发记录与使用指南](#practice)
 
@@ -23,6 +23,8 @@
 **[边讲边画出产品原理](https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/)** · TechCrunch · Tim Fernholz<br>记者记录工程师讲解产品时，助手同步生成图解的演示，也讲了团队投入无障碍功能的缘由。
 
 **[它怎么知道哪句话是说给自己的](https://venturebeat.com/orchestration/openai-unveils-skydive-a-persistent-audio-visual-agent-that-controls-your-entire-computer-by-voice-in-near-realtime)** · VentureBeat · Carl Franzen<br>与 MacStories 同场的另一份记录。看记者对旁人说话、权限和数据处理的追问。
+
+**[一小时《博德之门 3》是怎么交代任务的](https://gist.github.com/mtklein/2f0c84c25202bc872beb7d8a2af04ba0)** · mtklein · GitHub Gist<br>玩家用笔记和屏幕回复重建云游戏中的要求、纠正和回应。顺序为近似还原，许多无声操作没有留下记录。
 
 <a name="analysis"></a>
 

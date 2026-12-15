@@ -91,6 +91,19 @@
     }
   },
   {
+    "section": "field",
+    "url": "https://gist.github.com/mtklein/2f0c84c25202bc872beb7d8a2af04ba0",
+    "credit": "mtklein · GitHub Gist",
+    "en": {
+      "title": "One hour in Baldur’s Gate 3",
+      "summary": "The player reconstructs requests, corrections and replies from a GeForce NOW session. The order is approximate and many silent actions are missing."
+    },
+    "zh": {
+      "title": "一小时《博德之门 3》是怎么交代任务的",
+      "summary": "玩家用笔记和屏幕回复重建云游戏中的要求、纠正和回应。顺序为近似还原，许多无声操作没有留下记录。"
+    }
+  },
+  {
     "section": "analysis",
     "url": "https://notes.nicolasdeville.com/ai/skydive/",
     "credit": "Nic’s notes · Nicolas Deville",

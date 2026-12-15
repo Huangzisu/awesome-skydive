@@ -34,17 +34,27 @@ Use `category: robotics` when Skydive directs a robot. Set `environment` to `har
 
 Skydive 操控机器人的案例归入 `robotics`。真机的 `environment` 填 `hardware`，仿真填 `simulation`。请写清机器人做到了哪一步，注明示范、预设动作或人工纠正，并尽量标出关键时间点。
 
+## App directory · 应用索引
+
+Separate software names with ` + ` in `apps`. The [directory](APPS.md) uses exact matches. Add recognizable interfaces to `APP_SECTIONS` in [tools/render.py](tools/render.py) and alternate names to `APP_ALIASES`. Each task keeps one ID across every app it involves.
+
+在 `apps` 中用 ` + ` 分隔软件名。[应用索引](APPS.zh-CN.md)按完整名称匹配。可在生成脚本的 `APP_SECTIONS` 补充界面名称，在 `APP_ALIASES` 补充别名。同一任务跨多个软件时沿用同一编号。
+
 ## Video notes · 视频收录
+
+For an original recording hosted within a blog article, keep the article as the case source. Add `"embedded": true` and the confirmed `seconds` in the video index. Use this only for a specific verified recording. Link YouTube, Bilibili and X originals through their own platforms.
+
+原文自托管的操作录屏，请保留文章链接，在视频记录中填 `"embedded": true` 和实测时长 `seconds`。只收已核实的具体片段。原片在 YouTube、B 站或 X 时用对应平台的链接。
 
 For Bilibili, use the direct video URL (`https://www.bilibili.com/video/BV…`). Use `?p=1` or the corresponding part number for a multi-part upload and record the length of that part. Use the same `chapters` format as YouTube. Identify descriptions and chapter notes as such if you could not check the footage.
 
 B 站请链接原始视频页，多分 P 投稿在地址末尾保留对应的 `?p=1` 等分集参数，时长填该分集长度。章节沿用 YouTube 的 `chapters` 格式。只查到简介或章节时，请在摘要里注明依据。
 
-Use one entry per original video in [data/videos.json](data/videos.json). The key is the first case ID. Record the full runtime in whole seconds. For X, confirm that the post actually has a video attachment. For YouTube, use the canonical watch URL without a time parameter in the case record. Map each task to its chapter start in seconds under `chapters`. Use 0 when the author gives no chapter time. See SD-081 through SD-084 for one film with four tasks.
+Use one entry per original video in [data/videos.json](data/videos.json). The key is the first case ID. Record the full runtime in whole seconds. For X, confirm that the post actually has a video attachment. For YouTube, use the canonical watch URL without a time parameter in the case record. Map each task to its chapter start in seconds under `chapters`. Prefer the creator's chapters. If you located the task in the footage yourself, add `"timing": "observed"` to the YouTube entry. Use 0 if neither is available. See SD-081 through SD-084 for one film with four tasks.
 
 If an author publishes both a written case and a video of the same session, keep the written source and attach the video URL and creator credit to the existing case in the video index. SD-015 is an example. Use only the public preview URL for a featured image. Keep the title and credit visible when a preview cannot load.
 
-视频按原片去重。多任务视频以首个案例编号为键，`seconds` 填整片时长，`chapters` 填各案例的章节起点，单位均为秒。作者没给时间点时填 0。文字和视频记录同一次操作时，只给原案例补视频链接和署名。请注明作者描述、媒体现场记录和官方演示之间的区别。
+视频按原片去重。多任务视频以首个案例编号为键，`seconds` 填整片时长，`chapters` 填各案例的章节起点，单位均为秒。YouTube 优先用作者章节。自行按画面定位时，请在视频条目上添加 `"timing": "observed"`。两者都没有时填 0。文字和视频记录同一次操作时，只给原案例补视频链接和署名。请注明作者描述、媒体现场记录和官方演示之间的区别。
 
 For X posts with multiple videos, set `attachment` to the clip number starting at 1 (SD-231–233). For multiple tasks in one clip, use one entry with `chapters` (SD-228 and SD-234). X timestamps are reading aids. When the video is in a different post by the same author, put its URL in the video entry (SD-078).
 
@@ -54,4 +64,4 @@ For X posts with multiple videos, set `attachment` to the clip number starting a
 
 Add English essays, reports and technical write-ups to [data/reading.json](data/reading.json). Choose `field` for firsthand use or witnessed demos, `analysis` for commentary, or `practice` for build notes and tutorials. Include a canonical URL, author or publication, and a short description in both languages. Identify press briefings, hypothetical examples and untested instructions. Multiple accounts of one demo can add context without adding cases. The first entry in each section is featured on the homepage.
 
-英文博客、报道与开发记录收在 [data/reading.json](data/reading.json)。请附原文链接、署名、中英文短标题和导读，注明亲测、旁观演示、分析或未实测教程。多篇文章报道同一场演示时，案例只计一次。每组首篇会出现在首页。运行上面的生成与校验命令即可更新全部六个页面。
+英文博客、报道与开发记录收在 [data/reading.json](data/reading.json)。请附原文链接、署名、中英文短标题和导读，注明亲测、旁观演示、分析或未实测教程。多篇文章报道同一场演示时，案例只计一次。每组首篇会出现在首页。运行上面的生成与校验命令即可更新所有页面。

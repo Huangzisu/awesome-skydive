@@ -115,6 +115,18 @@ REALTIME = {
         "A viewer doubts the demo works. Skydive spots that very comment and answers aloud through ElevenLabs.",
         "观众发弹幕质疑它能不能用。Skydive 读到这条评论，借助 ElevenLabs 当场语音回应。",
     ),
+    "SD-313": (
+        "⏱️ Airbnb tic-tac-toe",
+        "⏱️ 看房下棋",
+        "At 20:10 the host is on photo 27 of 29. A six-move board stays on the left. On the right a two-second countdown has reached one.",
+        "20:10 房源相册翻到第 27 张。左边井字棋盘已有六子，右边两秒倒计时跳到了 1。中间仍能看房。",
+    ),
+    "SD-350": (
+        "🪟 Four windows",
+        "🪟 四窗切换",
+        "Watch the status switch from GeoGuessr to scrolling Shorts. At 24:36 the street-view guess is in. The runner is still on screen. The video is edited.",
+        "留意顶部提示从猜地点变成刷 Shorts。到 24:36，右下角的街景有了结果，左下角的跑酷仍在继续。片子有剪辑。",
+    ),
     "SD-246": (
         "🌐 Wiki race",
         "🌐 维基竞速",
@@ -148,6 +160,21 @@ REALTIME = {
 }
 # These are points of interest inside recordings, independent of the creator's chapters.
 REVIEW = {
+    "SD-365": (165, "Catch a crop", "发现裁切",
+               "The enlarged A slips out of frame at 2:50. Six seconds later it fits. The [creator](https://x.com/shinoko0000/status/2132776370262405151) credits Skydive with requesting the fix.",
+               "放大 AI 后，2:50 字母 A 越界，六秒后回到画面里。[作者](https://x.com/shinoko0000/status/2132776370262405151)说助手自己发出了修正指令。"),
+    "SD-360": (10, "Check the pivot", "核对透视表",
+               "Find the 19-second recording in the article. At 0:10 the total is 2,296,000. At 0:18 compare the five bars with the rows.",
+               "看文内 19 秒的录屏。0:10 合计为 2,296,000。0:18 对照表格检查五条横柱。"),
+    "SD-310": (1465, "Check the edit", "验收修图",
+               "The brief says 30% smaller. The assistant estimates 13% less width and 9% less height. Check item 9 of its recap.",
+               "要求把狗缩小 30%。看复盘第九项，助手自估宽只缩了 13%、高只缩了 9%。"),
+    "SD-319": (348, "Critique a cover", "评封面",
+               "It gives the thumbnail 7.5/10. A face and a skydiver stand out. Where is the AI? The creator asks for a Mac and a cursor.",
+               "助手给了 7.5 分。人脸和跳伞都醒目，AI 在哪儿？作者接着要求加一台 Mac 和光标。"),
+    "SD-330": (108, "Explain a photo", "看图讲解",
+               "Follow the yellow line into the Seagull Nebula. At 2:10 a diagram appears beside the photo.",
+               "顺着黄线找海鸥星云。2:10，照片旁出现一张解释形成过程的示意图。"),
     "SD-235": (1493, "Find the shots", "视频找帧",
                "Watch the four screenshots turn up in Finder at 25:04.",
                "刚提示保存四张，到 25:04 就能在 Finder 里看到四个文件。"),
@@ -174,17 +201,40 @@ READING_SECTIONS = {
 }
 # Put two distinctive examples in view. The rest are one click away.
 LEADS = {
-    "live": ("SD-002", "SD-113"),
+    "live": ("SD-350", "SD-334"),
     "robotics": ("SD-226", "SD-228", "SD-229", "SD-078"),
-    "guidance": ("SD-006", "SD-109"),
-    "design": ("SD-128", "SD-147"),
-    "media": ("SD-127", "SD-136"),
+    "guidance": ("SD-330", "SD-356"),
+    "design": ("SD-310", "SD-128"),
+    "media": ("SD-127", "SD-344"),
     "office": ("SD-104", "SD-029"),
-    "research": ("SD-040", "SD-242"),
-    "data": ("SD-237", "SD-130"),
-    "development": ("SD-133", "SD-112"),
-    "desktop": ("SD-165", "SD-117"),
+    "research": ("SD-301", "SD-040"),
+    "data": ("SD-326", "SD-237"),
+    "development": ("SD-342", "SD-266"),
+    "desktop": ("SD-355", "SD-165"),
     "games": ("SD-073", "SD-129"),
+}
+# Follow-ups clarify an existing task. They add neither a case nor an indexed video.
+FOLLOWUPS = {
+    "SD-097": ("I Love Me · excerpt credited by the filmmakers", "《I Love Me》片方署名的剪辑片段",
+               "https://x.com/THE_GOOD_BAD_X/status/2132643427216969999"),
+    "SD-268": ("Annie Ma on automatic pauses", "Annie Ma 说明暂停时机",
+               "https://x.com/annietma/status/2132596864444928159"),
+    "SD-332": ("Player’s reconstruction", "玩家整理的对话记录",
+               "https://gist.github.com/mtklein/2f0c84c25202bc872beb7d8a2af04ba0"),
+    "SD-333": ("Test log and operator attribution", "测试日志及操作者记录",
+               "https://github.com/Hooraydaydayup/skydive2robot/blob/main/test/general_pickup/acceptance.json"),
+    "SD-339": ("Published clip", "原帖片段",
+               "https://x.com/AlexFinn/status/2132624959583461882"),
+    "SD-345": ("Nimrod’s full match and voice-over note", "Nimrod 的完整对局与配音说明",
+               "https://www.youtube.com/watch?v=UhvI0QAg4No"),
+    "SD-348": ("Author on the second display", "作者关于扩展屏的回复",
+               "https://x.com/reach_vb/status/2132601974558454211"),
+    "SD-365": ("Creator on the correction", "作者解释谁发出了修正指令",
+               "https://x.com/shinoko0000/status/2132776370262405151"),
+    "SD-366": ("Creator on the voice-over", "作者说明后配旁白",
+               "https://x.com/tonari_ai_memo/status/2132768360173564098"),
+    "SD-372": ("Post visible at 0:45", "实拍原帖 · 0:45",
+               "https://x.com/binhara/status/2132639786749792432"),
 }
 MEDIUM = {
     "reported": "🟢",
@@ -199,7 +249,7 @@ def video_url(code, records, videos):
 
 
 def watch(url, second=0):
-    if not second or video_platform(url) == "X":
+    if not second or video_platform(url) not in ("YouTube", "Bilibili"):
         return url
     joiner = "&" if "?" in url else "?"
     unit = "s" if video_platform(url) == "YouTube" else ""
@@ -224,7 +274,7 @@ def byline(r):
 
 
 def video_platform(url):
-    return {"www.youtube.com": "YouTube", "www.bilibili.com": "Bilibili", "x.com": "X"}[urlparse(url).hostname]
+    return {"www.youtube.com": "YouTube", "www.bilibili.com": "Bilibili", "x.com": "X"}.get(urlparse(url).hostname, "Blog")
 
 
 def source_group(r):
@@ -236,12 +286,17 @@ def load_videos(records):
     seen = set()
     covered = set()
     for code, media in videos.items():
-        require(code in records and set(media) <= {"seconds", "poster", "chapters", "url", "credit", "attachment"}, code)
+        require(code in records and set(media) <= {"seconds", "poster", "chapters", "url", "credit", "attachment", "timing", "embedded"}, code)
         require(type(media["seconds"]) is int and media["seconds"] > 0, code)
         url = video_url(code, records, videos)
         yt = re.fullmatch(r"https://www\.youtube\.com/watch\?v=([A-Za-z0-9_-]{11})", url)
         bili = re.fullmatch(r"https://www\.bilibili\.com/video/BV[A-Za-z0-9]{10}(?:\?p=[1-9]\d*)?", url)
-        if yt or bili:
+        if "timing" in media:
+            require(yt and media["timing"] == "observed" and "chapters" in media, f"Check cue origin for {code}")
+        if "embedded" in media:
+            require(set(media) == {"seconds", "embedded"} and media["embedded"] is True, code)
+            require(records[code]["source"]["platform"] == "Blog" and video_platform(url) == "Blog", code)
+        elif yt or bili:
             require("chapters" in media and "attachment" not in media, code)
             require(("url" in media) == ("credit" in media), code)
             require(not bili or "poster" not in media, code)
@@ -285,6 +340,8 @@ def load_videos(records):
         featured.add(key)
     for cat, codes in LEADS.items():
         require(len(set(codes)) == len(codes) and all(records[c]["category"] == cat for c in codes), cat)
+    for code, (en, zh, url) in FOLLOWUPS.items():
+        require(code in records and en and zh and url.startswith("https://"), f"Check follow-up for {code}")
     return videos
 
 
@@ -358,6 +415,9 @@ def realtime_demos(records, videos, cn):
             note += f" [{label} · {length(start)}]({replay})"
         else:
             key, start = clip_for(code, videos)
+            if code == "SD-350":
+                start = 23 * 60 + 39
+                require(start < videos[key]["seconds"], "Check the four-window sequence")
             url = watch(video_url(key, records, videos), start)
             if video_platform(url) == "YouTube":
                 credit = f"YT ↗ {length(start)}"
@@ -384,6 +444,151 @@ def review_demos(records, videos, cn):
         time = f" · {length(t)}" if t else ""
         lines.append(f"| **[{entry[n+1]}]({watch(url, t)})**<br>{platform}{time} | {entry[n+3]} |")
     return lines + [""]
+
+
+# The directory groups named interfaces, independently of the task categories.
+# Keep these as exact app labels. A single task may visit several interfaces.
+APP_SECTIONS = {
+    "images": ("Photos and design", "查图与设计", (
+        "Adobe Illustrator", "Affinity", "Blender", "Canva", "Excalidraw", "Figma",
+        "Freeform", "Google Flow", "Google Photos", "Lightroom", "Microsoft Paint", "Studio website builder",
+        "Photo Booth", "Photos", "Photoshop", "tldraw",
+    )),
+    "video": ("Video and streaming", "视频与直播", (
+        "CapCut", "DaVinci Resolve", "Descript", "Filmora", "Final Cut Pro", "iMovie",
+        "Kdenlive", "OBS", "Premiere Pro", "QuickTime Player", "Screen Studio", "Higgsfield", "Kling",
+        "Twitch", "YouTube", "YouTube Live", "YouTube Shorts", "YouTube Studio",
+    )),
+    "audio": ("Music and voice", "音乐与语音", (
+        "Ableton Live", "Apple Music", "BlackHole", "DJ decks", "ElevenLabs",
+        "ElevenLabs Music", "FL Studio", "GarageBand", "Logic Pro", "MuseScore",
+        "ClipVision Studio", "Guitoro", "Spotify", "Virtual piano",
+    )),
+    "work": ("Documents and data", "文档与数据", (
+        "Apple Numbers", "Excel", "Google Docs", "Google Drive", "Google Sheets",
+        "Google Slides", "Keynote", "Notes", "Pages", "PowerPoint", "QuickBooks Online",
+        "TextEdit", "TradingView", "Word", "XMind", "CoinGlass", "Linden", "Calendar", "Jedit", "TechnoEdge CMS",
+    )),
+    "messages": ("Messaging and social", "通信与社区", (
+        "Discord", "Feishu", "Gmail", "Google Calendar", "Google Meet", "KakaoTalk",
+        "Messages", "Notion Calendar", "OrcaBot", "Reddit", "Slack", "Threads",
+        "Hacker News", "LINUX DO", "Naver Blog", "backspace.fm", "note", "WeChat", "WhatsApp", "X", "X Analytics",
+    )),
+    "lookup": ("Search, maps and services", "检索、地图与服务", (
+        "Airbnb", "Al Jazeera", "Amazon", "Google Maps", "Google Search",
+        "Japan Meteorological Agency", "NASA APOD", "NBS website",
+        "Nuremberg Opera seating chart", "PAN application portal", "Renfe",
+        "Northline demo form", "SUUMO", "Swiggy", "Target", "TripMate", "Turo", "Wikipedia", "ふれんず BtoB",
+    )),
+    "coding": ("Code and AI tools", "开发与 AI 工具", (
+        "AlgoLab", "Amp for Mac", "ChatGPT", "Claude", "Claude Code", "Codex",
+        "Gemini", "GitHub", "GitHub Actions", "Google Cloud", "Linear", "Sora",
+        "T3 Code", "Terminal", "Unreal Engine", "VibeBar", "VS Code",
+    )),
+    "machines": ("Engineering and robotics", "工程与机器人", (
+        "FreeCAD", "JLC EDA", "KLayout", "LTspice", "MolmoAct2 · YAM", "Panda Bench",
+        "Procore", "RoboDojo", "Robot Use · Server assembly", "RoboTwin 2.0",
+        "Runtime · robot arm", "SolidCraft", "Sonny · 6-DOF control", "sysid.tools", "Unitree G1",
+    )),
+    "assist": ("Speech and accessibility", "语音与辅助功能", (
+        "BUSY Bar", "Dive Bar", "Hey Skydive", "macOS Live Speech", "Siri", "Skydive Speech",
+        "VoiceOver", "WeChat Input",
+    )),
+    "desktop": ("Desktop and remote control", "桌面与跨设备", (
+        "Activity Monitor", "AirDrop", "App Store", "Chrome Remote Desktop", "Finder",
+        "Chrome", "Dock", "iCloud Drive", "iPhone Mirroring", "macOS Screen Sharing", "Moonlight", "Pop!_OS",
+        "Remote Buddy", "Remote Desktop", "Screens 5", "Shortcuts", "Spotlight",
+        "Safari", "Skydive Remote", "System Settings", "UU Remote", "Windows File Explorer",
+    )),
+    "play": ("Games and live controls", "游戏与动态操控", (
+        "2048", "Baldur’s Gate 3", "Chess.com", "Chrome Dino", "Civilization VI", "Clash Royale",
+        "Drawize", "FPVSIM (browser)", "GeForce NOW", "GeoGuessr", "Hearthstone", "Chess", "NYT Games",
+        "Minecraft", "Minesweeper", "Mobalytics", "Slay the Spire", "StarCraft II",
+        "Teamfight Tactics", "TFT mobile", "The World’s Hardest Game", "World of Warcraft",
+        "Blue Archive", "Cyberpunk 2077", "Ellie", "Find Pekora", "Genshin Impact Cloud", "GTA 6",
+        "Hearthline", "Little War Game", "Mahjong Soul", "Marchwire", "Medieval II: Total War", "Moon Goons",
+        "Plants vs. Zombies", "Pool Champs", "Reversi", "Rome: Total War Remastered", "Snake", "Snake.io",
+        "Sudoku", "Wuthering Waves", "Zenless Zone Zero",
+    )),
+}
+APP_ALIASES = {
+    "ChatGPT for macOS": "ChatGPT", "ChatGPT image editing": "ChatGPT",
+    "Illustrator": "Adobe Illustrator", "Numbers": "Apple Numbers", "Slides": "Google Slides",
+    "Freeform (iPad + Mac)": "Freeform", "WeChat for Mac": "WeChat",
+    "Remote desktop": "Remote Desktop", "macOS settings": "System Settings",
+    "macOS Accessibility settings": "System Settings",
+    "Zenless Zone Zero (cloud gaming in a browser)": "Zenless Zone Zero",
+}
+
+
+def grouped_apps(records):
+    names = [name for _, _, apps in APP_SECTIONS.values() for name in apps]
+    result = {name: [] for name in names}
+    require(len(names) == len(result), "Duplicate directory label")
+    require(set(APP_ALIASES.values()) <= set(names), "Unknown app alias target")
+    for code, r in records.items():
+        # Match entire names. 'X' must not match 'Excel' or 'XMind'.
+        labels = r["apps"]
+        parts = [labels] if labels in APP_ALIASES else labels.split(" + ")
+        for name in dict.fromkeys(APP_ALIASES.get(part, part) for part in parts):
+            if name in result:
+                result[name].append(code)
+    for name, codes in result.items():
+        require(codes, f"No case for {name} in the app directory")
+    return result
+
+
+def app_index(records, videos, cn, reading):
+    n = int(cn)
+    lang = "zh" if cn else "en"
+    apps = grouped_apps(records)
+    unique = {code for codes in apps.values() for code in codes}
+
+    def p(en, zh):
+        return zh if cn else en
+
+    def entry(code):
+        r = records[code]
+        key, t = clip_for(code, videos)
+        link = r["source"]["url"]
+        tag = ""
+        author = byline(r)
+        if key in videos:
+            media = videos[key]
+            url = video_url(key, records, videos)
+            link = watch(url, t)
+            if "credit" in media:
+                author = video_platform(url) + " · " + md(media["credit"].lstrip("@"))
+            cue = clip_label(media, cn) or (length(t) if t else "")
+            tag = "▶ " + (cue + " " if cue else "")
+        status = r["status"]
+        return (f"[{tag}{r[lang]['title']}]({link})<br>"
+                f"{MEDIUM[status]} {OUTCOMES[status][n]} · {author} · `{code}`")
+
+    out = [
+        '<a name="directory"></a>', "",
+        p("# Skydive by app", "# 按应用找 Skydive 案例"), "",
+        p("[← All cases](README.md) · [Videos](VIDEOS.md) · [简体中文](APPS.zh-CN.md)",
+          "[← 全部案例](README.zh-CN.md) · [视频](VIDEOS.zh-CN.md) · [English](APPS.md)"), "",
+        p(f"**{len(apps)} apps and interfaces · {len(unique)} distinct tasks**",
+          f"**{len(apps)} 个应用与界面 · {len(unique)} 项不同任务**"), "",
+        p("Search with ⌘F or Ctrl+F. Cross-app tasks appear under each app with the same ID. ▶ links to a video or the article hosting it.",
+          "用 ⌘F 或 Ctrl+F 搜软件名。跨应用任务沿用同一编号。▶ 打开原片或带录屏的原文。"), "",
+    ]
+    for key, section in APP_SECTIONS.items():
+        names = section[2]
+        sample = sorted(names, key=lambda name: -len(apps[name]))[:3]
+        out.append(f"- **[{section[n]}](#{key})** · {len(names)}　{' / '.join(sample)}")
+    out += ["", p("X times are manual cues. Outcomes apply to the whole task. [How to read the labels](README.md#method)",
+                  "X 需手动定位。状态对应整项任务。[如何理解结果](README.zh-CN.md#method)")]
+    for key, section in APP_SECTIONS.items():
+        out += ["", f'<a name="{key}"></a>', "", "## " + section[n], "",
+                p("| App or interface | Original demos and reports |", "| 应用或界面 | 原始演示与实测 |"), "|---|---|"]
+        for name in sorted(section[2], key=str.casefold):
+            examples = "<br><br>".join(entry(code) for code in reversed(apps[name]))
+            out.append(f"| **{md(name)}** | {examples} |")
+        out += ["", p("[↑ Directory](#directory)", "[↑ 返回应用目录](#directory)")]
+    return "\n".join(out + [""])
 
 
 def render(records, videos, cn, reading):
@@ -420,9 +625,11 @@ def render(records, videos, cn, reading):
 
     def line(r):
         status = r["status"]
+        more = FOLLOWUPS.get(r["id"])
+        followup = f" · [{more[n]}]({more[2]})" if more else ""
         return (
             f"- {case_link(r)} · {MEDIUM[status]} {OUTCOMES[status][n]}<br>"
-            f"{r[lang]['summary']}<br>{r['apps']} · *{byline(r)}* · `{r['id']}`"
+            f"{r[lang]['summary']}<br>{r['apps']} · *{byline(r)}* · `{r['id']}`{followup}"
         )
 
     blocked = [r for r in rows if r["status"] == "blocked"]
@@ -430,10 +637,11 @@ def render(records, videos, cn, reading):
         "# ![Awesome Skydive](assets/awesome-skydive.svg)",
         "",
         p("**English** / [简体中文](README.zh-CN.md)", "[English](README.md) / **简体中文**")
+        + p(" · **[Browse by app](APPS.md)**", " · **[按应用查找](APPS.zh-CN.md)**")
         + " · "
         + p("[Submit a case]", "[提交案例]")
         + f"({issue}) · "
-        + p("[Get the data]", "[下载数据]")
+        + p("[Get the data]", "[数据]")
         + "(data/cases.jsonl)",
         "",
         p(
@@ -607,6 +815,7 @@ def video_index(records, videos, cn, reading):
     yt = [k for k in videos if video_platform(video_url(k, records, videos)) == "YouTube"]
     bili = [k for k in videos if video_platform(video_url(k, records, videos)) == "Bilibili"]
     x_clips = [k for k in videos if video_platform(video_url(k, records, videos)) == "X"]
+    embedded = [k for k, m in videos.items() if m.get("embedded")]
     robots = [k for k in x_clips if records[k]["category"] == "robotics"]
     clips = [k for k in x_clips if k not in robots]
     short = [k for k in clips if videos[k]["seconds"] < 60]
@@ -619,14 +828,14 @@ def video_index(records, videos, cn, reading):
         p("# Skydive on video", "# Skydive 视频索引"),
         "",
         p(
-            "[← All cases](README.md) · [Reading list](READING.md) · [简体中文](VIDEOS.zh-CN.md)",
-            "[← 返回案例库](README.zh-CN.md) · [英文阅读](READING.zh-CN.md) · [English](VIDEOS.md)",
+            "[← All cases](README.md) · [Browse by app](APPS.md) · [Reading list](READING.md) · [简体中文](VIDEOS.zh-CN.md)",
+            "[← 返回案例库](README.zh-CN.md) · [按应用查找](APPS.zh-CN.md) · [英文阅读](READING.zh-CN.md) · [English](VIDEOS.md)",
         ),
         "",
         p(
             f"**{len(videos)} original videos** / [🤖 Robotics · {len(robots)}](#robotics) / [YouTube · {len(yt)}](#youtube) / [Bilibili · {len(bili)}](#bilibili) / [Other X shorts · {len(short)}](#short) / [Longer X clips · {len(long)}](#long)",
             f"**{len(videos)} 条原片** / [🤖 机器人 · {len(robots)}](#robotics) / [YouTube · {len(yt)}](#youtube) / [B 站 · {len(bili)}](#bilibili) / [其他 X 短片 · {len(short)}](#short) / [X 长视频 · {len(long)}](#long)",
-        ),
+        ) + (f" / [{p('In articles', '文内录屏')} · {len(embedded)}](#embedded)" if embedded else ""),
         "",
         p(
             "YouTube and Bilibili links include chapter times where available. X links open the post. Use the clip number and seek manually. Durations cover the full recording or the linked part of a series.",
@@ -707,7 +916,8 @@ def video_index(records, videos, cn, reading):
         url = video_url(code, records, videos)
         credit = m.get("credit", records[code]["source"]["credit"])
         tasks = list(m["chapters"].items())
-        out.append("### [" + md(credit) + "](" + url + ") · " + length(m["seconds"]))
+        cue = p(" · times from footage", " · 按画面定位") if m.get("timing") == "observed" else ""
+        out.append("### [" + md(credit) + "](" + url + ") · " + length(m["seconds"]) + cue)
         out.append("")
         for child, start in tasks:
             r = records[child]
@@ -719,6 +929,9 @@ def video_index(records, videos, cn, reading):
 
     sec("bilibili", p("Bilibili · workflows and chapters", "B 站 · 工作流与章节"))
     block(sorted(bili, key=lambda k: (-len(videos[k]["chapters"]), -int(k[3:]))), show_topic=True)
+    if embedded:
+        sec("embedded", p("Recordings in the original articles", "原文内嵌录屏"))
+        block(embedded, show_topic=True)
     sec("short", p("X · under one minute", "X · 一分钟内短片"))
     block(sorted(short, key=lambda k: videos[k]["seconds"]), show_topic=True)
     sec("long", p("X · longer demos by task", "X · 按任务看长视频"))
@@ -729,8 +942,8 @@ def video_index(records, videos, cn, reading):
             block(sorted(codes, key=lambda k: videos[k]["seconds"]))
     out += [
         p(
-            "Video lengths come from platform metadata. Chapters use creator-provided times where available. We sampled selected clips. Other summaries rely on creator descriptions, chapters and original posts.",
-            "时长来自平台元数据，时间点取自作者章节。部分短片已抽查关键画面，其余依据作者简介、章节和原帖整理。",
+            "Durations come from platform metadata. YouTube entries use creator chapters or, where marked, times we located in the footage. We sampled selected clips. Other summaries rely on descriptions, chapters and original posts.",
+            "时长来自平台元数据。YouTube 优先采用作者章节，标有「按画面定位」的时间点来自抽查画面。其余摘要依据作者简介、章节和原帖整理。",
         ),
         "",
         p(
@@ -771,9 +984,9 @@ def reading_index(records, videos, cn, reading):
     out = [
         "# Skydive 英文阅读" if cn else "# Reading about Skydive",
         "",
-        "[← 案例库](README.zh-CN.md) · [视频](VIDEOS.zh-CN.md) · [English](READING.md)"
+        "[← 案例库](README.zh-CN.md) · [按应用查找](APPS.zh-CN.md) · [视频](VIDEOS.zh-CN.md) · [English](READING.md)"
         if cn
-        else "[← All cases](README.md) · [Videos](VIDEOS.md) · [简体中文](READING.zh-CN.md)",
+        else "[← All cases](README.md) · [Browse by app](APPS.md) · [Videos](VIDEOS.md) · [简体中文](READING.zh-CN.md)",
         "",
         f"**{len(reading)} 篇英文原文**。下方标题概括各篇看点。多家媒体可能报道了同一场演示，分析文章和未实测的教程不计入案例数。"
         if cn
@@ -804,7 +1017,7 @@ def main():
     records = load()
     videos = load_videos(records)
     reading = load_reading()
-    for prefix, renderer in [("README", render), ("VIDEOS", video_index), ("READING", reading_index)]:
+    for prefix, renderer in [("README", render), ("VIDEOS", video_index), ("READING", reading_index), ("APPS", app_index)]:
         for suffix, cn in [(".md", False), (".zh-CN.md", True)]:
             path = ROOT / (prefix + suffix)
             output = renderer(records, videos, cn, reading)
