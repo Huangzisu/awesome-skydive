@@ -2,7 +2,7 @@
 
 [← 案例库](README.zh-CN.md) · [视频](VIDEOS.zh-CN.md) · [English](READING.md)
 
-**17 篇英文原文**。下方标题概括各篇看点。多家媒体可能报道了同一场演示，分析文章和未实测的教程不计入案例数。
+**18 篇英文原文**。下方标题概括各篇看点。多家媒体可能报道了同一场演示，分析文章和未实测的教程不计入案例数。
 
 [亲历记录与媒体演示](#field) / [交互方式与技术分析](#analysis) / [开发记录与使用指南](#practice)
 
@@ -11,6 +11,8 @@
 ## 亲历记录与媒体演示
 
 **[记者现场出题](https://www.macstories.net/stories/openais-skydive-redefines-computer-use-again/)** · MacStories · Federico Viticci<br>记者刚说到想获取最新文章，快捷指令编辑器就打开了。后面还有一步 Apple 授权。
+
+**[用 Skydive 写成的这篇专栏](https://www.axios.com/2026/12/15/openai-skydive-review-future-computing)** · Axios · Ina Fried<br>Fried 交代了哪些内容靠口述、哪些由 AI 起草，还写了当天什么情况下仍需键盘。Axios 披露了与 OpenAI 的授权和技术合作。
 
 **[什么时候才能喊停](https://every.to/vibe-check/vibe-check-open-ai-skydive)** · Every · Katie Parrott<br>挪一点，再挪一点，停。Every 团队试用过预览版，开头这个例子是用来说明时机的假想情境。
 

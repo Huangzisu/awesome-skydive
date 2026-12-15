@@ -14,6 +14,19 @@
   },
   {
     "section": "field",
+    "url": "https://www.axios.com/2026/12/15/openai-skydive-review-future-computing",
+    "credit": "Axios · Ina Fried",
+    "en": {
+      "title": "The column she wrote with Skydive",
+      "summary": "Fried separates dictation from AI drafting and explains when she still reached for the keyboard. Axios discloses a licensing and technology partnership with OpenAI."
+    },
+    "zh": {
+      "title": "用 Skydive 写成的这篇专栏",
+      "summary": "Fried 交代了哪些内容靠口述、哪些由 AI 起草，还写了当天什么情况下仍需键盘。Axios 披露了与 OpenAI 的授权和技术合作。"
+    }
+  },
+  {
+    "section": "field",
     "url": "https://every.to/vibe-check/vibe-check-open-ai-skydive",
     "credit": "Every · Katie Parrott",
     "en": {

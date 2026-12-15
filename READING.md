@@ -2,7 +2,7 @@
 
 [← All cases](README.md) · [Videos](VIDEOS.md) · [简体中文](READING.zh-CN.md)
 
-**17 English sources.** Each link describes what to look for. Several writers attended the same briefing. Analysis and untested tutorials are excluded from the case count.
+**18 English sources.** Each link describes what to look for. Several writers attended the same briefing. Analysis and untested tutorials are excluded from the case count.
 
 [Firsthand accounts and press demos](#field) / [How the interaction changes](#analysis) / [Build notes and walkthroughs](#practice)
 
@@ -11,6 +11,8 @@
 ## Firsthand accounts and press demos
 
 **[A reporter sets a live challenge](https://www.macstories.net/stories/openais-skydive-redefines-computer-use-again/)** · MacStories · Federico Viticci<br>Viticci asks for an RSS shortcut. The editor opens before he finishes speaking. Read to the Apple permission prompt.
+
+**[The column she wrote with Skydive](https://www.axios.com/2026/12/15/openai-skydive-review-future-computing)** · Axios · Ina Fried<br>Fried separates dictation from AI drafting and explains when she still reached for the keyboard. Axios discloses a licensing and technology partnership with OpenAI.
 
 **[When do you say “stop”?](https://every.to/vibe-check/vibe-check-open-ai-skydive)** · Every · Katie Parrott<br>A tiny design change illustrates why timing matters. Every tested a preview build. The opening example is a thought experiment.
 

@@ -452,5 +452,257 @@
   "SD-233": {
     "seconds": 50,
     "attachment": 3
+  },
+  "SD-235": {
+    "seconds": 2360,
+    "chapters": {
+      "SD-235": 1376,
+      "SD-236": 1725
+    }
+  },
+  "SD-237": {
+    "seconds": 233,
+    "chapters": {
+      "SD-237": 87,
+      "SD-238": 65,
+      "SD-239": 120,
+      "SD-240": 139
+    }
+  },
+  "SD-241": {
+    "seconds": 787,
+    "chapters": {
+      "SD-241": 331,
+      "SD-242": 491,
+      "SD-243": 676
+    }
+  },
+  "SD-244": {
+    "seconds": 361,
+    "chapters": {
+      "SD-244": 86
+    }
+  },
+  "SD-245": {
+    "seconds": 173
+  },
+  "SD-246": {
+    "seconds": 181
+  },
+  "SD-247": {
+    "seconds": 327,
+    "chapters": {
+      "SD-247": 0
+    }
+  },
+  "SD-248": {
+    "seconds": 461,
+    "chapters": {
+      "SD-248": 224
+    }
+  },
+  "SD-249": {
+    "seconds": 687,
+    "chapters": {
+      "SD-249": 446
+    }
+  },
+  "SD-250": {
+    "seconds": 37
+  },
+  "SD-253": {
+    "seconds": 1156,
+    "chapters": {
+      "SD-253": 321,
+      "SD-254": 796
+    }
+  },
+  "SD-255": {
+    "seconds": 15
+  },
+  "SD-256": {
+    "seconds": 59
+  },
+  "SD-257": {
+    "seconds": 33
+  },
+  "SD-258": {
+    "seconds": 22
+  },
+  "SD-259": {
+    "seconds": 255
+  },
+  "SD-260": {
+    "seconds": 144
+  },
+  "SD-261": {
+    "seconds": 323
+  },
+  "SD-262": {
+    "seconds": 140
+  },
+  "SD-263": {
+    "seconds": 60
+  },
+  "SD-268": {
+    "seconds": 113,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132561099006636032/img/tYueIok7L9CnHwwA.jpg"
+  },
+  "SD-269": {
+    "seconds": 70
+  },
+  "SD-188": {
+    "seconds": 910,
+    "chapters": {
+      "SD-188": 0
+    }
+  },
+  "SD-189": {
+    "seconds": 2375,
+    "chapters": {
+      "SD-189": 0
+    }
+  },
+  "SD-190": {
+    "seconds": 975,
+    "chapters": {
+      "SD-190": 0
+    }
+  },
+  "SD-191": {
+    "seconds": 229,
+    "chapters": {
+      "SD-191": 0
+    }
+  },
+  "SD-192": {
+    "seconds": 631,
+    "chapters": {
+      "SD-192": 0
+    }
+  },
+  "SD-193": {
+    "seconds": 990,
+    "chapters": {
+      "SD-193": 0
+    }
+  },
+  "SD-194": {
+    "seconds": 157,
+    "chapters": {
+      "SD-194": 0
+    }
+  },
+  "SD-195": {
+    "seconds": 233,
+    "chapters": {
+      "SD-195": 0
+    }
+  },
+  "SD-196": {
+    "seconds": 323,
+    "chapters": {
+      "SD-196": 0
+    }
+  },
+  "SD-197": {
+    "seconds": 679,
+    "chapters": {
+      "SD-197": 0
+    }
+  },
+  "SD-198": {
+    "seconds": 74,
+    "chapters": {
+      "SD-198": 0
+    }
+  },
+  "SD-270": {
+    "seconds": 278,
+    "chapters": {
+      "SD-270": 0
+    }
+  },
+  "SD-271": {
+    "seconds": 466,
+    "chapters": {
+      "SD-271": 92,
+      "SD-272": 257
+    }
+  },
+  "SD-273": {
+    "seconds": 84,
+    "chapters": {
+      "SD-273": 0
+    }
+  },
+  "SD-274": {
+    "seconds": 587,
+    "chapters": {
+      "SD-274": 90
+    }
+  },
+  "SD-275": {
+    "seconds": 151,
+    "chapters": {
+      "SD-275": 0
+    }
+  },
+  "SD-276": {
+    "seconds": 209,
+    "chapters": {
+      "SD-276": 0
+    }
+  },
+  "SD-277": {
+    "seconds": 121,
+    "chapters": {
+      "SD-277": 0
+    }
+  },
+  "SD-278": {
+    "seconds": 100,
+    "chapters": {
+      "SD-278": 0
+    }
+  },
+  "SD-279": {
+    "seconds": 1040,
+    "chapters": {
+      "SD-279": 136,
+      "SD-280": 935
+    }
+  },
+  "SD-281": {
+    "seconds": 746,
+    "chapters": {
+      "SD-281": 408
+    }
+  },
+  "SD-282": {
+    "seconds": 763,
+    "chapters": {
+      "SD-282": 330
+    }
+  },
+  "SD-292": {
+    "seconds": 248
+  },
+  "SD-293": {
+    "seconds": 61
+  },
+  "SD-294": {
+    "seconds": 172,
+    "chapters": {
+      "SD-294": 0
+    }
+  },
+  "SD-298": {
+    "seconds": 460,
+    "chapters": {
+      "SD-298": 139,
+      "SD-299": 276,
+      "SD-300": 368
+    }
   }
 }

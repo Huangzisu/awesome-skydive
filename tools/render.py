@@ -97,6 +97,12 @@ MOMENTS = {
     "SD-027": (20, "Speed up mid-song", "弹到一半喊加速"),
 }
 REALTIME = {
+    "SD-268": (
+        "🪶 Fold a crane",
+        "🪶 跟着折纸鹤",
+        "Red paper above, white paper below. OpenAI’s Annie Ma [confirms](https://x.com/annietma/status/2132596864444928159) Skydive paused the tutorial several times when she fell behind. Stay for the 8/10 verdict at 1:53.",
+        "上面教折红鹤，下面是真人在折白鹤。OpenAI 员工 Annie Ma 在[回复](https://x.com/annietma/status/2132596864444928159)里确认，跟不上时助手多次主动暂停。最后半秒，成品得了 8 分。",
+    ),
     "SD-001": (
         "🎙️ Catch “um”",
         "🎙️ 抓口头禅",
@@ -108,6 +114,12 @@ REALTIME = {
         "🎥 弹幕互动",
         "A viewer doubts the demo works. Skydive spots that very comment and answers aloud through ElevenLabs.",
         "观众发弹幕质疑它能不能用。Skydive 读到这条评论，借助 ElevenLabs 当场语音回应。",
+    ),
+    "SD-246": (
+        "🌐 Wiki race",
+        "🌐 维基竞速",
+        "Gabriel keeps asking questions as the pages change. At 2:05 Skydive works out how many chicken nuggets would span the Great Wall. The stopwatch is still running.",
+        "Gabriel 边翻词条边追问。2:05 屏幕上算起了多少块鸡块能排满长城，旁边的秒表还在走。",
     ),
     "SD-113": (
         "✊ Keep score",
@@ -134,6 +146,27 @@ REALTIME = {
         "Peter Yang 展示了《星际争霸 II》的胜局。他说困难难度下，微操仍然吃亏。",
     ),
 }
+# These are points of interest inside recordings, independent of the creator's chapters.
+REVIEW = {
+    "SD-235": (1493, "Find the shots", "视频找帧",
+               "Watch the four screenshots turn up in Finder at 25:04.",
+               "刚提示保存四张，到 25:04 就能在 Finder 里看到四个文件。"),
+    "SD-245": (61, "Search Slack", "查聊天记录",
+               "An empty search becomes three links. At 1:09 one is highlighted with a reason.",
+               "从零结果到三条链接。1:09 直接框出一条，旁边写出推荐理由。"),
+    "SD-242": (621, "Check the map", "查地图",
+               "Eight agencies are ranked by review count. At 11:02 look for red circles near the station.",
+               "按评论数排出八家中介。11:02 看车站附近画出的红圈。"),
+    "SD-237": (106, "Check receipts", "核对票号",
+               "Two fares cost the same. Both count. Only a duplicate receipt and a private purchase come out.",
+               "两笔同额车费都保留，另有一张重复票和一笔个人消费被剔除。"),
+    "SD-244": (152, "Read a table", "圈出原始数据",
+               "Two colors mark two daily highs. Compare the 10th and 30th in the [Tokyo weather archive](https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?block_no=47662&day=&month=8&prec_no=44&view=&year=2025).",
+               "两种颜色圈出两天的最高气温。可以直接对照[日本气象厅原表](https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?block_no=47662&day=&month=8&prec_no=44&view=&year=2025)的 10 日和 30 日。"),
+    "SD-194": (0, "Inspect a PCB", "审电路板",
+               "A datasheet search fails. The reviewer marks three points on the board for further checks.",
+               "没找到对应手册，转到 PCB 画面上圈出三处待核项。"),
+}
 READING_SECTIONS = {
     "field": ("Firsthand accounts and press demos", "亲历记录与媒体演示"),
     "analysis": ("How the interaction changes", "交互方式与技术分析"),
@@ -147,8 +180,8 @@ LEADS = {
     "design": ("SD-128", "SD-147"),
     "media": ("SD-127", "SD-136"),
     "office": ("SD-104", "SD-029"),
-    "research": ("SD-040", "SD-089"),
-    "data": ("SD-049", "SD-130"),
+    "research": ("SD-040", "SD-242"),
+    "data": ("SD-237", "SD-130"),
     "development": ("SD-133", "SD-112"),
     "desktop": ("SD-165", "SD-117"),
     "games": ("SD-073", "SD-129"),
@@ -166,8 +199,11 @@ def video_url(code, records, videos):
 
 
 def watch(url, second=0):
-    # Only YouTube supports these chapter links.
-    return url + (f"&t={second}s" if second and video_platform(url) == "YouTube" else "")
+    if not second or video_platform(url) == "X":
+        return url
+    joiner = "&" if "?" in url else "?"
+    unit = "s" if video_platform(url) == "YouTube" else ""
+    return f"{url}{joiner}t={second}{unit}"
 
 
 def length(seconds):
@@ -188,7 +224,7 @@ def byline(r):
 
 
 def video_platform(url):
-    return "YouTube" if urlparse(url).hostname == "www.youtube.com" else "X"
+    return {"www.youtube.com": "YouTube", "www.bilibili.com": "Bilibili", "x.com": "X"}[urlparse(url).hostname]
 
 
 def source_group(r):
@@ -204,11 +240,15 @@ def load_videos(records):
         require(type(media["seconds"]) is int and media["seconds"] > 0, code)
         url = video_url(code, records, videos)
         yt = re.fullmatch(r"https://www\.youtube\.com/watch\?v=([A-Za-z0-9_-]{11})", url)
-        if yt:
+        bili = re.fullmatch(r"https://www\.bilibili\.com/video/BV[A-Za-z0-9]{10}(?:\?p=[1-9]\d*)?", url)
+        if yt or bili:
             require("chapters" in media and "attachment" not in media, code)
             require(("url" in media) == ("credit" in media), code)
+            require(not bili or "poster" not in media, code)
             if "url" in media:
-                require(records[code]["source"]["platform"] != "YouTube" and bool(media["credit"]), code)
+                require(records[code]["source"]["platform"] != video_platform(url) and bool(media["credit"]), code)
+            else:
+                require(records[code]["source"]["platform"] == video_platform(url), code)
         else:
             source = records[code]["source"]
             require(source["platform"] == "X" and "credit" not in media, code)
@@ -232,8 +272,8 @@ def load_videos(records):
             else:
                 require(re.fullmatch(r"https://pbs\.twimg\.com/[\w./-]+\.jpg", media["poster"]), code)
     for code, r in records.items():
-        if r["source"]["platform"] == "YouTube":
-            require(code in covered, f"Unindexed YouTube case {code}")
+        if r["source"]["platform"] in ("YouTube", "Bilibili"):
+            require(code in covered, f"Unindexed video case {code}")
     featured = set()
     for code, (t, _, _) in MOMENTS.items():
         require(0 <= t < videos[code]["seconds"] and "poster" in videos[code], code)
@@ -327,6 +367,25 @@ def realtime_demos(records, videos, cn):
     return lines + [""]
 
 
+def review_demos(records, videos, cn):
+    n = int(cn)
+    lines = [
+        '<a name="find-and-check"></a>', "",
+        "## 查找与审查" if cn else "## Search and review", "",
+        "| 看原片 | 看哪里 |" if cn else "| Original | What to check |",
+        "|---|---|",
+    ]
+    for code, entry in REVIEW.items():
+        key, _ = clip_for(code, videos)
+        url = video_url(key, records, videos)
+        t = entry[0]
+        require(0 <= t < videos[key]["seconds"], f"Review timestamp for {code}")
+        platform = video_platform(url)
+        time = f" · {length(t)}" if t else ""
+        lines.append(f"| **[{entry[n+1]}]({watch(url, t)})**<br>{platform}{time} | {entry[n+3]} |")
+    return lines + [""]
+
+
 def render(records, videos, cn, reading):
     rows = list(records.values())
     n = int(cn)
@@ -385,7 +444,8 @@ def render(records, videos, cn, reading):
         p(
             f"**[{len(rows)} cases]({nav})** · **[{len(videos)} videos]({index})** · **[{len(reading)} reads]({articles})** · [{len(blocked)} failures](#blocked)",
             f"**[案例 {len(rows)}]({nav})** · **[视频 {len(videos)}]({index})** · **[文章 {len(reading)}]({articles})** · [遇阻 {len(blocked)}](#blocked)",
-        ) + p(" · [🤖 Robotics](#robotics)", " · [🤖 机器人与具身智能](#robotics)"),
+        ) + p(" · [🤖 Robotics](#robotics) · [🔎 Search & review](#find-and-check)",
+              " · [🤖 机器人与具身智能](#robotics) · [🔎 查找与审查](#find-and-check)"),
         "",
         *realtime_demos(records, videos, cn),
         p(
@@ -462,6 +522,7 @@ def render(records, videos, cn, reading):
     def section(key, title):
         out.extend([f'<a name="{key}"></a>', "", "## " + title, ""])
 
+    out += review_demos(records, videos, cn)
     section("blocked", p("Where it broke", "遇阻案例"))
     for r in blocked:
         out.append(f"- {case_link(r)} · {r[lang]['summary']} · *{byline(r)}*")
@@ -544,7 +605,8 @@ def video_index(records, videos, cn, reading):
         return zh if cn else en
 
     yt = [k for k in videos if video_platform(video_url(k, records, videos)) == "YouTube"]
-    x_clips = [k for k in videos if k not in yt]
+    bili = [k for k in videos if video_platform(video_url(k, records, videos)) == "Bilibili"]
+    x_clips = [k for k in videos if video_platform(video_url(k, records, videos)) == "X"]
     robots = [k for k in x_clips if records[k]["category"] == "robotics"]
     clips = [k for k in x_clips if k not in robots]
     short = [k for k in clips if videos[k]["seconds"] < 60]
@@ -562,17 +624,18 @@ def video_index(records, videos, cn, reading):
         ),
         "",
         p(
-            f"**{len(videos)} original videos** / [🤖 Robotics · {len(robots)}](#robotics) / [YouTube · {len(yt)}](#youtube) / [Other X shorts · {len(short)}](#short) / [Longer clips · {len(long)}](#long)",
-            f"**{len(videos)} 条原片** / [🤖 机器人 · {len(robots)}](#robotics) / [YouTube · {len(yt)}](#youtube) / [其他 X 短片 · {len(short)}](#short) / [长视频 · {len(long)}](#long)",
+            f"**{len(videos)} original videos** / [🤖 Robotics · {len(robots)}](#robotics) / [YouTube · {len(yt)}](#youtube) / [Bilibili · {len(bili)}](#bilibili) / [Other X shorts · {len(short)}](#short) / [Longer X clips · {len(long)}](#long)",
+            f"**{len(videos)} 条原片** / [🤖 机器人 · {len(robots)}](#robotics) / [YouTube · {len(yt)}](#youtube) / [B 站 · {len(bili)}](#bilibili) / [其他 X 短片 · {len(short)}](#short) / [X 长视频 · {len(long)}](#long)",
         ),
         "",
         p(
-            "YouTube chapters jump to the action. X links open the original post. Where a post has several clips, use the clip number. Durations cover the full video.",
-            "点击 YouTube 章节直达对应操作。X 链接打开原帖，同帖有多段视频时按标注的序号播放。时长为整段原片的长度。",
+            "YouTube and Bilibili links include chapter times where available. X links open the post. Use the clip number and seek manually. Durations cover the full recording or the linked part of a series.",
+            "YouTube 和 B 站链接有章节时可直达对应操作。X 链接打开原帖，请按片段序号和时间定位。时长为整段原片或所链接分集的长度。",
         ),
         "",
     ]
     out += realtime_demos(records, videos, cn)
+    out += review_demos(records, videos, cn)
     readme = "README.zh-CN.md" if cn else "README.md"
 
     def block(codes, show_topic=False):
@@ -582,12 +645,16 @@ def video_index(records, videos, cn, reading):
             video = videos[code]
             url = video_url(code, records, videos)
             label = clip_label(video, cn)
-            credit = md(r["source"]["credit"].lstrip("@"))
+            credit = md(video.get("credit", r["source"]["credit"]).lstrip("@"))
             tasks = []
+            topics = []
             for child, start in video.get("chapters", {code: 0}).items():
                 title = records[child][lang]["title"]
-                when = length(start) + " " if "chapters" in video else ""
-                task = f"[▶ {when}{title}]({url})"
+                cat = records[child]["category"]
+                if cat not in topics:
+                    topics.append(cat)
+                when = length(start) + " " if start or len(video.get("chapters", {})) > 1 else ""
+                task = f"[▶ {when}{title}]({watch(url, start)})"
                 if "chapters" in video:
                     task += f" · `{child}`"
                 tasks.append(task)
@@ -597,7 +664,8 @@ def video_index(records, videos, cn, reading):
             if "chapters" not in video:
                 by += f" · `{code}`"
             if show_topic:
-                by += f" · [{TOPICS[r['category']][n]}]({readme}#{r['category']})"
+                for cat in topics:
+                    by += f" · [{TOPICS[cat][n]}]({readme}#{cat})"
             out.append(f"| {length(video['seconds'])} | {'<br>'.join(tasks)}<br>{by} |")
         out.append("")
 
@@ -649,6 +717,8 @@ def video_index(records, videos, cn, reading):
             )
         out.append("")
 
+    sec("bilibili", p("Bilibili · workflows and chapters", "B 站 · 工作流与章节"))
+    block(sorted(bili, key=lambda k: (-len(videos[k]["chapters"]), -int(k[3:]))), show_topic=True)
     sec("short", p("X · under one minute", "X · 一分钟内短片"))
     block(sorted(short, key=lambda k: videos[k]["seconds"]), show_topic=True)
     sec("long", p("X · longer demos by task", "X · 按任务看长视频"))

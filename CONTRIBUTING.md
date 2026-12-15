@@ -18,7 +18,7 @@
 2. Use an existing category from [the renderer](tools/render.py). Provide short English and Chinese titles and summaries. If you prefer to write in one language, use the issue form.
 3. Set `status` to `reported`, `partial`, `blocked` or `unknown`. See [the outcome definitions](README.md#method).
 4. In `source`, include `platform`, `credit`, `date` in YYYY-MM-DD format and an HTTPS `url`. Use `session` to group separate links from the same demonstration. For X use the author's handle including the @ sign. For a thread, give a locator such as `comment · receipts` if you can't link directly to the comment.
-5. Follow the video notes below for X attachments and YouTube originals. Leave all media on the original platform.
+5. Follow the video notes below for X attachments, YouTube and Bilibili originals. Leave all media on the original platform.
 6. Run both commands from the repository root with Python 3.9 or later. They work offline. The check validates the data and generated pages. It cannot check whether external sources remain available.
 
 ```sh
@@ -35,6 +35,10 @@ Use `category: robotics` when Skydive directs a robot. Set `environment` to `har
 Skydive 操控机器人的案例归入 `robotics`。真机的 `environment` 填 `hardware`，仿真填 `simulation`。请写清机器人做到了哪一步，注明示范、预设动作或人工纠正，并尽量标出关键时间点。
 
 ## Video notes · 视频收录
+
+For Bilibili, use the direct video URL (`https://www.bilibili.com/video/BV…`). Use `?p=1` or the corresponding part number for a multi-part upload and record the length of that part. Use the same `chapters` format as YouTube. Identify descriptions and chapter notes as such if you could not check the footage.
+
+B 站请链接原始视频页，多分 P 投稿在地址末尾保留对应的 `?p=1` 等分集参数，时长填该分集长度。章节沿用 YouTube 的 `chapters` 格式。只查到简介或章节时，请在摘要里注明依据。
 
 Use one entry per original video in [data/videos.json](data/videos.json). The key is the first case ID. Record the full runtime in whole seconds. For X, confirm that the post actually has a video attachment. For YouTube, use the canonical watch URL without a time parameter in the case record. Map each task to its chapter start in seconds under `chapters`. Use 0 when the author gives no chapter time. See SD-081 through SD-084 for one film with four tasks.
 
