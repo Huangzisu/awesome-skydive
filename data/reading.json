@@ -1,0 +1,223 @@
+[
+  {
+    "section": "field",
+    "url": "https://www.macstories.net/stories/openais-skydive-redefines-computer-use-again/",
+    "credit": "MacStories · Federico Viticci",
+    "en": {
+      "title": "A reporter sets a live challenge",
+      "summary": "Viticci asks for an RSS shortcut. The editor opens before he finishes speaking. Read to the Apple permission prompt."
+    },
+    "zh": {
+      "title": "记者现场出题",
+      "summary": "记者刚说到想获取最新文章，快捷指令编辑器就打开了。后面还有一步 Apple 授权。"
+    }
+  },
+  {
+    "section": "field",
+    "url": "https://every.to/vibe-check/vibe-check-open-ai-skydive",
+    "credit": "Every · Katie Parrott",
+    "en": {
+      "title": "When do you say “stop”?",
+      "summary": "A tiny design change illustrates why timing matters. Every tested a preview build. The opening example is a thought experiment."
+    },
+    "zh": {
+      "title": "什么时候才能喊停",
+      "summary": "挪一点，再挪一点，停。Every 团队试用过预览版，开头这个例子是用来说明时机的假想情境。"
+    }
+  },
+  {
+    "section": "field",
+    "url": "https://www.techradar.com/ai-platforms-assistants/openais-skydive-is-so-much-more-than-voice-control-for-your-mac-and-its-demo-nearly-brought-me-to-tears",
+    "credit": "TechRadar · Lance Ulanoff",
+    "en": {
+      "title": "Draw a clock that tells the time",
+      "summary": "A recap of OpenAI’s livestream. An engineer asks for the drawing in Illustrator to match the time on the Mac."
+    },
+    "zh": {
+      "title": "让画里的钟显示此刻时间",
+      "summary": "记录 OpenAI 发布直播。工程师在 Illustrator 画钟时，临时要求指针指向 Mac 上的当前时间。"
+    }
+  },
+  {
+    "section": "field",
+    "url": "https://www.axios.com/2026/12/14/openai-skydive-speech-computing",
+    "credit": "Axios · Ina Fried",
+    "en": {
+      "title": "A video editor returns to the timeline",
+      "summary": "Fried recounts the Steve Way and Danny Kurtzman film shown at the briefing and asks who gains when editing no longer requires a mouse."
+    },
+    "zh": {
+      "title": "重新回到剪辑台",
+      "summary": "记者从发布会上 Steve Way 和 Danny Kurtzman 的短片讲起，解释语音剪辑对难以操作鼠标的人意味着什么。"
+    }
+  },
+  {
+    "section": "field",
+    "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+    "credit": "TechCrunch · Tim Fernholz",
+    "en": {
+      "title": "Sketch the explanation as it happens",
+      "summary": "During the launch, engineers explain the product while it diagrams what they say. The report also covers the motivation behind the accessibility work."
+    },
+    "zh": {
+      "title": "边讲边画出产品原理",
+      "summary": "记者记录工程师讲解产品时，助手同步生成图解的演示，也讲了团队投入无障碍功能的缘由。"
+    }
+  },
+  {
+    "section": "field",
+    "url": "https://venturebeat.com/orchestration/openai-unveils-skydive-a-persistent-audio-visual-agent-that-controls-your-entire-computer-by-voice-in-near-realtime",
+    "credit": "VentureBeat · Carl Franzen",
+    "en": {
+      "title": "How does it know who is speaking to it?",
+      "summary": "Another account of the same press briefing. Follow the questions about nearby conversation, permissions and data handling."
+    },
+    "zh": {
+      "title": "它怎么知道哪句话是说给自己的",
+      "summary": "与 MacStories 同场的另一份记录。看记者对旁人说话、权限和数据处理的追问。"
+    }
+  },
+  {
+    "section": "analysis",
+    "url": "https://notes.nicolasdeville.com/ai/skydive/",
+    "credit": "Nic’s notes · Nicolas Deville",
+    "en": {
+      "title": "Which jobs benefit from staying at the keyboard?",
+      "summary": "Deville compares his own background browser workflow with steering a foreground app by voice. He leaves performance outside the demos open."
+    },
+    "zh": {
+      "title": "哪些任务值得自己在场",
+      "summary": "作者用自己的后台浏览器工作流做对照，讨论前台语音操作适合哪些任务，并保留了对真实速度的疑问。"
+    }
+  },
+  {
+    "section": "analysis",
+    "url": "https://dev.to/paullovelace/openai-skydive-lets-chatgpt-drive-your-mac-17x-faster-responses-pro-only-3154",
+    "credit": "DEV Community · Paul Lovelace",
+    "en": {
+      "title": "What happens between clicks?",
+      "summary": "A developer’s explanation of the time spent waiting between screenshots, with a separate look at the cost of keeping a session open."
+    },
+    "zh": {
+      "title": "两次点击之间在等什么",
+      "summary": "开发者拆解截图和操作之间的等待时间，也讨论保持会话开启的成本。"
+    }
+  },
+  {
+    "section": "analysis",
+    "url": "https://vanja.io/chatgpt-skydive/",
+    "credit": "vanja.io",
+    "en": {
+      "title": "Faster than you can watch",
+      "summary": "Walk through the launch film, then compare what the speed tests measure with the mistakes they miss. Includes a suggested first session."
+    },
+    "zh": {
+      "title": "快到人看不过来时",
+      "summary": "逐段拆解发布短片，区分速度测试能测到的变化和容易遗漏的错误。文末的首次试用流程是建议。"
+    }
+  },
+  {
+    "section": "analysis",
+    "url": "https://www.ayautomate.com/blog/openai-skydive",
+    "credit": "AY Automate · Boulanouar Walid",
+    "en": {
+      "title": "What the Mac app reveals",
+      "summary": "The author inspected an installed build and cross-referenced public documentation. Treat the client-side findings as version-specific observations."
+    },
+    "zh": {
+      "title": "从安装包能看出什么",
+      "summary": "作者检查了 Mac 上的已安装版本并对照公开文档。客户端观察只对应作者检查的版本。"
+    }
+  },
+  {
+    "section": "analysis",
+    "url": "https://tokenstrom.com/posts/skydive-for-free-the-open-source-clones-compared-and-where-local-hits/",
+    "credit": "Tokenstrom",
+    "en": {
+      "title": "Why two latency numbers can mean different things",
+      "summary": "A review of open-source alternatives distinguishes finding a target, reacting to a spoken command and completing a task. It uses project documentation and reported results."
+    },
+    "zh": {
+      "title": "不同项目的延迟数字能直接比吗",
+      "summary": "根据开源项目文档和自报结果，区分定位控件、听完指令到首次操作、完成整项任务三种时间。"
+    }
+  },
+  {
+    "section": "analysis",
+    "url": "https://brightaifuture.com/discoveries/openai-skydive-google-gemini-agent",
+    "credit": "Bright Editorial",
+    "en": {
+      "title": "What happens after you leave?",
+      "summary": "A comparison of foreground control and delegated background work. The authors separate vendor demos from unanswered questions about stopping and completion."
+    },
+    "zh": {
+      "title": "人离开后，工作还会继续吗",
+      "summary": "从前台操作与后台委托的区别入手，分开讨论厂商演示和仍待验证的停止、完成条件。"
+    }
+  },
+  {
+    "section": "practice",
+    "url": "https://github.com/OnlyTerp/skydive-audio-routing",
+    "credit": "OnlyTerp · GitHub",
+    "en": {
+      "title": "A Twitch stream and a microphone in one input",
+      "summary": "The author tested OBS and BlackHole on a Mac. The write-up explains why mixing two speakers does not identify which one is giving instructions."
+    },
+    "zh": {
+      "title": "把直播和麦克风混成一路输入",
+      "summary": "作者在 Mac 上实测 OBS 和 BlackHole。两路声音能混进来，谁在发指令依然需要辨别。"
+    }
+  },
+  {
+    "section": "practice",
+    "url": "https://github.com/ddrager/dive-bar",
+    "credit": "ddrager · GitHub",
+    "en": {
+      "title": "A physical button for a voice session",
+      "summary": "The maintainer shows a BUSY Bar indicating actual session states and explicitly labels the simulated quota warning."
+    },
+    "zh": {
+      "title": "用实体按钮控制语音会话",
+      "summary": "维护者附有 BUSY Bar 实机状态照片，并明确指出额度警告是模拟示例。"
+    }
+  },
+  {
+    "section": "practice",
+    "url": "https://github.com/Envious-Labs-LLC/skydive-skill",
+    "credit": "Envious Labs · GitHub",
+    "en": {
+      "title": "Hand a UI task back to the coding session",
+      "summary": "The authors describe a round trip from Claude Code to Skydive and back. They document the tested build and dependence on English menus."
+    },
+    "zh": {
+      "title": "让界面测试结果回到编程会话",
+      "summary": "作者记录 Claude Code 如何交出界面任务、接收回报，以及对测试版本和英文菜单的依赖。"
+    }
+  },
+  {
+    "section": "practice",
+    "url": "https://flaviocopes.com/skydive/",
+    "credit": "Flavio Copes",
+    "en": {
+      "title": "First show the menu, then resize the image",
+      "summary": "A proposed Preview exercise. Copes explicitly says he had not tried it at publication. Useful for separating guidance from execution."
+    },
+    "zh": {
+      "title": "先指给我看，再帮我改尺寸",
+      "summary": "作者建议用 macOS 预览做练习，把指路和代操作分开。作者明确说发文时还未亲测。"
+    }
+  },
+  {
+    "section": "practice",
+    "url": "https://felloai.com/chatgpt-skydive/",
+    "credit": "Fello AI · Lenka Vojtechova",
+    "en": {
+      "title": "Which tool should handle the task?",
+      "summary": "A desk guide comparing foreground control, background windows and cloud tasks. The author discloses that her team lacked access at publication."
+    },
+    "zh": {
+      "title": "哪种任务该用哪种工具",
+      "summary": "按前台控制、后台窗口、云端委托分类的使用指南。作者说明发文时团队还没有使用权限。"
+    }
+  }
+]

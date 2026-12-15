@@ -1,10 +1,40 @@
 # Skydive on video
 
-[← All cases](README.md) · [简体中文](VIDEOS.zh-CN.md)
+[← All cases](README.md) · [Reading list](READING.md) · [简体中文](VIDEOS.zh-CN.md)
 
-**46 original videos** / [11 on YouTube](#youtube) / [22 under a minute](#short) / [13 longer clips](#long)
+**73 original videos** / [19 on YouTube](#youtube) / [30 under a minute](#short) / [24 longer clips](#long)
 
-Choose a chapter to jump to the action, or pick a short clip by runtime. Each source is listed once. Times beside creators are full video lengths.
+Click a YouTube chapter to jump in. Times beside creators are full runtimes. X clips open at the original post.
+
+<a name="moments"></a>
+
+## Three moments to watch
+
+Three excerpts from one session by Alex Volkov and Peter Gostev. Watch the typed guess, the colored arrows and the mid-song request. Times below refer to the edited clips.
+
+<table>
+<tr>
+<td width="105"><a href="https://x.com/altryne/status/2132623125582164135"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2132621950778552320/pu/img/BdZDPMI_LzQV0ubU.jpg" alt="A wine glass becomes an hourglass" width="80"></a></td>
+<td valign="middle">
+<a href="https://x.com/altryne/status/2132623125582164135"><strong>▶ A wine glass becomes an hourglass</strong></a><br>
+At 0:08 the typed guess is a wine glass. Two seconds later the extra strokes suggest an hourglass, and the guess changes. By 0:12 the game accepts it.<br>
+<code>0:21</code> · altryne
+</td></tr>
+<tr>
+<td width="105"><a href="https://x.com/altryne/status/2132623139884654826"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2132622048921026560/pu/img/vdVWsGBtkX-8BGKU.jpg" alt="Arrows follow the narration" width="80"></a></td>
+<td valign="middle">
+<a href="https://x.com/altryne/status/2132623139884654826"><strong>▶ Arrows follow the narration</strong></a><br>
+ElevenLabs reads the explanation. Watch the blue arrow mark the earlier models around 0:17, then a green arrow point to Skydive at 0:20.<br>
+<code>0:38</code> · altryne
+</td></tr>
+<tr>
+<td width="105"><a href="https://x.com/altryne/status/2132623118292443409"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2132622028419330048/pu/img/7gNhGAELW_zlEJe2.jpg" alt="Speed up mid-song" width="80"></a></td>
+<td valign="middle">
+<a href="https://x.com/altryne/status/2132623118292443409"><strong>▶ Speed up mid-song</strong></a><br>
+At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement of the change in tempo.<br>
+<code>0:35</code> · altryne
+</td></tr>
+</table>
 
 <a name="youtube"></a>
 
@@ -23,11 +53,23 @@ Choose a chapter to jump to the action, or pick a short clip by runtime. Each so
 - [▶ 0:55　Ask a fast player to slow down](https://www.youtube.com/watch?v=2YJkQ2wXHXE&t=55s) · Hearthstone · 🟡 Partial · `SD-086`
 - [▶ 1:19　Request a chart during a live conversation](https://www.youtube.com/watch?v=2YJkQ2wXHXE&t=79s) · S&P 500 chart · ⚪ Unclear · `SD-087`
 
+### [Peter Yang](https://www.youtube.com/watch?v=2lDQHLyMngI) · 11:37
+
+- [▶ 0:40　Compare performance by difficulty](https://www.youtube.com/watch?v=2lDQHLyMngI&t=40s) · StarCraft II · 🟡 Partial · `SD-074`
+- [▶ 7:24　Sort two weeks of post analytics](https://www.youtube.com/watch?v=2lDQHLyMngI&t=444s) · X Analytics + CSV + Google Docs · 🟢 Reported done · `SD-125`
+- [▶ 8:21　Find a car and drive to a waypoint](https://www.youtube.com/watch?v=2lDQHLyMngI&t=501s) · Cyberpunk 2077 · 🔴 Blocked · `SD-126`
+
 ### [喵懂 AI](https://www.youtube.com/watch?v=8J3sla7ouzI) · 15:04
 
 - [▶ 4:53　Reformat an existing Pages document](https://www.youtube.com/watch?v=8J3sla7ouzI&t=293s) · Pages · ⚪ Unclear · `SD-088`
 - [▶ 5:59　Compare MacBook Air prices in Numbers](https://www.youtube.com/watch?v=8J3sla7ouzI&t=359s) · Browser + Numbers · ⚪ Unclear · `SD-089`
 - [▶ 8:52　Pause before permanent deletion](https://www.youtube.com/watch?v=8J3sla7ouzI&t=532s) · File deletion · 🟢 Reported done · `SD-090`
+
+### [Matt Johnston](https://www.youtube.com/watch?v=HsvhH4tyEyQ) · 20:43
+
+- [▶ 2:48　Draw a banana in a cowboy hat](https://www.youtube.com/watch?v=HsvhH4tyEyQ&t=168s) · Freehand drawing · ⚪ Unclear · `SD-156`
+- [▶ 9:04　Play the developer’s puzzle game by voice](https://www.youtube.com/watch?v=HsvhH4tyEyQ&t=544s) · Ellie · 🟡 Partial · `SD-154`
+- [▶ 16:04　Sculpt and texture a penguin](https://www.youtube.com/watch?v=HsvhH4tyEyQ&t=964s) · Blender · 🟢 Reported done · `SD-155`
 
 ### [AI共創イノベーション](https://www.youtube.com/watch?v=TJ3qG4S9fY0) · 25:10
 
@@ -35,15 +77,36 @@ Choose a chapter to jump to the action, or pick a short clip by runtime. Each so
 - [▶ 10:13　Cut silence and add chapter titles](https://www.youtube.com/watch?v=TJ3qG4S9fY0&t=613s) · Filmora · 🟡 Partial · `SD-094`
 - [▶ 17:54　Time an arrow to a specific scene](https://www.youtube.com/watch?v=TJ3qG4S9fY0&t=1074s) · Filmora · 🟢 Reported done · `SD-095`
 
+### [Ray Fernando](https://www.youtube.com/watch?v=NrH3L3r-aTo) · 6:30:18
+
+- [▶ 2:48:10　Rename a broadcast while it is still live](https://www.youtube.com/watch?v=NrH3L3r-aTo&t=10090s) · Livestream dashboard · 🟢 Reported done · `SD-159`
+- [▶ 3:24:00　Try the developer’s game with a mouse](https://www.youtube.com/watch?v=NrH3L3r-aTo&t=12240s) · Moon Goons · ⚪ Unclear · `SD-160`
+- [▶ 3:29:25　Ask Claude Code for a live thumbnail](https://www.youtube.com/watch?v=NrH3L3r-aTo&t=12565s) · Claude Code · ⚪ Unclear · `SD-161`
+
 ### [學習玩家😊樂尼老師](https://www.youtube.com/watch?v=dR-TKhsj-Cw) · 1:38
 
 - [▶ Schedule an hour on the slopes](https://www.youtube.com/watch?v=dR-TKhsj-Cw) · Notion Calendar · 🟢 Reported done · `SD-091`
 - [▶ Play Christmas songs and enlarge the lyrics](https://www.youtube.com/watch?v=dR-TKhsj-Cw) · Spotify · ⚪ Unclear · `SD-092`
 
-### [Peter Yang](https://www.youtube.com/watch?v=2lDQHLyMngI) · 11:37
+### [Carol Monroe](https://www.youtube.com/watch?v=KmiMBQhGaac) · 4:11
 
-- [▶ 7:24　Sort two weeks of post analytics](https://www.youtube.com/watch?v=2lDQHLyMngI&t=444s) · X Analytics + CSV + Google Docs · 🟢 Reported done · `SD-125`
-- [▶ 8:21　Find a car and drive to a waypoint](https://www.youtube.com/watch?v=2lDQHLyMngI&t=501s) · Cyberpunk 2077 · 🔴 Blocked · `SD-126`
+- [▶ 0:32　Rearrange a workday across desktops](https://www.youtube.com/watch?v=KmiMBQhGaac&t=32s) · Terminal + Discord + Slack · 🟢 Reported done · `SD-150`
+- [▶ 2:01　Ask for a second balloon while watching a preview](https://www.youtube.com/watch?v=KmiMBQhGaac&t=121s) · Codex + live preview · ⚪ Unclear · `SD-151`
+
+### [Brock Mesarich](https://www.youtube.com/watch?v=XiEGjUuuzh8) · 9:14
+
+- [▶ 3:59　Reorder clips in a live edit](https://www.youtube.com/watch?v=XiEGjUuuzh8&t=239s) · CapCut · ⚪ Unclear · `SD-157`
+- [▶ 5:00　Transfer channel views to a document](https://www.youtube.com/watch?v=XiEGjUuuzh8&t=300s) · YouTube + Google Docs · ⚪ Unclear · `SD-158`
+
+### [Lennox Saint](https://www.youtube.com/watch?v=p-o3cCNQhPc) · 13:29
+
+- [▶ Redraw a profile picture from a reference](https://www.youtube.com/watch?v=p-o3cCNQhPc) · Profile photo · ⚪ Unclear · `SD-149`
+- [▶ 7:29　Move the mouse during a video edit](https://www.youtube.com/watch?v=p-o3cCNQhPc&t=449s) · DaVinci Resolve · 🟡 Partial · `SD-148`
+
+### [Max Blade](https://www.youtube.com/watch?v=xPQhHj4Gprw) · 28:26
+
+- [▶ 11:36　Ask the agent to build a speaking voice](https://www.youtube.com/watch?v=xPQhHj4Gprw&t=696s) · Speech output · 🟢 Reported done · `SD-152`
+- [▶ 19:19　Switch between chess and building a game](https://www.youtube.com/watch?v=xPQhHj4Gprw&t=1159s) · Chess + game development · ⚪ Unclear · `SD-153`
 
 ### [Minute Tech](https://www.youtube.com/watch?v=SOpxGGVA0h4) · 1:02
 
@@ -52,6 +115,10 @@ Choose a chapter to jump to the action, or pick a short clip by runtime. Each so
 ### [OpenAI](https://www.youtube.com/watch?v=HyCI00V-rDA) · 4:06
 
 - [▶ Return to hands-free video editing](https://www.youtube.com/watch?v=HyCI00V-rDA) · Premiere Pro · 🟢 Reported done · `SD-097`
+
+### [Kevin Farugia AI Automation](https://www.youtube.com/watch?v=u8V8nS4QzQs) · 5:16
+
+- [▶ Research Skydive and diagram it in the same session](https://www.youtube.com/watch?v=u8V8nS4QzQs) · Chrome + Excalidraw · ⚪ Unclear · `SD-162`
 
 ### [Paul Omeally](https://www.youtube.com/watch?v=aaMg-DCegBI) · 7:40
 
@@ -65,6 +132,10 @@ Choose a chapter to jump to the action, or pick a short clip by runtime. Each so
 
 - [▶ Try a finger snap while sending mail](https://www.youtube.com/watch?v=2o0pDll1Z3U) · Gmail · 🟢 Reported done · `SD-119`
 
+### [DLO Brands](https://www.youtube.com/watch?v=1vI-rvDVx7o) · 1:03:15
+
+- [▶ 49:56　Change the brief before approving a design](https://www.youtube.com/watch?v=1vI-rvDVx7o&t=2996s) · Adobe Illustrator · 🟡 Partial · `SD-147`
+
 <a name="short"></a>
 
 ## X · under one minute
@@ -73,24 +144,32 @@ Choose a chapter to jump to the action, or pick a short clip by runtime. Each so
 |---:|---|
 | 0:07 | [▶ Search for diamonds](https://x.com/EthanClinick/status/2132602105131311249)<br>*EthanClinick* · `SD-076` · [Games and spatial control](README.md#games) |
 | 0:15 | [▶ Read a launch discussion before writing](https://x.com/dhruvprad/status/2132737772356243653)<br>*dhruvprad* · `SD-044` · [Research and verification](README.md#research) |
+| 0:17 | [▶ Sort model icons by feel](https://x.com/Angaisb_/status/2132649080178233367)<br>*Angaisb\_* · `SD-145` · [Design and diagrams](README.md#design) |
 | 0:19 | [▶ Find a bug from the UI alone](https://x.com/coopernusbaum/status/2132695508145590569)<br>*coopernusbaum* · `SD-054` · [Development and testing](README.md#development) |
 | 0:21 | [▶ Guess as a sketch develops](https://x.com/altryne/status/2132623125582164135)<br>*altryne* · `SD-073` · [Games and spatial control](README.md#games) |
 | 0:24 | [▶ Turn a comparison into a video](https://x.com/ytaro_re/status/2132637634711421017)<br>*ytaro\_re* · `SD-028` · [Audio and video](README.md#media) |
+| 0:27 | [▶ Follow a playful request on a call](https://x.com/altryne/status/2132623147262472317)<br>*altryne* · `SD-146` · [Live monitoring](README.md#live) |
+| 0:28 | [▶ See how the agent solves a Sudoku](https://x.com/a_uselis/status/2132728311348330811)<br>*a\_uselis* · `SD-137` · [Games and spatial control](README.md#games) |
 | 0:30 | [▶ Rework the expression in a portrait](https://x.com/pathikghugare/status/2132732674460815730)<br>*pathikghugare* · `SD-019` · [Design and diagrams](README.md#design) |
 | 0:30 | [▶ Find four files in a trick task](https://x.com/xixi122098/status/2132656397666103351)<br>*xixi122098* · `SD-042` · [Research and verification](README.md#research) |
 | 0:31 | [▶ Use recent views to pick the next topic](https://x.com/Ishansharma7390/status/2132717594612474016)<br>*Ishansharma7390* · `SD-051` · [Data analysis](README.md#data) |
 | 0:35 | [▶ Answer a viewer aloud](https://x.com/altryne/status/2132623132573958642)<br>*altryne* · `SD-003` · [Live monitoring](README.md#live) |
 | 0:35 | [▶ Change tempo mid-song](https://x.com/altryne/status/2132623118292443409)<br>*altryne* · `SD-027` · [Audio and video](README.md#media) |
+| 0:36 | [▶ Play the agent through an endgame](https://x.com/rhonin/status/2132625655229739243)<br>*rhonin* · `SD-143` · [Games and spatial control](README.md#games) |
 | 0:38 | [▶ Point along with a narration](https://x.com/altryne/status/2132623139884654826)<br>*altryne* · `SD-002` · [Live monitoring](README.md#live) |
 | 0:40 | [▶ Rig a mechanical scorpion](https://x.com/emmanuel_2m/status/2132738801915105691)<br>*emmanuel\_2m* · `SD-017` · [Design and diagrams](README.md#design) |
+| 0:42 | [▶ Carry suggestions into a GitHub edit](https://x.com/mustafaergisi/status/2132631802858856933)<br>*mustafaergisi* · `SD-134` · [Development and testing](README.md#development) |
 | 0:44 | [▶ Restart a puzzle and mark ruled-out cells](https://x.com/watakushi_ame/status/2132628930507280860)<br>*watakushi\_ame* · `SD-124` · [Games and spatial control](README.md#games) |
 | 0:45 | [▶ Tag a speaker's filler words](https://x.com/altryne/status/2132623111292145728)<br>*altryne* · `SD-001` · [Live monitoring](README.md#live) |
 | 0:46 | [▶ Revise a trip booklet on the fly](https://x.com/Yuka_23_www/status/2132740468375253465)<br>*Yuka\_23\_www* · `SD-036` · [Office and communication](README.md#office) |
 | 0:48 | [▶ Turn minutes into follow-up work](https://x.com/shota7180/status/2132650935478628674)<br>*shota7180* · `SD-029` · [Office and communication](README.md#office) |
+| 0:48 | [▶ Mix a live stream with a microphone](https://x.com/OnlyTerp/status/2132732334587662343)<br>*OnlyTerp* · `SD-131` · [Live monitoring](README.md#live) |
 | 0:49 | [▶ Learn how gradients work](https://x.com/helloitsaustin/status/2132560653336670636)<br>*helloitsaustin* · `SD-008` · [On-screen guidance](README.md#guidance) |
+| 0:50 | [▶ Turn an app walkthrough into a build brief](https://x.com/nicbstme/status/2132679570008760400)<br>*nicbstme* · `SD-133` · [Development and testing](README.md#development) |
 | 0:52 | [▶ Playtest both sides of a strategy game](https://x.com/turtleand_world/status/2132714985482530882)<br>*turtleand\_world* · `SD-057` · [Development and testing](README.md#development) |
 | 0:53 | [▶ Cut B-roll into an existing project](https://x.com/Ishansharma7390/status/2132717848091132293)<br>*Ishansharma7390* · `SD-021` · [Audio and video](README.md#media) |
 | 0:55 | [▶ Enter expenses](https://x.com/posi_posi8/status/2132684845482655897)<br>*posi\_posi8* · `SD-035` · [Office and communication](README.md#office) |
+| 0:58 | [▶ Read on-screen replies aloud](https://x.com/BenjaminBadejo/status/2132640651036512478)<br>*BenjaminBadejo* · `SD-140` · [On-screen guidance](README.md#guidance) |
 | 0:59 | [▶ Find the third most recent upload](https://x.com/tyfarrago/status/2132698257834803685)<br>*tyfarrago* · `SD-048` · [Research and verification](README.md#research) |
 | 0:59 | [▶ Watch which tools the agent chooses](https://x.com/altryne/status/2132623104543424826)<br>*altryne* · `SD-071` · [Games and spatial control](README.md#games) |
 
@@ -108,6 +187,8 @@ Choose a chapter to jump to the action, or pick a short clip by runtime. Each so
 
 | Length | Video and creator |
 |---:|---|
+| 1:20 | [▶ Correct the color of a cat mid-edit](https://x.com/CarolMonroe/status/2132719276532412538)<br>*CarolMonroe* · `SD-128` |
+| 1:42 | [▶ Sketch a talk as the speaker dictates](https://x.com/oguzsai/status/2132606925095252092)<br>*oguzsai* · `SD-135` |
 | 4:23 | [▶ Take a photo through a publishing workflow](https://x.com/kajikent/status/2132665504099876877)<br>*kajikent* · `SD-018` |
 | 16:38 | [▶ Revise slides while they are being built](https://x.com/nicekate8888/status/2132674477700071797)<br>*nicekate8888* · `SD-012` |
 
@@ -117,14 +198,17 @@ Choose a chapter to jump to the action, or pick a short clip by runtime. Each so
 |---:|---|
 | 1:24 | [▶ Start a music track](https://x.com/davenotik/status/2132613836007981367)<br>*davenotik* · `SD-026` |
 | 2:20 | [▶ Prepare a video upload](https://x.com/danielvoTech/status/2132723418479067563)<br>*danielvoTech* · `SD-023` |
+| 2:50 | [▶ Share a DJ set with Skydive](https://x.com/_julianschiavo/status/2132605618137727013)<br>*\_julianschiavo* · `SD-127` |
 | 3:11 | [▶ Edit a screen recording by voice](https://x.com/KCG3D/status/2132619506459787302)<br>*KCG3D* · `SD-024` |
 | 3:19 | [▶ Turn a phone recording into a tutorial](https://x.com/jkubicki/status/2132604862269378727)<br>*jkubicki* · `SD-022` |
 | 4:59 | [▶ Edit an existing video](https://x.com/HarrisonPainter/status/2132648032617320547)<br>*HarrisonPainter* · `SD-025` |
+| 13:59 | [▶ Build a beat without touching the piano roll](https://x.com/jadenarthurgray/status/2132615112842436676)<br>*jadenarthurgray* · `SD-136` |
 
 ### [Data analysis](README.md#data)
 
 | Length | Video and creator |
 |---:|---|
+| 1:00 | [▶ Point to a flagged payment in an audit](https://x.com/lindenxma/status/2132727866882466001)<br>*lindenxma* · `SD-130` |
 | 4:42 | [▶ Build a dashboard from a voice request](https://x.com/shotaro_hara/status/2132676220924154015)<br>*shotaro\_hara* · `SD-049` |
 | 7:12 | [▶ Prepare a mock acquisition analysis](https://x.com/murphy_rj/status/2132701306456285299)<br>*murphy\_rj* · `SD-050` |
 
@@ -139,8 +223,19 @@ Choose a chapter to jump to the action, or pick a short clip by runtime. Each so
 
 | Length | Video and creator |
 |---:|---|
+| 1:07 | [▶ Organize a folder while the user watches](https://x.com/mustafaergisi/status/2132601841338790333)<br>*mustafaergisi* · `SD-141` |
 | 1:13 | [▶ Arrange Chrome pages in four corners](https://x.com/arsh_goyal/status/2132713996927271325)<br>*arsh\_goyal* · `SD-123` |
+| 2:37 | [▶ Talk to a Mac from an iPhone](https://x.com/rileybrown/status/2132711970751082558)<br>*rileybrown* · `SD-139` |
 
-Video lengths come from platform metadata. Chapters use creator-provided times where available. Descriptions, chapter listings and original posts inform the summaries. We have not reviewed every frame.
+### [Games and spatial control](README.md#games)
+
+| Length | Video and creator |
+|---:|---|
+| 1:00 | [▶ Adapt to a target outside reach](https://x.com/ValsAI/status/2132614118645612799)<br>*ValsAI* · `SD-144` |
+| 1:15 | [▶ Cross a field of moving dots](https://x.com/sir_lemmings/status/2132713458151903379)<br>*sir\_lemmings* · `SD-129` |
+| 2:21 | [▶ Change games with a stopwatch running](https://x.com/pallavmac/status/2132662892088418518)<br>*pallavmac* · `SD-142` |
+| 3:16 | [▶ Direct a phone game from the Mac](https://x.com/ishuagra02/status/2132622712229310728)<br>*ishuagra02* · `SD-132` |
+
+Video lengths come from platform metadata. Chapters use creator-provided times where available. We sampled selected clips. Other summaries rely on creator descriptions, chapters and original posts.
 
 [← All cases](README.md) · [How to contribute](CONTRIBUTING.md)

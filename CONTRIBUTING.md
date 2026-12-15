@@ -35,3 +35,9 @@ Use one entry per original video in [data/videos.json](data/videos.json). The ke
 If an author publishes both a written case and a video of the same session, keep the written source and attach the video URL and creator credit to the existing case in the video index. SD-015 is an example. Use only the public preview URL for a featured image. Keep the title and credit visible when a preview cannot load.
 
 视频按原片去重。多任务视频以首个案例编号为键，`seconds` 填整片时长，`chapters` 填各案例的章节起点，单位均为秒。作者没给时间点时填 0。文字和视频记录同一次操作时，只给原案例补视频链接和署名。请注明作者描述、媒体现场记录和官方演示之间的区别。
+
+## Reading list · 英文阅读
+
+Add English essays, reports and technical write-ups to [data/reading.json](data/reading.json). Choose `field` for firsthand use or witnessed demos, `analysis` for commentary, or `practice` for build notes and tutorials. Include a canonical URL, author or publication, and a short description in both languages. Identify press briefings, hypothetical examples and untested instructions. Multiple accounts of one demo can add context without adding cases. The first entry in each section is featured on the homepage.
+
+英文博客、报道与开发记录收在 [data/reading.json](data/reading.json)。请附原文链接、署名、中英文短标题和导读，注明亲测、旁观演示、分析或未实测教程。多篇文章报道同一场演示时，案例只计一次。每组首篇会出现在首页。运行上面的生成与校验命令即可更新全部六个页面。

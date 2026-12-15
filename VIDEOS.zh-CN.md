@@ -1,10 +1,40 @@
 # Skydive 视频索引
 
-[← 返回案例库](README.zh-CN.md) · [English](VIDEOS.md)
+[← 返回案例库](README.zh-CN.md) · [英文阅读](READING.zh-CN.md) · [English](VIDEOS.md)
 
-**46 条原片** / [YouTube · 11](#youtube) / [一分钟内 · 22](#short) / [长视频 · 13](#long)
+**73 条原片** / [YouTube · 19](#youtube) / [一分钟内 · 30](#short) / [长视频 · 24](#long)
 
-点击时间点直达对应操作，也可以按时长选短片。同一视频只收录一次，作者旁的时间为原片总时长。
+点击 YouTube 章节直达对应操作。作者旁标注原片总时长，X 短片在原帖中播放。
+
+<a name="moments"></a>
+
+## 先看这三个瞬间
+
+Alex Volkov 和 Peter Gostev 同场直播的三个片段。依次看输入框、彩色箭头和演奏途中的临时要求。时间均为剪辑后片内位置。
+
+<table>
+<tr>
+<td width="105"><a href="https://x.com/altryne/status/2132623125582164135"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2132621950778552320/pu/img/BdZDPMI_LzQV0ubU.jpg" alt="酒杯变沙漏" width="80"></a></td>
+<td valign="middle">
+<a href="https://x.com/altryne/status/2132623125582164135"><strong>▶ 酒杯变沙漏</strong></a><br>
+0:08 输入的是酒杯。两秒后，画面多了几笔，答案改成沙漏。0:12 游戏显示答对。<br>
+<code>0:21</code> · altryne
+</td></tr>
+<tr>
+<td width="105"><a href="https://x.com/altryne/status/2132623139884654826"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2132622048921026560/pu/img/vdVWsGBtkX-8BGKU.jpg" alt="箭头跟着旁白走" width="80"></a></td>
+<td valign="middle">
+<a href="https://x.com/altryne/status/2132623139884654826"><strong>▶ 箭头跟着旁白走</strong></a><br>
+ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色箭头指向 Skydive。<br>
+<code>0:38</code> · altryne
+</td></tr>
+<tr>
+<td width="105"><a href="https://x.com/altryne/status/2132623118292443409"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2132622028419330048/pu/img/7gNhGAELW_zlEJe2.jpg" alt="弹到一半喊加速" width="80"></a></td>
+<td valign="middle">
+<a href="https://x.com/altryne/status/2132623118292443409"><strong>▶ 弹到一半喊加速</strong></a><br>
+约 0:20，虚拟钢琴还在演奏，Peter 临时要求加速。原帖没有测量前后节拍。<br>
+<code>0:35</code> · altryne
+</td></tr>
+</table>
 
 <a name="youtube"></a>
 
@@ -23,11 +53,23 @@
 - [▶ 0:55　在对局中要求放慢操作](https://www.youtube.com/watch?v=2YJkQ2wXHXE&t=55s) · Hearthstone · 🟡 部分完成 · `SD-086`
 - [▶ 1:19　对话中临时要求画指数图](https://www.youtube.com/watch?v=2YJkQ2wXHXE&t=79s) · S&P 500 chart · ⚪ 结果未明 · `SD-087`
 
+### [Peter Yang](https://www.youtube.com/watch?v=2lDQHLyMngI) · 11:37
+
+- [▶ 0:40　分开看全局规划与局部操作](https://www.youtube.com/watch?v=2lDQHLyMngI&t=40s) · StarCraft II · 🟡 部分完成 · `SD-074`
+- [▶ 7:24　按曝光量整理近 14 天的帖子](https://www.youtube.com/watch?v=2lDQHLyMngI&t=444s) · X Analytics + CSV + Google Docs · 🟢 自述完成 · `SD-125`
+- [▶ 8:21　找车并开到指定地点](https://www.youtube.com/watch?v=2lDQHLyMngI&t=501s) · Cyberpunk 2077 · 🔴 遇阻 · `SD-126`
+
 ### [喵懂 AI](https://www.youtube.com/watch?v=8J3sla7ouzI) · 15:04
 
 - [▶ 4:53　口述修改现有文档格式](https://www.youtube.com/watch?v=8J3sla7ouzI&t=293s) · Pages · ⚪ 结果未明 · `SD-088`
 - [▶ 5:59　边查笔记本报价边补充制表要求](https://www.youtube.com/watch?v=8J3sla7ouzI&t=359s) · Browser + Numbers · ⚪ 结果未明 · `SD-089`
 - [▶ 8:52　永久删除前停下来问人](https://www.youtube.com/watch?v=8J3sla7ouzI&t=532s) · File deletion · 🟢 自述完成 · `SD-090`
+
+### [Matt Johnston](https://www.youtube.com/watch?v=HsvhH4tyEyQ) · 20:43
+
+- [▶ 2:48　徒手画一根戴牛仔帽的香蕉](https://www.youtube.com/watch?v=HsvhH4tyEyQ&t=168s) · Freehand drawing · ⚪ 结果未明 · `SD-156`
+- [▶ 9:04　试玩作者自己的谜题游戏](https://www.youtube.com/watch?v=HsvhH4tyEyQ&t=544s) · Ellie · 🟡 部分完成 · `SD-154`
+- [▶ 16:04　从建模到给企鹅上材质](https://www.youtube.com/watch?v=HsvhH4tyEyQ&t=964s) · Blender · 🟢 自述完成 · `SD-155`
 
 ### [AI共創イノベーション](https://www.youtube.com/watch?v=TJ3qG4S9fY0) · 25:10
 
@@ -35,15 +77,36 @@
 - [▶ 10:13　剪掉静音段并补章节标题](https://www.youtube.com/watch?v=TJ3qG4S9fY0&t=613s) · Filmora · 🟡 部分完成 · `SD-094`
 - [▶ 17:54　让提示箭头只在需要时出现](https://www.youtube.com/watch?v=TJ3qG4S9fY0&t=1074s) · Filmora · 🟢 自述完成 · `SD-095`
 
+### [Ray Fernando](https://www.youtube.com/watch?v=NrH3L3r-aTo) · 6:30:18
+
+- [▶ 2:48:10　直播还没结束就改直播标题](https://www.youtube.com/watch?v=NrH3L3r-aTo&t=10090s) · Livestream dashboard · 🟢 自述完成 · `SD-159`
+- [▶ 3:24:00　当场用鼠标试玩主播开发的游戏](https://www.youtube.com/watch?v=NrH3L3r-aTo&t=12240s) · Moon Goons · ⚪ 结果未明 · `SD-160`
+- [▶ 3:29:25　让助手操作 Claude Code 做直播封面](https://www.youtube.com/watch?v=NrH3L3r-aTo&t=12565s) · Claude Code · ⚪ 结果未明 · `SD-161`
+
 ### [學習玩家😊樂尼老師](https://www.youtube.com/watch?v=dR-TKhsj-Cw) · 1:38
 
 - [▶ 在日历安排一小时滑雪](https://www.youtube.com/watch?v=dR-TKhsj-Cw) · Notion Calendar · 🟢 自述完成 · `SD-091`
 - [▶ 播放圣诞老歌并放大歌词](https://www.youtube.com/watch?v=dR-TKhsj-Cw) · Spotify · ⚪ 结果未明 · `SD-092`
 
-### [Peter Yang](https://www.youtube.com/watch?v=2lDQHLyMngI) · 11:37
+### [Carol Monroe](https://www.youtube.com/watch?v=KmiMBQhGaac) · 4:11
 
-- [▶ 7:24　按曝光量整理近 14 天的帖子](https://www.youtube.com/watch?v=2lDQHLyMngI&t=444s) · X Analytics + CSV + Google Docs · 🟢 自述完成 · `SD-125`
-- [▶ 8:21　找车并开到指定地点](https://www.youtube.com/watch?v=2lDQHLyMngI&t=501s) · Cyberpunk 2077 · 🔴 遇阻 · `SD-126`
+- [▶ 0:32　用语音重新分配桌面窗口](https://www.youtube.com/watch?v=KmiMBQhGaac&t=32s) · Terminal + Discord + Slack · 🟢 自述完成 · `SD-150`
+- [▶ 2:01　看着预览要求再加一个气球](https://www.youtube.com/watch?v=KmiMBQhGaac&t=121s) · Codex + live preview · ⚪ 结果未明 · `SD-151`
+
+### [Brock Mesarich](https://www.youtube.com/watch?v=XiEGjUuuzh8) · 9:14
+
+- [▶ 3:59　口述调整剪映国际版时间线](https://www.youtube.com/watch?v=XiEGjUuuzh8&t=239s) · CapCut · ⚪ 结果未明 · `SD-157`
+- [▶ 5:00　把播放量写进文档，再换数据源](https://www.youtube.com/watch?v=XiEGjUuuzh8&t=300s) · YouTube + Google Docs · ⚪ 结果未明 · `SD-158`
+
+### [Lennox Saint](https://www.youtube.com/watch?v=p-o3cCNQhPc) · 13:29
+
+- [▶ 照着头像逐像素临摹](https://www.youtube.com/watch?v=p-o3cCNQhPc) · Profile photo · ⚪ 结果未明 · `SD-149`
+- [▶ 7:29　剪辑时故意动鼠标，看怎么接着做](https://www.youtube.com/watch?v=p-o3cCNQhPc&t=449s) · DaVinci Resolve · 🟡 部分完成 · `SD-148`
+
+### [Max Blade](https://www.youtube.com/watch?v=xPQhHj4Gprw) · 28:26
+
+- [▶ 11:36　直播时让助手给自己做一个发声工具](https://www.youtube.com/watch?v=xPQhHj4Gprw&t=696s) · Speech output · 🟢 自述完成 · `SD-152`
+- [▶ 19:19　下棋途中穿插写游戏](https://www.youtube.com/watch?v=xPQhHj4Gprw&t=1159s) · Chess + game development · ⚪ 结果未明 · `SD-153`
 
 ### [Minute Tech](https://www.youtube.com/watch?v=SOpxGGVA0h4) · 1:02
 
@@ -52,6 +115,10 @@
 ### [OpenAI](https://www.youtube.com/watch?v=HyCI00V-rDA) · 4:06
 
 - [▶ 重新用语音参与剪辑](https://www.youtube.com/watch?v=HyCI00V-rDA) · Premiere Pro · 🟢 自述完成 · `SD-097`
+
+### [Kevin Farugia AI Automation](https://www.youtube.com/watch?v=u8V8nS4QzQs) · 5:16
+
+- [▶ 边查资料边画 Skydive 流程图](https://www.youtube.com/watch?v=u8V8nS4QzQs) · Chrome + Excalidraw · ⚪ 结果未明 · `SD-162`
 
 ### [Paul Omeally](https://www.youtube.com/watch?v=aaMg-DCegBI) · 7:40
 
@@ -65,6 +132,10 @@
 
 - [▶ 用响指尝试确认邮件发送](https://www.youtube.com/watch?v=2o0pDll1Z3U) · Gmail · 🟢 自述完成 · `SD-119`
 
+### [DLO Brands](https://www.youtube.com/watch?v=1vI-rvDVx7o) · 1:03:15
+
+- [▶ 49:56　设计做到一半，改口要求先看草图](https://www.youtube.com/watch?v=1vI-rvDVx7o&t=2996s) · Adobe Illustrator · 🟡 部分完成 · `SD-147`
+
 <a name="short"></a>
 
 ## X · 一分钟内短片
@@ -73,24 +144,32 @@
 |---:|---|
 | 0:07 | [▶ 在地形变化时寻找钻石](https://x.com/EthanClinick/status/2132602105131311249)<br>*EthanClinick* · `SD-076` · [游戏与操控](README.zh-CN.md#games) |
 | 0:15 | [▶ 读发布讨论后起草点评](https://x.com/dhruvprad/status/2132737772356243653)<br>*dhruvprad* · `SD-044` · [检索与核对](README.zh-CN.md#research) |
+| 0:17 | [▶ 按主观印象给模型图标分档](https://x.com/Angaisb_/status/2132649080178233367)<br>*Angaisb\_* · `SD-145` · [设计与制图](README.zh-CN.md#design) |
 | 0:19 | [▶ 只看界面找 Bug 并录屏](https://x.com/coopernusbaum/status/2132695508145590569)<br>*coopernusbaum* · `SD-054` · [开发与测试](README.zh-CN.md#development) |
 | 0:21 | [▶ 随画面逐步成形修正猜测](https://x.com/altryne/status/2132623125582164135)<br>*altryne* · `SD-073` · [游戏与操控](README.zh-CN.md#games) |
 | 0:24 | [▶ 把查资料过程剪成视频](https://x.com/ytaro_re/status/2132637634711421017)<br>*ytaro\_re* · `SD-028` · [音视频制作](README.zh-CN.md#media) |
+| 0:27 | [▶ 在视频通话中点名，再追问原因](https://x.com/altryne/status/2132623147262472317)<br>*altryne* · `SD-146` · [实时跟随](README.zh-CN.md#live) |
+| 0:28 | [▶ 它是怎么解数独的](https://x.com/a_uselis/status/2132728311348330811)<br>*a\_uselis* · `SD-137` · [游戏与操控](README.zh-CN.md#games) |
 | 0:30 | [▶ 画肖像并返工表情](https://x.com/pathikghugare/status/2132732674460815730)<br>*pathikghugare* · `SD-019` · [设计与制图](README.zh-CN.md#design) |
 | 0:30 | [▶ 识别找不齐的文件](https://x.com/xixi122098/status/2132656397666103351)<br>*xixi122098* · `SD-042` · [检索与核对](README.zh-CN.md#research) |
 | 0:31 | [▶ 复盘频道播放量推荐选题](https://x.com/Ishansharma7390/status/2132717594612474016)<br>*Ishansharma7390* · `SD-051` · [数据与分析](README.zh-CN.md#data) |
 | 0:35 | [▶ 直播中读评论并语音回应](https://x.com/altryne/status/2132623132573958642)<br>*altryne* · `SD-003` · [实时跟随](README.zh-CN.md#live) |
 | 0:35 | [▶ 弹到一半临时加速](https://x.com/altryne/status/2132623118292443409)<br>*altryne* · `SD-027` · [音视频制作](README.zh-CN.md#media) |
+| 0:36 | [▶ 和助手下一盘棋，看到残局](https://x.com/rhonin/status/2132625655229739243)<br>*rhonin* · `SD-143` · [游戏与操控](README.zh-CN.md#games) |
 | 0:38 | [▶ 边播放旁白边指向原文](https://x.com/altryne/status/2132623139884654826)<br>*altryne* · `SD-002` · [实时跟随](README.zh-CN.md#live) |
 | 0:40 | [▶ 为机械蝎模型绑定骨骼](https://x.com/emmanuel_2m/status/2132738801915105691)<br>*emmanuel\_2m* · `SD-017` · [设计与制图](README.zh-CN.md#design) |
+| 0:42 | [▶ 把 ChatGPT 的建议带到 GitHub 修改文件](https://x.com/mustafaergisi/status/2132631802858856933)<br>*mustafaergisi* · `SD-134` · [开发与测试](README.zh-CN.md#development) |
 | 0:44 | [▶ 看提示后换题并给排除格打叉](https://x.com/watakushi_ame/status/2132628930507280860)<br>*watakushi\_ame* · `SD-124` · [游戏与操控](README.zh-CN.md#games) |
 | 0:45 | [▶ 给说“嗯”的人贴标签](https://x.com/altryne/status/2132623111292145728)<br>*altryne* · `SD-001` · [实时跟随](README.zh-CN.md#live) |
 | 0:46 | [▶ 口述制作长崎行程单](https://x.com/Yuka_23_www/status/2132740468375253465)<br>*Yuka\_23\_www* · `SD-036` · [办公与通信](README.zh-CN.md#office) |
 | 0:48 | [▶ 会议纪要转邮件草稿和日程](https://x.com/shota7180/status/2132650935478628674)<br>*shota7180* · `SD-029` · [办公与通信](README.zh-CN.md#office) |
+| 0:48 | [▶ 让助手同时听到直播和自己说话](https://x.com/OnlyTerp/status/2132732334587662343)<br>*OnlyTerp* · `SD-131` · [实时跟随](README.zh-CN.md#live) |
 | 0:49 | [▶ 逐步教用户调渐变](https://x.com/helloitsaustin/status/2132560653336670636)<br>*helloitsaustin* · `SD-008` · [指点与教学](README.zh-CN.md#guidance) |
+| 0:50 | [▶ 先试用备忘录，再把需求交给 Claude Code](https://x.com/nicbstme/status/2132679570008760400)<br>*nicbstme* · `SD-133` · [开发与测试](README.zh-CN.md#development) |
 | 0:52 | [▶ 开发后换阵营试玩并评估平衡](https://x.com/turtleand_world/status/2132714985482530882)<br>*turtleand\_world* · `SD-057` · [开发与测试](README.zh-CN.md#development) |
 | 0:53 | [▶ 从下载目录找素材并剪辑导出](https://x.com/Ishansharma7390/status/2132717848091132293)<br>*Ishansharma7390* · `SD-021` · [音视频制作](README.zh-CN.md#media) |
 | 0:55 | [▶ 从单据录入费用](https://x.com/posi_posi8/status/2132684845482655897)<br>*posi\_posi8* · `SD-035` · [办公与通信](README.zh-CN.md#office) |
+| 0:58 | [▶ 把屏幕上的回复读出来](https://x.com/BenjaminBadejo/status/2132640651036512478)<br>*BenjaminBadejo* · `SD-140` · [指点与教学](README.zh-CN.md#guidance) |
 | 0:59 | [▶ 定位频道第三新的视频](https://x.com/tyfarrago/status/2132698257834803685)<br>*tyfarrago* · `SD-048` · [检索与核对](README.zh-CN.md#research) |
 | 0:59 | [▶ 猜地点时主动打开搜索](https://x.com/altryne/status/2132623104543424826)<br>*altryne* · `SD-071` · [游戏与操控](README.zh-CN.md#games) |
 
@@ -108,6 +187,8 @@
 
 | 时长 | 视频与作者 |
 |---:|---|
+| 1:20 | [▶ 对着修图结果说猫还得再橘一点](https://x.com/CarolMonroe/status/2132719276532412538)<br>*CarolMonroe* · `SD-128` |
+| 1:42 | [▶ 口述时一边记文字，一边画图](https://x.com/oguzsai/status/2132606925095252092)<br>*oguzsai* · `SD-135` |
 | 4:23 | [▶ 修图、排版再上传](https://x.com/kajikent/status/2132665504099876877)<br>*kajikent* · `SD-018` |
 | 16:38 | [▶ 边做新闻简报边换风格](https://x.com/nicekate8888/status/2132674477700071797)<br>*nicekate8888* · `SD-012` |
 
@@ -117,14 +198,17 @@
 |---:|---|
 | 1:24 | [▶ 从空工程开始做音乐](https://x.com/davenotik/status/2132613836007981367)<br>*davenotik* · `SD-026` |
 | 2:20 | [▶ 上传视频并配标题、简介与封面](https://x.com/danielvoTech/status/2132723418479067563)<br>*danielvoTech* · `SD-023` |
+| 2:50 | [▶ 和 Skydive 一起打碟](https://x.com/_julianschiavo/status/2132605618137727013)<br>*\_julianschiavo* · `SD-127` |
 | 3:11 | [▶ 从录屏到成片](https://x.com/KCG3D/status/2132619506459787302)<br>*KCG3D* · `SD-024` |
 | 3:19 | [▶ 为手机拍屏录像补截图和说明](https://x.com/jkubicki/status/2132604862269378727)<br>*jkubicki* · `SD-022` |
 | 4:59 | [▶ 语音修改已有视频](https://x.com/HarrisonPainter/status/2132648032617320547)<br>*HarrisonPainter* · `SD-025` |
+| 13:59 | [▶ 口述编曲时，怎么描述凭手感做的动作](https://x.com/jadenarthurgray/status/2132615112842436676)<br>*jadenarthurgray* · `SD-136` |
 
 ### [数据与分析](README.zh-CN.md#data)
 
 | 时长 | 视频与作者 |
 |---:|---|
+| 1:00 | [▶ 在审计底稿里追问黄色单元格](https://x.com/lindenxma/status/2132727866882466001)<br>*lindenxma* · `SD-130` |
 | 4:42 | [▶ 从明细生成可重算看板](https://x.com/shotaro_hara/status/2132676220924154015)<br>*shotaro\_hara* · `SD-049` |
 | 7:12 | [▶ 做模拟收购估值并制作演示](https://x.com/murphy_rj/status/2132701306456285299)<br>*murphy\_rj* · `SD-050` |
 
@@ -139,8 +223,19 @@
 
 | 时长 | 视频与作者 |
 |---:|---|
+| 1:07 | [▶ 当面整理满屏散落的文件](https://x.com/mustafaergisi/status/2132601841338790333)<br>*mustafaergisi* · `SD-141` |
 | 1:13 | [▶ 把四个浏览页面摆到四角](https://x.com/arsh_goyal/status/2132713996927271325)<br>*arsh\_goyal* · `SD-123` |
+| 2:37 | [▶ 从 iPhone 发话，盯着 Mac 操作](https://x.com/rileybrown/status/2132711970751082558)<br>*rileybrown* · `SD-139` |
 
-时长来自平台元数据，时间点取自作者章节。摘要基于视频简介、章节和原帖，未逐帧核验全部内容。
+### [游戏与操控](README.zh-CN.md#games)
+
+| 时长 | 视频与作者 |
+|---:|---|
+| 1:00 | [▶ 够不着铁傀儡时，临时翻背包](https://x.com/ValsAI/status/2132614118645612799)<br>*ValsAI* · `SD-144` |
+| 1:15 | [▶ 穿过移动的蓝点阵](https://x.com/sir_lemmings/status/2132713458151903379)<br>*sir\_lemmings* · `SD-129` |
+| 2:21 | [▶ 用手机掐表连续换游戏](https://x.com/pallavmac/status/2132662892088418518)<br>*pallavmac* · `SD-142` |
+| 3:16 | [▶ 隔着 iPhone 镜像口述打牌](https://x.com/ishuagra02/status/2132622712229310728)<br>*ishuagra02* · `SD-132` |
+
+时长来自平台元数据，时间点取自作者章节。部分短片已抽查关键画面，其余依据作者简介、章节和原帖整理。
 
 [← 返回案例库](README.zh-CN.md) · [参与贡献](CONTRIBUTING.md)

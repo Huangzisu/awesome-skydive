@@ -1,12 +1,12 @@
-"""Validate public records and render both GitHub reading lists. Python 3.9+."""
+"""Validate public records and render the bilingual GitHub pages. Python 3.9+."""
 
 import argparse
 import datetime
 import json
+import re
 from collections import Counter
 from html import escape
 from pathlib import Path
-import re
 from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -71,25 +71,35 @@ def load():
 
 # Keep featured titles short enough for a three-column GitHub gallery.
 PICKS = {
-    "SD-054": ("UI bug hunt", "找 Bug"),
-    "SD-017": ("Rig a scorpion", "骨骼绑定"),
-    "SD-049": ("Excel dashboard", "搭建看板"),
-    "SD-082": ("A stray $7", "多写 $7"),
-    "SD-091": ("Schedule a ski trip", "安排滑雪"),
-    "SD-093": ("SVG to Keynote", "做幻灯片"),
+    "SD-127": ("Mix a DJ set", "一起打碟"),
+    "SD-128": ("Make the cat more orange", "再橘一点"),
+    "SD-144": ("Improvise in Minecraft", "临时变招"),
+    "SD-159": ("Rename a live stream", "直播改名"),
+    "SD-074": ("Play StarCraft II", "星际争霸"),
+    "SD-147": ("Ask for a draft first", "先看草图"),
+}
+MOMENTS = {
+    "SD-073": (8, "A wine glass becomes an hourglass", "酒杯变沙漏"),
+    "SD-002": (17, "Arrows follow the narration", "箭头跟着旁白走"),
+    "SD-027": (20, "Speed up mid-song", "弹到一半喊加速"),
+}
+READING_SECTIONS = {
+    "field": ("Firsthand accounts and press demos", "亲历记录与媒体演示"),
+    "analysis": ("How the interaction changes", "交互方式与技术分析"),
+    "practice": ("Build notes and walkthroughs", "开发记录与使用指南"),
 }
 # Put two distinctive examples in view. The rest are one click away.
 LEADS = {
-    "live": ("SD-001", "SD-113"),
+    "live": ("SD-002", "SD-113"),
     "guidance": ("SD-006", "SD-109"),
-    "design": ("SD-011", "SD-013"),
-    "media": ("SD-083", "SD-114"),
+    "design": ("SD-128", "SD-147"),
+    "media": ("SD-127", "SD-136"),
     "office": ("SD-104", "SD-029"),
     "research": ("SD-040", "SD-089"),
-    "data": ("SD-049", "SD-081"),
-    "development": ("SD-082", "SD-112"),
-    "desktop": ("SD-062", "SD-117"),
-    "games": ("SD-098", "SD-086"),
+    "data": ("SD-049", "SD-130"),
+    "development": ("SD-133", "SD-112"),
+    "desktop": ("SD-165", "SD-117"),
+    "games": ("SD-073", "SD-129"),
 }
 MEDIUM = {
     "reported": "🟢",
@@ -109,6 +119,9 @@ def watch(url, second=0):
 
 def length(seconds):
     m, s = divmod(seconds, 60)
+    if m >= 60:
+        h, m = divmod(m, 60)
+        return f"{h}:{m:02}:{s:02}"
     return f"{m}:{s:02}"
 
 
@@ -162,6 +175,8 @@ def load_videos(records):
         if r["source"]["platform"] == "YouTube":
             require(code in covered, f"Unindexed YouTube case {code}")
     featured = set()
+    for code, (t, _, _) in MOMENTS.items():
+        require(0 <= t < videos[code]["seconds"] and "poster" in videos[code], code)
     for code in PICKS:
         key, _ = clip_for(code, videos)
         require(key not in featured and "poster" in videos.get(key, {}), f"Check featured video for {code}")
@@ -181,9 +196,9 @@ def clip_for(code, videos):
 def gallery(records, videos, n):
     result = ["<table>"]
     codes = list(PICKS)
-    for start in range(0, len(codes), 3):
+    for row in range(0, len(codes), 3):
         result.append("<tr>")
-        for code in codes[start : start + 3]:
+        for code in codes[row : row + 3]:
             title = escape(PICKS[code][n])
             key, start = clip_for(code, videos)
             video = videos[key]
@@ -191,14 +206,15 @@ def gallery(records, videos, n):
             href = escape(watch(url, start))
             credit = escape(video.get("credit", records[code]["source"]["credit"]))
             poster = escape(video["poster"])
-            runtime = length(video["seconds"])
-            label = "YT" if video_platform(url) == "YouTube" else "X"
+            runtime = length(start or video["seconds"])
+            icon = "↗" if start else "▶"
+            label = "" if start else " " + video_platform(url)
             result.extend(
                 [
                     '<td width="33%" valign="top">',
                     f'<a href="{href}" title="{credit}"><img src="{poster}" alt="{title} · {credit}" width="300"></a><br>',
-                    f'<a href="{href}" title="{credit}"><strong>▶ {title}</strong></a><br>',
-                    f"<code>{runtime}</code> {label}",
+                    f'<a href="{href}" title="{credit}"><strong>{icon} {title}</strong></a><br>',
+                    f"<code>{runtime}</code>{label}",
                     "</td>",
                 ]
             )
@@ -206,12 +222,13 @@ def gallery(records, videos, n):
     return result + ["</table>"]
 
 
-def render(records, videos, cn):
+def render(records, videos, cn, reading):
     rows = list(records.values())
     n = int(cn)
     lang = "zh" if cn else "en"
     counts = Counter(r["category"] for r in rows)
     index = "VIDEOS.zh-CN.md" if cn else "VIDEOS.md"
+    articles = "READING.zh-CN.md" if cn else "READING.md"
     nav = "#topics"
     dates = sorted(r["source"]["date"] for r in rows)
 
@@ -261,20 +278,61 @@ def render(records, videos, cn):
         + "(data/cases.jsonl)",
         "",
         p(
-            "A community collection of [OpenAI Skydive](https://openai.com/index/meet-skydive/) use cases, videos, and firsthand reports. Each entry links to the original source and describes what worked, what failed, or where someone stepped in.",
-            "[OpenAI Skydive](https://openai.com/index/meet-skydive/) 社区案例库，收录真实使用场景、演示视频和用户实测。每条案例都附原始出处，记录实际结果、遇到的问题和需要人工接手的地方。",
+            "A community collection of [OpenAI Skydive](https://openai.com/index/meet-skydive/) use cases, demos and firsthand reports.",
+            "[OpenAI Skydive](https://openai.com/index/meet-skydive/) 社区案例库，收录用户实测、原始演示和英文博客。",
         ),
         "",
         p(
-            f"**[{len(videos)} videos]({index})** · **[{len(rows)} cases]({nav})** · **[{len(blocked)} failures](#blocked)** · [How we curate](#method)",
-            f"**[{len(videos)} 条视频]({index})** · **[{len(rows)} 个案例]({nav})** · **[{len(blocked)} 条遇阻](#blocked)** · [收录方法](#method)",
+            f"**[{len(rows)} cases]({nav})** · **[{len(videos)} videos]({index})** · **[{len(reading)} reads]({articles})** · [{len(blocked)} failures](#blocked)",
+            f"**[案例 {len(rows)}]({nav})** · **[视频 {len(videos)}]({index})** · **[文章 {len(reading)}]({articles})** · [遇阻 {len(blocked)}](#blocked)",
+        ),
+        "",
+        p(
+            f"**[▶ Watch the guess change]({records['SD-073']['source']['url']})**　At 0:08 it types *wine glass*. A few strokes later it tries *hourglass*. At 0:12 the game accepts it.",
+            f"**[▶ 先看这 {videos['SD-073']['seconds']} 秒]({records['SD-073']['source']['url']})**　0:08 猜酒杯，画面多了几笔，0:10 改猜沙漏，0:12 答对了。",
         ),
         "",
         *gallery(records, videos, n),
         "",
         p(
-            f"[YouTube chapters]({index}#youtube) / [Under 1 min]({index}#short) / [All videos →]({index})",
-            f"[YouTube 章节]({index}#youtube) / [一分钟内短片]({index}#short) / [全部视频 →]({index})",
+            f"↗ opens a YouTube chapter · [Three short clips]({index}#moments) · [All videos]({index})",
+            f"↗ 直达 YouTube 章节 · [三个瞬间]({index}#moments) · [视频索引]({index})",
+        ),
+        "",
+        '<a name="cua"></a>',
+        "",
+        p("## What changed since OpenAI’s first CUA?", "## 相比早期 CUA，新在哪里？"),
+        "",
+        p(
+            "OpenAI’s [original computer-using agent](https://openai.com/index/computer-using-agent/) worked from successive screenshots. [Skydive](https://openai.com/index/meet-skydive/) keeps receiving desktop video and speech while it acts. Watch what happens when the next instruction depends on what just appeared.",
+            "OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/computer-using-agent/)依靠一轮轮截图决定下一步。[Skydive](https://openai.com/index/meet-skydive/) 在操作期间仍能接收桌面视频和语音。最能看出区别的，是你看到上一步的结果后，才知道下一句话该说什么。",
+        ),
+        "",
+        p(
+            f"- **Change your mind.** [Carol compares two photos]({records['SD-128']['source']['url']}) and says her cat is more orange. At 0:20, watch the color mixer.",
+            f"- **看到结果再改口。** [Carol 对照两张照片]({records['SD-128']['source']['url']})，说自家的猫应该更橘。看 0:20 调色面板切到了哪里。",
+        ),
+        p(
+            f"- **Follow the speaker.** [An ElevenLabs narration plays]({records['SD-002']['source']['url']}). Watch the blue arrow at 0:17 and the green one at 0:20.",
+            f"- **跟着讲解指位置。** [ElevenLabs 朗读时]({records['SD-002']['source']['url']})，0:17 蓝箭头指向旧模型，0:20 绿箭头移到 Skydive。",
+        ),
+        p(
+            f"- **Find the limit.** [Moving obstacles]({records['SD-129']['source']['url']}) keep coming. At 1:06 the counter shows five failures on level one.",
+            f"- **看它什么时候跟不上。** [蓝点一直在移动]({records['SD-129']['source']['url']})。到 1:06，仍是第一关，失败计数已经到了 5。",
+        ),
+        "",
+        p(
+            "[OpenAI tested GPT‑6.1 Terra in both interfaces](https://openai.com/index/meet-skydive/). An OSWorld 2.1 task took about 11 minutes with the existing ChatGPT computer use feature and 2 with Skydive, at similar accuracy. The 17× figure measures time to react and click on the Default tier.",
+            "[OpenAI 把同一个 GPT‑6.1 Terra 分别接到两种界面上](https://openai.com/index/meet-skydive/)。在 OSWorld 2.1 上，原有 ChatGPT 电脑操作功能每题约 11 分钟，Skydive 约 2 分钟，准确率相近。17 倍这个数字衡量的是默认档看到目标后点击的反应速度。",
+        ),
+        "",
+        p("### From the community", "### 英文社区怎么说"),
+        "",
+        *reading_picks(reading, lang),
+        "",
+        p(
+            f"[Browse all {len(reading)} articles and guides →]({articles})",
+            f"[查看全部 {len(reading)} 篇博客、报道与指南 →]({articles})",
         ),
         "",
         '<a name="topics"></a>',
@@ -363,7 +421,7 @@ def render(records, videos, cn):
     return "\n".join(out)
 
 
-def video_index(records, videos, cn):
+def video_index(records, videos, cn, reading):
     n = int(cn)
     lang = "zh" if cn else "en"
 
@@ -382,8 +440,8 @@ def video_index(records, videos, cn):
         p("# Skydive on video", "# Skydive 视频索引"),
         "",
         p(
-            "[← All cases](README.md) · [简体中文](VIDEOS.zh-CN.md)",
-            "[← 返回案例库](README.zh-CN.md) · [English](VIDEOS.md)",
+            "[← All cases](README.md) · [Reading list](READING.md) · [简体中文](VIDEOS.zh-CN.md)",
+            "[← 返回案例库](README.zh-CN.md) · [英文阅读](READING.zh-CN.md) · [English](VIDEOS.md)",
         ),
         "",
         p(
@@ -392,11 +450,35 @@ def video_index(records, videos, cn):
         ),
         "",
         p(
-            "Choose a chapter to jump to the action, or pick a short clip by runtime. Each source is listed once. Times beside creators are full video lengths.",
-            "点击时间点直达对应操作，也可以按时长选短片。同一视频只收录一次，作者旁的时间为原片总时长。",
+            "Click a YouTube chapter to jump in. Times beside creators are full runtimes. X clips open at the original post.",
+            "点击 YouTube 章节直达对应操作。作者旁标注原片总时长，X 短片在原帖中播放。",
         ),
         "",
     ]
+    sec("moments", p("Three moments to watch", "先看这三个瞬间"))
+    out += [
+        p(
+            "Three excerpts from one session by Alex Volkov and Peter Gostev. Watch the typed guess, the colored arrows and the mid-song request. Times below refer to the edited clips.",
+            "Alex Volkov 和 Peter Gostev 同场直播的三个片段。依次看输入框、彩色箭头和演奏途中的临时要求。时间均为剪辑后片内位置。",
+        ),
+        "",
+    ]
+    out += ["<table>"]
+    for code, (_, en, zh) in MOMENTS.items():
+        r = records[code]
+        href = escape(r["source"]["url"])
+        poster = escape(videos[code]["poster"])
+        title = escape(p(en, zh))
+        out += [
+            "<tr>",
+            f'<td width="105"><a href="{href}"><img src="{poster}" alt="{title}" width="80"></a></td>',
+            '<td valign="middle">',
+            f'<a href="{href}"><strong>▶ {title}</strong></a><br>',
+            f"{escape(r[lang]['summary'])}<br>",
+            f"<code>{length(videos[code]['seconds'])}</code> · {escape(r['source']['credit'].lstrip('@'))}",
+            "</td></tr>",
+        ]
+    out += ["</table>", ""]
     sec("youtube", p("YouTube · workflows and chapters", "YouTube · 工作流与章节"))
     for code in sorted(yt, key=lambda k: (-len(videos[k]["chapters"]), videos[k]["seconds"])):
         m = videos[code]
@@ -437,8 +519,8 @@ def video_index(records, videos, cn):
             block(codes)
     out += [
         p(
-            "Video lengths come from platform metadata. Chapters use creator-provided times where available. Descriptions, chapter listings and original posts inform the summaries. We have not reviewed every frame.",
-            "时长来自平台元数据，时间点取自作者章节。摘要基于视频简介、章节和原帖，未逐帧核验全部内容。",
+            "Video lengths come from platform metadata. Chapters use creator-provided times where available. We sampled selected clips. Other summaries rely on creator descriptions, chapters and original posts.",
+            "时长来自平台元数据，时间点取自作者章节。部分短片已抽查关键画面，其余依据作者简介、章节和原帖整理。",
         ),
         "",
         p(
@@ -450,16 +532,72 @@ def video_index(records, videos, cn):
     return "\n".join(out)
 
 
+def load_reading():
+    items = json.loads((ROOT / "data/reading.json").read_text(encoding="utf-8"))
+    seen = set()
+    for r in items:
+        url = r["url"]
+        u = urlparse(url)
+        require(u.scheme == "https" and u.hostname and not u.username and not u.password, url)
+        require(url not in seen and not re.search(r"[\s<>\\()]", url), url)
+        require(r["section"] in READING_SECTIONS and r["credit"].strip(), url)
+        for lang in ("en", "zh"):
+            for key in ("title", "summary"):
+                text = r[lang][key]
+                require(text.strip() and not re.search(r"[\r\n<>]", text), url)
+        seen.add(url)
+    require({r["section"] for r in items} == set(READING_SECTIONS), "Missing reading section")
+    return items
+
+
+def reading_picks(items, lang):
+    for section in READING_SECTIONS:
+        item = next(r for r in items if r["section"] == section)
+        yield f"- [{item[lang]['title']}]({item['url']}) · {item['credit']}"
+
+
+def reading_index(records, videos, cn, reading):
+    lang = "zh" if cn else "en"
+    out = [
+        "# Skydive 英文阅读" if cn else "# Reading about Skydive",
+        "",
+        "[← 案例库](README.zh-CN.md) · [视频](VIDEOS.zh-CN.md) · [English](READING.md)"
+        if cn
+        else "[← All cases](README.md) · [Videos](VIDEOS.md) · [简体中文](READING.zh-CN.md)",
+        "",
+        f"**{len(reading)} 篇英文原文**。下方标题概括各篇看点。多家媒体可能报道了同一场演示，分析文章和未实测的教程不计入案例数。"
+        if cn
+        else f"**{len(reading)} English sources.** Each link describes what to look for. Several writers attended the same briefing. Analysis and untested tutorials are excluded from the case count.",
+        "",
+        " / ".join(f"[{names[int(cn)]}](#{k})" for k, names in READING_SECTIONS.items()),
+        "",
+    ]
+    for k, names in READING_SECTIONS.items():
+        out += [f'<a name="{k}"></a>', "", "## " + names[int(cn)], ""]
+        for item in reading:
+            if k == item["section"]:
+                t = item[lang]
+                out += [f"**[{t['title']}]({item['url']})** · {item['credit']}<br>{t['summary']}", ""]
+    out += [
+        "[对照早期 CUA 与 Skydive](README.zh-CN.md#cua) · [推荐文章](CONTRIBUTING.md)"
+        if cn
+        else "[How Skydive differs from early CUA](README.md#cua) · [Suggest a read](CONTRIBUTING.md)",
+        "",
+    ]
+    return "\n".join(out)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true", help="Fail if the checked-in reading lists are stale")
     args = parser.parse_args()
     records = load()
     videos = load_videos(records)
-    for prefix, renderer in [("README", render), ("VIDEOS", video_index)]:
+    reading = load_reading()
+    for prefix, renderer in [("README", render), ("VIDEOS", video_index), ("READING", reading_index)]:
         for suffix, cn in [(".md", False), (".zh-CN.md", True)]:
             path = ROOT / (prefix + suffix)
-            output = renderer(records, videos, cn)
+            output = renderer(records, videos, cn, reading)
             if args.check:
                 require(
                     output == path.read_text(encoding="utf-8"),
@@ -467,7 +605,7 @@ def main():
                 )
             else:
                 path.write_text(output, encoding="utf-8")
-    print(f"{len(records)} cases · {len(videos)} videos · {len(PICKS)} featured")
+    print(f"{len(records)} cases · {len(videos)} videos · {len(PICKS)} featured · {len(reading)} reads")
 
 
 if __name__ == "__main__":
