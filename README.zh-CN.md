@@ -4,7 +4,7 @@
 
 [OpenAI Skydive](https://openai.com/index/meet-skydive/) 社区案例库，收录用户实测、原始演示和英文博客。
 
-**[案例 219](#topics)** · **[视频 83](VIDEOS.zh-CN.md)** · **[文章 17](READING.zh-CN.md)** · [遇阻 12](#blocked)
+**[案例 225](#topics)** · **[视频 84](VIDEOS.zh-CN.md)** · **[文章 17](READING.zh-CN.md)** · [遇阻 12](#blocked)
 
 <a name="realtime"></a>
 
@@ -85,11 +85,11 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 | 互动与创作 | 研究与操作 |
 |---|---|
-| [实时跟随](#live) · 12 | [检索与核对](#research) · 15 |
-| [指点与教学](#guidance) · 11 | [数据与分析](#data) · 14 |
-| [设计与制图](#design) · 30 | [开发与测试](#development) · 18 |
+| [实时跟随](#live) · 13 | [检索与核对](#research) · 15 |
+| [指点与教学](#guidance) · 12 | [数据与分析](#data) · 14 |
+| [设计与制图](#design) · 32 | [开发与测试](#development) · 18 |
 | [音视频制作](#media) · 24 | [桌面操作](#desktop) · 27 |
-| [办公与通信](#office) · 27 | [游戏与操控](#games) · 41 |
+| [办公与通信](#office) · 28 | [游戏与操控](#games) · 42 |
 
 🟢 自述完成　🟡 部分完成　🔴 遇阻　⚪ 结果未明
 
@@ -114,14 +114,15 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 <a name="live"></a>
 
-## 实时跟随 · 12
+## 实时跟随 · 13
 
 - **[▶ 边播放旁白边指向原文](https://x.com/altryne/status/2132623139884654826)** · 🟢 自述完成<br>ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色箭头指向 Skydive。<br>ElevenLabs + browser · *X · altryne* · `SD-002`
 - **[在摄像头画面上给两人记分](https://www.macstories.net/stories/openais-skydive-redefines-computer-use-again/)** · 🟢 自述完成<br>记者在同场 OpenAI 演示中看到，Skydive 跟着两人玩石头剪刀布的实时画面逐轮计分，并叠加说明。<br>Photo Booth · *MacStories · Federico Viticci* · `SD-113`
 
 <details>
-<summary><strong>展开其余 10 个案例</strong></summary>
+<summary><strong>展开其余 11 个案例</strong></summary>
 
+- **[红帆和鲸尾同时出现才按快门](https://www.xiaohongshu.com/explore/6b20dad500000000130076e0)** · 🟢 自述完成<br>作者自制了抓拍游戏，最快一轮每 1.8 秒换一张图。作者称三轮共 24 张图，符合条件的 6 张全拍到了，没多拍。<br>Browser photo game · *Xiaohongshu · AI拯救打工人（幻觉版）* · `SD-222`
 - **[▶ 看到 OK 手势就截图](https://www.youtube.com/watch?v=xnoo6TJWm2Q&t=318s)** · 🟢 自述完成<br>它盯着摄像头等作者比 OK 手势，随即截下这一帧。作者再问画面里反向的文字，它认出了“乘风破浪”和英文 Ride the wind and waves，并说明其余小字太小、看不清。<br>Camera + screenshot tool · *YouTube · AI超元域* · `SD-209`
 - **[一边介绍产品，一边把讲解变成图](https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/)** · 🟢 自述完成<br>TechCrunch 记者 Tim Fernholz 记录了 OpenAI 主持人讲解产品的同时，Skydive 将内容画成图。报道未独立测量延迟。<br>Flowchart · *TechCrunch · Tim Fernholz* · `SD-170`
 - **[▶ 直播还没结束就改直播标题](https://www.youtube.com/watch?v=NrH3L3r-aTo&t=10090s)** · 🟢 自述完成<br>Ray Fernando 开播后才拿到 Skydive。他的直播章节记录了 2:48:10 当场改标题的过程。<br>Livestream dashboard · *YouTube · Ray Fernando* · `SD-159`
@@ -139,14 +140,15 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 <a name="guidance"></a>
 
-## 指点与教学 · 11
+## 指点与教学 · 12
 
 - **[只指出暗色模式开关](https://bluesnyaiper.com/chatgpt-skydive-guide/)** · 🟢 自述完成<br>测试者记录到圆圈、箭头和文字，系统仍保持浅色。<br>System Settings · *Blog · ぶるすな* · `SD-006`
 - **[用屏幕阅读器跟进操作](https://www.reddit.com/r/ChatGPT/comments/1ykxdpf/skydive_could_be_openais_biggest_breakthrough_for/)** · 🔴 遇阻<br>一位评论者称测试时听不到语音回复，配合 VoiceOver 也未成功。帖子未说明具体版本与配置。<br>VoiceOver · *Reddit · comment · VoiceOver* · `SD-109`
 
 <details>
-<summary><strong>展开其余 9 个案例</strong></summary>
+<summary><strong>展开其余 10 个案例</strong></summary>
 
+- **[圈出按钮，留给用户自己点](https://www.xiaohongshu.com/explore/6b20dad500000000130076e0)** · 🟢 自述完成<br>作者要求只指出按钮位置，点击由本人完成。Skydive 在屏幕上圈出了按钮，原帖未注明软件和按钮名称。<br>On-screen annotations · *Xiaohongshu · AI拯救打工人（幻觉版）* · `SD-223`
 - **[▶ 翻译官网并在屏幕上划重点](https://www.youtube.com/watch?v=w_qSAdzX8Xw&t=845s)** · 🟢 自述完成<br>作者让它调用浏览器插件翻译一个官网，再用屏幕浮层画线标出重点。<br>Browser translation extension + screen annotations · *YouTube · NiceKate AI* · `SD-214`
 - **[▶ 给屏幕提示加框和星星](https://www.youtube.com/watch?v=N3xrBrjz9Ck&t=471s)** · ⚪ 结果未明<br>晨间直播中，主播先让它在屏幕上显示“文章未保存”，再依次要求蓝字、边框和星星。她还要求闪烁效果，并提到自己移动画面时遇到了麻烦。<br>Screen annotations + TextEdit · *YouTube · カレーちゃんのAI道場【切り抜き】* · `SD-204`
 - **[找到修改 Siri 快捷键的位置](https://bsky.app/profile/cee.wtf/post/3n4osvfy5s22v)** · 🟢 自述完成<br>作者看到它快速翻过一系列辅助功能设置，约 30 秒内找到修改 Siri 快捷方式的方法。<br>macOS Accessibility settings + Siri · *Bluesky · cee.wtf* · `SD-186`
@@ -163,14 +165,16 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 <a name="design"></a>
 
-## 设计与制图 · 30
+## 设计与制图 · 32
 
 - **[▶ 对着修图结果说猫还得再橘一点](https://x.com/CarolMonroe/status/2132719276532412538)** · 🟢 自述完成<br>Carol 对照修图前后说自家猫其实更橘。约 0:20，界面切到橙色通道。她随后又看了第二张照片。<br>Lightroom · *X · CarolMonroe* · `SD-128`
 - **[▶ 设计做到一半，改口要求先看草图](https://www.youtube.com/watch?v=1vI-rvDVx7o&t=2996s)** · 🟡 部分完成<br>作者在 47:38 开始计时，49:56 要求先看概念稿，51:12 才批准。56:12 又提出修改，作者说明部分操作自己接手。<br>Adobe Illustrator · *YouTube · DLO Brands* · `SD-147`
 
 <details>
-<summary><strong>展开其余 28 个案例</strong></summary>
+<summary><strong>展开其余 30 个案例</strong></summary>
 
+- **[两张同名封面只改右边一张](https://www.xiaohongshu.com/explore/6b20dad500000000130076e0)** · 🟢 自述完成<br>手机预览里两张封面标题相同。作者说右图改名后，按追加要求恢复了橙色背景，字号从 150 调到 120，左图保持原样。<br>Cover editor · *Xiaohongshu · AI拯救打工人（幻觉版）* · `SD-221`
+- **[只给潜水艇中间的舷窗加笑脸](https://www.xiaohongshu.com/explore/6b20dad500000000130076e0)** · 🟢 自述完成<br>Skydive 把窗上的反光点当作一只眼睛。作者对比了修改前后的两张图，称变化的 1,314 个像素全部落在中间的舷窗内。<br>Browser drawing canvas · *Xiaohongshu · AI拯救打工人（幻觉版）* · `SD-220`
 - **[▶ 不用 AI 功能手绘小狗](https://www.youtube.com/watch?v=SHD-oLTA5EY&t=10s)** · 🟡 部分完成<br>作者要求“不要用 AI”，助手便在 Photoshop 新建方形画布，用画笔画金毛犬。作者说画得很粗糙，随后又让它保存、重新打开并关闭文件。<br>Photoshop · *YouTube · Harrison Painter* · `SD-212`
 - **[▶ 手绘 Sam Altman，边画边改](https://www.youtube.com/watch?v=0Wa6txiaHvY&t=342s)** · 🟢 自述完成<br>作者让它手绘一幅 Sam Altman，并在它作画过程中随时口头提出修改。<br>Drawing app · *YouTube · 旁白君 AI 实验室* · `SD-211`
 - **[▶ 一次说三个绘画要求](https://www.youtube.com/watch?v=v3l6L27cjy8&t=120s)** · 🟡 部分完成<br>作者让它画两栋房子、一棵树和一条河。树和河画出来了，房子要再提醒一次才补上；之后又加了一颗流星。1 分 48 秒原速录屏保留了两次网络不稳。<br>On-screen drawing · *YouTube · pointer pointer* · `SD-206`
@@ -243,14 +247,15 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 <a name="office"></a>
 
-## 办公与通信 · 27
+## 办公与通信 · 28
 
 - **[口述两周工时，复用旧模板交表](https://www.reddit.com/r/OpenAI/comments/1yl2aei/comment/19u4wa92r5n43/)** · 🟢 自述完成<br>用户口述跨两周的工时。按其描述，Skydive 复制上期 Excel、沿用命名规则、填表签名并按惯例拟信，用户按 Tab 确认发送。<br>Excel + email · *Reddit · britjumper* · `SD-104`
 - **[▶ 会议纪要转邮件草稿和日程](https://x.com/shota7180/status/2132650935478628674)** · 🟢 自述完成<br>作者称从提取任务、决定与期限到起草邮件、登记下次会议用时 35 秒。<br>Word + Gmail + Google Calendar · *X · shota7180* · `SD-029`
 
 <details>
-<summary><strong>展开其余 25 个案例</strong></summary>
+<summary><strong>展开其余 26 个案例</strong></summary>
 
+- **[制作讲解 JEPA 的幻灯片](https://www.xiaohongshu.com/explore/6b20d460000000000401b6c6)** · 🟢 自述完成<br>Zager 说很快就拿到了成品，但觉得幻灯片过于简陋。原帖未评价讲解内容是否准确。<br>Presentation editor · *Xiaohongshu · Zager* · `SD-224`
 - **[▶ 让它做标着“防 AI”的测试](https://www.youtube.com/watch?v=fcrek1lgrFI&t=641s)** · ⚪ 结果未明<br>作者发现一份办公测试角落写着“AI-resistant”，于是让助手直接去做。现有说明没有交代分数，也没说是否通过。<br>Online test · *YouTube · Avenox* · `SD-208`
 - **[▶ 一边改幻灯片一边写博客](https://www.youtube.com/watch?v=tTJOMX8Z2hs&t=350s)** · 🟢 自述完成<br>作者让它在修改 PowerPoint 讲义设计的同时撰写 Naver 博客文章。Photoshop 登录和系统授权等步骤仍需本人完成。作者称文章已发布。<br>PowerPoint + Naver Blog · *YouTube · AI 겸임교수 이종범* · `SD-203`
 - **[▶ 发 KakaoTalk 消息并清空未读](https://www.youtube.com/watch?v=tTJOMX8Z2hs&t=302s)** · 🟢 自述完成<br>韩国作者首次试用时，用语音让它发送 KakaoTalk 消息，并把所有未读对话标为已读。<br>KakaoTalk · *YouTube · AI 겸임교수 이종범* · `SD-202`
@@ -409,15 +414,16 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 <a name="games"></a>
 
-## 游戏与操控 · 41
+## 游戏与操控 · 42
 
 - **[▶ 随画面逐步成形修正猜测](https://x.com/altryne/status/2132623125582164135)** · 🟢 自述完成<br>0:08 输入的是酒杯。两秒后，画面多了几笔，答案改成沙漏。0:12 游戏显示答对。<br>Drawize · *X · altryne* · `SD-073`
 - **[▶ 穿过移动的蓝点阵](https://x.com/sir_lemmings/status/2132713458151903379)** · 🔴 遇阻<br>要把红色方块送到另一端。约 1:06，失败次数已到五次。作者说这次一直没过第一关。<br>The World’s Hardest Game · *X · sir\_lemmings* · `SD-129`
 
 <details>
-<summary><strong>展开其余 39 个案例</strong></summary>
+<summary><strong>展开其余 40 个案例</strong></summary>
 
-- **[把夹住的物体移到纸盒上方](https://www.xiaohongshu.com/explore/6b20c98f0000000014023d55)** · 🟢 自述完成<br>多路画面显示机械夹爪夹着橙色物体移到纸盒上方。作者在评论中确认是真机操作，视频按原速播放。<br>Sonny · 6-DOF control · *Xiaohongshu · 应物而无累* · `SD-219`
+- **[试玩谷歌小恐龙](https://www.xiaohongshu.com/explore/6b20d460000000000401b6c6)** · ⚪ 结果未明<br>Zager 觉得 Skydive 玩小恐龙的效果不太好，未给出分数，也未说明具体卡在哪一步。<br>Chrome Dino · *Xiaohongshu · Zager* · `SD-225`
+- **[▶ 把夹住的物体移到纸盒上方](https://x.com/joshgruenstein/status/2132690652102037679)** · 🟢 自述完成<br>夹爪把橙色物体移到纸盒上方。Josh Gruenstein 说团队搭建了控制面板，视频按原速记录了听到语音指令后的首次尝试。<br>Sonny · 6-DOF control · *X · joshgruenstein* · `SD-219`
 - **[连续点击变换位置的圆靶](https://www.xiaohongshu.com/explore/6b20e051000000000d00574b)** · ⚪ 结果未明<br>同一段录屏里，剩余目标数从 16 降到 1。作者未在正文中给出最终平均用时。<br>Human Benchmark · Aim Trainer · *Xiaohongshu · Rain.* · `SD-217`
 - **[等画面变绿再点击](https://www.xiaohongshu.com/explore/6b20e051000000000d00574b)** · ⚪ 结果未明<br>Rain. 用 Skydive 做变色反应测试，评论中说没有开启快速模式。作者提到网络延迟，正文未列出反应时间。<br>Human Benchmark · Reaction Time · *Xiaohongshu · Rain.* · `SD-216`
 - **[▶ 语音指挥玩小猫找星星网页游戏](https://www.youtube.com/watch?v=w_qSAdzX8Xw&t=562s)** · ⚪ 结果未明<br>作者用语音一边指挥，一边让它玩一款小猫找星星的网页小游戏。简介没有说明是否通关。<br>Browser game · *YouTube · NiceKate AI* · `SD-215`

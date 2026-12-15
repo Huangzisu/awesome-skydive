@@ -2,7 +2,7 @@
 
 [← All cases](README.md) · [Reading list](READING.md) · [简体中文](VIDEOS.zh-CN.md)
 
-**83 original videos** / [31 on YouTube](#youtube) / [30 under a minute](#short) / [22 longer clips](#long)
+**84 original videos** / [31 on YouTube](#youtube) / [30 under a minute](#short) / [23 longer clips](#long)
 
 Click a YouTube chapter to jump in. Times beside creators are full runtimes. X clips open at the original post.
 
@@ -297,6 +297,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 | Length | Video and creator |
 |---:|---|
 | 1:00 | [▶ Adapt to a target outside reach](https://x.com/ValsAI/status/2132614118645612799)<br>*ValsAI* · `SD-144` |
+| 1:06 | [▶ Move a gripped object over a box](https://x.com/joshgruenstein/status/2132690652102037679)<br>*joshgruenstein* · `SD-219` |
 | 1:15 | [▶ Cross a field of moving dots](https://x.com/sir_lemmings/status/2132713458151903379)<br>*sir\_lemmings* · `SD-129` |
 | 2:21 | [▶ Change games with a stopwatch running](https://x.com/pallavmac/status/2132662892088418518)<br>*pallavmac* · `SD-142` |
 | 3:16 | [▶ Direct a phone game from the Mac](https://x.com/ishuagra02/status/2132622712229310728)<br>*ishuagra02* · `SD-132` |
