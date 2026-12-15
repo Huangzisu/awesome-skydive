@@ -2,7 +2,7 @@
 
 [← 返回案例库](README.zh-CN.md) · [英文阅读](READING.zh-CN.md) · [English](VIDEOS.md)
 
-**84 条原片** / [YouTube · 31](#youtube) / [一分钟内 · 30](#short) / [长视频 · 23](#long)
+**88 条原片** / [YouTube · 31](#youtube) / [一分钟内 · 31](#short) / [长视频 · 26](#long)
 
 点击 YouTube 章节直达对应操作。作者旁标注原片总时长，X 短片在原帖中播放。
 
@@ -220,6 +220,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 | 0:30 | [▶ 画肖像并返工表情](https://x.com/pathikghugare/status/2132732674460815730)<br>*pathikghugare* · `SD-019` · [设计与制图](README.zh-CN.md#design) |
 | 0:30 | [▶ 识别找不齐的文件](https://x.com/xixi122098/status/2132656397666103351)<br>*xixi122098* · `SD-042` · [检索与核对](README.zh-CN.md#research) |
 | 0:31 | [▶ 复盘频道播放量推荐选题](https://x.com/Ishansharma7390/status/2132717594612474016)<br>*Ishansharma7390* · `SD-051` · [数据与分析](README.zh-CN.md#data) |
+| 0:32 | [▶ 听取反馈后重画象鼻](https://x.com/runtimesi/status/2132733325467082883)<br>*runtimesi* · `SD-229` · [游戏与操控](README.zh-CN.md#games) |
 | 0:35 | [▶ 直播中读评论并语音回应](https://x.com/altryne/status/2132623132573958642)<br>*altryne* · `SD-003` · [实时跟随](README.zh-CN.md#live) |
 | 0:35 | [▶ 弹到一半临时加速](https://x.com/altryne/status/2132623118292443409)<br>*altryne* · `SD-027` · [音视频制作](README.zh-CN.md#media) |
 | 0:36 | [▶ 和助手下一盘棋，看到残局](https://x.com/rhonin/status/2132625655229739243)<br>*rhonin* · `SD-143` · [游戏与操控](README.zh-CN.md#games) |
@@ -299,7 +300,10 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 | 1:00 | [▶ 够不着铁傀儡时，临时翻背包](https://x.com/ValsAI/status/2132614118645612799)<br>*ValsAI* · `SD-144` |
 | 1:06 | [▶ 把夹住的物体移到纸盒上方](https://x.com/joshgruenstein/status/2132690652102037679)<br>*joshgruenstein* · `SD-219` |
 | 1:15 | [▶ 穿过移动的蓝点阵](https://x.com/sir_lemmings/status/2132713458151903379)<br>*sir\_lemmings* · `SD-129` |
+| 1:56 | [▶ 搭塔途中把红块换成黄块](https://x.com/aravindr93/status/2132662449820336511)<br>*aravindr93* · `SD-226` |
+| 2:00 | [▶ 把落在礼盒旁的蓝色小包捡回来](https://x.com/nikhilabm/status/2132725993974743377)<br>*nikhilabm* · `SD-228` |
 | 2:21 | [▶ 用手机掐表连续换游戏](https://x.com/pallavmac/status/2132662892088418518)<br>*pallavmac* · `SD-142` |
+| 2:42 | [▶ 双臂先后把积木和球装进盒子](https://x.com/DJiafei/status/2132760093397492181)<br>*DJiafei* · `SD-227` |
 | 3:16 | [▶ 隔着 iPhone 镜像口述打牌](https://x.com/ishuagra02/status/2132622712229310728)<br>*ishuagra02* · `SD-132` |
 
 时长来自平台元数据，时间点取自作者章节。部分短片已抽查关键画面，其余依据作者简介、章节和原帖整理。

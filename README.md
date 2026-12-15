@@ -4,7 +4,7 @@
 
 A community collection of [OpenAI Skydive](https://openai.com/index/meet-skydive/) use cases, demos and firsthand reports.
 
-**[225 cases](#topics)** · **[84 videos](VIDEOS.md)** · **[17 reads](READING.md)** · [12 failures](#blocked)
+**[233 cases](#topics)** · **[88 videos](VIDEOS.md)** · **[21 reads](READING.md)** · [12 failures](#blocked)
 
 <a name="realtime"></a>
 
@@ -77,7 +77,7 @@ OpenAI’s [original computer-using agent](https://openai.com/index/computer-usi
 - [Which jobs benefit from staying at the keyboard?](https://notes.nicolasdeville.com/ai/skydive/) · Nic’s notes · Nicolas Deville
 - [A Twitch stream and a microphone in one input](https://github.com/OnlyTerp/skydive-audio-routing) · OnlyTerp · GitHub
 
-[Browse all 17 articles and guides →](READING.md)
+[Browse all 21 articles and guides →](READING.md)
 
 <a name="topics"></a>
 
@@ -85,11 +85,11 @@ OpenAI’s [original computer-using agent](https://openai.com/index/computer-usi
 
 | Create and collaborate | Research and control |
 |---|---|
-| [Live monitoring](#live) · 13 | [Research and verification](#research) · 15 |
+| [Live monitoring](#live) · 14 | [Research and verification](#research) · 15 |
 | [On-screen guidance](#guidance) · 12 | [Data analysis](#data) · 14 |
 | [Design and diagrams](#design) · 32 | [Development and testing](#development) · 18 |
-| [Audio and video](#media) · 24 | [Desktop workflows](#desktop) · 27 |
-| [Office and communication](#office) · 28 | [Games and spatial control](#games) · 42 |
+| [Audio and video](#media) · 24 | [Desktop workflows](#desktop) · 28 |
+| [Office and communication](#office) · 30 | [Games and spatial control](#games) · 46 |
 
 🟢 Reported done　🟡 Partial　🔴 Blocked　⚪ Unclear
 
@@ -114,14 +114,15 @@ Outcomes come from the original authors. Open a title for the source. Expand a s
 
 <a name="live"></a>
 
-## Live monitoring · 13
+## Live monitoring · 14
 
 - **[▶ Point along with a narration](https://x.com/altryne/status/2132623139884654826)** · 🟢 Reported done<br>ElevenLabs reads the explanation. Watch the blue arrow mark the earlier models around 0:17, then a green arrow point to Skydive at 0:20.<br>ElevenLabs + browser · *X · altryne* · `SD-002`
 - **[Keep score as two people play](https://www.macstories.net/stories/openais-skydive-redefines-computer-use-again/)** · 🟢 Reported done<br>At the same OpenAI briefing, the reporter saw Skydive score rock-paper-scissors over a live camera feed and overlay explanations on each round.<br>Photo Booth · *MacStories · Federico Viticci* · `SD-113`
 
 <details>
-<summary><strong>Explore 11 more cases</strong></summary>
+<summary><strong>Explore 12 more cases</strong></summary>
 
+- **[Track when dictated text appears](https://www.aydesign.ai/blog/ai-agent-user-interface-skydive)** · 🟢 Reported done<br>In AY Designs’ screen captures, the status reads Working at 3.71 s. The first 92 characters appear in the 4.66 s capture, with edits visible in later frames.<br>Skydive + text field · *AYDesign · AY Designs Team* · `SD-231`
 - **[Capture a red sail and a whale tail together](https://www.xiaohongshu.com/explore/6b20dad500000000130076e0)** · 🟢 Reported done<br>Across three rounds with 24 images, the author reports that Skydive caught all six matches with no extra shots. The fastest round changed images every 1.8 seconds.<br>Browser photo game · *Xiaohongshu · AI拯救打工人（幻觉版）* · `SD-222`
 - **[▶ Take a screenshot on an OK sign](https://www.youtube.com/watch?v=xnoo6TJWm2Q&t=318s)** · 🟢 Reported done<br>The agent waited for the author to make an OK sign to the webcam, then captured that frame. When asked about the mirrored text behind him, it read the main phrase but said the smaller text was too small.<br>Camera + screenshot tool · *YouTube · AI超元域* · `SD-209`
 - **[Diagram a spoken explanation as it unfolds](https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/)** · 🟢 Reported done<br>TechCrunch’s Tim Fernholz describes the OpenAI presenters explaining the product while Skydive drew a diagram of their explanation. No independent lag measurement was given.<br>Flowchart · *TechCrunch · Tim Fernholz* · `SD-170`
@@ -247,14 +248,16 @@ Outcomes come from the original authors. Open a title for the source. Expand a s
 
 <a name="office"></a>
 
-## Office and communication · 28
+## Office and communication · 30
 
 - **[Turn spoken hours into signed timesheets](https://www.reddit.com/r/OpenAI/comments/1yl2aei/comment/19u4wa92r5n43/)** · 🟢 Reported done<br>The commenter dictated hours across two weeks. Skydive reportedly reused the prior workbook and file naming convention, filled and signed the sheets, and drafted the usual email. The user pressed Tab to approve sending.<br>Excel + email · *Reddit · britjumper* · `SD-104`
 - **[▶ Turn minutes into follow-up work](https://x.com/shota7180/status/2132650935478628674)** · 🟢 Reported done<br>The agent pulled decisions and deadlines from the minutes, drafted an email and added the next meeting to the calendar.<br>Word + Gmail + Google Calendar · *X · shota7180* · `SD-029`
 
 <details>
-<summary><strong>Explore 26 more cases</strong></summary>
+<summary><strong>Explore 28 more cases</strong></summary>
 
+- **[Write a column without touching the keyboard](https://www.axios.com/2026/12/15/openai-skydive-review-future-computing)** · 🟢 Reported done<br>Ina Fried dictated some passages and asked AI to compose others. She says she finished the column hands-free. Her editor used Skydive for most of the edit.<br>Voice editing · *Axios · Ina Fried* · `SD-233`
+- **[Add a season schedule in Pacific time](https://www.axios.com/2026/12/15/openai-skydive-review-future-computing)** · 🟢 Reported done<br>Ina Fried had Skydive look up the Golden State Valkyries schedule and add games to her calendar in Pacific time, marking which were at home and which were away.<br>Calendar · *Axios · Ina Fried* · `SD-232`
 - **[Build slides to explain JEPA](https://www.xiaohongshu.com/explore/6b20d460000000000401b6c6)** · 🟢 Reported done<br>Zager reported getting a deck quickly but found the slides too plain. The post does not assess the accuracy of the explanation.<br>Presentation editor · *Xiaohongshu · Zager* · `SD-224`
 - **[▶ Take a test labeled "AI-resistant"](https://www.youtube.com/watch?v=fcrek1lgrFI&t=641s)** · ⚪ Unclear<br>After spotting an "AI-resistant" label on an office test, the creator had the agent take that test. The available description does not report the score or whether it passed.<br>Online test · *YouTube · Avenox* · `SD-208`
 - **[▶ Write a blog post while redesigning slides](https://www.youtube.com/watch?v=tTJOMX8Z2hs&t=350s)** · 🟢 Reported done<br>The creator had the agent change a PowerPoint lecture deck’s design while writing a Naver blog post. Some steps, including a Photoshop login and system permissions, still needed the user. The creator says the post was published.<br>PowerPoint + Naver Blog · *YouTube · AI 겸임교수 이종범* · `SD-203`
@@ -374,14 +377,15 @@ Outcomes come from the original authors. Open a title for the source. Expand a s
 
 <a name="desktop"></a>
 
-## Desktop workflows · 27
+## Desktop workflows · 28
 
 - **[Watch the voice state on a physical display](https://github.com/ddrager/dive-bar)** · 🟢 Reported done<br>The developer documents a hardware button and shows ready and active voice states on the actual device. The low-credit warning uses simulated data.<br>BUSY Bar + Dive Bar · *GitHub · ddrager* · `SD-165`
 - **[Steer a Mac from a phone on the same network](https://github.com/honzasanford-vangst/skydive-remote)** · 🟢 Reported done<br>The maintainer tested an unofficial remote with one iPhone and one Mac. They report working voice input, a live screen view and resuming the same session at home.<br>Skydive Remote + iPhone · *GitHub · honzasanford-vangst* · `SD-117`
 
 <details>
-<summary><strong>Explore 25 more cases</strong></summary>
+<summary><strong>Explore 26 more cases</strong></summary>
 
+- **[Use a remote’s mic without triggering dictation](https://github.com/zfdang/remote-buddy/issues/466)** · 🟡 Partial<br>Holding the voice key sent audio to Skydive and also started WeChat dictation. A spare shortcut let Skydive answer alone, but the user had to switch back manually afterward.<br>Remote Buddy + WeChat IME · *GitHub · ZBoxMan* · `SD-230`
 - **[Stop an app from opening at login](https://bsky.app/profile/cee.wtf/post/3n4osvfy5s22v)** · 🟢 Reported done<br>The author used it for a short request to stop an app from launching at startup and found that the quick task used very little of the allowance.<br>macOS settings · *Bluesky · cee.wtf* · `SD-185`
 - **[Rename and file downloads on a remote Windows PC](https://bsky.app/profile/bergmayer.net/post/3n4odwvpfac2b)** · 🟢 Reported done<br>Working through a Remote Desktop window, the agent renamed files in the Windows Downloads folder to match the naming in another folder and moved them there.<br>Remote Desktop + Windows File Explorer · *Bluesky · bergmayer.net* · `SD-184`
 - **[Place a few online orders](https://www.reddit.com/r/OpenAI/comments/1ykv9x8/comment/19u4r8qe2v82p/)** · 🟢 Reported done<br>In a ten-minute trial, a user had the agent navigate websites, fill out forms and place several orders. Which sites and what was bought aren't stated.<br>Shopping websites · *Reddit · betahost* · `SD-182`
@@ -414,14 +418,18 @@ Outcomes come from the original authors. Open a title for the source. Expand a s
 
 <a name="games"></a>
 
-## Games and spatial control · 42
+## Games and spatial control · 46
 
 - **[▶ Guess as a sketch develops](https://x.com/altryne/status/2132623125582164135)** · 🟢 Reported done<br>At 0:08 the typed guess is a wine glass. Two seconds later the extra strokes suggest an hourglass, and the guess changes. By 0:12 the game accepts it.<br>Drawize · *X · altryne* · `SD-073`
 - **[▶ Cross a field of moving dots](https://x.com/sir_lemmings/status/2132713458151903379)** · 🔴 Blocked<br>The task is to steer the red square between moving obstacles. The failure count reaches five by 1:06. The creator says the agent never cleared level one.<br>The World’s Hardest Game · *X · sir\_lemmings* · `SD-129`
 
 <details>
-<summary><strong>Explore 40 more cases</strong></summary>
+<summary><strong>Explore 44 more cases</strong></summary>
 
+- **[▶ Redraw an elephant’s trunk after feedback](https://x.com/runtimesi/status/2132733325467082883)** · 🟢 Reported done<br>The arm draws a second outline with a longer trunk. At 0:19 Runtime labels 106 seconds as the recorded time for that outline. The other times are estimates.<br>Robot arm + marker · *X · runtimesi* · `SD-229`
+- **[▶ Retrieve a packet that landed beside the gift box](https://x.com/nikhilabm/status/2132725993974743377)** · 🟢 Reported done<br>At 1:00 a caption flags a blue packet beside the box. The left arm reaches back for it. The author reports a successful correction and the clip ends with the lid on.<br>Browser + robot arms · *X · nikhilabm* · `SD-228`
+- **[▶ Pack a brick and a ball in order](https://x.com/DJiafei/status/2132760093397492181)** · 🟢 Reported done<br>The left arm handles the brick and the right arm takes the ball. At 2:36 the simulator shows both objects in the box and marks the task complete.<br>MolmoAct2 · YAM · *X · DJiafei* · `SD-227`
+- **[▶ Swap red for yellow mid-stack](https://x.com/aravindr93/status/2132662449820336511)** · 🟡 Partial<br>At 1:18 the operator asks for yellow instead of red. The simulated arm stacks yellow on blue. A grip error appears at the end, leaving the fifth block’s placement uncertain.<br>Panda Bench · *X · aravindr93* · `SD-226`
 - **[Try the Chrome dinosaur game](https://www.xiaohongshu.com/explore/6b20d460000000000401b6c6)** · ⚪ Unclear<br>Zager said Skydive struggled with the dinosaur game. The post gives no score or description of where it went wrong.<br>Chrome Dino · *Xiaohongshu · Zager* · `SD-225`
 - **[▶ Move a gripped object over a box](https://x.com/joshgruenstein/status/2132690652102037679)** · 🟢 Reported done<br>The gripper carries an orange object over a box. Josh Gruenstein says his team built the control panel and filmed the first attempt at normal speed after a spoken instruction.<br>Sonny · 6-DOF control · *X · joshgruenstein* · `SD-219`
 - **[Click targets as they change position](https://www.xiaohongshu.com/explore/6b20e051000000000d00574b)** · ⚪ Unclear<br>In the same recording, the remaining target count drops from 16 to 1. The author gave no final average in the caption.<br>Human Benchmark · Aim Trainer · *Xiaohongshu · Rain.* · `SD-217`

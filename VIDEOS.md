@@ -2,7 +2,7 @@
 
 [← All cases](README.md) · [Reading list](READING.md) · [简体中文](VIDEOS.zh-CN.md)
 
-**84 original videos** / [31 on YouTube](#youtube) / [30 under a minute](#short) / [23 longer clips](#long)
+**88 original videos** / [31 on YouTube](#youtube) / [31 under a minute](#short) / [26 longer clips](#long)
 
 Click a YouTube chapter to jump in. Times beside creators are full runtimes. X clips open at the original post.
 
@@ -220,6 +220,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 | 0:30 | [▶ Rework the expression in a portrait](https://x.com/pathikghugare/status/2132732674460815730)<br>*pathikghugare* · `SD-019` · [Design and diagrams](README.md#design) |
 | 0:30 | [▶ Find four files in a trick task](https://x.com/xixi122098/status/2132656397666103351)<br>*xixi122098* · `SD-042` · [Research and verification](README.md#research) |
 | 0:31 | [▶ Use recent views to pick the next topic](https://x.com/Ishansharma7390/status/2132717594612474016)<br>*Ishansharma7390* · `SD-051` · [Data analysis](README.md#data) |
+| 0:32 | [▶ Redraw an elephant’s trunk after feedback](https://x.com/runtimesi/status/2132733325467082883)<br>*runtimesi* · `SD-229` · [Games and spatial control](README.md#games) |
 | 0:35 | [▶ Answer a viewer aloud](https://x.com/altryne/status/2132623132573958642)<br>*altryne* · `SD-003` · [Live monitoring](README.md#live) |
 | 0:35 | [▶ Change tempo mid-song](https://x.com/altryne/status/2132623118292443409)<br>*altryne* · `SD-027` · [Audio and video](README.md#media) |
 | 0:36 | [▶ Play the agent through an endgame](https://x.com/rhonin/status/2132625655229739243)<br>*rhonin* · `SD-143` · [Games and spatial control](README.md#games) |
@@ -299,7 +300,10 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 | 1:00 | [▶ Adapt to a target outside reach](https://x.com/ValsAI/status/2132614118645612799)<br>*ValsAI* · `SD-144` |
 | 1:06 | [▶ Move a gripped object over a box](https://x.com/joshgruenstein/status/2132690652102037679)<br>*joshgruenstein* · `SD-219` |
 | 1:15 | [▶ Cross a field of moving dots](https://x.com/sir_lemmings/status/2132713458151903379)<br>*sir\_lemmings* · `SD-129` |
+| 1:56 | [▶ Swap red for yellow mid-stack](https://x.com/aravindr93/status/2132662449820336511)<br>*aravindr93* · `SD-226` |
+| 2:00 | [▶ Retrieve a packet that landed beside the gift box](https://x.com/nikhilabm/status/2132725993974743377)<br>*nikhilabm* · `SD-228` |
 | 2:21 | [▶ Change games with a stopwatch running](https://x.com/pallavmac/status/2132662892088418518)<br>*pallavmac* · `SD-142` |
+| 2:42 | [▶ Pack a brick and a ball in order](https://x.com/DJiafei/status/2132760093397492181)<br>*DJiafei* · `SD-227` |
 | 3:16 | [▶ Direct a phone game from the Mac](https://x.com/ishuagra02/status/2132622712229310728)<br>*ishuagra02* · `SD-132` |
 
 Video lengths come from platform metadata. Chapters use creator-provided times where available. We sampled selected clips. Other summaries rely on creator descriptions, chapters and original posts.

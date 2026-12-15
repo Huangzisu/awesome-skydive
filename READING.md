@@ -2,7 +2,7 @@
 
 [← All cases](README.md) · [Videos](VIDEOS.md) · [简体中文](READING.zh-CN.md)
 
-**17 English sources.** Each link describes what to look for. Several writers attended the same briefing. Analysis and untested tutorials are excluded from the case count.
+**21 English sources.** Each link describes what to look for. Several writers attended the same briefing. Analysis and untested tutorials are excluded from the case count.
 
 [Firsthand accounts and press demos](#field) / [How the interaction changes](#analysis) / [Build notes and walkthroughs](#practice)
 
@@ -22,6 +22,8 @@
 
 **[How does it know who is speaking to it?](https://venturebeat.com/orchestration/openai-unveils-skydive-a-persistent-audio-visual-agent-that-controls-your-entire-computer-by-voice-in-near-realtime)** · VentureBeat · Carl Franzen<br>Another account of the same press briefing. Follow the questions about nearby conversation, permissions and data handling.
 
+**[What a day of writing by voice feels like](https://www.axios.com/2026/12/15/openai-skydive-review-future-computing)** · Axios · Ina Fried<br>Fried and her editor describe the strain of speaking for hours and the few times she reached for the keyboard. Axios discloses a business relationship with OpenAI.
+
 <a name="analysis"></a>
 
 ## How the interaction changes
@@ -38,6 +40,8 @@
 
 **[What happens after you leave?](https://brightaifuture.com/discoveries/openai-skydive-google-gemini-agent)** · Bright Editorial<br>A comparison of foreground control and delegated background work. The authors separate vendor demos from unanswered questions about stopping and completion.
 
+**[Where is the mouse while the agent types?](https://www.aydesign.ai/blog/ai-agent-user-interface-skydive)** · AY Designs Team<br>The team spotted a second pointer inside a text box while the Mac arrow sat elsewhere. They separate the screen capture from their inference about which pointer Skydive controlled.
+
 <a name="practice"></a>
 
 ## Build notes and walkthroughs
@@ -51,5 +55,9 @@
 **[First show the menu, then resize the image](https://flaviocopes.com/skydive/)** · Flavio Copes<br>A proposed Preview exercise. Copes explicitly says he had not tried it at publication. Useful for separating guidance from execution.
 
 **[Which tool should handle the task?](https://felloai.com/chatgpt-skydive/)** · Fello AI · Lenka Vojtechova<br>A desk guide comparing foreground control, background windows and cloud tasks. The author discloses that her team lacked access at publication.
+
+**[Check where dictation will land](https://github.com/ethangoble/wispr-flow-for-skydive)** · ethangoble · GitHub<br>This Wispr Flow guide uses a preview to check which text box has focus before recording. It explains why switching windows too soon can send text to the wrong app.
+
+**[How far did the simulated microwave door open?](https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/README.en.md)** · MuQY1818 · GitHub<br>The MuJoCo walkthrough shows how to check the door angle in the run log. The example image comes from a scripted test. An autonomous Skydive run remains unverified.
 
 [How Skydive differs from early CUA](README.md#cua) · [Suggest a read](CONTRIBUTING.md)

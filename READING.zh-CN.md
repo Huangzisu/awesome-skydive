@@ -2,7 +2,7 @@
 
 [← 案例库](README.zh-CN.md) · [视频](VIDEOS.zh-CN.md) · [English](READING.md)
 
-**17 篇英文原文**。下方标题概括各篇看点。多家媒体可能报道了同一场演示，分析文章和未实测的教程不计入案例数。
+**21 篇英文原文**。下方标题概括各篇看点。多家媒体可能报道了同一场演示，分析文章和未实测的教程不计入案例数。
 
 [亲历记录与媒体演示](#field) / [交互方式与技术分析](#analysis) / [开发记录与使用指南](#practice)
 
@@ -22,6 +22,8 @@
 
 **[它怎么知道哪句话是说给自己的](https://venturebeat.com/orchestration/openai-unveils-skydive-a-persistent-audio-visual-agent-that-controls-your-entire-computer-by-voice-in-near-realtime)** · VentureBeat · Carl Franzen<br>与 MacStories 同场的另一份记录。看记者对旁人说话、权限和数据处理的追问。
 
+**[用语音写一天稿是什么感受](https://www.axios.com/2026/12/15/openai-skydive-review-future-computing)** · Axios · Ina Fried<br>Fried 和编辑谈到连续说话几个小时后的疲惫。她也写了哪些时候还得用键盘。文末披露了 Axios 与 OpenAI 的商业合作。
+
 <a name="analysis"></a>
 
 ## 交互方式与技术分析
@@ -38,6 +40,8 @@
 
 **[人离开后，工作还会继续吗](https://brightaifuture.com/discoveries/openai-skydive-google-gemini-agent)** · Bright Editorial<br>从前台操作与后台委托的区别入手，分开讨论厂商演示和仍待验证的停止、完成条件。
 
+**[助手打字时，鼠标指针在哪里](https://www.aydesign.ai/blog/ai-agent-user-interface-skydive)** · AY Designs Team<br>团队在输入框里看到了第二个指针，当时 Mac 箭头还在别处。作者把实测位置和对 Skydive 控制哪个指针的推测分开说明。
+
 <a name="practice"></a>
 
 ## 开发记录与使用指南
@@ -51,5 +55,9 @@
 **[先指给我看，再帮我改尺寸](https://flaviocopes.com/skydive/)** · Flavio Copes<br>作者建议用 macOS 预览做练习，把指路和代操作分开。作者明确说发文时还未亲测。
 
 **[哪种任务该用哪种工具](https://felloai.com/chatgpt-skydive/)** · Fello AI · Lenka Vojtechova<br>按前台控制、后台窗口、云端委托分类的使用指南。作者说明发文时团队还没有使用权限。
+
+**[先确认听写文字会落在哪个输入框](https://github.com/ethangoble/wispr-flow-for-skydive)** · ethangoble · GitHub<br>这份 Wispr Flow 指南介绍如何在录音前用预览模式检查输入焦点，也解释了为什么过早切换窗口可能把文字送进别的应用。
+
+**[仿真里的微波炉门拉开了多少度](https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/README.en.md)** · MuQY1818 · GitHub<br>这份 MuJoCo 练习介绍如何从运行日志核对开门角度。示例图来自固定脚本回放，文中未验证 Skydive 能否自主完成。
 
 [对照早期 CUA 与 Skydive](README.zh-CN.md#cua) · [推荐文章](CONTRIBUTING.md)
