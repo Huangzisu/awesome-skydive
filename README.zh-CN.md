@@ -4,7 +4,7 @@
 
 [OpenAI Skydive](https://openai.com/index/meet-skydive/) 社区案例库，收录用户实测、原始演示和英文博客。
 
-**[案例 170](#topics)** · **[视频 73](VIDEOS.zh-CN.md)** · **[文章 17](READING.zh-CN.md)** · [遇阻 10](#blocked)
+**[案例 174](#topics)** · **[视频 73](VIDEOS.zh-CN.md)** · **[文章 17](READING.zh-CN.md)** · [遇阻 10](#blocked)
 
 <a name="realtime"></a>
 
@@ -88,8 +88,8 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 | [实时跟随](#live) · 11 | [检索与核对](#research) · 13 |
 | [指点与教学](#guidance) · 8 | [数据与分析](#data) · 12 |
 | [设计与制图](#design) · 22 | [开发与测试](#development) · 16 |
-| [音视频制作](#media) · 19 | [桌面操作](#desktop) · 22 |
-| [办公与通信](#office) · 21 | [游戏与操控](#games) · 26 |
+| [音视频制作](#media) · 20 | [桌面操作](#desktop) · 22 |
+| [办公与通信](#office) · 21 | [游戏与操控](#games) · 29 |
 
 🟢 自述完成　🟡 部分完成　🔴 遇阻　⚪ 结果未明
 
@@ -192,14 +192,15 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 <a name="media"></a>
 
-## 音视频制作 · 19
+## 音视频制作 · 20
 
 - **[▶ 和 Skydive 一起打碟](https://x.com/_julianschiavo/status/2132605618137727013)** · 🟢 自述完成<br>作者和 Skydive 共用一套 DJ 台。两边音轨的波形和曲名都在变，视频没有测量节拍对齐精度。<br>DJ decks · *X · \_julianschiavo* · `SD-127`
 - **[▶ 口述编曲时，怎么描述凭手感做的动作](https://x.com/jadenarthurgray/status/2132615112842436676)** · 🟡 部分完成<br>作者用语音在 FL Studio 里编节拍，觉得比亲手做慢。平时靠耳朵和手感完成的操作，临时很难叫出名字。<br>FL Studio · *X · jadenarthurgray* · `SD-136`
 
 <details>
-<summary><strong>展开其余 17 个案例</strong></summary>
+<summary><strong>展开其余 18 个案例</strong></summary>
 
+- **[录制并裁剪自己的测试过程](https://www.xiaohongshu.com/explore/6b20e051000000000d00574b)** · 🟢 自述完成<br>Rain. 称这段 47 秒的测试视频也由 Skydive 录制和裁剪，未说明使用哪款剪辑软件。<br>Screen recording + video editing · *Xiaohongshu · Rain.* · `SD-173`
 - **[▶ 口述调整剪映国际版时间线](https://www.youtube.com/watch?v=XiEGjUuuzh8&t=239s)** · ⚪ 结果未明<br>Brock Mesarich 记录了让 Skydive 在 CapCut 的时间线上挪动片段，未说明导出结果。<br>CapCut · *YouTube · Brock Mesarich* · `SD-157`
 - **[▶ 剪辑时故意动鼠标，看怎么接着做](https://www.youtube.com/watch?v=p-o3cCNQhPc&t=449s)** · 🟡 部分完成<br>6:52 开始剪辑，7:29 作者动鼠标，8:58 恢复。接下来还有反馈和第二次导出，未提供最终画质核验。<br>DaVinci Resolve · *YouTube · Lennox Saint* · `SD-148`
 - **[在长视频里按视觉线索找一帧](https://www.macstories.net/stories/openais-skydive-redefines-computer-use-again/)** · 🟢 自述完成<br>媒体演示要求找出戴墨镜的人。Skydive 拖动进度条，首次找到后继续寻找，最后停在更清晰的一帧。<br>QuickTime Player · *MacStories · Federico Viticci* · `SD-114`
@@ -373,14 +374,17 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 <a name="games"></a>
 
-## 游戏与操控 · 26
+## 游戏与操控 · 29
 
 - **[▶ 随画面逐步成形修正猜测](https://x.com/altryne/status/2132623125582164135)** · 🟢 自述完成<br>0:08 输入的是酒杯。两秒后，画面多了几笔，答案改成沙漏。0:12 游戏显示答对。<br>Drawize · *X · altryne* · `SD-073`
 - **[▶ 穿过移动的蓝点阵](https://x.com/sir_lemmings/status/2132713458151903379)** · 🔴 遇阻<br>要把红色方块送到另一端。约 1:06，失败次数已到五次。作者说这次一直没过第一关。<br>The World’s Hardest Game · *X · sir\_lemmings* · `SD-129`
 
 <details>
-<summary><strong>展开其余 24 个案例</strong></summary>
+<summary><strong>展开其余 27 个案例</strong></summary>
 
+- **[把夹住的物体移到纸盒上方](https://www.xiaohongshu.com/explore/6b20c98f0000000014023d55)** · 🟢 自述完成<br>多路画面显示机械夹爪夹着橙色物体移到纸盒上方。作者在评论中确认是真机操作，视频按原速播放。<br>Sonny · 6-DOF control · *Xiaohongshu · 应物而无累* · `SD-174`
+- **[连续点击变换位置的圆靶](https://www.xiaohongshu.com/explore/6b20e051000000000d00574b)** · ⚪ 结果未明<br>同一段录屏里，剩余目标数从 16 降到 1。作者未在正文中给出最终平均用时。<br>Human Benchmark · Aim Trainer · *Xiaohongshu · Rain.* · `SD-172`
+- **[等画面变绿再点击](https://www.xiaohongshu.com/explore/6b20e051000000000d00574b)** · ⚪ 结果未明<br>Rain. 用 Skydive 做变色反应测试，评论中说没有开启快速模式。作者提到网络延迟，正文未列出反应时间。<br>Human Benchmark · Reaction Time · *Xiaohongshu · Rain.* · `SD-171`
 - **[边说方向边移动 2048 方块](https://www.macstories.net/stories/openais-skydive-redefines-computer-use-again/)** · 🟢 自述完成<br>在 OpenAI 媒体演示中，记者看到提要求的同时浏览器已经打开。接下来主持人说方向，方块随之移动。没有公布终局分数。<br>2048 + Chrome · *MacStories · Federico Viticci* · `SD-167`
 - **[▶ 当场用鼠标试玩主播开发的游戏](https://www.youtube.com/watch?v=NrH3L3r-aTo&t=12240s)** · ⚪ 结果未明<br>作者在直播中把 Moon Goons 的鼠标操作交给 Skydive，章节未给成绩和胜负。<br>Moon Goons · *YouTube · Ray Fernando* · `SD-160`
 - **[▶ 试玩作者自己的谜题游戏](https://www.youtube.com/watch?v=HsvhH4tyEyQ&t=544s)** · 🟡 部分完成<br>Matt Johnston 用自己开发的 Ellie 试验语音操作，11:46 讨论推理遇到的困难，未说明过关数。<br>Ellie · *YouTube · Matt Johnston* · `SD-154`

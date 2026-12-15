@@ -4,7 +4,7 @@
 
 A community collection of [OpenAI Skydive](https://openai.com/index/meet-skydive/) use cases, demos and firsthand reports.
 
-**[170 cases](#topics)** · **[73 videos](VIDEOS.md)** · **[17 reads](READING.md)** · [10 failures](#blocked)
+**[174 cases](#topics)** · **[73 videos](VIDEOS.md)** · **[17 reads](READING.md)** · [10 failures](#blocked)
 
 <a name="realtime"></a>
 
@@ -88,8 +88,8 @@ OpenAI’s [original computer-using agent](https://openai.com/index/computer-usi
 | [Live monitoring](#live) · 11 | [Research and verification](#research) · 13 |
 | [On-screen guidance](#guidance) · 8 | [Data analysis](#data) · 12 |
 | [Design and diagrams](#design) · 22 | [Development and testing](#development) · 16 |
-| [Audio and video](#media) · 19 | [Desktop workflows](#desktop) · 22 |
-| [Office and communication](#office) · 21 | [Games and spatial control](#games) · 26 |
+| [Audio and video](#media) · 20 | [Desktop workflows](#desktop) · 22 |
+| [Office and communication](#office) · 21 | [Games and spatial control](#games) · 29 |
 
 🟢 Reported done　🟡 Partial　🔴 Blocked　⚪ Unclear
 
@@ -192,14 +192,15 @@ Outcomes come from the original authors. Open a title for the source. Expand a s
 
 <a name="media"></a>
 
-## Audio and video · 19
+## Audio and video · 20
 
 - **[▶ Share a DJ set with Skydive](https://x.com/_julianschiavo/status/2132605618137727013)** · 🟢 Reported done<br>The DJ plays alongside Skydive. Watch both waveforms and the track labels as the mix changes. The clip gives no measure of beat alignment.<br>DJ decks · *X · \_julianschiavo* · `SD-127`
 - **[▶ Build a beat without touching the piano roll](https://x.com/jadenarthurgray/status/2132615112842436676)** · 🟡 Partial<br>The musician tried arranging a beat by voice. They found it slower than playing by hand because they struggled to name moves they usually make by ear.<br>FL Studio · *X · jadenarthurgray* · `SD-136`
 
 <details>
-<summary><strong>Explore 17 more cases</strong></summary>
+<summary><strong>Explore 18 more cases</strong></summary>
 
+- **[Record and trim the benchmark demo](https://www.xiaohongshu.com/explore/6b20e051000000000d00574b)** · 🟢 Reported done<br>Rain. says Skydive also recorded and trimmed the 47-second demo. The post does not name the editor.<br>Screen recording + video editing · *Xiaohongshu · Rain.* · `SD-173`
 - **[▶ Reorder clips in a live edit](https://www.youtube.com/watch?v=XiEGjUuuzh8&t=239s)** · ⚪ Unclear<br>Brock Mesarich asks Skydive to move clips on a CapCut timeline. The creator lists this as a live test and gives no export result.<br>CapCut · *YouTube · Brock Mesarich* · `SD-157`
 - **[▶ Move the mouse during a video edit](https://www.youtube.com/watch?v=p-o3cCNQhPc&t=449s)** · 🟡 Partial<br>Lennox Saint starts the edit at 6:52, moves the mouse at 7:29 and resumes at 8:58. The chapter list includes feedback and a second export. It gives no final quality check.<br>DaVinci Resolve · *YouTube · Lennox Saint* · `SD-148`
 - **[Find a frame by a visual detail](https://www.macstories.net/stories/openais-skydive-redefines-computer-use-again/)** · 🟢 Reported done<br>In the press demo, Skydive scrubbed through a video for a person in sunglasses, then continued looking for a clearer frame before stopping.<br>QuickTime Player · *MacStories · Federico Viticci* · `SD-114`
@@ -373,14 +374,17 @@ Outcomes come from the original authors. Open a title for the source. Expand a s
 
 <a name="games"></a>
 
-## Games and spatial control · 26
+## Games and spatial control · 29
 
 - **[▶ Guess as a sketch develops](https://x.com/altryne/status/2132623125582164135)** · 🟢 Reported done<br>At 0:08 the typed guess is a wine glass. Two seconds later the extra strokes suggest an hourglass, and the guess changes. By 0:12 the game accepts it.<br>Drawize · *X · altryne* · `SD-073`
 - **[▶ Cross a field of moving dots](https://x.com/sir_lemmings/status/2132713458151903379)** · 🔴 Blocked<br>The task is to steer the red square between moving obstacles. The failure count reaches five by 1:06. The creator says the agent never cleared level one.<br>The World’s Hardest Game · *X · sir\_lemmings* · `SD-129`
 
 <details>
-<summary><strong>Explore 24 more cases</strong></summary>
+<summary><strong>Explore 27 more cases</strong></summary>
 
+- **[Move a gripped object over a box](https://www.xiaohongshu.com/explore/6b20c98f0000000014023d55)** · 🟢 Reported done<br>The camera views show a gripper carrying an orange object over a box. The author confirmed in the comments that the footage shows a physical robot at normal speed.<br>Sonny · 6-DOF control · *Xiaohongshu · 应物而无累* · `SD-174`
+- **[Click targets as they change position](https://www.xiaohongshu.com/explore/6b20e051000000000d00574b)** · ⚪ Unclear<br>In the same recording, the remaining target count drops from 16 to 1. The author gave no final average in the caption.<br>Human Benchmark · Aim Trainer · *Xiaohongshu · Rain.* · `SD-172`
+- **[Wait for the screen to turn green](https://www.xiaohongshu.com/explore/6b20e051000000000d00574b)** · ⚪ Unclear<br>Rain. tried the color-change test with Fast mode off. The author noted network delay and gave no numerical result in the post text.<br>Human Benchmark · Reaction Time · *Xiaohongshu · Rain.* · `SD-171`
 - **[Call out moves in 2048](https://www.macstories.net/stories/openais-skydive-redefines-computer-use-again/)** · 🟢 Reported done<br>At an OpenAI briefing, Federico Viticci saw the browser opening as the request was made. Skydive then moved tiles as the presenter called out directions. No final score was reported.<br>2048 + Chrome · *MacStories · Federico Viticci* · `SD-167`
 - **[▶ Try the developer’s game with a mouse](https://www.youtube.com/watch?v=NrH3L3r-aTo&t=12240s)** · ⚪ Unclear<br>The developer gives Skydive mouse control of Moon Goons during the stream. The description supplies no score or match result.<br>Moon Goons · *YouTube · Ray Fernando* · `SD-160`
 - **[▶ Play the developer’s puzzle game by voice](https://www.youtube.com/watch?v=HsvhH4tyEyQ&t=544s)** · 🟡 Partial<br>Matt Johnston tries his own game Ellie, then calls out a reasoning problem at 11:46. The description gives no solved-level count.<br>Ellie · *YouTube · Matt Johnston* · `SD-154`
