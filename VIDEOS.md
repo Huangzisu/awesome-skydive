@@ -2,7 +2,7 @@
 
 [← All cases](README.md) · [简体中文](VIDEOS.zh-CN.md)
 
-**43 original videos** / [10 on YouTube](#youtube) / [21 under a minute](#short) / [12 longer clips](#long)
+**46 original videos** / [11 on YouTube](#youtube) / [22 under a minute](#short) / [13 longer clips](#long)
 
 Choose a chapter to jump to the action, or pick a short clip by runtime. Each source is listed once. Times beside creators are full video lengths.
 
@@ -39,6 +39,11 @@ Choose a chapter to jump to the action, or pick a short clip by runtime. Each so
 
 - [▶ Schedule an hour on the slopes](https://www.youtube.com/watch?v=dR-TKhsj-Cw) · Notion Calendar · 🟢 Reported done · `SD-091`
 - [▶ Play Christmas songs and enlarge the lyrics](https://www.youtube.com/watch?v=dR-TKhsj-Cw) · Spotify · ⚪ Unclear · `SD-092`
+
+### [Peter Yang](https://www.youtube.com/watch?v=2lDQHLyMngI) · 11:37
+
+- [▶ 7:24　Sort two weeks of post analytics](https://www.youtube.com/watch?v=2lDQHLyMngI&t=444s) · X Analytics + CSV + Google Docs · 🟢 Reported done · `SD-125`
+- [▶ 8:21　Find a car and drive to a waypoint](https://www.youtube.com/watch?v=2lDQHLyMngI&t=501s) · Cyberpunk 2077 · 🔴 Blocked · `SD-126`
 
 ### [Minute Tech](https://www.youtube.com/watch?v=SOpxGGVA0h4) · 1:02
 
@@ -78,6 +83,7 @@ Choose a chapter to jump to the action, or pick a short clip by runtime. Each so
 | 0:35 | [▶ Change tempo mid-song](https://x.com/altryne/status/2132623118292443409)<br>*altryne* · `SD-027` · [Audio and video](README.md#media) |
 | 0:38 | [▶ Point along with a narration](https://x.com/altryne/status/2132623139884654826)<br>*altryne* · `SD-002` · [Live monitoring](README.md#live) |
 | 0:40 | [▶ Rig a mechanical scorpion](https://x.com/emmanuel_2m/status/2132738801915105691)<br>*emmanuel\_2m* · `SD-017` · [Design and diagrams](README.md#design) |
+| 0:44 | [▶ Restart a puzzle and mark ruled-out cells](https://x.com/watakushi_ame/status/2132628930507280860)<br>*watakushi\_ame* · `SD-124` · [Games and spatial control](README.md#games) |
 | 0:45 | [▶ Tag a speaker's filler words](https://x.com/altryne/status/2132623111292145728)<br>*altryne* · `SD-001` · [Live monitoring](README.md#live) |
 | 0:46 | [▶ Revise a trip booklet on the fly](https://x.com/Yuka_23_www/status/2132740468375253465)<br>*Yuka\_23\_www* · `SD-036` · [Office and communication](README.md#office) |
 | 0:48 | [▶ Turn minutes into follow-up work](https://x.com/shota7180/status/2132650935478628674)<br>*shota7180* · `SD-029` · [Office and communication](README.md#office) |
@@ -128,6 +134,12 @@ Choose a chapter to jump to the action, or pick a short clip by runtime. Each so
 |---:|---|
 | 1:07 | [▶ Send a test prompt to a fresh session](https://x.com/shupeiman/status/2132704174001500580)<br>*shupeiman* · `SD-059` |
 | 3:34 | [▶ Return a test report to the coding session](https://x.com/EnviousLabs/status/2132688899231437136)<br>*EnviousLabs* · `SD-056` |
+
+### [Desktop workflows](README.md#desktop)
+
+| Length | Video and creator |
+|---:|---|
+| 1:13 | [▶ Arrange Chrome pages in four corners](https://x.com/arsh_goyal/status/2132713996927271325)<br>*arsh\_goyal* · `SD-123` |
 
 Video lengths come from platform metadata. Chapters use creator-provided times where available. Descriptions, chapter listings and original posts inform the summaries. We have not reviewed every frame.
 

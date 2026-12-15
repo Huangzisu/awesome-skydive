@@ -4,7 +4,7 @@
 
 [OpenAI Skydive](https://openai.com/index/meet-skydive/) 社区案例库，收录真实使用场景、演示视频和用户实测。每条案例都附原始出处，记录实际结果、遇到的问题和需要人工接手的地方。
 
-**[43 条视频](VIDEOS.zh-CN.md)** · **[120 个案例](#topics)** · **[6 条遇阻](#blocked)** · [收录方法](#method)
+**[46 条视频](VIDEOS.zh-CN.md)** · **[126 个案例](#topics)** · **[7 条遇阻](#blocked)** · [收录方法](#method)
 
 <table>
 <tr>
@@ -52,10 +52,10 @@
 | 互动与创作 | 研究与操作 |
 |---|---|
 | [实时跟随](#live) · 7 | [检索与核对](#research) · 12 |
-| [指点与教学](#guidance) · 6 | [数据与分析](#data) · 8 |
+| [指点与教学](#guidance) · 6 | [数据与分析](#data) · 10 |
 | [设计与制图](#design) · 13 | [开发与测试](#development) · 10 |
-| [音视频制作](#media) · 15 | [桌面操作](#desktop) · 15 |
-| [办公与通信](#office) · 20 | [游戏与操控](#games) · 14 |
+| [音视频制作](#media) · 15 | [桌面操作](#desktop) · 16 |
+| [办公与通信](#office) · 21 | [游戏与操控](#games) · 16 |
 
 🟢 自述完成　🟡 部分完成　🔴 遇阻　⚪ 结果未明
 
@@ -71,6 +71,7 @@
 - **[▶ 在地形变化时寻找钻石](https://x.com/EthanClinick/status/2132602105131311249)** · 作者说它一直向下挖，掉进洞穴导致角色死亡，未找到目标。 · *X · EthanClinick*
 - **[尝试和助手同时使用键鼠](https://github.com/openai/codex/issues/68138)** · 用户报告自己一碰键盘或鼠标，Skydive 的操作就会中断。独立输入设备是作者提出的需求，尚未在这条记录中实现。 · *GitHub · NandoTheessen*
 - **[用屏幕阅读器跟进操作](https://www.reddit.com/r/ChatGPT/comments/1ykxdpf/skydive_could_be_openais_biggest_breakthrough_for/)** · 一位评论者称测试时听不到语音回复，配合 VoiceOver 也未成功。帖子未说明具体版本与配置。 · *Reddit · comment · VoiceOver*
+- **[▶ 找车并开到指定地点](https://www.youtube.com/watch?v=2lDQHLyMngI&t=501s)** · 从存档继续后，助手没能顺利找到车。玩家接手帮忙，再交还控制权。助手仍未能开到目标地点，玩家中止了测试。 · *YouTube · Peter Yang*
 
 <a name="live"></a>
 
@@ -167,14 +168,15 @@
 
 <a name="office"></a>
 
-## 办公与通信 · 20
+## 办公与通信 · 21
 
 - **[口述两周工时，复用旧模板交表](https://www.reddit.com/r/OpenAI/comments/1yl2aei/comment/19u4wa92r5n43/)** · 🟢 自述完成<br>用户口述跨两周的工时。按其描述，Skydive 复制上期 Excel、沿用命名规则、填表签名并按惯例拟信，用户按 Tab 确认发送。<br>Excel + email · *Reddit · britjumper* · `SD-104`
 - **[▶ 会议纪要转邮件草稿和日程](https://x.com/shota7180/status/2132650935478628674)** · 🟢 自述完成<br>作者称从提取任务、决定与期限到起草邮件、登记下次会议用时 35 秒。<br>Word + Gmail + Google Calendar · *X · shota7180* · `SD-029`
 
 <details>
-<summary><strong>展开其余 18 个案例</strong></summary>
+<summary><strong>展开其余 19 个案例</strong></summary>
 
+- **[核对教材压缩包，校订姓名后发送](https://note.com/samurai_worker/n/n3826b1752ac3)** · 🟢 自述完成<br>助手在 Discord 查找待回复的请求，保存并检查教材 ZIP，再将它附到回复中。作者亲自修改了姓名，明确同意后才让助手发送。<br>Discord + Codex + Finder · *note · 森本 洋平* · `SD-121`
 - **[发完一封邮件查看额度](https://www.reddit.com/r/OpenAI/comments/1yl6idp/comment/19u53wk6jn30i/)** · 🟢 自述完成<br>一位 Pro 用户说发完一封邮件后看到周额度下降两个百分点，于是关闭了 Skydive。单次读数无法确定每封邮件的固定消耗。<br>Email · *Reddit · Caliguy10000* · `SD-120`
 - **[▶ 用响指尝试确认邮件发送](https://www.youtube.com/watch?v=2o0pDll1Z3U)** · 🟢 自述完成<br>Lucas Bernardes 称打响指后看到 Gmail 发送了邮件，又试了一次。公开简介没有说明第二次结果，也不能由此推断存在通用手势设置。<br>Gmail · *YouTube · Copfy · Lucas Bernardes* · `SD-119`
 - **[离开键盘后梳理邮件和群聊](https://www.reddit.com/r/OpenAI/comments/1yl6idp/comment/19u547o4hmfpg/)** · 🟢 自述完成<br>一名自述在 OpenAI 工作的用户说，在家会躺在沙发上查看邮件、Slack 讨论并起草回复，在办公室则不方便一直讲话。<br>Email + Slack · *Reddit · Karmuhhhh* · `SD-105`
@@ -225,14 +227,16 @@
 
 <a name="data"></a>
 
-## 数据与分析 · 8
+## 数据与分析 · 10
 
 - **[▶ 从明细生成可重算看板](https://x.com/shotaro_hara/status/2132676220924154015)** · 🟢 自述完成<br>作者估计花约 4 分钟，不含保存。公式和图表就位，作者抽查的汇总数都吻合。<br>Excel · *X · shotaro\_hara* · `SD-049`
 - **[▶ 算清 80 杯咖啡的账](https://www.youtube.com/watch?v=91J8-553lLk&t=88s)** · 🟡 部分完成<br>Beau Johnson 用预录语音下指令。算出的数字正确，团队没能确认它是否按要求使用了计算器。<br>Coffee shop arithmetic · *YouTube · Beau Johnson* · `SD-081`
 
 <details>
-<summary><strong>展开其余 6 个案例</strong></summary>
+<summary><strong>展开其余 8 个案例</strong></summary>
 
+- **[▶ 按曝光量整理近 14 天的帖子](https://www.youtube.com/watch?v=2lDQHLyMngI&t=444s)** · 🟢 自述完成<br>作者要求汇总近 14 天的帖子。助手从 X 导出 CSV，按曝光量排序后贴入已打开的 Google 文档。演示未能确认是否有漏项。<br>X Analytics + CSV + Google Docs · *YouTube · Peter Yang* · `SD-125`
+- **[在远程 Ubuntu 桌面统计当天用量](https://linux.do/t/topic/3364057/35)** · 🟢 自述完成<br>作者通过 UU 远程控制 Ubuntu 机器，让 Skydive 操作 CC Switch 统计当日 token 消耗并附图。总数未经独立核对。<br>UU Remote + Ubuntu + CC Switch · *LINUX DO · nanbloom001* · `SD-122`
 - **[▶ 对话中临时要求画指数图](https://www.youtube.com/watch?v=2YJkQ2wXHXE&t=79s)** · ⚪ 结果未明<br>Every 预览版试用中，Ryan 要求制作标普 500 图表。章节没有说明数据区间或核对结果。<br>S&P 500 chart · *YouTube · Every* · `SD-087`
 - **[▶ 把最新视频的数据搬到表格](https://www.youtube.com/watch?v=2YJkQ2wXHXE)** · ⚪ 结果未明<br>Every 的 Dan Shipper 要求从 YouTube Studio 取最新一期的数据写入表格，章节说明没有给出逐项核对结果。<br>YouTube Studio + Google Sheets · *YouTube · Every* · `SD-085`
 - **[在指定应用完成连乘](https://bluesnyaiper.com/chatgpt-skydive-guide/)** · 🟢 自述完成<br>测试者记录算式 10000 × 0.01 × 150 的结果为 15000，用时约 10 秒。<br>Calculator · *Blog · ぶるすな* · `SD-053`
@@ -269,14 +273,15 @@
 
 <a name="desktop"></a>
 
-## 桌面操作 · 15
+## 桌面操作 · 16
 
 - **[唤回正在用的 Codex 窗口](https://x.com/mattshumer_/status/2132554507712434652)** · 🔴 遇阻<br>用户正在用的 Codex 已经打开，助手却通过 Spotlight 启动了一个旧版本。<br>macOS + Codex · *X · mattshumer\_* · `SD-062`
 - **[在家用 iPhone 接着操作 Mac](https://github.com/honzasanford-vangst/skydive-remote)** · 🟢 自述完成<br>第三方遥控工具的维护者用一部 iPhone 和一台 Mac 测试，在家中网络实现了语音输入、查看实时画面和继续原会话。<br>Skydive Remote + iPhone · *GitHub · honzasanford-vangst* · `SD-117`
 
 <details>
-<summary><strong>展开其余 13 个案例</strong></summary>
+<summary><strong>展开其余 14 个案例</strong></summary>
 
+- **[▶ 把四个浏览页面摆到四角](https://x.com/arsh_goyal/status/2132713996927271325)** · 🟢 自述完成<br>作者称，助手按口述要求把地图、松鼠视频、Skydive 案例和班加罗尔早餐店四个页面分放到屏幕四角。<br>Chrome · *X · arsh\_goyal* · `SD-123`
 - **[按口述要求准备购物车](https://www.macstories.net/stories/openais-skydive-redefines-computer-use-again/)** · 🟢 自述完成<br>记者在 OpenAI 演示中看到它在 Target 搜索并把指定商品加入购物车，报道没有提到付款。<br>Target · *MacStories · Federico Viticci* · `SD-115`
 - **[先把多份报告的工作区搭好](https://www.reddit.com/r/OpenAI/comments/1yl6idp/people_who_have_used_skydive_what_have_you_used/)** · 🟢 自述完成<br>评论者让它打开并组织一批材料，再由自己继续分析。作者估计准备工作省了约半小时。<br>Report workspace · *Reddit · comment · reports* · `SD-108`
 - **[尝试和助手同时使用键鼠](https://github.com/openai/codex/issues/68138)** · 🔴 遇阻<br>用户报告自己一碰键盘或鼠标，Skydive 的操作就会中断。独立输入设备是作者提出的需求，尚未在这条记录中实现。<br>Keyboard + mouse · *GitHub · NandoTheessen* · `SD-103`
@@ -297,14 +302,16 @@
 
 <a name="games"></a>
 
-## 游戏与操控 · 14
+## 游戏与操控 · 16
 
 - **[自己读帮助学会陌生游戏](https://community.openai.com/t/meet-skydive-use-your-computer-at-the-speed-of-thought/1431315/4)** · 🟢 自述完成<br>游戏开发者没教规则。按其描述，Skydive 主动查阅帮助并学会对战，作者认为它打得有竞争力，没给具体战绩。<br>Hearthline · *OpenAI Community · aprendendo.next* · `SD-098`
 - **[▶ 在对局中要求放慢操作](https://www.youtube.com/watch?v=2YJkQ2wXHXE&t=55s)** · 🟡 部分完成<br>Every 设计师 Tyler Nishida 担心操作太快引起账号限制，主动要求减速。作者没有提供减速前后的测量值。<br>Hearthstone · *YouTube · Every* · `SD-086`
 
 <details>
-<summary><strong>展开其余 12 个案例</strong></summary>
+<summary><strong>展开其余 14 个案例</strong></summary>
 
+- **[▶ 找车并开到指定地点](https://www.youtube.com/watch?v=2lDQHLyMngI&t=501s)** · 🔴 遇阻<br>从存档继续后，助手没能顺利找到车。玩家接手帮忙，再交还控制权。助手仍未能开到目标地点，玩家中止了测试。<br>Cyberpunk 2077 · *YouTube · Peter Yang* · `SD-126`
+- **[▶ 看提示后换题并给排除格打叉](https://x.com/watakushi_ame/status/2132628930507280860)** · 🟢 自述完成<br>助手查看提示后，玩家要求它换一道题，再给排除的格子打叉。玩家称两项要求都得到了执行。<br>Find Pekora · *X · watakushi\_ame* · `SD-124`
 - **[▶ 口述球路，让助手控制鼠标](https://www.youtube.com/watch?v=aaMg-DCegBI)** · ⚪ 结果未明<br>开发者 Paul Omeally 在自己开发的八球游戏里指挥击球，由 Skydive 操作鼠标。公开简介未说明对局结果。<br>Pool Champs · *YouTube · Paul Omeally* · `SD-118`
 - **[在后续战役中解决下船卡点](https://www.reddit.com/r/singularity/comments/1yl2rsv/chatgpt_skydive_doing_the_craziest_shit_ive_ever/)** · 🟢 自述完成<br>首战后继续游戏时，作者说它在下船环节卡住，后来自己解决了。玩家允许使用搜索，没有确认它是否真的外查。<br>Rome: Total War Remastered · *Reddit · comment · disembarking* · `SD-111`
 - **[从菜单启动指定游戏并录下首局](https://www.reddit.com/r/singularity/comments/1yl2rsv/chatgpt_skydive_doing_the_craziest_shit_ive_ever/)** · 🟢 自述完成<br>发帖人称选定阵营与困难难度后首场获胜，公开视频截去了开始菜单。<br>Rome: Total War Remastered · *Reddit · post · Julii* · `SD-080`
