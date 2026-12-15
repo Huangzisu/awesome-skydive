@@ -54,7 +54,12 @@
     "seconds": 140
   },
   "SD-024": {
-    "seconds": 191
+    "seconds": 191,
+    "chapters": {
+      "SD-024": 0,
+      "SD-408": 121,
+      "SD-409": 173
+    }
   },
   "SD-025": {
     "seconds": 300,
@@ -807,7 +812,12 @@
     }
   },
   "SD-346": {
-    "seconds": 58
+    "seconds": 58,
+    "chapters": {
+      "SD-415": 9,
+      "SD-416": 20,
+      "SD-346": 50
+    }
   },
   "SD-347": {
     "seconds": 59
@@ -854,5 +864,78 @@
   },
   "SD-374": {
     "seconds": 11
+  },
+  "SD-380": {
+    "seconds": 1890,
+    "chapters": {
+      "SD-380": 102,
+      "SD-385": 713,
+      "SD-381": 1049,
+      "SD-382": 1176,
+      "SD-383": 1492,
+      "SD-384": 1704
+    }
+  },
+  "SD-386": {
+    "seconds": 386,
+    "chapters": {
+      "SD-386": 85,
+      "SD-387": 113
+    }
+  },
+  "SD-388": {
+    "seconds": 1451,
+    "chapters": {
+      "SD-388": 158,
+      "SD-389": 1245
+    },
+    "timing": "observed"
+  },
+  "SD-390": {
+    "seconds": 906,
+    "chapters": {
+      "SD-390": 470
+    }
+  },
+  "SD-391": {
+    "seconds": 496,
+    "chapters": {
+      "SD-391": 78
+    }
+  },
+  "SD-392": {
+    "seconds": 418,
+    "chapters": {
+      "SD-392": 36,
+      "SD-393": 255,
+      "SD-394": 311,
+      "SD-395": 346
+    }
+  },
+  "SD-396": {
+    "seconds": 26
+  },
+  "SD-398": {
+    "seconds": 386,
+    "chapters": {
+      "SD-398": 6,
+      "SD-399": 35
+    }
+  },
+  "SD-402": {
+    "seconds": 124
+  },
+  "SD-410": {
+    "seconds": 270
+  },
+  "SD-411": {
+    "seconds": 114
+  },
+  "SD-412": {
+    "seconds": 53,
+    "attachment": 1
+  },
+  "SD-414": {
+    "seconds": 48
   }
 }

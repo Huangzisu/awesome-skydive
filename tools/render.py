@@ -115,6 +115,18 @@ REALTIME = {
         "A viewer doubts the demo works. Skydive spots that very comment and answers aloud through ElevenLabs.",
         "观众发弹幕质疑它能不能用。Skydive 读到这条评论，借助 ElevenLabs 当场语音回应。",
     ),
+    "SD-414": (
+        "✏️ Draw the next word",
+        "✏️ 画图接龙",
+        "Why draw a watermelon after an eggplant? In Japanese, nasu ends where suika begins. Each player has to recognize the previous sketch before drawing a reply.",
+        "茄子后面为什么画西瓜？茄子读 nasu，西瓜读 suika。轮到谁，谁就要认出上一幅图，用日语尾音接着画。",
+    ),
+    "SD-381": (
+        "🛒 Change an order",
+        "🛒 下单前改口",
+        "On a mirrored phone, Sharma changes how to pay, then drops two packs of cookies. At 25:18, in the middle of drawing the Mona Lisa, he says the order has arrived.",
+        "手机镜像里的订单快结账了，作者改成货到付款，又让它删两包饼干。到 25:18，正画着蒙娜丽莎，作者说东西到了。",
+    ),
     "SD-313": (
         "⏱️ Airbnb tic-tac-toe",
         "⏱️ 看房下棋",
@@ -158,8 +170,19 @@ REALTIME = {
         "Peter Yang 展示了《星际争霸 II》的胜局。他说困难难度下，微操仍然吃亏。",
     ),
 }
+# Seek to the exchange inside longer chapters. X posts only support manual seeking.
+LIVE_CUES = {"SD-381": 18 * 60 + 30, "SD-350": 23 * 60 + 39}
 # These are points of interest inside recordings, independent of the creator's chapters.
 REVIEW = {
+    "SD-402": (110, "Spot a scroll bug", "检查页面切换",
+               "Switch settings in AITuber OnAir. The new category opens halfway down the page. A note in the lower right points out why you might miss its heading.",
+               "看右下角的提示。切换设置分类后，页面还停在原来的滚动位置。新分类的标题可能已经在屏幕外了。"),
+    "SD-396": (11, "Mark a drawing", "圈注机械图",
+               "Red for surface finish, blue for hole notes. On the second sheet, look for green circles around the geometric tolerances. This is a mock drawing.",
+               "模拟图纸上，红圈是表面粗糙度，蓝圈是孔的加工说明。翻到第二页，几何公差框周围多了绿圈。"),
+    "SD-410": (160, "Filter a map", "筛选统计地图",
+               "A spoken change to the range filters the county map. At 4:24, hover reveals Butler County, Kansas. The values come from a Census query in R.",
+               "用 R 取到美国人口普查局的数据后，作者口头改变价格区间，图上的县随之减少。4:24 悬停可见堪萨斯州巴特勒县。"),
     "SD-365": (165, "Catch a crop", "发现裁切",
                "The enlarged A slips out of frame at 2:50. Six seconds later it fits. The [creator](https://x.com/shinoko0000/status/2132776370262405151) credits Skydive with requesting the fix.",
                "放大 AI 后，2:50 字母 A 越界，六秒后回到画面里。[作者](https://x.com/shinoko0000/status/2132776370262405151)说助手自己发出了修正指令。"),
@@ -201,20 +224,24 @@ READING_SECTIONS = {
 }
 # Put two distinctive examples in view. The rest are one click away.
 LEADS = {
-    "live": ("SD-350", "SD-334"),
+    "live": ("SD-414", "SD-350", "SD-409", "SD-334"),
     "robotics": ("SD-226", "SD-228", "SD-229", "SD-078"),
     "guidance": ("SD-330", "SD-356"),
     "design": ("SD-310", "SD-128"),
     "media": ("SD-127", "SD-344"),
     "office": ("SD-104", "SD-029"),
-    "research": ("SD-301", "SD-040"),
-    "data": ("SD-326", "SD-237"),
-    "development": ("SD-342", "SD-266"),
+    "research": ("SD-411", "SD-301", "SD-040"),
+    "data": ("SD-410", "SD-326", "SD-237"),
+    "development": ("SD-402", "SD-342", "SD-266"),
     "desktop": ("SD-355", "SD-165"),
     "games": ("SD-073", "SD-129"),
 }
 # Follow-ups clarify an existing task. They add neither a case nor an indexed video.
 FOLLOWUPS = {
+    "SD-021": ("Sharma’s Final Cut Pro chapter", "作者的 Final Cut Pro 完整章节",
+               "https://www.youtube.com/watch?v=ufDPeZyYPAo&t=232s"),
+    "SD-051": ("Sharma compares topics in the channel data", "按选题重新整理频道数据",
+               "https://www.youtube.com/watch?v=ufDPeZyYPAo&t=451s"),
     "SD-097": ("I Love Me · excerpt credited by the filmmakers", "《I Love Me》片方署名的剪辑片段",
                "https://x.com/THE_GOOD_BAD_X/status/2132643427216969999"),
     "SD-268": ("Annie Ma on automatic pauses", "Annie Ma 说明暂停时机",
@@ -415,9 +442,8 @@ def realtime_demos(records, videos, cn):
             note += f" [{label} · {length(start)}]({replay})"
         else:
             key, start = clip_for(code, videos)
-            if code == "SD-350":
-                start = 23 * 60 + 39
-                require(start < videos[key]["seconds"], "Check the four-window sequence")
+            start = LIVE_CUES.get(code, start)
+            require(0 <= start < videos[key]["seconds"], f"Check live timestamp for {code}")
             url = watch(video_url(key, records, videos), start)
             if video_platform(url) == "YouTube":
                 credit = f"YT ↗ {length(start)}"
@@ -452,12 +478,12 @@ APP_SECTIONS = {
     "images": ("Photos and design", "查图与设计", (
         "Adobe Illustrator", "Affinity", "Blender", "Canva", "Excalidraw", "Figma",
         "Freeform", "Google Flow", "Google Photos", "Lightroom", "Microsoft Paint", "Studio website builder",
-        "Photo Booth", "Photos", "Photoshop", "tldraw",
+        "Photo Booth", "Photos", "Photoshop", "tldraw", "Kleki", "Meshy", "Pixelmator Pro", "Preview",
     )),
     "video": ("Video and streaming", "视频与直播", (
         "CapCut", "DaVinci Resolve", "Descript", "Filmora", "Final Cut Pro", "iMovie",
         "Kdenlive", "OBS", "Premiere Pro", "QuickTime Player", "Screen Studio", "Higgsfield", "Kling",
-        "Twitch", "YouTube", "YouTube Live", "YouTube Shorts", "YouTube Studio",
+        "Twitch", "YouTube", "YouTube Live", "YouTube Shorts", "YouTube Studio", "AITuber OnAir",
     )),
     "audio": ("Music and voice", "音乐与语音", (
         "Ableton Live", "Apple Music", "BlackHole", "DJ decks", "ElevenLabs",
@@ -468,25 +494,28 @@ APP_SECTIONS = {
         "Apple Numbers", "Excel", "Google Docs", "Google Drive", "Google Sheets",
         "Google Slides", "Keynote", "Notes", "Pages", "PowerPoint", "QuickBooks Online",
         "TextEdit", "TradingView", "Word", "XMind", "CoinGlass", "Linden", "Calendar", "Jedit", "TechnoEdge CMS",
+        "Calculator", "Positron", "R", "tidycensus",
     )),
     "messages": ("Messaging and social", "通信与社区", (
         "Discord", "Feishu", "Gmail", "Google Calendar", "Google Meet", "KakaoTalk",
         "Messages", "Notion Calendar", "OrcaBot", "Reddit", "Slack", "Threads",
         "Hacker News", "LINUX DO", "Naver Blog", "backspace.fm", "note", "WeChat", "WhatsApp", "X", "X Analytics",
+        "LINE", "Zoom",
     )),
     "lookup": ("Search, maps and services", "检索、地图与服务", (
         "Airbnb", "Al Jazeera", "Amazon", "Google Maps", "Google Search",
+        "Axios", "BBC", "Blinkit", "Google Flights", "The Guardian", "The New York Times", "The Washington Post", "Zocdoc",
         "Japan Meteorological Agency", "NASA APOD", "NBS website",
         "Nuremberg Opera seating chart", "PAN application portal", "Renfe",
-        "Northline demo form", "SUUMO", "Swiggy", "Target", "TripMate", "Turo", "Wikipedia", "ふれんず BtoB",
+        "Northline demo form", "SUUMO", "Swiggy", "Target", "TripMate", "Turo", "Umai Eats", "Wikipedia", "ふれんず BtoB",
     )),
     "coding": ("Code and AI tools", "开发与 AI 工具", (
-        "AlgoLab", "Amp for Mac", "ChatGPT", "Claude", "Claude Code", "Codex",
+        "AlgoLab", "Amp for Mac", "Apple Intelligence", "ChatGPT", "Claude", "Claude Code", "Codex",
         "Gemini", "GitHub", "GitHub Actions", "Google Cloud", "Linear", "Sora",
         "T3 Code", "Terminal", "Unreal Engine", "VibeBar", "VS Code",
     )),
     "machines": ("Engineering and robotics", "工程与机器人", (
-        "FreeCAD", "JLC EDA", "KLayout", "LTspice", "MolmoAct2 · YAM", "Panda Bench",
+        "AutoCAD", "Bambu Studio", "FreeCAD", "JLC EDA", "KLayout", "LTspice", "MolmoAct2 · YAM", "Panda Bench", "RP1 simulator",
         "Procore", "RoboDojo", "Robot Use · Server assembly", "RoboTwin 2.0",
         "Runtime · robot arm", "SolidCraft", "Sonny · 6-DOF control", "sysid.tools", "Unitree G1",
     )),
@@ -508,7 +537,7 @@ APP_SECTIONS = {
         "Blue Archive", "Cyberpunk 2077", "Ellie", "Find Pekora", "Genshin Impact Cloud", "GTA 6",
         "Hearthline", "Little War Game", "Mahjong Soul", "Marchwire", "Medieval II: Total War", "Moon Goons",
         "Plants vs. Zombies", "Pool Champs", "Reversi", "Rome: Total War Remastered", "Snake", "Snake.io",
-        "Sudoku", "Wuthering Waves", "Zenless Zone Zero",
+        "Quito Drive", "Sudoku", "TypeRacer", "Wuthering Waves", "Zenless Zone Zero",
     )),
 }
 APP_ALIASES = {
