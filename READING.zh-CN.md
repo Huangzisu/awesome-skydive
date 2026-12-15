@@ -2,13 +2,15 @@
 
 [← 案例库](README.zh-CN.md) · [按应用查找](APPS.zh-CN.md) · [视频](VIDEOS.zh-CN.md) · [English](READING.md)
 
-**19 篇英文原文**。下方标题概括各篇看点。多家媒体可能报道了同一场演示，分析文章和未实测的教程不计入案例数。
+**24 篇英文原文**。下方标题概括各篇看点。多家媒体可能报道了同一场演示，分析文章和未实测的教程不计入案例数。
 
 [亲历记录与媒体演示](#field) / [交互方式与技术分析](#analysis) / [开发记录与使用指南](#practice)
 
 <a name="field"></a>
 
 ## 亲历记录与媒体演示
+
+**[用了一整天，为什么要把应用名说在前面](https://substack.com/@danielsemperepico/note/c-413506002)** · Daniel Sempere Pico<br>作者记下了草稿开错窗口、接完电话后语音失效，以及重开会话后快捷操作是否保留。
 
 **[记者现场出题](https://www.macstories.net/stories/openais-skydive-redefines-computer-use-again/)** · MacStories · Federico Viticci<br>记者刚说到想获取最新文章，快捷指令编辑器就打开了。后面还有一步 Apple 授权。
 
@@ -26,9 +28,15 @@
 
 **[一小时《博德之门 3》是怎么交代任务的](https://gist.github.com/mtklein/2f0c84c25202bc872beb7d8a2af04ba0)** · mtklein · GitHub Gist<br>玩家用笔记和屏幕回复重建云游戏中的要求、纠正和回应。顺序为近似还原，许多无声操作没有留下记录。
 
+**[会前审文件，出门用 FaceTime 继续对话](https://www.learnwithmeai.com/p/skydive-and-claude-i-worked-on-a)** · Gencay · LearnAIWithMe<br>订阅文章的公开部分记录了两份 PDF 的审阅、中途追加回信要求，以及如何通过系统朗读从手机听到助手的回复。
+
+**[一张桌子，两台电脑，两个语音助手](https://prettycreativecompany.substack.com/p/chatgpt-now-drives-your-computer)** · Shane · Pretty Creative Company<br>40 秒实拍里，镜头在两台电脑间切换。留意助手什么时候开口要链接，原片没有拍到最终找到文件。
+
 <a name="analysis"></a>
 
 ## 交互方式与技术分析
+
+**[说话时，文字什么时候出现在输入框里？](https://www.aydesign.ai/blog/ai-agent-user-interface-skydive)** · AY Designs Team<br>第三节记录了作者自己的一次 Mac 会话，约每 0.9 秒采样一次。3.71 秒状态显示 Working，4.66 秒输入框里有 92 个字符，6.52 秒又记录到一次删除和新增。这组截图能看出界面更新顺序，无法确定模型逐个生成 token 的时刻。
 
 **[哪些任务值得自己在场](https://notes.nicolasdeville.com/ai/skydive/)** · Nic’s notes · Nicolas Deville<br>作者用自己的后台浏览器工作流做对照，讨论前台语音操作适合哪些任务，并保留了对真实速度的疑问。
 
@@ -46,6 +54,8 @@
 
 ## 开发记录与使用指南
 
+**[Skydive 怎么走进客厅](https://skydive.h4nk.com/)** · Hank Berger<br>先试试页面上的深度滑杆，再看人手怎样推倒虚拟积木。作者解释了 Mac 和 Quest 如何共用场景，也指出挪动真实桌子会让位置对不上。
+
 **[把直播和麦克风混成一路输入](https://github.com/OnlyTerp/skydive-audio-routing)** · OnlyTerp · GitHub<br>作者在 Mac 上实测 OBS 和 BlackHole。两路声音能混进来，谁在发指令依然需要辨别。
 
 **[用实体按钮控制语音会话](https://github.com/ddrager/dive-bar)** · ddrager · GitHub<br>维护者附有 BUSY Bar 实机状态照片，并明确指出额度警告是模拟示例。
@@ -55,5 +65,7 @@
 **[先指给我看，再帮我改尺寸](https://flaviocopes.com/skydive/)** · Flavio Copes<br>作者建议用 macOS 预览做练习，把指路和代操作分开。作者明确说发文时还未亲测。
 
 **[哪种任务该用哪种工具](https://felloai.com/chatgpt-skydive/)** · Fello AI · Lenka Vojtechova<br>按前台控制、后台窗口、云端委托分类的使用指南。作者说明发文时团队还没有使用权限。
+
+另看[交互设计师](https://x.com/Gavmn/status/2132557245913395223) Cameron Burgess 的[设计展示](https://x.com/supercgeek/status/2132564401391869975)。0:14，箭头指着快速选择工具，旁边写着如何给樱花枝条加蒙版。片中没有展示抠图结果。
 
 [对照早期 CUA 与 Skydive](README.zh-CN.md#cua) · [推荐文章](CONTRIBUTING.md)

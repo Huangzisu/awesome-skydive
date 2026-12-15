@@ -1,6 +1,19 @@
 [
   {
     "section": "field",
+    "url": "https://substack.com/@danielsemperepico/note/c-413506002",
+    "credit": "Daniel Sempere Pico",
+    "en": {
+      "title": "What changes after a full day of voice control?",
+      "summary": "A short field note on specifying the app before the action, returning from a phone call and testing whether a preferred shortcut persists across sessions."
+    },
+    "zh": {
+      "title": "用了一整天，为什么要把应用名说在前面",
+      "summary": "作者记下了草稿开错窗口、接完电话后语音失效，以及重开会话后快捷操作是否保留。"
+    }
+  },
+  {
+    "section": "field",
     "url": "https://www.macstories.net/stories/openais-skydive-redefines-computer-use-again/",
     "credit": "MacStories · Federico Viticci",
     "en": {
@@ -105,6 +118,19 @@
   },
   {
     "section": "analysis",
+    "url": "https://www.aydesign.ai/blog/ai-agent-user-interface-skydive",
+    "credit": "AY Designs Team",
+    "en": {
+      "title": "When does dictated text first appear?",
+      "summary": "Section 3 follows one Mac session at roughly 0.9-second intervals. The status reads Working at 3.71 seconds, the field contains 92 characters at 4.66 and the team records a deletion and an addition at 6.52. The screenshots show visible changes. Model token timing remains unknown."
+    },
+    "zh": {
+      "title": "说话时，文字什么时候出现在输入框里？",
+      "summary": "第三节记录了作者自己的一次 Mac 会话，约每 0.9 秒采样一次。3.71 秒状态显示 Working，4.66 秒输入框里有 92 个字符，6.52 秒又记录到一次删除和新增。这组截图能看出界面更新顺序，无法确定模型逐个生成 token 的时刻。"
+    }
+  },
+  {
+    "section": "analysis",
     "url": "https://notes.nicolasdeville.com/ai/skydive/",
     "credit": "Nic’s notes · Nicolas Deville",
     "en": {
@@ -183,6 +209,19 @@
   },
   {
     "section": "practice",
+    "url": "https://skydive.h4nk.com/",
+    "credit": "Hank Berger",
+    "en": {
+      "title": "I gave Skydive a 3D body",
+      "summary": "Try the depth slider, then watch a hand knock over virtual blocks. Berger explains how his Mac and Quest share the same scene and why moving a real table breaks the alignment."
+    },
+    "zh": {
+      "title": "Skydive 怎么走进客厅",
+      "summary": "先试试页面上的深度滑杆，再看人手怎样推倒虚拟积木。作者解释了 Mac 和 Quest 如何共用场景，也指出挪动真实桌子会让位置对不上。"
+    }
+  },
+  {
+    "section": "practice",
     "url": "https://github.com/OnlyTerp/skydive-audio-routing",
     "credit": "OnlyTerp · GitHub",
     "en": {
@@ -244,6 +283,32 @@
     "zh": {
       "title": "哪种任务该用哪种工具",
       "summary": "按前台控制、后台窗口、云端委托分类的使用指南。作者说明发文时团队还没有使用权限。"
+    }
+  },
+  {
+    "section": "field",
+    "url": "https://www.learnwithmeai.com/p/skydive-and-claude-i-worked-on-a",
+    "credit": "Gencay · LearnAIWithMe",
+    "en": {
+      "title": "A file review in WhatsApp, then a FaceTime call",
+      "summary": "The public opening of this subscriber post covers two PDFs, a mid-task request for a reply and a way to hear responses on a phone through Live Speech."
+    },
+    "zh": {
+      "title": "会前审文件，出门用 FaceTime 继续对话",
+      "summary": "订阅文章的公开部分记录了两份 PDF 的审阅、中途追加回信要求，以及如何通过系统朗读从手机听到助手的回复。"
+    }
+  },
+  {
+    "section": "field",
+    "url": "https://prettycreativecompany.substack.com/p/chatgpt-now-drives-your-computer",
+    "credit": "Shane · Pretty Creative Company",
+    "en": {
+      "title": "Two voice assistants on two computers",
+      "summary": "A 40-second desk recording. Watch for the request for a link as the camera pans between the computers. It never shows the missing file turning up."
+    },
+    "zh": {
+      "title": "一张桌子，两台电脑，两个语音助手",
+      "summary": "40 秒实拍里，镜头在两台电脑间切换。留意助手什么时候开口要链接，原片没有拍到最终找到文件。"
     }
   }
 ]

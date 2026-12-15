@@ -42,9 +42,9 @@ Separate software names with ` + ` in `apps`. The [directory](APPS.md) uses exac
 
 ## Video notes · 视频收录
 
-For an original recording hosted within a blog article, keep the article as the case source. Add `"embedded": true` and the confirmed `seconds` in the video index. Use this only for a specific verified recording. Link YouTube, Bilibili and X originals through their own platforms.
+For an original recording hosted within an article or forum post, keep the page as the case source. Add `"embedded": true` and the confirmed `seconds` in the video index. If several clips share the page, set `attachment` to the clip number, starting at 1. Use this only for a specific verified recording. Link YouTube, Bilibili and X originals through their own platforms.
 
-原文自托管的操作录屏，请保留文章链接，在视频记录中填 `"embedded": true` 和实测时长 `seconds`。只收已核实的具体片段。原片在 YouTube、B 站或 X 时用对应平台的链接。
+文章或论坛原帖自带的操作录屏，请保留页面链接，在视频记录中填 `"embedded": true` 和实测时长 `seconds`。同页有多段视频时，用 `attachment` 标出第几段，从 1 开始。只收已核实的具体片段。原片在 YouTube、B 站或 X 时用对应平台的链接。
 
 For Bilibili, use the direct video URL (`https://www.bilibili.com/video/BV…`). Use `?p=1` or the corresponding part number for a multi-part upload and record the length of that part. Use the same `chapters` format as YouTube. Identify descriptions and chapter notes as such if you could not check the footage.
 

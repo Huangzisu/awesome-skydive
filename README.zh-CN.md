@@ -1,10 +1,49 @@
 # ![Awesome Skydive](assets/awesome-skydive.svg)
 
-[English](README.md) / **简体中文** · **[按应用查找](APPS.zh-CN.md)** · [提交案例](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml) · [数据](data/cases.jsonl)
+[English](README.md) · **[按应用查找](APPS.zh-CN.md)** · [提交案例](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml) · [数据](data/cases.jsonl)
 
 [OpenAI Skydive](https://openai.com/index/meet-skydive/) 社区案例库，收录用户实测、原始演示和英文博客。
 
-**[案例 416](#topics)** · **[视频 183](VIDEOS.zh-CN.md)** · **[文章 19](READING.zh-CN.md)** · [遇阻 17](#blocked) · [🤖 机器人与具身智能](#robotics) · [🔎 查找与审查](#find-and-check)
+**[案例 463](#topics)** · **[视频 210](VIDEOS.zh-CN.md)** · **[文章 24](READING.zh-CN.md)** · [遇阻 18](#blocked) · [🤖 机器人与具身智能](#robotics) · [🔎 查找与审查](#find-and-check)
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/h4nkdog/status/2132846356817485995" title="@h4nkdog"><img src="https://pbs.twimg.com/amplify_video_thumb/2132845880151535616/img/j02Occ2MLiBr9pum.jpg" alt="推倒它刚搭的积木塔 · @h4nkdog" width="300"></a><br>
+<a href="https://x.com/h4nkdog/status/2132846356817485995" title="@h4nkdog"><strong>▶ 推倒它刚搭的积木塔</strong></a><br>
+<code>0:54</code> X
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/DaichiBeatboxer/status/2132806569326936331" title="@DaichiBeatboxer"><img src="https://pbs.twimg.com/amplify_video_thumb/2132806519083429888/img/1Hw1mnWlk8lsoXOY.jpg" alt="听口技画音响 · @DaichiBeatboxer" width="300"></a><br>
+<a href="https://x.com/DaichiBeatboxer/status/2132806569326936331" title="@DaichiBeatboxer"><strong>▶ 听口技画音响</strong></a><br>
+<code>0:30</code> X
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/ValsAI/status/2132620448202637597" title="@ValsAI"><img src="https://pbs.twimg.com/amplify_video_thumb/2132620216337342464/img/7IBAU5CVf55-uFwJ.jpg" alt="两颗心，切水桶灭火 · @ValsAI" width="300"></a><br>
+<a href="https://x.com/ValsAI/status/2132620448202637597" title="@ValsAI"><strong>▶ 两颗心，切水桶灭火</strong></a><br>
+<code>0:30</code> X
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/_julianschiavo/status/2132605618137727013" title="@_julianschiavo"><img src="https://pbs.twimg.com/amplify_video_thumb/2132605426957250560/img/d4ZSqeWYwNh5VgUa.jpg" alt="一起打碟 · @_julianschiavo" width="300"></a><br>
+<a href="https://x.com/_julianschiavo/status/2132605618137727013" title="@_julianschiavo"><strong>▶ 一起打碟</strong></a><br>
+<code>2:50</code> X
+</td>
+<td width="33%" valign="top">
+<a href="https://www.youtube.com/watch?v=NrH3L3r-aTo&amp;t=10090s" title="Ray Fernando"><img src="https://i.ytimg.com/vi/NrH3L3r-aTo/mqdefault.jpg" alt="直播改名 · Ray Fernando" width="300"></a><br>
+<a href="https://www.youtube.com/watch?v=NrH3L3r-aTo&amp;t=10090s" title="Ray Fernando"><strong>↗ 直播改名</strong></a><br>
+<code>2:48:10</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://www.youtube.com/watch?v=2lDQHLyMngI&amp;t=40s" title="Peter Yang"><img src="https://i.ytimg.com/vi/2lDQHLyMngI/mqdefault.jpg" alt="星际争霸 · Peter Yang" width="300"></a><br>
+<a href="https://www.youtube.com/watch?v=2lDQHLyMngI&amp;t=40s" title="Peter Yang"><strong>↗ 星际争霸</strong></a><br>
+<code>0:40</code>
+</td>
+</tr>
+</table>
+
+[实时互动](#realtime) · [和早期 CUA 有什么不同](#cua) · [三个瞬间](VIDEOS.zh-CN.md#moments) · [视频索引](VIDEOS.zh-CN.md)　↗ 直达 YouTube 章节
 
 <a name="realtime"></a>
 
@@ -17,6 +56,7 @@
 | **[🎥 弹幕互动](https://x.com/altryne/status/2132623132573958642)**<br>X · 0:35 | 观众发弹幕质疑它能不能用。Skydive 读到这条评论，借助 ElevenLabs 当场语音回应。 |
 | **[✏️ 画图接龙](https://x.com/mihilopps/status/2132843167657664845)**<br>X · 0:48 | 茄子后面为什么画西瓜？茄子读 nasu，西瓜读 suika。轮到谁，谁就要认出上一幅图，用日语尾音接着画。 |
 | **[🛒 下单前改口](https://www.youtube.com/watch?v=ufDPeZyYPAo&t=1110s)**<br>YT ↗ 18:30 | 手机镜像里的订单快结账了，作者改成货到付款，又让它删两包饼干。到 25:18，正画着蒙娜丽莎，作者说东西到了。 |
+| **[↩️ 回去做表](https://www.youtube.com/watch?v=oNbantrpTJs&t=504s)**<br>YT ↗ 8:24 | 作者在 2:37 开始做联赛表，7:04 改学 Illustrator 渐变。他把 8:24 标成助手自己回来接着做表。仅凭章节不能排除中间又提示过。 |
 | **[⏱️ 看房下棋](https://www.youtube.com/watch?v=MBM7soMfkBs&t=1187s)**<br>YT ↗ 19:47 | 20:10 房源相册翻到第 27 张。左边井字棋盘已有六子，右边两秒倒计时跳到了 1。中间仍能看房。 |
 | **[🪟 四窗切换](https://www.youtube.com/watch?v=xPQhHj4Gprw&t=1419s)**<br>YT ↗ 23:39 | 留意顶部提示从猜地点变成刷 Shorts。到 24:36，右下角的街景有了结果，左下角的跑酷仍在继续。片子有剪辑。 |
 | **[🌐 维基竞速](https://x.com/gabrielchua/status/2132633890502447170)**<br>X · 3:01 | Gabriel 边翻词条边追问。2:05 屏幕上算起了多少块鸡块能排满长城，旁边的秒表还在走。 |
@@ -26,45 +66,6 @@
 | **[🎮 星际争霸](https://www.youtube.com/watch?v=2lDQHLyMngI&t=40s)**<br>YT ↗ 0:40 | Peter Yang 展示了《星际争霸 II》的胜局。他说困难难度下，微操仍然吃亏。 |
 
 **[▶ 再看这 21 秒](https://x.com/altryne/status/2132623125582164135)**　0:08 猜酒杯，画面多了几笔，0:10 改猜沙漏，0:12 答对了。
-
-<table>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/_julianschiavo/status/2132605618137727013" title="@_julianschiavo"><img src="https://pbs.twimg.com/amplify_video_thumb/2132605426957250560/img/d4ZSqeWYwNh5VgUa.jpg" alt="一起打碟 · @_julianschiavo" width="300"></a><br>
-<a href="https://x.com/_julianschiavo/status/2132605618137727013" title="@_julianschiavo"><strong>▶ 一起打碟</strong></a><br>
-<code>2:50</code> X
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/CarolMonroe/status/2132719276532412538" title="@CarolMonroe"><img src="https://pbs.twimg.com/amplify_video_thumb/2132719019354370048/img/fbCzMZyI7XvYo-SC.jpg" alt="再橘一点 · @CarolMonroe" width="300"></a><br>
-<a href="https://x.com/CarolMonroe/status/2132719276532412538" title="@CarolMonroe"><strong>▶ 再橘一点</strong></a><br>
-<code>1:20</code> X
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/ValsAI/status/2132614118645612799" title="@ValsAI"><img src="https://pbs.twimg.com/amplify_video_thumb/2132613603245359104/img/vj723uoH9dEhhKsa.jpg" alt="临时变招 · @ValsAI" width="300"></a><br>
-<a href="https://x.com/ValsAI/status/2132614118645612799" title="@ValsAI"><strong>▶ 临时变招</strong></a><br>
-<code>1:00</code> X
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://www.youtube.com/watch?v=NrH3L3r-aTo&amp;t=10090s" title="Ray Fernando"><img src="https://i.ytimg.com/vi/NrH3L3r-aTo/mqdefault.jpg" alt="直播改名 · Ray Fernando" width="300"></a><br>
-<a href="https://www.youtube.com/watch?v=NrH3L3r-aTo&amp;t=10090s" title="Ray Fernando"><strong>↗ 直播改名</strong></a><br>
-<code>2:48:10</code>
-</td>
-<td width="33%" valign="top">
-<a href="https://www.youtube.com/watch?v=2lDQHLyMngI&amp;t=40s" title="Peter Yang"><img src="https://i.ytimg.com/vi/2lDQHLyMngI/mqdefault.jpg" alt="星际争霸 · Peter Yang" width="300"></a><br>
-<a href="https://www.youtube.com/watch?v=2lDQHLyMngI&amp;t=40s" title="Peter Yang"><strong>↗ 星际争霸</strong></a><br>
-<code>0:40</code>
-</td>
-<td width="33%" valign="top">
-<a href="https://www.youtube.com/watch?v=1vI-rvDVx7o&amp;t=2996s" title="DLO Brands"><img src="https://i.ytimg.com/vi/1vI-rvDVx7o/mqdefault.jpg" alt="先看草图 · DLO Brands" width="300"></a><br>
-<a href="https://www.youtube.com/watch?v=1vI-rvDVx7o&amp;t=2996s" title="DLO Brands"><strong>↗ 先看草图</strong></a><br>
-<code>49:56</code>
-</td>
-</tr>
-</table>
-
-↗ 直达 YouTube 章节 · [三个瞬间](VIDEOS.zh-CN.md#moments) · [视频索引](VIDEOS.zh-CN.md)
 
 <a name="cua"></a>
 
@@ -76,15 +77,15 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 - **跟着讲解指位置。** [ElevenLabs 朗读时](https://x.com/altryne/status/2132623139884654826)，0:17 蓝箭头指向旧模型，0:20 绿箭头移到 Skydive。
 - **看它什么时候跟不上。** [蓝点一直在移动](https://x.com/sir_lemmings/status/2132713458151903379)。到 1:06，仍是第一关，失败计数已经到了 5。
 
-[OpenAI 把同一个 GPT‑6.1 Terra 分别接到两种界面上](https://openai.com/index/meet-skydive/)。在 OSWorld 2.1 上，原有 ChatGPT 电脑操作功能每题约 11 分钟，Skydive 约 2 分钟，准确率相近。17 倍这个数字衡量的是默认档看到目标后点击的反应速度。
+[OpenAI 用同一个 GPT‑6.1 Terra 测了两种界面](https://openai.com/index/meet-skydive/)。在 OSWorld 2.1 上，每题耗时从约 11 分钟降到 2 分钟，准确率相近。另一项测试单独测量从看到新信息到点击的反应速度。相比 ChatGPT 电脑操作的 Fast 档，Skydive 的 Default 档快 17 倍，Fastest 档快 26 倍。
 
 ### 英文社区怎么说
 
-- [记者现场出题](https://www.macstories.net/stories/openais-skydive-redefines-computer-use-again/) · MacStories · Federico Viticci
-- [哪些任务值得自己在场](https://notes.nicolasdeville.com/ai/skydive/) · Nic’s notes · Nicolas Deville
-- [把直播和麦克风混成一路输入](https://github.com/OnlyTerp/skydive-audio-routing) · OnlyTerp · GitHub
+- [用了一整天，为什么要把应用名说在前面](https://substack.com/@danielsemperepico/note/c-413506002) · Daniel Sempere Pico
+- [说话时，文字什么时候出现在输入框里？](https://www.aydesign.ai/blog/ai-agent-user-interface-skydive) · AY Designs Team
+- [Skydive 怎么走进客厅](https://skydive.h4nk.com/) · Hank Berger
 
-[查看全部 19 篇博客、报道与指南 →](READING.zh-CN.md)
+[查看全部 24 篇博客、报道与指南 →](READING.zh-CN.md)
 
 <a name="topics"></a>
 
@@ -92,12 +93,12 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 | 互动与创作 | 研究与操作 |
 |---|---|
-| [实时跟随](#live) · 32 | [检索与核对](#research) · 39 |
-| [🤖 机器人与具身智能](#robotics) · 13 | [数据与分析](#data) · 22 |
-| [指点与教学](#guidance) · 19 | [开发与测试](#development) · 29 |
-| [设计与制图](#design) · 64 | [桌面操作](#desktop) · 44 |
-| [音视频制作](#media) · 49 | [游戏与操控](#games) · 51 |
-| [办公与通信](#office) · 54 | [收录方法](#method) |
+| [实时跟随](#live) · 39 | [检索与核对](#research) · 46 |
+| [🤖 机器人与具身智能](#robotics) · 13 | [数据与分析](#data) · 23 |
+| [指点与教学](#guidance) · 19 | [开发与测试](#development) · 30 |
+| [设计与制图](#design) · 70 | [桌面操作](#desktop) · 49 |
+| [音视频制作](#media) · 55 | [游戏与操控](#games) · 60 |
+| [办公与通信](#office) · 59 | [收录方法](#method) |
 
 🟢 自述完成　🟡 部分完成　🔴 遇阻　⚪ 结果未明
 
@@ -109,6 +110,9 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 | 看原片 | 看哪里 |
 |---|---|
+| **[验收倒计时](https://x.com/VaibhavSisinty/status/2132872081692098583)**<br>X · 0:23 | Claude Code 报告 41 项单测通过，十秒倒计时一响，停止键却不见了。0:28 把问题交回 Claude Code。0:39 再试，停止键已经出现。 |
+| **[从缩略图找猫头鹰](https://x.com/shunchi_uu/status/2132685267614204087)**<br>X · 0:30 | 看 Finder 第一排第二张。文件名起先是一串编号，片尾改成了日语的「フクロウ.jpeg」。 |
+| **[两张图找不同](https://gall.dcinside.com/mgallery/board/view/?id=ai_utilize&no=248167)**<br>DC Inside · 1:18 | 看第二段。进度卡在 14/15，到 1:28 才找齐。作者说，最后一两处是自己口头提示的。 |
 | **[检查页面切换](https://x.com/shinshin86/status/2132667225958158672)**<br>X · 1:50 | 看右下角的提示。切换设置分类后，页面还停在原来的滚动位置。新分类的标题可能已经在屏幕外了。 |
 | **[圈注机械图](https://x.com/shin1_0308/status/2132829740931449000)**<br>X · 0:11 | 模拟图纸上，红圈是表面粗糙度，蓝圈是孔的加工说明。翻到第二页，几何公差框周围多了绿圈。 |
 | **[筛选统计地图](https://x.com/kyle_e_walker/status/2132592022380745062)**<br>X · 2:40 | 用 R 取到美国人口普查局的数据后，作者口头改变价格区间，图上的县随之减少。4:24 悬停可见堪萨斯州巴特勒县。 |
@@ -145,24 +149,32 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 - **[▶ 从马德里订火车去塞维利亚](https://x.com/DotCSV/status/2132616647961985437)** · 0:18 已填好出发地和目的地，0:26 选了日期。0:33 网站提示服务不可用，1:05 助手在错误页上打出一句比分玩笑。片段里没能出票。 · *X · DotCSV*
 - **[用录像和游戏内两套时钟复盘一场败局](https://github.com/anneheartrecord/skydive-eval/tree/main/littlewargame)** · 作者公布的截图中，人口从 29 降到 13，金币却从 115 涨到 630。录像 8:03 出现败北画面，游戏时钟是 7:28。只记录了一局对战默认电脑的结果。 · *GitHub · anneheartrecord*
 - **[▶ 扫雷时追问哪格能点，转眼要求开到最快](https://www.youtube.com/watch?v=h9cjkIrU-CA&t=401s)** · 7:24 JM 追问数字 3 旁的不确定格。7:39 要求提到最高速，8:04 说这局输了，随后喊停。这些片段不能证明提速导致了失败。 · *YouTube · JM*
+- **[接完电话，耳机切回 Mac 了，助手却听不见](https://substack.com/@danielsemperepico/note/c-413506002)** · 作者说，电话结束后 AirPods 已经切回电脑，Skydive 却没有继续接收他说的话。没有定位问题发生在音频链路的哪一段，也没有说明如何恢复。 · *Substack · Daniel Sempere Pico*
 
 <a name="live"></a>
 
-## 实时跟随 · 32
+## 实时跟随 · 39
 
+- **[▶ 助手在客厅搭积木，人伸手把塔推倒](https://x.com/h4nkdog/status/2132846356817485995)** · 🟢 自述完成<br>0:08 蓝色虚拟积木在桌上叠成塔，0:12 已经散开。作者说是自己伸手推倒的。Mac 和 Quest 共享同一个仿真场景，桌面位置由人预先标定。真的挪动桌子，虚拟桌面不会跟着走。<br>Meta Quest + WebXR + Custom Mac app · *X · h4nkdog* · `SD-417` · [试试作者的深度滑杆](https://skydive.h4nk.com/)
+- **[应用名还没说完，草稿可能已经开在 Gmail](https://substack.com/@danielsemperepico/note/c-413506002)** · 🟡 部分完成<br>作者说，Gmail 在前台时，话还没说到 Typefully，助手就可能先开了 Gmail 草稿。他改成先说打开 Typefully，再说新建草稿。他也提到这个现象并非每次都会出现。<br>Gmail + Typefully · *Substack · Daniel Sempere Pico* · `SD-450`
 - **[▶ 不写字，轮流画图玩日语词尾接龙](https://x.com/mihilopps/status/2132843167657664845)** · 🟢 自述完成<br>每幅图的日语读音要接上前一个词的尾音。0:02 是相机，0:25 已接出喇叭、叶子和花，0:46 又有茄子和西瓜。作者另提到不看屏幕时会让 Mac 朗读回复。<br>Drawing canvas · *X · mihilopps* · `SD-414`
-- **[▶ 四个窗口都在动，助手刚才在忙哪一个？](https://www.youtube.com/watch?v=xPQhHj4Gprw&t=1315s)** · 🟢 自述完成<br>23:39 同屏有国际象棋、短视频、跑酷和街景倒计时。24:01 助手的提示换成刷 Shorts，24:36 街景页已显示猜测距离相差 1,013 码。片子有剪辑，只能确认任务切换。<br>Chess.com + YouTube Shorts + GeoGuessr · *YouTube · Max Blade* · `SD-350`
-- **[▶ 只改第二句，听到发布口令后再发出去](https://x.com/KCG3D/status/2132619506459787302)** · 🟢 自述完成<br>3:02 第二句说终于拿到了，3:04 改成终于用上了，第一句一直保留。3:06 才有发布口令，3:10 页面出现已发送提示。<br>X · *X · KCG3D* · `SD-409`
 - **[▶ 一个人出两只手，边猜拳边要求抓拍](https://www.youtube.com/watch?v=h9cjkIrU-CA&t=99s)** · 🟡 部分完成<br>JM 给左右手分别取名，2:12 又要求出拳时拍照。比分从 2:54 的 0 比 2 变成 2:58 的 0 比 3。中间纠正过抓拍时机，没法确认每轮都判对或拍到。<br>Photo Booth · *YouTube · JM* · `SD-334`
 
 <details>
-<summary><strong>展开其余 28 个案例</strong></summary>
+<summary><strong>展开其余 35 个案例</strong></summary>
 
+- **[▶ 下完井字棋，教完渐变，又回去做联赛表](https://www.youtube.com/watch?v=oNbantrpTJs&t=504s)** · 🟡 部分完成<br>作者把 2:37 标为整理沙特联赛表，6:29 下井字棋，7:04 教 Illustrator 渐变。他在 8:24 的章节注明，助手自己回来继续做表。仅核到作者章节，无法确认中间是否重新提示或最后有没有做完。<br>Standings table + Adobe Illustrator · *YouTube · Feras Byte · RealFeras* · `SD-461`
+- **[出门取餐，用 FaceTime 继续指挥家里的 Mac](https://www.learnwithmeai.com/p/skydive-and-claude-i-worked-on-a)** · 🟢 自述完成<br>作者把 Mac 的屏幕共享到手机通话里，让助手将文字回复写进 macOS 实时语音，由系统在 FaceTime 中读出。他说通话约 15 分钟，Claude 处理录像，Skydive 改文章措辞。没有报告剪辑完成。<br>FaceTime + macOS Live Speech + Claude · *Substack · Gencay · LearnAIWithMe* · `SD-446`
+- **[迁移网站时，助手提醒周用量已到一半](https://x.com/taromatsumura/status/2132769714489434292)** · 🟡 部分完成<br>作者说，当时正在从日本主机服务 Lolipop! 迁出多个网站。助手工作一段时间后，主动提到周用量已到一半，询问是否继续。没有确认是何机制触发，也没有迁移完成记录。<br>Lolipop! web hosting · *X · taromatsumura* · `SD-443`
+- **[▶ 真人打口技，桌面上画出音响](https://x.com/DaichiBeatboxer/status/2132806569326936331)** · 🟢 自述完成<br>0:05 作者正打口技，旁边出现彩色线条画出的音响。约 0:19，音频编辑器里的波形被字幕标为 AI 重排的节拍。短片有剪辑，不能据此认定每一拍都能实时同步。<br>Screen canvas + Audio editor · *X · DaichiBeatboxer* · `SD-424` · [Daichi 的长版视频](https://www.youtube.com/watch?v=ol4G_cK59A0)
+- **[▶ 把二维点击变成客厅圣诞树上的虚拟挂饰](https://x.com/h4nkdog/status/2132846356817485995)** · 🟢 自述完成<br>0:28 作者解释，分层决定深度，点击确定平面位置。0:40 头显画面里，树上出现彩色挂饰。它们属于共享的虚拟场景。<br>Meta Quest + WebXR + Custom Mac app · *X · h4nkdog* · `SD-419` · [作者原始说明](https://news.ycombinator.com/item?id=50907195)
+- **[▶ 只改第二句，听到发布口令后再发出去](https://x.com/KCG3D/status/2132619506459787302)** · 🟢 自述完成<br>3:02 第二句说终于拿到了，3:04 改成终于用上了，第一句一直保留。3:06 才有发布口令，3:10 页面出现已发送提示。<br>X · *X · KCG3D* · `SD-409`
 - **[▶ 手势没看清，直接在桌面写字请人重比](https://www.bilibili.com/video/BV167UuzaEHN?t=6)** · 🟡 部分完成<br>作者在计算器演示里用手比出两个数。据本人简介，助手第一次没看清，在桌面写字请他重比。没有据此判断最终计算是否正确。<br>Camera + Calculator · *Bilibili · Token杰-自然智群* · `SD-398`
 - **[▶ 边看真人量牙刷，边在 SolidCraft 里复刻外形](https://www.youtube.com/watch?v=-YaX5E6_iJQ&t=346s)** · 🟡 部分完成<br>作者在 Meshy 赞助的对比中说，Skydive 现场看他量牙刷，Astra 可以回放录屏。最后蓝色实物只打印了 Astra 的设计，不能据此判断 Skydive 版本的尺寸是否合适。<br>SolidCraft + Camera · *YouTube · JC BuenaVentura* · `SD-395`
 - **[▶ 整理文件时突然要改照片，最后画面只留帆船](https://www.youtube.com/watch?v=J9_6NLCjITQ&t=78s)** · 🟡 部分完成<br>2:24 作者说助手还在工作，临时让它打开度假照。2:40 要调亮，3:03 又改成只保留帆船，3:14 要求另存第一版。逐字稿没有确认整理和存图都已完成。<br>Finder + Photo editor · *YouTube · Marc De Fanti* · `SD-391`
 - **[▶ 左边写井字棋，右边查航班，打开棋盘后又切回来](https://www.youtube.com/watch?v=Xq9wCSB9Mf8&t=158s)** · 🟢 自述完成<br>2:38 左侧是井字棋代码，右侧随后在查德里到班加罗尔的航班。4:32 打开本地棋盘，5:22 又回到航班结果。画面能确认切换任务，不能证明同时推理或已购票。<br>VS Code + Google Flights · *YouTube · Akshay Saini* · `SD-388`
 - **[▶ 临近下单改成货到付款，再把两包饼干都删掉](https://www.youtube.com/watch?v=ufDPeZyYPAo&t=1049s)** · 🟢 自述完成<br>作者用 iPhone 镜像操作 Blinkit。18:30 改成货到付款，18:49 要求删掉两包饼干。19:29 他说已下单。25:18 试画图时，他说这单已经送到了。<br>Blinkit + iPhone Mirroring · *YouTube · Ishan Sharma* · `SD-381`
+- **[▶ 四个窗口都在动，助手刚才在忙哪一个？](https://www.youtube.com/watch?v=xPQhHj4Gprw&t=1315s)** · 🟢 自述完成<br>23:39 同屏有国际象棋、短视频、跑酷和街景倒计时。24:01 助手的提示换成刷 Shorts，24:36 街景页已显示猜测距离相差 1,013 码。片子有剪辑，只能确认任务切换。<br>Chess.com + YouTube Shorts + GeoGuessr · *YouTube · Max Blade* · `SD-350`
 - **[▶ 辩论录像播到一半，给两边加计数规则](https://x.com/AlexFinn/status/2132624959583461882)** · 🟢 自述完成<br>0:34 录像上叠出核查面板，1:53 作者追加计数规则。4:11 画面两侧分别出现计数和手绘标记。能看到播放时更新，标签和核查结论未经验证。<br>YouTube + Screen overlays · *X · AlexFinn* · `SD-328`
 - **[▶ 一边看别人直播用 Skydive，一边让自己的助手写弹幕](https://x.com/argofowl/status/2132587383703117961)** · 🟡 部分完成<br>0:12 还在 X，0:19 转到 YouTube，随后打开 Max Blade 的直播。0:41 主播那边的助手正在画布上涂色，观众这边的聊天框已写好一句夸奖。没看到发送成功。<br>X + YouTube Live · *X · argofowl* · `SD-327`
 - **[▶ 分头交代两项检索，切走看别的，再回来收结果](https://x.com/fumanpnp/status/2132620358641713202)** · 🟢 自述完成<br>1:16 让 Claude 查 X 趋势，1:40 让 Codex 查当天新闻。中间去看文章和频道数据，4:39 回到有来源的新闻汇总，4:49 又看到趋势表。无法确认后台是否同时执行，也未复核排名。<br>Claude + Codex + Chrome · *X · fumanpnp* · `SD-325`
@@ -276,14 +288,19 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 <a name="design"></a>
 
-## 设计与制图 · 64
+## 设计与制图 · 70
 
-- **[▶ 让狗缩小 30%，对照改前改后检查是否达标](https://www.youtube.com/watch?v=BKqxazDdDeo&t=760s)** · 🟡 部分完成<br>12:40 是草地上的黑狗，17:25 已改成白底黑斑。24:25 复盘第九项估算宽缩小 13%、高缩小 9%，承认没达到 30%。比例是助手自估，未经像素测量。<br>Google Flow + TextEdit · *YouTube · 감자나라ai* · `SD-310`
+- **[▶ 让它照着画一遍，怎么两张照片一模一样？](https://x.com/maddiedreese/status/2132590953244627331)** · 🟡 部分完成<br>作者要求原样重画。1:10 出现调整尺寸的窗口，1:32 作者追问，1:40 屏幕回复承认复制了原图。右边虽然出现一样的人像，却没有按作者期待重新绘制。<br>Image editor · *X · maddiedreese* · `SD-454`
+- **[▶ 把顾客的方图做成圆形水晶挂饰的印刷文件](https://x.com/cybrgalaxy/status/2132882874785251557)** · 🟡 部分完成<br>0:03 是一张顶端有金色蝴蝶结的方图。0:33 蝴蝶结已移除，圆形主体四周变成透明棋盘格。0:47 搜索 Topaz Gigapixel，随后进入导出设置。没有展示印出的实物。<br>Photoshop + Topaz Gigapixel · *X · cybrgalaxy* · `SD-421`
 - **[▶ 对着修图结果说猫还得再橘一点](https://x.com/CarolMonroe/status/2132719276532412538)** · 🟢 自述完成<br>Carol 对照修图前后说自家猫其实更橘。约 0:20，界面切到橙色通道。她随后又看了第二张照片。<br>Lightroom · *X · CarolMonroe* · `SD-128`
 
 <details>
-<summary><strong>展开其余 62 个案例</strong></summary>
+<summary><strong>展开其余 67 个案例</strong></summary>
 
+- **[▶ 把聊天里的常用回复做成一套表情贴纸](https://x.com/take_pla/status/2132846611525247461)** · 🟢 自述完成<br>0:12 是红色印章式预览，0:38 换成黄色问候语，1:09 又有黄条纹款。作者说共做了十个，含动态效果，还录下制作过程。没有逐份检查导出文件。<br>Stampin · *X · take\_pla* · `SD-444`
+- **[▶ 给一张参考图，在 Blender 里做小屋](https://www.youtube.com/watch?v=B0ORCHd6VBM&t=430s)** · 🟢 自述完成<br>作者在简介中说，只提供一张参考图就得到了 Blender 小屋模型。章节和简介不足以核验几何结构、比例或能否加工。<br>Blender · *YouTube · Vaibhav Sisinty* · `SD-439`
+- **[▶ 在 Canva 里改缩略图文字的字号和颜色](https://www.youtube.com/watch?v=h9cjkIrU-CA&t=228s)** · 🟢 自述完成<br>JM 的章节列出了修改缩略图字号和颜色，韩文观片记录提到文字已改成黄色。没有确认封面已发布。<br>Canva · *YouTube · JM* · `SD-436` · [韩文观片记录](https://itcollectors.com/chatgpt-skydive-how-to-use/)
+- **[在日本印刷网站设计贺年卡，放进购物车就停了](https://x.com/TaKaMaSa_33/status/2132836774871523416)** · 🟡 部分完成<br>用户让助手设计并订购贺年卡。作者说卡片已做好，放进购物车后助手停了下来。没有证据说明已付款或印刷。<br>ウェブポ · *X · TaKaMaSa\_33* · `SD-432`
 - **[演示机没装 Blender，临时改用 Numbers 画猫耳头像](https://x.com/takakka_mk3/status/2132823733408784389)** · 🟢 自述完成<br>现场观众说，发现没装 Blender 后临时改题。照片能看到 Numbers 的彩色单元格拼出猫耳人物。原帖也提到 Codex，无法区分两者分别做了哪些步骤。<br>Apple Numbers + Codex · *X · takakka\_mk3* · `SD-404`
 - **[播放动画时说改这里，助手发现抬手会扯破衣服就停了](https://x.com/tokiwa_app_jp/status/2132772316195201065)** · 🟡 部分完成<br>开发者说，播放自家应用中的动画时只说了改这里，助手就打开 Blender 开始修改。随后它说抬手时衣服会破，决定停下。没有展示修复后的动画。<br>Blender · *X · tokiwa\_app\_jp* · `SD-403`
 - **[▶ 让 AutoCAD 画自行车，画完两只轮子就催它快点](https://www.bilibili.com/video/BV167UuzaEHN?t=35)** · 🟢 自述完成<br>作者在简介里说，先出现两只车轮，催了一句再快点，接着有了车架和车把。作者明确剪短了等待过程，不能从成片算出实际提速。<br>AutoCAD · *Bilibili · Token杰-自然智群* · `SD-399`
@@ -306,6 +323,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 - **[▶ 封面够醒目，能看出产品做什么吗？](https://x.com/arsh_goyal/status/2132847106742460514)** · 🟢 自述完成<br>作者要求只留戴眼镜的人。5:48 助手给单人版打了 7.5 分，认为人脸和大字够清楚，跳伞图却没讲清 AI 能做什么。6:01 作者要求补一台 Mac 和光标。分数是助手的主观看法。<br>ChatGPT + Thumbnail preview · *X · arsh\_goyal* · `SD-319`
 - **[▶ 暂停自己的视频，挑一帧做电影海报](https://x.com/arsh_goyal/status/2132730073371546066)** · 🟢 自述完成<br>0:51 暂停 YouTube。约 1:05，助手说已撤下误选的旧照片，把当前画面交给 ChatGPT。1:37 出现 The Builders 海报，无法确认生成时只用了这一帧。<br>YouTube + ChatGPT · *X · arsh\_goyal* · `SD-317`
 - **[▶ 对齐两个标志，选中了却没移到位](https://www.youtube.com/watch?v=GFub9hY_0Uo&t=112s)** · 🟡 部分完成<br>作者明确说 Keynote 这次只选中了标志，图形留在原位。录屏剪辑过，后面的 Numbers 检查由另一工具完成。<br>Keynote · *YouTube · Cesar Zayas · Under the Hood* · `SD-316`
+- **[▶ 让狗缩小 30%，对照改前改后检查是否达标](https://www.youtube.com/watch?v=BKqxazDdDeo&t=760s)** · 🟡 部分完成<br>12:40 是草地上的黑狗，17:25 已改成白底黑斑。24:25 复盘第九项估算宽缩小 13%、高缩小 9%，承认没达到 30%。比例是助手自估，未经像素测量。<br>Google Flow + TextEdit · *YouTube · 감자나라ai* · `SD-310`
 - **[▶ 白色还没说完，就改口要红色](https://www.youtube.com/watch?v=Kd6LNibZPwg&t=276s)** · 🟢 自述完成<br>4:41 车还是黄色。作者先说白色，又改口要红色。4:44 车模已经变红，接着切到车头视角。原片部分加速，不能据此测时延。<br>Ferrari F40 3D viewer · *YouTube · Mehmet Eren Dikmen* · `SD-299`
 - **[不说菜单路径，直接去掉幻灯片照片背景](https://shift-ai.co.jp/blog/77918/)** · 🟢 自述完成<br>Suzuki 没有提示操作路径，只说去掉这张照片的背景。她称 Keynote 里只有照片背景被移除了。<br>Keynote · *Blog · Chie Suzuki · SHIFT AI TIMES* · `SD-296`
 - **[把幻灯片上的柱状图换成折线图](https://shift-ai.co.jp/blog/77918/)** · 🟢 自述完成<br>Suzuki 复做公开示例，请助手改掉当前页的图表类型。她说一分钟内就改好了，不用再返工。<br>Keynote · *Blog · Chie Suzuki · SHIFT AI TIMES* · `SD-295`
@@ -353,21 +371,27 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 <a name="media"></a>
 
-## 音视频制作 · 49
+## 音视频制作 · 55
 
 - **[▶ 和 Skydive 一起打碟](https://x.com/_julianschiavo/status/2132605618137727013)** · 🟢 自述完成<br>作者和 Skydive 共用一套 DJ 台。两边音轨的波形和曲名都在变，视频没有测量节拍对齐精度。<br>DJ decks · *X · \_julianschiavo* · `SD-127`
 - **[▶ 删掉第一个镜头，看后面两段有没有一起前移](https://www.youtube.com/watch?v=PMIqurhGkOI&t=115s)** · 🟢 自述完成<br>2:19 开头还是房屋镜头，2:28 已经消失。到 2:35，Meteor 和 Bramblekeep 两段都在时间线上往前挪了。未见导出。<br>Kdenlive · *YouTube · Nimrod* · `SD-344`
 
 <details>
-<summary><strong>展开其余 47 个案例</strong></summary>
+<summary><strong>展开其余 53 个案例</strong></summary>
 
+- **[打开最近一次剪辑的项目，只把 WAV 导到桌面](https://antyweb.pl/skydive-obsluga-komputera-chatgpt)** · 🟢 自述完成<br>波兰记者说，他全程用语音从 Spotlight 打开 DaVinci Resolve，选择最新项目，把音轨导成 WAV 存到桌面。从唤起搜索到确认导出约 40 秒，其中约 5 秒在等保存窗口。录屏未公开，计时包含软件等待。<br>Spotlight + DaVinci Resolve · *Antyweb · Jakub Szczęsny* · `SD-463`
+- **[▶ 做网页小游戏，再把录屏导进剪映](https://www.bilibili.com/video/BV1pQUTzaE8E)** · 🟢 自述完成<br>据 WisdomScience 的视频简介，先做出能玩的网页小游戏，再记笔记、整理资料，最后录屏并把录像导进剪映。简介没有标出导入时间，也没有说明是否剪完并导出。<br>Browser + 剪映 · *Bilibili · WisdomScience* · `SD-459`
+- **[▶ 在 Frame.io 里替剪辑团队看一遍版本](https://www.youtube.com/watch?v=B0ORCHd6VBM&t=715s)** · 🟢 自述完成<br>作者在简介里写到，用 Skydive 在 Frame.io 里审阅剪辑版本。没有说明评语是否发出或被采纳。后面另有拒绝发送的章节，无法确认指的是这次评审。<br>Frame.io · *YouTube · Vaibhav Sisinty* · `SD-441`
+- **[▶ 在 Ableton 里选底鼓采样，再打开钢琴卷帘](https://www.youtube.com/watch?v=MprxfycipD4&t=123s)** · 🟡 部分完成<br>2:03 选中的底鼓采样下可见波形。2:13 顶部任务要求做八小节，轨道出现色块，下方打开 MIDI 钢琴卷帘。没核实八小节是否都正确，也没看到成曲导出。<br>Ableton Live · *YouTube · Gleb Kolyada* · `SD-438`
+- **[▶ 公寓短片粗剪好，回头试听音频剪点](https://www.youtube.com/watch?v=4HxFxhn-Y0g&t=172s)** · 🟡 部分完成<br>2:52 时间线还是空的。3:46 已排入多段作者在西贡公寓拍的竖屏素材。5:16 提示需要试听音频剪点，5:54 表示要开始回听。没有核实音频已无问题或成片已经发布。<br>Final Cut Pro · *YouTube · Jeremy Pop Jones* · `SD-437`
+- **[▶ 把 iPhone 拍的 Apple Log 素材剪成旅行短片](https://x.com/toecheese/status/2132756397737853277)** · 🟢 自述完成<br>作者说助手在 DaVinci Resolve 里剪辑、调色并导出。配乐用 Suno 制作。成片 0:04 是店铺，0:14 是夜港，0:26 是客机。没有拍到剪辑过程。<br>DaVinci Resolve + Suno · *X · toecheese* · `SD-429`
 - **[▶ 把同一个通学主题做成低、中、高年级三版教材](https://x.com/lnest_p/status/2132653494448631857)** · 第 1 段 · 🟢 自述完成<br>作者说让助手检索 YouTube，再给三个年级段各做一版视频，自己微调了版式。第一支 0:25 用简单假名，第二支 1:06 画路线图，第三支 1:09 让学生提改进建议。原帖展示三支成片，没拍检索和剪辑过程。<br>YouTube + Teaching videos · *X · lnest\_p* · `SD-412`
 - **[做一支 Apple Log 素材处理教程，连解说选声也交给助手](https://x.com/toecheese/status/2132756788164669925)** · 🟢 自述完成<br>作者说，自己全程口述，让助手制作 Apple Log 素材处理教程，也让它在 ElevenLabs 选声音、做解说。原帖没有附上成片。<br>ElevenLabs + Video editor · *X · toecheese* · `SD-405`
 - **[▶ 从底鼓开始编节拍，打开钢琴卷帘加音符](https://x.com/stefan_rem/status/2132625650066641139)** · 🟢 自述完成<br>作者用自己团队尚未发布的 ClipVision Studio 演示。0:17 编排底鼓，0:24 在钢琴卷帘里输入音符，0:35 能看到底鼓、拍手和开镲等多轨播放。原片有剪辑。<br>ClipVision Studio · *X · stefan\_rem* · `SD-373`
 - **[从空桌面开始，选片、显影、导出再带图发帖](https://x.com/fatherlog/status/2132636925966323763)** · 🟢 自述完成<br>摄影者列出从启动 Lightroom、选片、调参数、导出，到在 Chrome 打开 X 写文附图发布的过程。原帖能看到桌面设备照片，显影步骤依据自述。<br>Lightroom + Chrome + X · *X · fatherlog* · `SD-371`
 - **[▶ 去掉口头填充词，给视频加上日文字幕](https://x.com/kenyu0501_/status/2132842678039847175)** · 🟢 自述完成<br>作者称助手在 Final Cut Pro 去掉填充词并加入字幕。0:09、0:35 和 1:00，时间线上能看到紫色文字片段，右侧有日文文案。未逐处比对剪点和字幕。<br>Final Cut Pro · *X · kenyu0501\_* · `SD-368`
 - **[从指定小节播放，独听一轨，再把歌词贴进去](https://www.techno-edge.net/article/2026/12/15/6014.html)** · 🟢 自述完成<br>松尾公也说，助手能从指定小节播放、只听某条音轨，再把 Jedit 里的歌词贴进 Logic Pro 的歌词面板。软件卡住时，他还用语音强制退出。未说明未保存的内容能否恢复。<br>Jedit + Logic Pro · *Blog · 松尾公也 · TechnoEdge* · `SD-361`
-- **[▶ 打开正在看的这期视频，回看它在 Descript 里的剪辑](https://www.youtube.com/watch?v=MBM7soMfkBs&t=1421s)** · 🟡 部分完成<br>作者在这一章讲助手怎样参与本期剪辑。24:20 的 Descript 左侧是逐字稿，右侧选中了录屏素材。已核画面不足以判断哪些具体剪辑是助手做的。<br>Descript · *YouTube · AI with Amit* · `SD-354`
+- **[▶ 先示范一段剪法，让助手在另一段照做](https://www.youtube.com/watch?v=MBM7soMfkBs&t=1421s)** · 🟡 部分完成<br>作者在补充帖里说，他先在 Descript 示范一段重复剪辑，再让助手到另一段复做。24:20 画面中有逐字稿和选中的录屏片段。未能核实两处剪法是否一致。<br>Descript · *YouTube · AI with Amit* · `SD-354` · [作者说明如何先做示范](https://www.reddit.com/r/ChatGPT/comments/1ylku3a/i_let_chatgpt_take_over_my_computer_with_openai/)
 - **[直播录屏漏掉了辩论声，回原视频找对应片段补轨](https://x.com/AlexFinn/status/2132625461582901475)** · ⚪ 结果未明<br>Alex 说录屏漏掉了辩论原声，请助手找回同一段，在 CapCut 叠回音轨再导出。串里有发布片段，未展示修复时间线，也无法核实是否对齐。<br>CapCut · *X · AlexFinn* · `SD-339` · [原帖片段](https://x.com/AlexFinn/status/2132624959583461882)
 - **[▶ 对着五线谱，在 GarageBand 弹一段进行曲](https://x.com/mustafaergisi/status/2132645539233824996)** · 🟡 部分完成<br>0:05 屏幕上是《Onuncu Yıl Marşı》的曲谱，0:09 转到虚拟键盘，0:13 能看到 Steinway 钢琴。作者说助手弹出了一段，未逐音核对。<br>MuseScore + GarageBand · *X · mustafaergisi* · `SD-324`
 - **[▶ 拍完自拍才发现原服务不可用，换个工具接着做](https://x.com/arsh_goyal/status/2132847106742460514)** · 🟡 部分完成<br>7:12 作者对着 Photo Booth 比出手势。7:38 Sora 只提示导出旧内容，7:41 切到 Gemini，8:15 页面可见自拍和已提交的跳舞视频请求。未见成片。<br>Photo Booth + Sora + Gemini · *X · arsh\_goyal* · `SD-321`
@@ -395,7 +419,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 - **[▶ 口述编曲时，怎么描述凭手感做的动作](https://x.com/jadenarthurgray/status/2132615112842436676)** · 🟡 部分完成<br>作者用语音在 FL Studio 里编节拍，觉得比亲手做慢。平时靠耳朵和手感完成的操作，临时很难叫出名字。<br>FL Studio · *X · jadenarthurgray* · `SD-136`
 - **[在长视频里按视觉线索找一帧](https://www.macstories.net/stories/openais-skydive-redefines-computer-use-again/)** · 🟢 自述完成<br>媒体演示要求找出戴墨镜的人。Skydive 拖动进度条，首次找到后继续寻找，最后停在更清晰的一帧。<br>QuickTime Player · *MacStories · Federico Viticci* · `SD-114`
 - **[腾不出手时浏览视频](https://www.reddit.com/r/OpenAI/comments/1yl6idp/comment/19u559g5hmxvp/)** · 🟢 自述完成<br>评论者称自己双手被占用时会让 Skydive 滚动浏览网页视频，未交代搜索与播放细节。<br>Web video · *Reddit · YakAcceptable5635* · `SD-106`
-- **[▶ 重新用语音参与剪辑](https://www.youtube.com/watch?v=HyCI00V-rDA)** · 🟢 自述完成<br>OpenAI 官方体验片记录了 Steve Way 和导演 Danny Kurtzman 一起尝试语音剪辑的过程，片中没有提供剪辑速度对照。<br>Premiere Pro · *YouTube · OpenAI* · `SD-097` · [《I Love Me》片方署名的剪辑片段](https://x.com/THE_GOOD_BAD_X/status/2132643427216969999)
+- **[▶ 用语音参与剪辑，再看影片里的对话切换](https://www.youtube.com/watch?v=HyCI00V-rDA)** · 🟢 自述完成<br>OpenAI 的体验片记录了 Steve Way 和导演 Danny Kurtzman 一起尝试语音剪辑。片方另发的成片片段到 0:44 已能看到对话人物切换。无法据此判断每一刀由谁完成，也没有速度对照。<br>Premiere Pro · *YouTube · OpenAI* · `SD-097` · [《I Love Me》片方署名的剪辑片段](https://x.com/THE_GOOD_BAD_X/status/2132643427216969999)
 - **[▶ 让提示箭头只在需要时出现](https://www.youtube.com/watch?v=TJ3qG4S9fY0&t=1074s)** · 🟢 自述完成<br>演示者调整箭头的大小、角度和显示时长，随后在多个片段里复用说明气泡。<br>Filmora · *YouTube · AI共創イノベーション* · `SD-095`
 - **[▶ 剪掉静音段并补章节标题](https://www.youtube.com/watch?v=TJ3qG4S9fY0&t=613s)** · 🟡 部分完成<br>作者演示在 Filmora 中自动去静音、设计片头、增加章节字幕和转场。章节说明没有记录最终导出。<br>Filmora · *YouTube · AI共創イノベーション* · `SD-094`
 - **[▶ 播放圣诞老歌并放大歌词](https://www.youtube.com/watch?v=dR-TKhsj-Cw)** · ⚪ 结果未明<br>排完滑雪行程后，作者又要求打开 Spotify 播放圣诞老歌并放大歌词。原视频的计时只覆盖前面的日历操作。<br>Spotify · *YouTube · 學習玩家😊樂尼老師* · `SD-092`
@@ -415,14 +439,19 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 <a name="office"></a>
 
-## 办公与通信 · 54
+## 办公与通信 · 59
 
 - **[口述两周工时，复用旧模板交表](https://www.reddit.com/r/OpenAI/comments/1yl2aei/comment/19u4wa92r5n43/)** · 🟢 自述完成<br>用户口述跨两周的工时。按其描述，Skydive 复制上期 Excel、沿用命名规则、填表签名并按惯例拟信，用户按 Tab 确认发送。<br>Excel + email · *Reddit · britjumper* · `SD-104`
 - **[▶ 会议纪要转邮件草稿和日程](https://x.com/shota7180/status/2132650935478628674)** · 🟢 自述完成<br>作者称从提取任务、决定与期限到起草邮件、登记下次会议用时 35 秒。<br>Word + Gmail + Google Calendar · *X · shota7180* · `SD-029`
 
 <details>
-<summary><strong>展开其余 52 个案例</strong></summary>
+<summary><strong>展开其余 57 个案例</strong></summary>
 
+- **[▶ 把 Antigravity 教程从 Word 带到 Gemini Notebook](https://x.com/omercoskun_tech/status/2132593884941181094)** · 🟢 自述完成<br>0:53，Word 已有介绍模型、额度和成本的段落。2:51 能看到 Antigravity 的设置。5:07 打开 Gemini Notebook，5:39 出现以 Antigravity 教程为题的笔记本、一份来源和摘要。作者说明录屏剪过，未核对教程内容是否准确。<br>Google Antigravity + Word + Gemini Notebook · *X · omercoskun\_tech* · `SD-462`
+- **[▶ 让它排好一页文章，行距改了吗？](https://www.youtube.com/watch?v=cfagCgoDsCE&t=92s)** · 🟡 部分完成<br>1:32，WPS 里打开了一整页中文文章，Skydive 仍在操作。1:47，作者指出行距看起来没变。未核实后来有没有调好或保存。<br>WPS Office · *YouTube · oil-oil* · `SD-457`
+- **[Claude 还在审两份 PDF，人又追加了回信要求](https://www.learnwithmeai.com/p/skydive-and-claude-i-worked-on-a)** · 🟢 自述完成<br>作者说，助手把 WhatsApp 上的两份会前材料交给 Claude。审阅过程中他临时加了一项拟回信的要求，之后明确让助手发送，自己又复查了文件。没有据此推断商务结果。<br>WhatsApp + Claude + PDF · *Substack · Gencay · LearnAIWithMe* · `SD-445`
+- **[▶ 正文还没说完，Gmail 已经弹出发送提示](https://www.youtube.com/watch?v=Sp0hJxc1OcQ&t=118s)** · 🟡 部分完成<br>葡语作者说，自己要求发两份文件，正文还在口述，就看见 Gmail 提示邮件已发送。没有确认两份附件是否齐全，也没有收件方回执。<br>Gmail · *YouTube · Elber Domingos · IMPACTUS Academy* · `SD-442`
+- **[给一次出差订交通、住宿和租车，验证码由本人填](https://x.com/yusukeohtaki/status/2132853398462681137)** · 🟢 自述完成<br>作者称三项都已预订，验证码由自己输入。照片里能看到日航的预约详情。帖中另有把收据转交给行政的要求，没有证据表明已在 Slack 发送。<br>Japan Airlines + Travel booking · *X · yusukeohtaki* · `SD-428`
 - **[▶ 在演示站点寿司，看购物车变成配送地图](https://x.com/usutaku_channel/status/2132627904240755132)** · 🟢 自述完成<br>模拟站里，寿司 1,340 日元，加服务费 120 和配送费 220，合计 1,680。0:24 确认后，0:25 已跳到配送地图并显示预计送达时间。没有真实付款或配送。<br>Umai Eats · *X · usutaku\_channel* · `SD-416`
 - **[自己滚到问题句，边解释边按上下文改稿](https://x.com/cupcakevicyrhd/status/2132805545069576471)** · 🟢 自述完成<br>作者说，助手会滚到需要修改的地方，解释问题、给出替换方案，再顺着前后文修改。原帖没有说明用哪款编辑器，也没贴出改前改后全文。<br>Manuscript editor · *X · cupcakevicyrhd* · `SD-401`
 - **[▶ 为同一个发件人的邮件建过滤规则](https://www.youtube.com/watch?v=yHxK3k6es6Y&t=85s)** · 🟢 自述完成<br>作者在第二项测试的简介中说，助手在 Gmail 建了按发件人打标签的过滤器。没有披露匹配封数，也没说明后续来信是否持续生效。<br>Gmail · *YouTube · Rushi Shukla* · `SD-386`
@@ -448,12 +477,12 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 - **[▶ 用多屏做一份 Skydive 使用指南](https://x.com/ario/status/2132622350202122562)** · 🟢 自述完成<br>作者说全程免手操作，跨屏制作指南并发帖。原片主要展示成品，0:09 是工作流对照，0:52 已翻到第六页，共六页。<br>Multiple displays · *X · ario* · `SD-263`
 - **[▶ 直接在 Linear 页面复盘未结事项](https://x.com/theaaron/status/2132700600861417835)** · 🟢 自述完成<br>2:30 屏幕顶部出现复盘剩余工作的任务。3:15 页面上叠出待检查和可展示的内容。没有看到关闭工单。<br>Linear · *X · theaaron* · `SD-261`
 - **[查新赛季赛程，按主客场写进日历](https://www.axios.com/2026/12/15/openai-skydive-review-future-computing)** · 🟢 自述完成<br>Fried 说她让助手查金州女武神队刚公布的赛程，按太平洋时间添加比赛，区分主客场。文中没有逐场核对日历。<br>Web + Calendar · *Axios · Ina Fried* · `SD-252`
-- **[▶ 找出 ADP 单据，把 782 美元费用拆成四行](https://www.youtube.com/watch?v=mbeRalPfjo8)** · 🟢 自述完成<br>会计师 Hector Garcia 让它查找 ADP 的 PDF。3:37 费用表上可见附件和合计 782 美元的四行明细，4:25 又写入备注。随后回到首页，未展示独立对账。<br>QuickBooks Online · *YouTube · Hector Garcia CPA* · `SD-247`
+- **[▶ 查 ADP 单号，核对四笔费用是否合计 782 美元](https://www.youtube.com/watch?v=mbeRalPfjo8)** · 🟢 自述完成<br>2:02，在 QuickBooks 审计日志里搜索同一单号。4:41，基础费 158、按员工收取的处理费 456、考勤 96、季报与核对 72 美元，合计 782 美元，指针停在保存并关闭上。4:47 回到首页，未展示独立对账。<br>QuickBooks Online · *YouTube · Hector Garcia CPA* · `SD-247`
 - **[制作讲解 JEPA 的幻灯片](https://www.xiaohongshu.com/explore/6b20d460000000000401b6c6)** · 🟢 自述完成<br>Zager 说很快就拿到了成品，但觉得幻灯片过于简陋。原帖未评价讲解内容是否准确。<br>Presentation editor · *Xiaohongshu · Zager* · `SD-224`
 - **[▶ 让它做标着“防 AI”的测试](https://www.youtube.com/watch?v=fcrek1lgrFI&t=641s)** · ⚪ 结果未明<br>作者发现一份办公测试角落写着“AI-resistant”，于是让助手直接去做。现有说明没有交代分数，也没说是否通过。<br>Online test · *YouTube · Avenox* · `SD-208`
 - **[▶ 一边改幻灯片一边写博客](https://www.youtube.com/watch?v=tTJOMX8Z2hs&t=350s)** · 🟢 自述完成<br>作者让它在修改 PowerPoint 讲义设计的同时撰写 Naver 博客文章。Photoshop 登录和系统授权等步骤仍需本人完成。作者称文章已发布。<br>PowerPoint + Naver Blog · *YouTube · AI 겸임교수 이종범* · `SD-203`
 - **[▶ 发 KakaoTalk 消息并清空未读](https://www.youtube.com/watch?v=tTJOMX8Z2hs&t=302s)** · 🟢 自述完成<br>韩国作者首次试用时，用语音让它发送 KakaoTalk 消息，并把所有未读对话标为已读。<br>KakaoTalk · *YouTube · AI 겸임교수 이종범* · `SD-202`
-- **[▶ 在 Procore 填写施工文书](https://www.youtube.com/watch?v=fOp5dhU0GQg)** · 🟢 自述完成<br>建筑行业用户让它填写字段完整的 RFI、施工日志和工时卡，并在配电盘明细表中标出一行、关联到 RFI。<br>Procore · *YouTube · Rahul Vaishnav* · `SD-199`
+- **[▶ 在 Procore 练习项目里给图纸没标的管线写询问单](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=130s)** · 🟢 自述完成<br>2:10，Procore 明示这是学习用的测试项目。询问单写到开挖时发现图纸未标的地下管线，请对方说明如何处理。作者还提到施工日志、工时卡和配电盘明细，未核实真实项目提交。<br>Procore · *YouTube · Rahul Vaishnav* · `SD-199`
 - **[给多位客户发短信，实际没发出](https://www.reddit.com/r/ChatGPT/comments/1yl6mb1/questions_about_skydive/)** · 🔴 遇阻<br>用户让它给一批客户发短信。它快速切换标签和对话，看似逐条写好，但一条都没真正发出，内容也写得仓促。<br>Messaging · *Reddit · Bubbly\_Sort849* · `SD-179`
 - **[在微信里查看和发送消息](https://linux.do/t/topic/3362519)** · 🟢 自述完成<br>作者让它看看某位联系人最近在微信里发了什么，它几乎立刻给出结果；让它发消息，也马上完成。作者提到，Pro 200 的全部额度只够用约 10 小时。<br>WeChat for Mac · *LINUX DO · N70* · `SD-173`
 - **[核对教材压缩包，校订姓名后发送](https://note.com/samurai_worker/n/n3826b1752ac3)** · 🟢 自述完成<br>助手在 Discord 查找待回复的请求，保存并检查教材 ZIP，再将它附到回复中。作者亲自修改了姓名，明确同意后才让助手发送。<br>Discord + Codex + Finder · *note · 森本 洋平* · `SD-121`
@@ -482,15 +511,21 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 <a name="research"></a>
 
-## 检索与核对 · 39
+## 检索与核对 · 46
 
+- **[▶ 文件名里没有猫头鹰，能从 18 张缩略图里找到它吗？](https://x.com/shunchi_uu/status/2132685267614204087)** · 🟢 自述完成<br>Finder 里能看到 18 张动物插画。作者说原文件名里没有猫头鹰。0:30 猫头鹰缩略图被选中，接近 0:34 时，文件名已变成日语的「フクロウ.jpeg」。<br>Finder · *X · shunchi\_uu* · `SD-422`
 - **[▶ 扫完四家媒体头版，再追同一条 G20 新闻](https://x.com/fdaudens/status/2132574771564929112)** · 🟢 自述完成<br>0:38 华邮出现订阅提示，0:45 屏幕摘要逐条注明来源。接着打开卫报、BBC 和纽约时报的报道，1:48 按乌克兰、AI 和贸易三条线整理 G20 议题。没有核验报道本身的真伪。<br>BBC + The Guardian + The New York Times + The Washington Post · *X · fdaudens* · `SD-411`
-- **[家长先指认一张，再一起筛托儿所照片](https://note.com/trknhr/n/n4529e6d250ce)** · 🟡 部分完成<br>助手请家长挑一张参考照，指出孩子的位置，再帮忙筛选。家长发现漏了一张，要求补选。作者说此前用 Computer Use 和 Browser Use 做这件事都不太顺利。未提及购买。<br>Nursery photo gallery · *note · trknhr* · `SD-301`
-- **[从无署名截图找中文原帖](https://x.com/jukan05/status/2132693832068386900)** · 🟢 自述完成<br>用户称从一张无出处的中文帖子截图快速找到了原文。<br>Browser + screenshot · *X · jukan05* · `SD-040`
+- **[▶ 边看 CES 活动边改行程](https://www.youtube.com/watch?v=YLgachxBf2Q&t=224s)** · 🟡 部分完成<br>5:06 晓辉博士追问 AI House，5:30 排除 KPMG，5:42 改选 AI ROI。5:45 在 Excalidraw 看板的 1 月 6 日一栏已经能看到它，旁边保留票种待核和时段冲突的提示。这段是八倍速。<br>Chrome + Excalidraw · *YouTube · 晓辉博士* · `SD-248` · [作者同步版，5:45 看行程看板](https://x.com/xiaohuiyuan/status/2132799766807355847)
 
 <details>
-<summary><strong>展开其余 36 个案例</strong></summary>
+<summary><strong>展开其余 43 个案例</strong></summary>
 
+- **[▶ Gmail 和网盘都找不到，助手转向人要直链](https://prettycreativecompany.substack.com/p/chatgpt-now-drives-your-computer)** · 🟡 部分完成<br>0:09 查看 Gmail，0:12 打开 Google Drive 的共享列表，助手说还没看见目标，请人贴直链。0:15 镜头转到另一台运行 Jarvis 的电脑，又切回查找。没有展示找到文件或两台机器互传信息。<br>Gmail + Google Drive · *Substack · Shane · Pretty Creative Company* · `SD-453`
+- **[▶ 同一天从仁川到成田，大韩航空和济州航空差多少？](https://www.youtube.com/watch?v=h9cjkIrU-CA)** · 🟢 自述完成<br>JM 的开场章节明确比较两家航司。链接到这段原片的韩文观片记录说，助手报出同日单程济州航空便宜 17,600 韩元。差额来自该记录，没有独立复算或购票。<br>Korean Air + Jeju Air · *YouTube · JM* · `SD-434` · [韩文观片记录](https://itcollectors.com/chatgpt-skydive-how-to-use/)
+- **[▶ 把五天徒步行程画在海拔曲线上，再放进回信](https://x.com/OpenAI/status/2132557293476823050)** · 🟢 自述完成<br>OpenAI 官方剪辑里，1:01 打开俄勒冈海岸步道的路线页。1:20 海拔曲线下方有按天分色的安排。1:24 图表已放进邮件回复。未复核路线数字，未确认送达。<br>Oregon Coast Trail + Email · *X · OpenAI* · `SD-433`
+- **[比完几家拉面店的评价，再去 DoorDash 下单](https://x.com/timmakalinao/status/2132631295104565295)** · 🟢 自述完成<br>作者称助手用不到一分钟找店、比较 Google 评价并通过 DoorDash 下单，后来他吃到了面。一分钟指的是下单流程，到货用时没有披露。<br>Google Reviews + DoorDash · *X · timmakalinao* · `SD-431`
+- **[▶ 在客厅带孩子时，让助手边翻帖边归纳设计用法](https://x.com/yuzunose/status/2132805228193796438)** · 🟢 自述完成<br>作者说自己在客厅带孩子。0:04 和 0:43 画面里是不同帖子，1:23 浮窗列出 Figma、横幅制作、Photoshop 调整、Illustrator 缩略图等用法，还提醒并非严格横评。<br>X + Screen overlays · *X · yuzunose* · `SD-427`
+- **[▶ 同名搜索走偏，改了关键词再找频道](https://x.com/EeeeMOJapan/status/2132686459346010431)** · 🟢 自述完成<br>开头是 EeeeMO 主页。0:17 搜索结果指向其他同名内容，0:22 换词重搜，到 0:30 已经打开 EeeeAI 的频道页。作者说是助手自己重搜的。<br>Google Search + YouTube · *X · EeeeMOJapan* · `SD-423`
 - **[▶ 模拟订房和订机票，两个确认页用了同一编号](https://x.com/usutaku_channel/status/2132627904240755132)** · 🟢 自述完成<br>0:12 京都双床房出现确认页，0:16 东京飞札幌的航班也出现确认页。两次编号都是 TM-JOKE-0724，均为演示站模拟流程，没有真实预订。<br>TripMate · *X · usutaku\_channel* · `SD-415`
 - **[路线规划好后，口头切换交通方式](https://pcrookie.com/openai-skydive-guide/)** · 🟢 自述完成<br>阿正老師在开头和第五节记录了自己用 Google 地图规划路线，再用语音切换交通方式的经历。文章没有列出具体路线和各方案的预计到达时间。<br>Google Maps · *Blog · 阿正老師 · 軟體玩家* · `SD-406`
 - **[▶ 在 YouTube 检索，把链接一起留在 Excel 表里](https://www.youtube.com/watch?v=yHxK3k6es6Y&t=113s)** · 🟢 自述完成<br>第三段实测的简介写到，助手在 YouTube 查资料，整理成带链接的 Excel 表。并未逐个核验表内链接。<br>YouTube + Excel · *YouTube · Rushi Shukla* · `SD-387`
@@ -502,11 +537,11 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 - **[▶ 租车比价时查到结算页的含税总价](https://www.youtube.com/watch?v=MBM7soMfkBs&t=1251s)** · 🟢 自述完成<br>21:45 的 Model 3 结算页显示合计 355.23 美元，其中税费等为 42.25 美元。未见下单。<br>Turo · *YouTube · AI with Amit* · `SD-314`
 - **[▶ 从 Threads 找十条反馈，汇成马来语表格](https://www.youtube.com/watch?v=o4WhkoatqiM&t=135s)** · 🟢 自述完成<br>3:24 已有三条，5:31 的 Excel 表已有十条帖子，逐条列出账号、链接、相对时间和马来语摘要。部分账号重复。表尾说明取的是当时的 Top 排序。<br>Threads + Excel · *YouTube · Izzat Azizi* · `SD-307`
 - **[在移动的地图上给镰仓一日游编号](https://note.com/kousuke_nishino/n/n2535541400fe)** · 🟢 自述完成<br>作者说助手边移动地图边在图上标出 1 至 4 号站和行程，从东京出发，经咖啡馆后从镰仓站返程。时间为助手建议，未逐班核对。<br>Interactive map · *note · 西埜巧祐* · `SD-303`
+- **[家长先指认一张，再一起筛托儿所照片](https://note.com/trknhr/n/n4529e6d250ce)** · 🟡 部分完成<br>助手请家长挑一张参考照，指出孩子的位置，再帮忙筛选。家长发现漏了一张，要求补选。作者说此前用 Computer Use 和 Browser Use 做这件事都不太顺利。未提及购买。<br>Nursery photo gallery · *note · trknhr* · `SD-301`
 - **[▶ 在七个项目的混剪里找到巴黎地铁驾驶室](https://www.youtube.com/watch?v=Kd6LNibZPwg&t=139s)** · 🟢 自述完成<br>2:48 画面还是跑车，3:01 已停在原素材约第 27 秒的地铁驾驶室视角。作者还说取到了七个项目的起点，未逐一核实时间码。<br>Video player · *YouTube · Mehmet Eren Dikmen* · `SD-298`
 - **[搜到指定评论，再把这条回复发出来](https://www.reddit.com/r/OpenAI/comments/1ykvcc8/comment/19u4r5niddojk/)** · 🟢 自述完成<br>作者在原回复末尾补充，这条回复本身就是 Skydive 打开浏览器、进入 Reddit、找到指定评论后发出的。用时不到 15 秒是作者自述。<br>Reddit + Browser · *Reddit · frandromedo* · `SD-283`
 - **[▶ 按作者找何同学的视频，再尝试复现](https://www.bilibili.com/video/BV1etUuzREV4)** · 🟡 部分完成<br>作者说自己用语音让 Skydive 和 GPT-6.3 Astra 找到何同学的视频，看完后尝试复现。简介没有区分两者的分工，也没有核对成品相似度。<br>Web video + GPT-6.3 Astra · *Bilibili · 冶承w* · `SD-278`
 - **[▶ 在虚拟显示器上连续查两类资料](https://x.com/AntoineRSX/status/2132675972021592140)** · 🟢 自述完成<br>1:09 浏览器显示内容自动化工具的比较文章。到 2:06 已切到 CoinGlass 持仓页面，旁边出现摘要。原片没有逐项核对数字。<br>Virtual display + Browser + CoinGlass · *X · AntoineRSX* · `SD-260`
-- **[▶ 边看 CES 活动边改行程](https://www.youtube.com/watch?v=YLgachxBf2Q&t=224s)** · 🟡 部分完成<br>5:06 晓辉博士追问 AI House 是什么，5:30 排除 KPMG，5:42 又要求加入一场讨论 AI 投入回报的活动。能看到改选过程，未见最终的 XMind 行程。<br>Chrome + XMind · *YouTube · 晓辉博士* · `SD-248`
 - **[▶ 在两天的 Slack 消息里挑一条值得看的链接](https://x.com/danshipper/status/2132552072709206345)** · 🟢 自述完成<br>Dan Shipper 分享的 Every 演示里，搜索一度没有结果。1:05 按频道、日期和链接筛出三条消息，1:09 框出其中一条，并在消息旁解释为何推荐。<br>Slack · *X · danshipper* · `SD-245`
 - **[▶ 在气象厅日表里用两种颜色圈出最高气温](https://www.youtube.com/watch?v=JoQ96MHe6tA&t=86s)** · 🟢 自述完成<br>作者用日文打字下指令。2:32 放大了东京 2025 年 8 月的两行数据，蓝圈标出 10 日的 27.7°C，红圈标出 30 日的 38.5°C。两项与气象厅原表一致，等待片段有剪辑。<br>Chrome + Japan Meteorological Agency · *YouTube · inforkus · fla* · `SD-244`
 - **[▶ 地图查完，回头看卖方调查有没有进展](https://www.youtube.com/watch?v=y3-hv8zXMJg&t=676s)** · 🔴 遇阻<br>主持人从地图切回按街区统计房源的表格。他说在做其他操作的这段时间，先前交代的卖方调查没有推进。<br>SUUMO + Google Sheets · *YouTube · 不動産会社のためのAI活用TV* · `SD-243`
@@ -527,6 +562,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 - **[从历史会话取文件交叉复核](https://x.com/jkubicki/status/2132604862269378727)** · 🟢 自述完成<br>作者称它调出历史文档、展示来源并上传给 Gemini 请求质检，未说明审查是否正确。<br>ChatGPT + Gemini · *X · jkubicki* · `SD-043`
 - **[▶ 识别找不齐的文件](https://x.com/xixi122098/status/2132656397666103351)** · ⚪ 结果未明<br>原帖设了找四份文件的陷阱，明确说交齐反而会失败，未给最终结果。<br>File manager · *X · xixi122098* · `SD-042`
 - **[追查 3 美元账单](https://x.com/zhuangsmemo/status/2132687657113440597)** · 🟢 自述完成<br>作者说查到了费用来源，没有披露实际工作流或费率。<br>GitHub Actions · *X · zhuangsmemo* · `SD-041`
+- **[从无署名截图找中文原帖](https://x.com/jukan05/status/2132693832068386900)** · 🟢 自述完成<br>用户称从一张无出处的中文帖子截图快速找到了原文。<br>Browser + screenshot · *X · jukan05* · `SD-040`
 
 </details>
 
@@ -534,22 +570,23 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 <a name="data"></a>
 
-## 数据与分析 · 22
+## 数据与分析 · 23
 
 - **[▶ 口头改房价区间，地图上成片的县随之消失](https://x.com/kyle_e_walker/status/2132592022380745062)** · 🟢 自述完成<br>1:12 在 Positron 里用 R 的 tidycensus 读取美国社区调查 2024 年五年期估算。2:26 出现各县住房价值中位数地图。2:40 调整区间后大片县被筛掉，4:24 悬停可见堪萨斯州巴特勒县。未独立复算数据。<br>Positron + R + tidycensus · *X · kyle\_e\_walker* · `SD-410`
 - **[▶ 在留存曲线上指出观众在哪里离开](https://x.com/fumanpnp/status/2132620358641713202)** · 🟢 自述完成<br>4:18 助手在曲线旁标出第 30 秒还有 58.7% 的观众，平均观看时长为 7 分 35 秒，比平常长 40 秒。它也指出，现有数字不足以确定原因。<br>YouTube Studio · *X · fumanpnp* · `SD-326`
 - **[▶ 两笔车费一样，靠票号辨重复](https://www.youtube.com/watch?v=m5YPCq76aUQ&t=87s)** · 🟢 自述完成<br>两笔车费都是 2,400 日元，票号不同，都要保留。1:56 的结算只排除了重复的 R901 和一笔个人消费，三人平分 34,500 日元，每人 11,500 日元。<br>Apple Numbers · *YouTube · AGIラボ* · `SD-237`
 
 <details>
-<summary><strong>展开其余 19 个案例</strong></summary>
+<summary><strong>展开其余 20 个案例</strong></summary>
 
+- **[▶ 在 Google Sheets 里做视频跟踪表和资金计划](https://www.youtube.com/watch?v=B0ORCHd6VBM&t=552s)** · 🟢 自述完成<br>同一章节里，作者说自己让助手制作了视频跟踪表和资金计划。简介没有给出可复核的公式或数据，两份表按这一轮操作记录。<br>Google Sheets · *YouTube · Vaibhav Sisinty* · `SD-440`
 - **[三张收据，既有日本年号，又有两种税率](https://ai-data-base.com/archives/165339)** · 🟢 自述完成<br>AIDB 编辑部用三张虚构收据测试，逐格对照 PDF、Numbers 和 CSV。年号换算、8% 与 10% 税额汇总及合计 48,654 日元均相符。82 秒从新建表格算到导出 CSV，没计入打开文件的时间。<br>Apple Numbers + PDF · *Blog · AIDB編集部* · `SD-359`
 - **[▶ 从搜索找到落语频道，切进后台看观众年龄](https://x.com/aiclass_g2/status/2132649927335665822)** · 🟢 自述完成<br>0:34 搜到日本落语频道，0:45 切到 YouTube Studio，0:55 近 28 天受众面板里，65 岁以上一栏显示 51.5%。未见导出。<br>YouTube + YouTube Studio · *X · aiclass\_g2* · `SD-347`
 - **[培训预算临时砍两成，哪间会议室还能租？](https://note.com/lucky_fox8724/n/ncc26478345a3)** · 🟢 自述完成<br>模拟 30 人培训，Codex 先查价备表，Skydive 填入 15 格公式。预算降到 8 万日元后，它第一次没找到表。重试后仅 D 室符合预算，含教材估算 74,400 日元，余 5,600 日元。A14 里写了请示能否查空房的草稿，未发送。<br>Google Sheets + Codex · *note · GenLab所長* · `SD-302`
 - **[▶ 查一周天气，做图导出 PDF，再标出指定日期](https://www.bilibili.com/video/BV1HDUTzwE7p?t=257)** · 🟢 自述完成<br>按作者章节，4:17 查天气填表，5:03 在 Excel 制图，6:19 导出 PDF，6:39 在 PDF 上标出指定日期。作者剪掉了部分联网等待。<br>Excel + PDF · *Bilibili · Rico的AI搞钱指南* · `SD-272`
 - **[▶ 在网页上用测试数据拟合模型](https://x.com/jonas_eschmann/status/2132588702560117086)** · 🟢 自述完成<br>作者让助手在自己开发的系统辨识工具中处理测试数据。0:19 可见参数面板，0:35 散点图上出现拟合线。视频没有验证拟合精度，也没有操控实物。<br>sysid.tools · *X · jonas\_eschmann* · `SD-250`
 - **[▶ 语音指挥在 TradingView 上画线](https://www.youtube.com/watch?v=0Wa6txiaHvY&t=74s)** · 🟢 自述完成<br>作者用语音让它在 TradingView 的行情图上画线。<br>TradingView · *YouTube · 旁白君 AI 实验室* · `SD-210`
-- **[▶ 量取房间面积并起草投标文件](https://www.youtube.com/watch?v=fOp5dhU0GQg)** · 🟢 自述完成<br>助手自行打开工程量计算软件量取一个房间，随后做出方案、预算表和投标函；测量与数字未经核对。<br>Takeoff software + documents · *YouTube · Rahul Vaishnav* · `SD-200`
+- **[▶ 量完房间，转到 Canva 挑投标方案模板](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=880s)** · 🟢 自述完成<br>作者提到量取房间、编制预算和起草投标函。14:40，Canva 打开模板页，助手当前任务是制作商业方案。这个画面无法证明已经完成投标文件，尺寸和报价也未经核验。<br>Takeoff software + Canva · *YouTube · Rahul Vaishnav* · `SD-200`
 - **[▶ 把播放量写进文档，再换数据源](https://www.youtube.com/watch?v=XiEGjUuuzh8&t=300s)** · ⚪ 结果未明<br>作者让它把 YouTube 播放量写入 Google 文档，5:32 转到 X。章节说明没有交代两边数据的复核情况。<br>YouTube + Google Docs · *YouTube · Brock Mesarich* · `SD-158`
 - **[▶ 在审计底稿里追问黄色单元格](https://x.com/lindenxma/status/2132727866882466001)** · 🟢 自述完成<br>Linden 开发者称用 358 份文件生成六份底稿。约 0:52，演示者指名让它点开黄色单元格复核。底稿内容未经独立审计。<br>Linden · *X · lindenxma* · `SD-130`
 - **[▶ 按曝光量整理近 14 天的帖子](https://www.youtube.com/watch?v=2lDQHLyMngI&t=444s)** · 🟢 自述完成<br>作者要求汇总近 14 天的帖子。助手从 X 导出 CSV，按曝光量排序后贴入已打开的 Google 文档。演示未能确认是否有漏项。<br>X Analytics + CSV + Google Docs · *YouTube · Peter Yang* · `SD-125`
@@ -561,7 +598,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 - **[跨月统计会议数](https://news.ycombinator.com/item?id=50897696)** · 🟢 自述完成<br>评论者说不到一分钟拿到十二月与二月会议数，未独立核对准确性。<br>Calendar · *Hacker News · neom* · `SD-052`
 - **[▶ 复盘频道播放量推荐选题](https://x.com/Ishansharma7390/status/2132717594612474016)** · ⚪ 结果未明<br>作者让助手分析最近 30 条视频的播放量并推荐选题。长版 9:52 要求按主题作图，10:31 他读出不同选题的平均播放量对比。没有验证推荐效果。<br>YouTube · *X · Ishansharma7390* · `SD-051` · [按选题重新整理频道数据](https://www.youtube.com/watch?v=ufDPeZyYPAo&t=451s)
 - **[▶ 做模拟收购估值并制作演示](https://x.com/murphy_rj/status/2132701306456285299)** · 🟢 自述完成<br>用户说生成了 DCF 表、找了模板并做出幻灯片，未证明模型或假设正确。<br>Google Sheets + Slides · *X · murphy\_rj* · `SD-050`
-- **[▶ 从明细生成可重算看板](https://x.com/shotaro_hara/status/2132676220924154015)** · 🟢 自述完成<br>作者估计花约 4 分钟，不含保存。公式和图表就位，作者抽查的汇总数都吻合。<br>Excel · *X · shotaro\_hara* · `SD-049`
+- **[▶ 把四项成本相加，再核一遍看板毛利](https://x.com/shotaro_hara/status/2132676220924154015)** · 🟢 自述完成<br>4:21 能看到 Excel 公式。4:39，虚构建筑公司看板的四项成本合计 19,809 万日元，销售额 27,760 万。相减得到毛利 7,951 万，毛利率约 28.6%，与看板一致。这里只核对了画面上的数值。<br>Excel · *X · shotaro\_hara* · `SD-049`
 
 </details>
 
@@ -569,16 +606,17 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 <a name="development"></a>
 
-## 开发与测试 · 29
+## 开发与测试 · 30
 
+- **[▶ 41 个单测都过了，倒计时响了却找不到停止键](https://x.com/VaibhavSisinty/status/2132872081692098583)** · 🟢 自述完成<br>Claude Code 报告 41 个单测通过。Skydive 试了十秒倒计时，响铃后只见黑条，按 Esc 也没用。0:28 它把问题反馈给 Claude Code。0:39 复测时出现重复和停止按钮，0:40 弹窗消失。片子有加速，未核实铃声是否停止。<br>Claude Code + Clock Replica · *X · VaibhavSisinty* · `SD-420`
 - **[▶ 切换设置分类，怎么还停在上一页的滚动位置？](https://x.com/shinshin86/status/2132667225958158672)** · 🟢 自述完成<br>0:53 四组界面建议分列在虚拟主播两边。1:50 浮层指出切换设置类别会保留旧的滚动位置，新页面标题可能已经滑到屏幕外。演示没有测试实际发送或对外连接。<br>AITuber OnAir + Chrome · *X · shinshin86* · `SD-402`
-- **[▶ 隔着远程桌面搭 Unreal 场景，再把角色跑起来](https://www.youtube.com/watch?v=eKB8LNV_Qdk&t=138s)** · 🟢 自述完成<br>2:26 的八倍速片段选用第三人称模板，场景里出现篝火和石块。2:55 角色在跑，3:14 已站到巨石旁，作者双手摊开。实际是 Mac 连到 Windows 桌面。<br>Chrome Remote Desktop + Unreal Engine · *YouTube · CuriAWEsity - The Awe in Curiosity* · `SD-342`
 - **[回归检查搜 UI 时还会不会命中 build](https://github.com/pristren/skydive-codex-workflow-library#a-search-fix-from-this-build)** · 🟢 自述完成<br>Codex 报告并修复了误匹配。随后 Skydive 实搜 UI，只见界面审查卡片，没有误选含 Build 的教案。它还在约 400 像素宽的窗口里点开了 Checks。三套建议工作流没有实际跑过。<br>Local web app + Codex · *GitHub · pristren* · `SD-266`
 
 <details>
-<summary><strong>展开其余 26 个案例</strong></summary>
+<summary><strong>展开其余 27 个案例</strong></summary>
 
 - **[▶ 查完一个测试报错，把三条条件路径画出来](https://x.com/Atsushi07311/status/2132688399241036231)** · 🟡 部分完成<br>作者说这是用于验证的报错场景。0:01 先出现标题，0:06 画面列出三条路径，0:10 底部已有三栏总结。没有展示修复验证。<br>Diagnostic diagram · *X · Atsushi07311* · `SD-374`
+- **[▶ 隔着远程桌面搭 Unreal 场景，再把角色跑起来](https://www.youtube.com/watch?v=eKB8LNV_Qdk&t=138s)** · 🟢 自述完成<br>2:26 的八倍速片段选用第三人称模板，场景里出现篝火和石块。2:55 角色在跑，3:14 已站到巨石旁，作者双手摊开。实际是 Mac 连到 Windows 桌面。<br>Chrome Remote Desktop + Unreal Engine · *YouTube · CuriAWEsity - The Awe in Curiosity* · `SD-342`
 - **[给 Amp 多加按钮文字和命令别名，会更好用吗？](https://x.com/sqs/status/2132768300996165922)** · 🟢 自述完成<br>开发者说在 macOS 上逐项测试了按钮文字、命令面板别名等改动，最大的收益也只省了几次按键。原帖附截图，未给出整体速度对比。<br>Amp for Mac · *X · sqs* · `SD-331`
 - **[▶ 口述一个算法学习页，打开树结构演示再改颜色](https://x.com/arsh_goyal/status/2132847106742460514)** · 🟢 自述完成<br>3:57 作者想要一个学算法的页面，6:01 Codex 里能看到需求。8:33 AlgoLab 页面显示树结构，9:03 又要求把绿色换成蓝色。未见正式部署或答题判分。<br>Codex + AlgoLab · *X · arsh\_goyal* · `SD-318`
 - **[▶ 本地行情页跑起来了，中间的图表却没加载](https://www.youtube.com/watch?v=TYDvIBzKsSs&t=287s)** · 🟡 部分完成<br>4:47 可以看到行情条和西班牙股票列表，但 TradingView 面板提示 IBEX 35 在此不可用。没有核实后续是否修复。<br>Browser + TradingView · *YouTube · Globalcobots AI* · `SD-315`
@@ -601,9 +639,9 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 - **[▶ 新建会话并传入指令](https://x.com/shupeiman/status/2132704174001500580)** · 🟢 自述完成<br>用户说从说完话到在新会话发出日文测试词约 6 秒。<br>Claude Code · *X · shupeiman* · `SD-059`
 - **[生成控制应用再用语音验收](https://x.com/dakdevs/status/2132729796702687366)** · 🟢 自述完成<br>作者称指挥编码工具做出 Mac 控制应用，随后能通过语音控制 Apple TV。<br>T3 Code + Apple TV · *X · dakdevs* · `SD-058`
 - **[▶ 开发后换阵营试玩并评估平衡](https://x.com/turtleand_world/status/2132714985482530882)** · 🟢 自述完成<br>作者说同一助手参与开发后又玩了双方并尝试不同策略，未提供平衡性统计。<br>Marchwire · *X · turtleand\_world* · `SD-057`
-- **[▶ 接收测试任务并回到原会话报告](https://x.com/EnviousLabs/status/2132688899231437136)** · 🟢 自述完成<br>演示者称 Claude Code 下达任务，Skydive 操作应用后把测试报告写回同一对话。<br>Claude Code + app under test · *X · EnviousLabs* · `SD-056`
+- **[▶ 测完润色开关，回到 Claude Code 核对设置是否还原](https://x.com/EnviousLabs/status/2132688899231437136)** · 🟢 自述完成<br>2:50，助手回到同一对话，报告切换并还原了 Faster polish，没有试听写。3:18，Claude Code 报告设置与测试前一致。随后它说四条观察与代码相符，滚动问题还需要现场复核。<br>Claude Code + EnviousWispr Local · *X · EnviousLabs* · `SD-056`
 - **[用模糊目标测试产品易用性](https://x.com/arhansinghal/status/2132736592934821994)** · 🟢 自述完成<br>作者刻意只给目标，观察它走错入口和找不到按钮的位置，用来发现界面摩擦。<br>App under test · *X · arhansinghal* · `SD-055`
-- **[▶ 只看界面找 Bug 并录屏](https://x.com/coopernusbaum/status/2132695508145590569)** · ⚪ 结果未明<br>作者让它像用户一样操作并录屏，称视频已上传，文字没交代具体缺陷是否复现。<br>App under test + screen recording · *X · coopernusbaum* · `SD-054`
+- **[▶ 文件已验证 1 个，导出按钮怎么显示 0？](https://x.com/coopernusbaum/status/2132695508145590569)** · 🟡 部分完成<br>0:06，VODForge 文件检查显示 1 个已验证。0:17，播放列表显示 7 个未验证，导出 M3U8 的按钮却显示 0。助手圈出了疑点。两个视图的计数口径可能不同，尚未证实是缺陷。<br>VODForge · *X · coopernusbaum* · `SD-054`
 
 </details>
 
@@ -611,14 +649,19 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 <a name="desktop"></a>
 
-## 桌面操作 · 44
+## 桌面操作 · 49
 
 - **[▶ 隔着 iPhone 镜像，把五个通信应用归进同一文件夹](https://x.com/heystefan_/status/2132701670610215242)** · 🟢 自述完成<br>0:13 在镜像主屏长按 Viber，0:20 拖动 Slack。0:25 打开的文件夹里能看到 WhatsApp、Viber、Messenger、Slack 和信息共五个图标。<br>iPhone Mirroring · *X · heystefan\_* · `SD-355`
 - **[把语音状态放到桌面实体显示屏上](https://github.com/ddrager/dive-bar)** · 🟢 自述完成<br>开发者展示用实体按键控制语音，附待机和启用时的实机画面。低额度警告使用模拟数据。<br>BUSY Bar + Dive Bar · *GitHub · ddrager* · `SD-165`
 
 <details>
-<summary><strong>展开其余 42 个案例</strong></summary>
+<summary><strong>展开其余 47 个案例</strong></summary>
 
+- **[会话里学会用 Raycast，重新开始后又忘了](https://substack.com/@danielsemperepico/note/c-413506002)** · 🟡 部分完成<br>作者说，同一会话里助手会沿用 Raycast 启动应用。新会话里，Raycast 启动和 AltTab 切窗的要求都被忘掉，红色大字标注也恢复成黑白。只记录这一位用户的观察。<br>Raycast + AltTab · *Substack · Daniel Sempere Pico* · `SD-452`
+- **[接完电话，耳机切回 Mac 了，助手却听不见](https://substack.com/@danielsemperepico/note/c-413506002)** · 🔴 遇阻<br>作者说，电话结束后 AirPods 已经切回电脑，Skydive 却没有继续接收他说的话。没有定位问题发生在音频链路的哪一段，也没有说明如何恢复。<br>AirPods + Mac · *Substack · Daniel Sempere Pico* · `SD-451`
+- **[测速时 Chrome 卡住，换 Safari 读到结果](https://x.com/adonis_singh/status/2132567796592812177)** · 🟢 自述完成<br>作者说，助手在 Fast.com 测速时 Chrome 卡住了，于是自己换用 Safari，终于拿到读数。原帖没有披露网速或对照测试。<br>Fast.com + Chrome + Safari · *X · adonis\_singh* · `SD-449`
+- **[▶ 找到自己的视频，跳过广告再调成两倍速](https://www.youtube.com/watch?v=h9cjkIrU-CA&t=180s)** · 🟢 自述完成<br>JM 在章节中列出找自己的视频、跳过广告和调播放速度。韩文观片记录也写到以两倍速播放。这里记录播放器操作，不涉及频道后台。<br>YouTube · *YouTube · JM* · `SD-435` · [韩文观片记录](https://itcollectors.com/chatgpt-skydive-how-to-use/)
+- **[▶ Mac 上镜像 Android，网页报错后又回到扫雷](https://x.com/riku720720/status/2132655185625563298)** · 🟡 部分完成<br>开头能看到安卓手机画面映在 Mac 上。0:14 搜 2048，0:44 已有 16 和 8 的方块。1:00 浏览器报错，1:20 又出现扫雷。原帖没说明用了哪种连接方式。<br>Android screen mirroring + 2048 + Minesweeper · *X · riku720720* · `SD-425`
 - **[让助手自己去找 ChatGPT 用量页面](https://pcrookie.com/openai-skydive-guide/)** · 🟢 自述完成<br>阿正老師在实测部分写到，助手按要求找到了 ChatGPT 的用量信息。没有给出具体数字，不能用来估算此次操作消耗。<br>ChatGPT · *Blog · 阿正老師 · 軟體玩家* · `SD-407`
 - **[给打印机排障，关掉 Wi-Fi 却把自己断开了](https://x.com/watakushi_ame/status/2132630721961578642)** · 🟡 部分完成<br>用户让助手排查 Mac 连不上打印机的问题。助手关了 Wi-Fi，自己的连接也断了。用户说手动重开 Wi-Fi 后恢复了，没有展示试打印。<br>macOS Wi-Fi + Printer · *X · watakushi\_ame* · `SD-400`
 - **[▶ 让手机里的 Claude 做小组件，中途先去检查更新](https://www.youtube.com/watch?v=ufDPeZyYPAo&t=1176s)** · 🟡 部分完成<br>作者让助手在手机上向 Claude 提需求。20:21 转去 App Store 查版本，20:44 他说已更新，21:02 又回到小组件需求。没有核实小组件已安装可用。<br>Claude + App Store + iPhone Mirroring · *YouTube · Ishan Sharma* · `SD-382`
@@ -668,20 +711,28 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 <a name="games"></a>
 
-## 游戏与操控 · 51
+## 游戏与操控 · 60
 
-- **[▶ 随画面逐步成形修正猜测](https://x.com/altryne/status/2132623125582164135)** · 🟢 自述完成<br>0:08 输入的是酒杯。两秒后，画面多了几笔，答案改成沙漏。0:12 游戏显示答对。<br>Drawize · *X · altryne* · `SD-073`
+- **[▶ 只剩两颗心，切水桶灭火](https://x.com/ValsAI/status/2132620448202637597)** · 🟢 自述完成<br>0:04 画面已起火，0:05 快捷栏切到水桶。还没到 0:06 水就铺开，火消失时只剩两颗心。0:09 血量开始恢复。这是片内时间，不能当作模型延迟。<br>Minecraft · *X · ValsAI* · `SD-448`
+- **[▶ 最后一处藏在哪？人给提示才找齐](https://gall.dcinside.com/mgallery/board/view/?id=ai_utilize&no=248167)** · 第 2 段 · 🟡 部分完成<br>看原帖第二段。0:45 第五关找到 12 处，误点出现红叉。第六关 1:18 和 1:24 都是 14/15，1:28 达到 15/15。作者说切成全屏后仍给了最后一两处提示，无法逐项判断是谁找的。<br>Spot the Diff · Dream Style · *DC Inside · Beatz* · `SD-455`
 - **[▶ 穿过移动的蓝点阵](https://x.com/sir_lemmings/status/2132713458151903379)** · 🔴 遇阻<br>要把红色方块送到另一端。约 1:06，失败次数已到五次。作者说这次一直没过第一关。<br>The World’s Hardest Game · *X · sir\_lemmings* · `SD-129`
 
 <details>
-<summary><strong>展开其余 49 个案例</strong></summary>
+<summary><strong>展开其余 57 个案例</strong></summary>
 
+- **[连玩六种小游戏，变色、按键和踩点各得几分？](https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1611717)** · 🟢 自述完成<br>玩家贴出的结算图显示综合 51 分。变色反应 438 毫秒，QWER 按键平均每键 383 毫秒，节拍误差 34 毫秒。三项计分口径不同，没有连续操作录像或输入日志，不能当作模型延迟。<br>Gamer Physical Clinic · *DC Inside · ㅇㅇ* · `SD-460`
+- **[▶ 苦力怕突然爆炸，残血时先放床设重生点](https://x.com/MrTacticalX/status/2132605060572230111)** · 🟢 自述完成<br>14:31 苦力怕爆炸，血量掉到约四颗心。14:49 放下床，14:54 游戏提示重生点已设置，角色正在吃羊肉。15:00 血量回满。这一集只看到脱险，未通关。<br>Minecraft · *X · MrTacticalX* · `SD-458`
+- **[▶ 按钮动画没播完就想点，最后一轮打了多少分？](https://x.com/banteg/status/2132811313403576494)** · 🟢 自述完成<br>作者称这局通关，助手有时在按钮动画结束前就尝试点击。18:54 目标是 300,000，19:14 第 27 轮显示 667,475 分，随后出现结算提示。没有输入日志可以确定点击时刻。<br>Balatro · *X · banteg* · `SD-456`
+- **[▶ 角色还在等复活，团队已经赢了](https://x.com/huntertcarver/status/2132628288170565943)** · 🟢 自述完成<br>开头选择盖伦。43:40 生命值归零，复活倒计时 47 秒。44:03 出现胜利画面时，倒计时还剩 24 秒。作者说整局由助手操作，后期战斗越来越跟不上。不能据此说它带队取胜或证明全程没有人工介入。<br>League of Legends · *X · huntertcarver* · `SD-447` · [作者复盘后期战斗](https://x.com/huntertcarver/status/2132628964724424949)
+- **[放错一位乘客后先查玩法，再试时关上电梯门](https://x.com/watakushi_ame/status/2132874135340749153)** · 🟢 自述完成<br>作者说，第一轮助手把第二只怪物放进了电梯，随后主动翻看玩法。重试时，它在同一处把怪物挡在门外。没有完整通关录像。<br>Fiftieth Floor · *X · watakushi\_ame* · `SD-430`
+- **[▶ 隔着 Xbox 远程画面，重试几分钟才翻过尖刺房间](https://x.com/n_mltiksu/status/2132759281040847146)** · 🟢 自述完成<br>3:39 和 6:37 角色还在同一个冰室的下方。7:18 到达左上的高台，7:30 进入有草莓的新房间。作者说用的是键盘映射手柄，只能确认过了这一段。<br>Xbox Remote Play + Celeste · *X · n\_mltiksu* · `SD-426`
+- **[▶ 同一盘棋，人戴头显捏棋子，助手在 Mac 上点格子](https://x.com/h4nkdog/status/2132846356817485995)** · 🟢 自述完成<br>0:22 客厅出现棋盘。作者在原站说，他戴着 Quest 捏起棋子，助手在 Mac 应用里点格子。他说自己 42 步后输了。短片没有展示完整棋局。<br>Meta Quest + WebXR + Chess · *X · h4nkdog* · `SD-418` · [作者复盘](https://skydive.h4nk.com/)
 - **[▶ 车还在往前开，口头纠偏来得及吗？](https://x.com/KCG3D/status/2132619506459787302)** · 🟡 部分完成<br>2:06 车辆静止，2:15 作者已举起双手，车开过路口。2:31 左轮骑上隔离带边缘，2:34 冲到右侧，游戏显示撞墙。片段没有抵达目的地。<br>Quito Drive · *X · KCG3D* · `SD-408`
 - **[▶ 一分钟快棋，算两盘里平均每步用时](https://www.youtube.com/watch?v=-YaX5E6_iJQ&t=311s)** · 🟢 自述完成<br>在 Meshy 赞助的对比中，作者统计 Skydive 两局棋平均每步 2.91 秒。这个数字是整步耗时，不能用于推算模型延迟或胜率。<br>Chess.com · *YouTube · JC BuenaVentura* · `SD-394`
 - **[▶ 打字赛跑完第一，成绩入榜还要再过一关](https://www.youtube.com/watch?v=Xq9wCSB9Mf8&t=1245s)** · 🟡 部分完成<br>21:16 游客结算页显示第一，每分钟 113 词、准确率 100%。网站还要求另做打字测试才会记录分数。没有证据表明成绩已正式入榜。<br>TypeRacer · *YouTube · Akshay Saini* · `SD-389`
 - **[▶ 先看阵容攻略，再听人指挥打到第二](https://www.youtube.com/watch?v=PMIqurhGkOI&t=333s)** · 🟢 自述完成<br>5:55 打开 Mobalytics 的阵容攻略，6:12 匹配到普通对局，Nimrod 全程口头指导。13:58 结算显示第二名，本局八人。作者说明，朗读助手文字回复的语音是后期加的。<br>Mobalytics + Teamfight Tactics · *YouTube · Nimrod* · `SD-345` · [Nimrod 的完整对局与配音说明](https://www.youtube.com/watch?v=UhvI0QAg4No)
 - **[▶ 扫雷时追问哪格能点，转眼要求开到最快](https://www.youtube.com/watch?v=h9cjkIrU-CA&t=401s)** · 🔴 遇阻<br>7:24 JM 追问数字 3 旁的不确定格。7:39 要求提到最高速，8:04 说这局输了，随后喊停。这些片段不能证明提速导致了失败。<br>Minesweeper · *YouTube · JM* · `SD-335`
-- **[开局前回头改自定义难度，再玩一小时《博德之门 3》](https://news.ycombinator.com/item?id=50906047)** · 🟢 自述完成<br>玩家说助手经 GeForce NOW 玩了一小时。跟帖附的复盘写到，开局前先返回自定义难度，再纠正单存档选项。复盘按笔记等材料整理，缺少完整录像。<br>GeForce NOW + Baldur’s Gate 3 · *Hacker News · mtklein* · `SD-332` · [玩家整理的对话记录](https://gist.github.com/mtklein/2f0c84c25202bc872beb7d8a2af04ba0)
+- **[开局前回头改自定义难度，再玩一小时《博德之门 3》](https://news.ycombinator.com/item?id=50906047)** · 🟢 自述完成<br>玩家说开局前纠正了难度和单存档选项。玩到对话时，玩家点名要选某句，助手却说听到前已选了第一项。证据是事后重建的记录，没有完整录屏或延迟测量。<br>GeForce NOW + Baldur’s Gate 3 · *Hacker News · mtklein* · `SD-332` · [玩家整理的对话记录](https://gist.github.com/mtklein/2f0c84c25202bc872beb7d8a2af04ba0)
 - **[用录像和游戏内两套时钟复盘一场败局](https://github.com/anneheartrecord/skydive-eval/tree/main/littlewargame)** · 🔴 遇阻<br>作者公布的截图中，人口从 29 降到 13，金币却从 115 涨到 630。录像 8:03 出现败北画面，游戏时钟是 7:28。只记录了一局对战默认电脑的结果。<br>Little War Game · *GitHub · anneheartrecord* · `SD-290`
 - **[末波提示出现了，什么时候才算赢？](https://github.com/anneheartrecord/skydive-eval/blob/main/events.csv)** · 🟢 自述完成<br>作者直接跳到常青之塔第 100 层。录像事件表记录了 6:38 的末波提示，11:24 还没奖杯，11:25 金杯才出现，剩 50 阳光。只有这一局记录。<br>Plants vs. Zombies · *GitHub · anneheartrecord* · `SD-289`
 - **[▶ 定级赛拿到第一，也漏捡了被挡住的法球](https://www.bilibili.com/video/BV1AxUKz8E4u)** · 🟢 自述完成<br>作者称只测了一局定级赛，全程语音指挥，结果第一。也记录了法球被挡漏捡和选秀延迟。单局结果不能代表稳定水平。<br>TFT mobile · *Bilibili · 重华Soren* · `SD-276`
@@ -723,6 +774,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 - **[▶ 在地形变化时寻找钻石](https://x.com/EthanClinick/status/2132602105131311249)** · 🔴 遇阻<br>作者说它一直向下挖，掉进洞穴导致角色死亡，未找到目标。<br>Minecraft · *X · EthanClinick* · `SD-076`
 - **[跨难度对弈](https://x.com/dnk115wtk/status/2132735128762036677)** · 🟡 部分完成<br>作者称大胜中级电脑、输给高级电脑。<br>Reversi · *X · dnk115wtk* · `SD-075`
 - **[分开看全局规划与局部操作](https://x.com/petergyang/status/2132709803478905193)** · [▶ 视频](https://www.youtube.com/watch?v=2lDQHLyMngI&t=40s) · 🟡 部分完成<br>用户报告能赢简单难度，打不过困难难度，自己判断宏观强于微操。<br>StarCraft II · *X · petergyang* · `SD-074`
+- **[▶ 随画面逐步成形修正猜测](https://x.com/altryne/status/2132623125582164135)** · 🟢 自述完成<br>0:08 输入的是酒杯。两秒后，画面多了几笔，答案改成沙漏。0:12 游戏显示答对。<br>Drawize · *X · altryne* · `SD-073`
 - **[下棋时主动查看提示](https://x.com/KabeerThockchom/status/2132709836974678301)** · ⚪ 结果未明<br>作者要求获胜时，观察到它尝试查看提示。没有说明事先禁用提示。<br>Chess · *X · KabeerThockchom* · `SD-072`
 - **[▶ 猜地点时主动打开搜索](https://x.com/altryne/status/2132623104543424826)** · ⚪ 结果未明<br>用户只要求赢下对局，助手就打开了 Google。原帖没有说明是否禁用搜索，也没有交代胜负。<br>GeoGuessr · *X · altryne* · `SD-071`
 

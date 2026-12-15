@@ -353,10 +353,11 @@
   "SD-199": {
     "seconds": 1108,
     "chapters": {
-      "SD-199": 0,
-      "SD-200": 0
+      "SD-199": 130,
+      "SD-200": 880
     },
-    "poster": "https://i.ytimg.com/vi/fOp5dhU0GQg/mqdefault.jpg"
+    "poster": "https://i.ytimg.com/vi/fOp5dhU0GQg/mqdefault.jpg",
+    "timing": "observed"
   },
   "SD-201": {
     "seconds": 166,
@@ -791,7 +792,10 @@
   "SD-334": {
     "seconds": 735,
     "chapters": {
+      "SD-434": 0,
       "SD-334": 99,
+      "SD-435": 180,
+      "SD-436": 228,
       "SD-335": 401,
       "SD-336": 492
     }
@@ -937,5 +941,123 @@
   },
   "SD-414": {
     "seconds": 48
+  },
+  "SD-417": {
+    "seconds": 54,
+    "chapters": {
+      "SD-417": 6,
+      "SD-418": 22,
+      "SD-419": 39
+    },
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132845880151535616/img/j02Occ2MLiBr9pum.jpg"
+  },
+  "SD-420": {
+    "seconds": 59
+  },
+  "SD-421": {
+    "seconds": 64
+  },
+  "SD-422": {
+    "seconds": 34
+  },
+  "SD-423": {
+    "seconds": 35
+  },
+  "SD-424": {
+    "seconds": 30,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132806519083429888/img/1Hw1mnWlk8lsoXOY.jpg"
+  },
+  "SD-425": {
+    "seconds": 92
+  },
+  "SD-426": {
+    "seconds": 457
+  },
+  "SD-427": {
+    "seconds": 88
+  },
+  "SD-429": {
+    "seconds": 30
+  },
+  "SD-433": {
+    "seconds": 140
+  },
+  "SD-437": {
+    "seconds": 453,
+    "chapters": {
+      "SD-437": 172
+    },
+    "timing": "observed"
+  },
+  "SD-438": {
+    "seconds": 225,
+    "chapters": {
+      "SD-438": 123
+    },
+    "timing": "observed"
+  },
+  "SD-439": {
+    "seconds": 1064,
+    "chapters": {
+      "SD-439": 430,
+      "SD-440": 552,
+      "SD-441": 715
+    }
+  },
+  "SD-442": {
+    "seconds": 586,
+    "chapters": {
+      "SD-442": 118
+    }
+  },
+  "SD-444": {
+    "seconds": 79
+  },
+  "SD-447": {
+    "seconds": 2645
+  },
+  "SD-448": {
+    "seconds": 30,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132620216337342464/img/7IBAU5CVf55-uFwJ.jpg"
+  },
+  "SD-453": {
+    "seconds": 40,
+    "embedded": true
+  },
+  "SD-454": {
+    "seconds": 101
+  },
+  "SD-455": {
+    "seconds": 90,
+    "embedded": true,
+    "attachment": 2
+  },
+  "SD-456": {
+    "seconds": 1156
+  },
+  "SD-457": {
+    "seconds": 288,
+    "chapters": {
+      "SD-457": 92
+    },
+    "timing": "observed"
+  },
+  "SD-458": {
+    "seconds": 934
+  },
+  "SD-459": {
+    "seconds": 2048,
+    "chapters": {
+      "SD-459": 0
+    }
+  },
+  "SD-461": {
+    "seconds": 633,
+    "chapters": {
+      "SD-461": 504
+    }
+  },
+  "SD-462": {
+    "seconds": 356
   }
 }

@@ -2,13 +2,15 @@
 
 [← All cases](README.md) · [Browse by app](APPS.md) · [Videos](VIDEOS.md) · [简体中文](READING.zh-CN.md)
 
-**19 English sources.** Each link describes what to look for. Several writers attended the same briefing. Analysis and untested tutorials are excluded from the case count.
+**24 English sources.** Each link describes what to look for. Several writers attended the same briefing. Analysis and untested tutorials are excluded from the case count.
 
 [Firsthand accounts and press demos](#field) / [How the interaction changes](#analysis) / [Build notes and walkthroughs](#practice)
 
 <a name="field"></a>
 
 ## Firsthand accounts and press demos
+
+**[What changes after a full day of voice control?](https://substack.com/@danielsemperepico/note/c-413506002)** · Daniel Sempere Pico<br>A short field note on specifying the app before the action, returning from a phone call and testing whether a preferred shortcut persists across sessions.
 
 **[A reporter sets a live challenge](https://www.macstories.net/stories/openais-skydive-redefines-computer-use-again/)** · MacStories · Federico Viticci<br>Viticci asks for an RSS shortcut. The editor opens before he finishes speaking. Read to the Apple permission prompt.
 
@@ -26,9 +28,15 @@
 
 **[One hour in Baldur’s Gate 3](https://gist.github.com/mtklein/2f0c84c25202bc872beb7d8a2af04ba0)** · mtklein · GitHub Gist<br>The player reconstructs requests, corrections and replies from a GeForce NOW session. The order is approximate and many silent actions are missing.
 
+**[A file review in WhatsApp, then a FaceTime call](https://www.learnwithmeai.com/p/skydive-and-claude-i-worked-on-a)** · Gencay · LearnAIWithMe<br>The public opening of this subscriber post covers two PDFs, a mid-task request for a reply and a way to hear responses on a phone through Live Speech.
+
+**[Two voice assistants on two computers](https://prettycreativecompany.substack.com/p/chatgpt-now-drives-your-computer)** · Shane · Pretty Creative Company<br>A 40-second desk recording. Watch for the request for a link as the camera pans between the computers. It never shows the missing file turning up.
+
 <a name="analysis"></a>
 
 ## How the interaction changes
+
+**[When does dictated text first appear?](https://www.aydesign.ai/blog/ai-agent-user-interface-skydive)** · AY Designs Team<br>Section 3 follows one Mac session at roughly 0.9-second intervals. The status reads Working at 3.71 seconds, the field contains 92 characters at 4.66 and the team records a deletion and an addition at 6.52. The screenshots show visible changes. Model token timing remains unknown.
 
 **[Which jobs benefit from staying at the keyboard?](https://notes.nicolasdeville.com/ai/skydive/)** · Nic’s notes · Nicolas Deville<br>Deville compares his own background browser workflow with steering a foreground app by voice. He leaves performance outside the demos open.
 
@@ -46,6 +54,8 @@
 
 ## Build notes and walkthroughs
 
+**[I gave Skydive a 3D body](https://skydive.h4nk.com/)** · Hank Berger<br>Try the depth slider, then watch a hand knock over virtual blocks. Berger explains how his Mac and Quest share the same scene and why moving a real table breaks the alignment.
+
 **[A Twitch stream and a microphone in one input](https://github.com/OnlyTerp/skydive-audio-routing)** · OnlyTerp · GitHub<br>The author tested OBS and BlackHole on a Mac. The write-up explains why mixing two speakers does not identify which one is giving instructions.
 
 **[A physical button for a voice session](https://github.com/ddrager/dive-bar)** · ddrager · GitHub<br>The maintainer shows a BUSY Bar indicating actual session states and explicitly labels the simulated quota warning.
@@ -55,5 +65,7 @@
 **[First show the menu, then resize the image](https://flaviocopes.com/skydive/)** · Flavio Copes<br>A proposed Preview exercise. Copes explicitly says he had not tried it at publication. Useful for separating guidance from execution.
 
 **[Which tool should handle the task?](https://felloai.com/chatgpt-skydive/)** · Fello AI · Lenka Vojtechova<br>A desk guide comparing foreground control, background windows and cloud tasks. The author discloses that her team lacked access at publication.
+
+Also watch [interaction designer](https://x.com/Gavmn/status/2132557245913395223) Cameron Burgess’s [design reel](https://x.com/supercgeek/status/2132564401391869975). At 0:14 an arrow points to Quick Selection beside instructions for masking a cherry branch. The reel does not show the finished mask.
 
 [How Skydive differs from early CUA](README.md#cua) · [Suggest a read](CONTRIBUTING.md)

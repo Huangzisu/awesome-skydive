@@ -79,12 +79,12 @@ def load():
 
 # Keep featured titles short enough for a three-column GitHub gallery.
 PICKS = {
+    "SD-417": ("Knock down a virtual tower", "推倒它刚搭的积木塔"),
+    "SD-424": ("Draw to a beatbox", "听口技画音响"),
+    "SD-448": ("Two hearts left", "两颗心，切水桶灭火"),
     "SD-127": ("Mix a DJ set", "一起打碟"),
-    "SD-128": ("Make the cat more orange", "再橘一点"),
-    "SD-144": ("Improvise in Minecraft", "临时变招"),
     "SD-159": ("Rename a live stream", "直播改名"),
     "SD-074": ("Play StarCraft II", "星际争霸"),
-    "SD-147": ("Ask for a draft first", "先看草图"),
 }
 ROBOT_PICKS = {
     "SD-226": ("Pack a gift box", "双臂装礼盒"),
@@ -126,6 +126,12 @@ REALTIME = {
         "🛒 下单前改口",
         "On a mirrored phone, Sharma changes how to pay, then drops two packs of cookies. At 25:18, in the middle of drawing the Mona Lisa, he says the order has arrived.",
         "手机镜像里的订单快结账了，作者改成货到付款，又让它删两包饼干。到 25:18，正画着蒙娜丽莎，作者说东西到了。",
+    ),
+    "SD-461": (
+        "↩️ Resume the table",
+        "↩️ 回去做表",
+        "Feras starts a league table at 2:37 and asks for an Illustrator lesson at 7:04. He labels 8:24 as a return to the table on Skydive’s own initiative. The chapter list cannot rule out another prompt.",
+        "作者在 2:37 开始做联赛表，7:04 改学 Illustrator 渐变。他把 8:24 标成助手自己回来接着做表。仅凭章节不能排除中间又提示过。",
     ),
     "SD-313": (
         "⏱️ Airbnb tic-tac-toe",
@@ -174,6 +180,15 @@ REALTIME = {
 LIVE_CUES = {"SD-381": 18 * 60 + 30, "SD-350": 23 * 60 + 39}
 # These are points of interest inside recordings, independent of the creator's chapters.
 REVIEW = {
+    "SD-420": (23, "Test the timer", "验收倒计时",
+               "Claude Code reports 41 passing tests. A real countdown ends with no visible Stop button. Watch the bug go back to Claude Code at 0:28. By 0:39 the button is there.",
+               "Claude Code 报告 41 项单测通过，十秒倒计时一响，停止键却不见了。0:28 把问题交回 Claude Code。0:39 再试，停止键已经出现。"),
+    "SD-422": (30, "Find the owl", "从缩略图找猫头鹰",
+               "Look at the second thumbnail in the top row. The name starts out as an ID. By the last frame it reads フクロウ.jpeg, Japanese for owl.",
+               "看 Finder 第一排第二张。文件名起先是一串编号，片尾改成了日语的「フクロウ.jpeg」。"),
+    "SD-455": (78, "Compare two pictures", "两张图找不同",
+               "Use the second recording. The counter stalls at 14/15. It reaches 15 at 1:28. The player says they gave hints for the last one or two differences.",
+               "看第二段。进度卡在 14/15，到 1:28 才找齐。作者说，最后一两处是自己口头提示的。"),
     "SD-402": (110, "Spot a scroll bug", "检查页面切换",
                "Switch settings in AITuber OnAir. The new category opens halfway down the page. A note in the lower right points out why you might miss its heading.",
                "看右下角的提示。切换设置分类后，页面还停在原来的滚动位置。新分类的标题可能已经在屏幕外了。"),
@@ -224,17 +239,17 @@ READING_SECTIONS = {
 }
 # Put two distinctive examples in view. The rest are one click away.
 LEADS = {
-    "live": ("SD-414", "SD-350", "SD-409", "SD-334"),
+    "live": ("SD-417", "SD-450", "SD-414", "SD-334"),
     "robotics": ("SD-226", "SD-228", "SD-229", "SD-078"),
     "guidance": ("SD-330", "SD-356"),
-    "design": ("SD-310", "SD-128"),
+    "design": ("SD-454", "SD-421", "SD-128"),
     "media": ("SD-127", "SD-344"),
     "office": ("SD-104", "SD-029"),
-    "research": ("SD-411", "SD-301", "SD-040"),
+    "research": ("SD-422", "SD-411", "SD-248"),
     "data": ("SD-410", "SD-326", "SD-237"),
-    "development": ("SD-402", "SD-342", "SD-266"),
+    "development": ("SD-420", "SD-402", "SD-266"),
     "desktop": ("SD-355", "SD-165"),
-    "games": ("SD-073", "SD-129"),
+    "games": ("SD-448", "SD-455", "SD-129"),
 }
 # Follow-ups clarify an existing task. They add neither a case nor an indexed video.
 FOLLOWUPS = {
@@ -244,6 +259,8 @@ FOLLOWUPS = {
                "https://www.youtube.com/watch?v=ufDPeZyYPAo&t=451s"),
     "SD-097": ("I Love Me · excerpt credited by the filmmakers", "《I Love Me》片方署名的剪辑片段",
                "https://x.com/THE_GOOD_BAD_X/status/2132643427216969999"),
+    "SD-248": ("Presenter’s cross-post, itinerary at 5:45", "作者同步版，5:45 看行程看板",
+               "https://x.com/xiaohuiyuan/status/2132799766807355847"),
     "SD-268": ("Annie Ma on automatic pauses", "Annie Ma 说明暂停时机",
                "https://x.com/annietma/status/2132596864444928159"),
     "SD-332": ("Player’s reconstruction", "玩家整理的对话记录",
@@ -256,12 +273,21 @@ FOLLOWUPS = {
                "https://www.youtube.com/watch?v=UhvI0QAg4No"),
     "SD-348": ("Author on the second display", "作者关于扩展屏的回复",
                "https://x.com/reach_vb/status/2132601974558454211"),
+    "SD-354": ("Creator on demonstrating an edit", "作者说明如何先做示范",
+               "https://www.reddit.com/r/ChatGPT/comments/1ylku3a/i_let_chatgpt_take_over_my_computer_with_openai/"),
     "SD-365": ("Creator on the correction", "作者解释谁发出了修正指令",
                "https://x.com/shinoko0000/status/2132776370262405151"),
     "SD-366": ("Creator on the voice-over", "作者说明后配旁白",
                "https://x.com/tonari_ai_memo/status/2132768360173564098"),
     "SD-372": ("Post visible at 0:45", "实拍原帖 · 0:45",
                "https://x.com/binhara/status/2132639786749792432"),
+    "SD-417": ("Try the depth control", "试试作者的深度滑杆", "https://skydive.h4nk.com/"),
+    "SD-418": ("Player’s account", "作者复盘", "https://skydive.h4nk.com/"),
+    "SD-419": ("Creator’s original comment", "作者原始说明", "https://news.ycombinator.com/item?id=50907195"),
+    "SD-424": ("Daichi’s longer video", "Daichi 的长版视频", "https://www.youtube.com/watch?v=ol4G_cK59A0"),
+    **{f"SD-{n}": ("Korean viewing notes", "韩文观片记录", "https://itcollectors.com/chatgpt-skydive-how-to-use/")
+       for n in (434, 435, 436)},
+    "SD-447": ("Player on late-game combat", "作者复盘后期战斗", "https://x.com/huntertcarver/status/2132628964724424949"),
 }
 MEDIUM = {
     "reported": "🟢",
@@ -321,8 +347,9 @@ def load_videos(records):
         if "timing" in media:
             require(yt and media["timing"] == "observed" and "chapters" in media, f"Check cue origin for {code}")
         if "embedded" in media:
-            require(set(media) == {"seconds", "embedded"} and media["embedded"] is True, code)
-            require(records[code]["source"]["platform"] == "Blog" and video_platform(url) == "Blog", code)
+            require(set(media) <= {"seconds", "embedded", "attachment"} and media["embedded"] is True, code)
+            source = records[code]["source"]
+            require(source["platform"] in {"Blog", "Substack", "DC Inside"} and video_platform(url) == "Blog", code)
         elif yt or bili:
             require("chapters" in media and "attachment" not in media, code)
             require(("url" in media) == ("credit" in media), code)
@@ -369,6 +396,7 @@ def load_videos(records):
         require(len(set(codes)) == len(codes) and all(records[c]["category"] == cat for c in codes), cat)
     for code, (en, zh, url) in FOLLOWUPS.items():
         require(code in records and en and zh and url.startswith("https://"), f"Check follow-up for {code}")
+    require(set(LIVE_CUES) <= set(REALTIME), "Unlisted live cue")
     return videos
 
 
@@ -466,7 +494,7 @@ def review_demos(records, videos, cn):
         url = video_url(key, records, videos)
         t = entry[0]
         require(0 <= t < videos[key]["seconds"], f"Review timestamp for {code}")
-        platform = video_platform(url)
+        platform = records[key]["source"]["platform"] if videos[key].get("embedded") else video_platform(url)
         time = f" · {length(t)}" if t else ""
         lines.append(f"| **[{entry[n+1]}]({watch(url, t)})**<br>{platform}{time} | {entry[n+3]} |")
     return lines + [""]
@@ -479,40 +507,42 @@ APP_SECTIONS = {
         "Adobe Illustrator", "Affinity", "Blender", "Canva", "Excalidraw", "Figma",
         "Freeform", "Google Flow", "Google Photos", "Lightroom", "Microsoft Paint", "Studio website builder",
         "Photo Booth", "Photos", "Photoshop", "tldraw", "Kleki", "Meshy", "Pixelmator Pro", "Preview",
+        "Stampin", "Topaz Gigapixel", "ウェブポ",
     )),
     "video": ("Video and streaming", "视频与直播", (
         "CapCut", "DaVinci Resolve", "Descript", "Filmora", "Final Cut Pro", "iMovie",
         "Kdenlive", "OBS", "Premiere Pro", "QuickTime Player", "Screen Studio", "Higgsfield", "Kling",
-        "Twitch", "YouTube", "YouTube Live", "YouTube Shorts", "YouTube Studio", "AITuber OnAir",
+        "Twitch", "YouTube", "YouTube Live", "YouTube Shorts", "YouTube Studio", "AITuber OnAir", "Frame.io", "VODForge", "剪映",
     )),
     "audio": ("Music and voice", "音乐与语音", (
         "Ableton Live", "Apple Music", "BlackHole", "DJ decks", "ElevenLabs",
         "ElevenLabs Music", "FL Studio", "GarageBand", "Logic Pro", "MuseScore",
-        "ClipVision Studio", "Guitoro", "Spotify", "Virtual piano",
+        "ClipVision Studio", "Guitoro", "Spotify", "Suno", "Virtual piano",
     )),
     "work": ("Documents and data", "文档与数据", (
         "Apple Numbers", "Excel", "Google Docs", "Google Drive", "Google Sheets",
         "Google Slides", "Keynote", "Notes", "Pages", "PowerPoint", "QuickBooks Online",
-        "TextEdit", "TradingView", "Word", "XMind", "CoinGlass", "Linden", "Calendar", "Jedit", "TechnoEdge CMS",
-        "Calculator", "Positron", "R", "tidycensus",
+        "TextEdit", "TradingView", "Word", "CoinGlass", "Linden", "Calendar", "Jedit", "TechnoEdge CMS",
+        "Calculator", "Positron", "R", "tidycensus", "WPS Office",
     )),
     "messages": ("Messaging and social", "通信与社区", (
         "Discord", "Feishu", "Gmail", "Google Calendar", "Google Meet", "KakaoTalk",
         "Messages", "Notion Calendar", "OrcaBot", "Reddit", "Slack", "Threads",
         "Hacker News", "LINUX DO", "Naver Blog", "backspace.fm", "note", "WeChat", "WhatsApp", "X", "X Analytics",
-        "LINE", "Zoom",
+        "FaceTime", "LINE", "Typefully", "Zoom",
     )),
     "lookup": ("Search, maps and services", "检索、地图与服务", (
         "Airbnb", "Al Jazeera", "Amazon", "Google Maps", "Google Search",
         "Axios", "BBC", "Blinkit", "Google Flights", "The Guardian", "The New York Times", "The Washington Post", "Zocdoc",
+        "DoorDash", "Fast.com", "Google Reviews", "Japan Airlines", "Jeju Air", "Korean Air", "Oregon Coast Trail",
         "Japan Meteorological Agency", "NASA APOD", "NBS website",
         "Nuremberg Opera seating chart", "PAN application portal", "Renfe",
         "Northline demo form", "SUUMO", "Swiggy", "Target", "TripMate", "Turo", "Umai Eats", "Wikipedia", "ふれんず BtoB",
     )),
     "coding": ("Code and AI tools", "开发与 AI 工具", (
         "AlgoLab", "Amp for Mac", "Apple Intelligence", "ChatGPT", "Claude", "Claude Code", "Codex",
-        "Gemini", "GitHub", "GitHub Actions", "Google Cloud", "Linear", "Sora",
-        "T3 Code", "Terminal", "Unreal Engine", "VibeBar", "VS Code",
+        "Gemini", "Gemini Notebook", "GitHub", "GitHub Actions", "Google Antigravity", "Google Cloud", "Linear", "Sora",
+        "T3 Code", "Terminal", "Unreal Engine", "VibeBar", "VS Code", "Clock Replica", "WebXR", "Lolipop! web hosting",
     )),
     "machines": ("Engineering and robotics", "工程与机器人", (
         "AutoCAD", "Bambu Studio", "FreeCAD", "JLC EDA", "KLayout", "LTspice", "MolmoAct2 · YAM", "Panda Bench", "RP1 simulator",
@@ -521,16 +551,18 @@ APP_SECTIONS = {
     )),
     "assist": ("Speech and accessibility", "语音与辅助功能", (
         "BUSY Bar", "Dive Bar", "Hey Skydive", "macOS Live Speech", "Siri", "Skydive Speech",
-        "VoiceOver", "WeChat Input",
+        "VoiceOver", "WeChat Input", "EnviousWispr Local",
     )),
     "desktop": ("Desktop and remote control", "桌面与跨设备", (
-        "Activity Monitor", "AirDrop", "App Store", "Chrome Remote Desktop", "Finder",
+        "Activity Monitor", "AirDrop", "AirPods", "AltTab", "Android screen mirroring", "App Store", "Chrome Remote Desktop", "Finder",
+        "Meta Quest", "Raycast", "Xbox Remote Play",
         "Chrome", "Dock", "iCloud Drive", "iPhone Mirroring", "macOS Screen Sharing", "Moonlight", "Pop!_OS",
         "Remote Buddy", "Remote Desktop", "Screens 5", "Shortcuts", "Spotlight",
         "Safari", "Skydive Remote", "System Settings", "UU Remote", "Windows File Explorer",
     )),
     "play": ("Games and live controls", "游戏与动态操控", (
         "2048", "Baldur’s Gate 3", "Chess.com", "Chrome Dino", "Civilization VI", "Clash Royale",
+        "Balatro", "Celeste", "Fiftieth Floor", "Gamer Physical Clinic", "League of Legends", "Spot the Diff · Dream Style",
         "Drawize", "FPVSIM (browser)", "GeForce NOW", "GeoGuessr", "Hearthstone", "Chess", "NYT Games",
         "Minecraft", "Minesweeper", "Mobalytics", "Slay the Spire", "StarCraft II",
         "Teamfight Tactics", "TFT mobile", "The World’s Hardest Game", "World of Warcraft",
@@ -556,7 +588,7 @@ def grouped_apps(records):
     require(len(names) == len(result), "Duplicate directory label")
     require(set(APP_ALIASES.values()) <= set(names), "Unknown app alias target")
     for code, r in records.items():
-        # Match entire names. 'X' must not match 'Excel' or 'XMind'.
+        # A search for X must not match Excel.
         labels = r["apps"]
         parts = [labels] if labels in APP_ALIASES else labels.split(" + ")
         for name in dict.fromkeys(APP_ALIASES.get(part, part) for part in parts):
@@ -665,7 +697,7 @@ def render(records, videos, cn, reading):
     out = [
         "# ![Awesome Skydive](assets/awesome-skydive.svg)",
         "",
-        p("**English** / [简体中文](README.zh-CN.md)", "[English](README.md) / **简体中文**")
+        p("[简体中文](README.zh-CN.md)", "[English](README.md)")
         + p(" · **[Browse by app](APPS.md)**", " · **[按应用查找](APPS.zh-CN.md)**")
         + " · "
         + p("[Submit a case]", "[提交案例]")
@@ -684,17 +716,17 @@ def render(records, videos, cn, reading):
         ) + p(" · [🤖 Robotics](#robotics) · [🔎 Search & review](#find-and-check)",
               " · [🤖 机器人与具身智能](#robotics) · [🔎 查找与审查](#find-and-check)"),
         "",
+        *gallery(records, videos, n),
+        "",
+        p(
+            f"[Live interaction](#realtime) · [What changed?](#cua) · [Three short clips]({index}#moments) · [All videos]({index})　↗ YouTube chapter",
+            f"[实时互动](#realtime) · [和早期 CUA 有什么不同](#cua) · [三个瞬间]({index}#moments) · [视频索引]({index})　↗ 直达 YouTube 章节",
+        ),
+        "",
         *realtime_demos(records, videos, cn),
         p(
             f"**[▶ Watch the guess change]({records['SD-073']['source']['url']})**　At 0:08 it types *wine glass*. A few strokes later it tries *hourglass*. At 0:12 the game accepts it.",
             f"**[▶ 再看这 {videos['SD-073']['seconds']} 秒]({records['SD-073']['source']['url']})**　0:08 猜酒杯，画面多了几笔，0:10 改猜沙漏，0:12 答对了。",
-        ),
-        "",
-        *gallery(records, videos, n),
-        "",
-        p(
-            f"↗ opens a YouTube chapter · [Three short clips]({index}#moments) · [All videos]({index})",
-            f"↗ 直达 YouTube 章节 · [三个瞬间]({index}#moments) · [视频索引]({index})",
         ),
         "",
         '<a name="cua"></a>',
@@ -720,8 +752,8 @@ def render(records, videos, cn, reading):
         ),
         "",
         p(
-            "[OpenAI tested GPT‑6.1 Terra in both interfaces](https://openai.com/index/meet-skydive/). An OSWorld 2.1 task took about 11 minutes with the existing ChatGPT computer use feature and 2 with Skydive, at similar accuracy. The 17× figure measures time to react and click on the Default tier.",
-            "[OpenAI 把同一个 GPT‑6.1 Terra 分别接到两种界面上](https://openai.com/index/meet-skydive/)。在 OSWorld 2.1 上，原有 ChatGPT 电脑操作功能每题约 11 分钟，Skydive 约 2 分钟，准确率相近。17 倍这个数字衡量的是默认档看到目标后点击的反应速度。",
+            "[OpenAI tested GPT‑6.1 Terra in both interfaces](https://openai.com/index/meet-skydive/). On OSWorld 2.1, task time fell from about 11 minutes to 2 at similar accuracy. A separate test measured how quickly the model clicked in response to new information. Skydive was 17× faster on Default and 26× on Fastest, compared with ChatGPT computer use on Fast.",
+            "[OpenAI 用同一个 GPT‑6.1 Terra 测了两种界面](https://openai.com/index/meet-skydive/)。在 OSWorld 2.1 上，每题耗时从约 11 分钟降到 2 分钟，准确率相近。另一项测试单独测量从看到新信息到点击的反应速度。相比 ChatGPT 电脑操作的 Fast 档，Skydive 的 Default 档快 17 倍，Fastest 档快 26 倍。",
         ),
         "",
         p("### From the community", "### 英文社区怎么说"),
@@ -1031,6 +1063,10 @@ def reading_index(records, videos, cn, reading):
                 t = item[lang]
                 out += [f"**[{t['title']}]({item['url']})** · {item['credit']}<br>{t['summary']}", ""]
     out += [
+        "另看[交互设计师](https://x.com/Gavmn/status/2132557245913395223) Cameron Burgess 的[设计展示](https://x.com/supercgeek/status/2132564401391869975)。0:14，箭头指着快速选择工具，旁边写着如何给樱花枝条加蒙版。片中没有展示抠图结果。"
+        if cn
+        else "Also watch [interaction designer](https://x.com/Gavmn/status/2132557245913395223) Cameron Burgess’s [design reel](https://x.com/supercgeek/status/2132564401391869975). At 0:14 an arrow points to Quick Selection beside instructions for masking a cherry branch. The reel does not show the finished mask.",
+        "",
         "[对照早期 CUA 与 Skydive](README.zh-CN.md#cua) · [推荐文章](CONTRIBUTING.md)"
         if cn
         else "[How Skydive differs from early CUA](README.md#cua) · [Suggest a read](CONTRIBUTING.md)",
