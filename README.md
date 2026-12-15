@@ -4,7 +4,7 @@
 
 A community collection of [OpenAI Skydive](https://openai.com/index/meet-skydive/) use cases, videos, and firsthand reports. Each entry links to the original source and describes what worked, what failed, or where someone stepped in.
 
-**[43 videos](VIDEOS.md)** · **[120 cases](#topics)** · **[6 failures](#blocked)** · [How we curate](#method)
+**[46 videos](VIDEOS.md)** · **[126 cases](#topics)** · **[7 failures](#blocked)** · [How we curate](#method)
 
 <table>
 <tr>
@@ -52,10 +52,10 @@ A community collection of [OpenAI Skydive](https://openai.com/index/meet-skydive
 | Create and collaborate | Research and control |
 |---|---|
 | [Live monitoring](#live) · 7 | [Research and verification](#research) · 12 |
-| [On-screen guidance](#guidance) · 6 | [Data analysis](#data) · 8 |
+| [On-screen guidance](#guidance) · 6 | [Data analysis](#data) · 10 |
 | [Design and diagrams](#design) · 13 | [Development and testing](#development) · 10 |
-| [Audio and video](#media) · 15 | [Desktop workflows](#desktop) · 15 |
-| [Office and communication](#office) · 20 | [Games and spatial control](#games) · 14 |
+| [Audio and video](#media) · 15 | [Desktop workflows](#desktop) · 16 |
+| [Office and communication](#office) · 21 | [Games and spatial control](#games) · 16 |
 
 🟢 Reported done　🟡 Partial　🔴 Blocked　⚪ Unclear
 
@@ -71,6 +71,7 @@ Outcomes come from the original authors. Open a title for the source. Expand a s
 - **[▶ Search for diamonds](https://x.com/EthanClinick/status/2132602105131311249)** · The agent dug down, fell into a cave and lost the character before finding the target. · *X · EthanClinick*
 - **[Try to work alongside the agent](https://github.com/openai/codex/issues/68138)** · The reporter says using their own keyboard or mouse interrupted Skydive. Independent input devices were requested as a possible fix. · *GitHub · NandoTheessen*
 - **[Try to follow the session with a screen reader](https://www.reddit.com/r/ChatGPT/comments/1ykxdpf/skydive_could_be_openais_biggest_breakthrough_for/)** · One commenter tested spoken feedback and reported hearing no reply and being unable to use VoiceOver with it. The post does not identify a specific build or configuration. · *Reddit · comment · VoiceOver*
+- **[▶ Find a car and drive to a waypoint](https://www.youtube.com/watch?v=2lDQHLyMngI&t=501s)** · The player took over to help locate a car and then returned control. Driving still failed and the player ended the test. · *YouTube · Peter Yang*
 
 <a name="live"></a>
 
@@ -167,14 +168,15 @@ Outcomes come from the original authors. Open a title for the source. Expand a s
 
 <a name="office"></a>
 
-## Office and communication · 20
+## Office and communication · 21
 
 - **[Turn spoken hours into signed timesheets](https://www.reddit.com/r/OpenAI/comments/1yl2aei/comment/19u4wa92r5n43/)** · 🟢 Reported done<br>The commenter dictated hours across two weeks. Skydive reportedly reused the prior workbook and file naming convention, filled and signed the sheets, and drafted the usual email. The user pressed Tab to approve sending.<br>Excel + email · *Reddit · britjumper* · `SD-104`
 - **[▶ Turn minutes into follow-up work](https://x.com/shota7180/status/2132650935478628674)** · 🟢 Reported done<br>The agent pulled decisions and deadlines from the minutes, drafted an email and added the next meeting to the calendar.<br>Word + Gmail + Google Calendar · *X · shota7180* · `SD-029`
 
 <details>
-<summary><strong>Explore 18 more cases</strong></summary>
+<summary><strong>Explore 19 more cases</strong></summary>
 
+- **[Check a course archive before sending it](https://note.com/samurai_worker/n/n3826b1752ac3)** · 🟢 Reported done<br>Skydive checked Discord for pending requests, saved and inspected a ZIP of course materials, then attached it. The user corrected a name before authorizing the send.<br>Discord + Codex + Finder · *note · 森本 洋平* · `SD-121`
 - **[Check usage after a single email](https://www.reddit.com/r/OpenAI/comments/1yl6idp/comment/19u53wk6jn30i/)** · 🟢 Reported done<br>A Pro subscriber says their weekly meter dropped two percentage points after one email, leading them to switch Skydive off. The meter reading alone cannot establish a per-email cost.<br>Email · *Reddit · Caliguy10000* · `SD-120`
 - **[▶ Try a finger snap while sending mail](https://www.youtube.com/watch?v=2o0pDll1Z3U)** · 🟢 Reported done<br>Lucas Bernardes reports snapping his fingers and seeing Gmail send a message, then trying again. The preview does not establish a general gesture setting or the second outcome.<br>Gmail · *YouTube · Copfy · Lucas Bernardes* · `SD-119`
 - **[Catch up on threads away from the keyboard](https://www.reddit.com/r/OpenAI/comments/1yl6idp/comment/19u547o4hmfpg/)** · 🟢 Reported done<br>A commenter who identifies as an OpenAI employee describes reviewing email and Slack from the couch and drafting replies. They said speaking all day felt impractical at the office.<br>Email + Slack · *Reddit · Karmuhhhh* · `SD-105`
@@ -225,14 +227,16 @@ Outcomes come from the original authors. Open a title for the source. Expand a s
 
 <a name="data"></a>
 
-## Data analysis · 8
+## Data analysis · 10
 
 - **[▶ Build a dashboard from a voice request](https://x.com/shotaro_hara/status/2132676220924154015)** · 🟢 Reported done<br>The user reported that formulas and charts were created and that every total they spot-checked matched.<br>Excel · *X · shotaro\_hara* · `SD-049`
 - **[▶ Check the numbers for 80 coffees](https://www.youtube.com/watch?v=91J8-553lLk&t=88s)** · 🟡 Partial<br>Beau Johnson used recorded voice commands. The calculation came out right, but the team could not establish whether Skydive used Calculator as requested.<br>Coffee shop arithmetic · *YouTube · Beau Johnson* · `SD-081`
 
 <details>
-<summary><strong>Explore 6 more cases</strong></summary>
+<summary><strong>Explore 8 more cases</strong></summary>
 
+- **[▶ Sort two weeks of post analytics](https://www.youtube.com/watch?v=2lDQHLyMngI&t=444s)** · 🟢 Reported done<br>Skydive exported a CSV from X, sorted the posts by impressions and pasted the result into the open Google Doc. The demo does not establish whether all posts were included.<br>X Analytics + CSV + Google Docs · *YouTube · Peter Yang* · `SD-125`
+- **[Check daily token usage on a remote desktop](https://linux.do/t/topic/3364057/35)** · 🟢 Reported done<br>The tester used CC Switch through a remote Ubuntu desktop and posted a screenshot of the daily usage check. The total was not independently verified.<br>UU Remote + Ubuntu + CC Switch · *LINUX DO · nanbloom001* · `SD-122`
 - **[▶ Request a chart during a live conversation](https://www.youtube.com/watch?v=2YJkQ2wXHXE&t=79s)** · ⚪ Unclear<br>Ryan asked for an S&P 500 chart during Every’s prerelease trial. The chapter listing gives no date range or data verification.<br>S&P 500 chart · *YouTube · Every* · `SD-087`
 - **[▶ Move the latest video's metrics into Sheets](https://www.youtube.com/watch?v=2YJkQ2wXHXE)** · ⚪ Unclear<br>Every’s Dan Shipper asked for the latest upload’s figures in a spreadsheet. The chapter covers the transfer without reporting a check of individual cells.<br>YouTube Studio + Google Sheets · *YouTube · Every* · `SD-085`
 - **[Run a chained calculation](https://bluesnyaiper.com/chatgpt-skydive-guide/)** · 🟢 Reported done<br>The author recorded the Calculator app displaying 15,000 for 10,000 × 0.01 × 150.<br>Calculator · *Blog · ぶるすな* · `SD-053`
@@ -269,14 +273,15 @@ Outcomes come from the original authors. Open a title for the source. Expand a s
 
 <a name="desktop"></a>
 
-## Desktop workflows · 15
+## Desktop workflows · 16
 
 - **[Return to the active Codex session](https://x.com/mattshumer_/status/2132554507712434652)** · 🔴 Blocked<br>An existing window was already open. Spotlight launched an older copy of the app instead.<br>macOS + Codex · *X · mattshumer\_* · `SD-062`
 - **[Steer a Mac from a phone on the same network](https://github.com/honzasanford-vangst/skydive-remote)** · 🟢 Reported done<br>The maintainer tested an unofficial remote with one iPhone and one Mac. They report working voice input, a live screen view and resuming the same session at home.<br>Skydive Remote + iPhone · *GitHub · honzasanford-vangst* · `SD-117`
 
 <details>
-<summary><strong>Explore 13 more cases</strong></summary>
+<summary><strong>Explore 14 more cases</strong></summary>
 
+- **[▶ Arrange Chrome pages in four corners](https://x.com/arsh_goyal/status/2132713996927271325)** · 🟢 Reported done<br>The creator reports getting Maps, a squirrel video, Skydive examples and Bengaluru breakfast spots into separate corners of the screen.<br>Chrome · *X · arsh\_goyal* · `SD-123`
 - **[Build a cart without checking out](https://www.macstories.net/stories/openais-skydive-redefines-computer-use-again/)** · 🟢 Reported done<br>The reporter saw Skydive search Target and add requested products to a cart during OpenAI’s demo. The account stops at the cart.<br>Target · *MacStories · Federico Viticci* · `SD-115`
 - **[Prepare a workspace for comparing reports](https://www.reddit.com/r/OpenAI/comments/1yl6idp/people_who_have_used_skydive_what_have_you_used/)** · 🟢 Reported done<br>A commenter used the agent to open and organize material before doing the analysis themselves. Their estimate of 30 minutes saved covers preparation.<br>Report workspace · *Reddit · comment · reports* · `SD-108`
 - **[Try to work alongside the agent](https://github.com/openai/codex/issues/68138)** · 🔴 Blocked<br>The reporter says using their own keyboard or mouse interrupted Skydive. Independent input devices were requested as a possible fix.<br>Keyboard + mouse · *GitHub · NandoTheessen* · `SD-103`
@@ -297,14 +302,16 @@ Outcomes come from the original authors. Open a title for the source. Expand a s
 
 <a name="games"></a>
 
-## Games and spatial control · 14
+## Games and spatial control · 16
 
 - **[Learn an unfamiliar game from its help guide](https://community.openai.com/t/meet-skydive-use-your-computer-at-the-speed-of-thought/1431315/4)** · 🟢 Reported done<br>The developer gave no gameplay instructions. They say Skydive consulted the help guide and became a competitive opponent, without reporting a score.<br>Hearthline · *OpenAI Community · aprendendo.next* · `SD-098`
 - **[▶ Ask a fast player to slow down](https://www.youtube.com/watch?v=2YJkQ2wXHXE&t=55s)** · 🟡 Partial<br>Every designer Tyler Nishida asked Skydive to slow its play because he worried about account restrictions. The description gives no before-and-after timing.<br>Hearthstone · *YouTube · Every* · `SD-086`
 
 <details>
-<summary><strong>Explore 12 more cases</strong></summary>
+<summary><strong>Explore 14 more cases</strong></summary>
 
+- **[▶ Find a car and drive to a waypoint](https://www.youtube.com/watch?v=2lDQHLyMngI&t=501s)** · 🔴 Blocked<br>The player took over to help locate a car and then returned control. Driving still failed and the player ended the test.<br>Cyberpunk 2077 · *YouTube · Peter Yang* · `SD-126`
+- **[▶ Restart a puzzle and mark ruled-out cells](https://x.com/watakushi_ame/status/2132628930507280860)** · 🟢 Reported done<br>After the assistant checked a hint, the player asked it to switch puzzles and mark eliminated cells with crosses. The player reports that it did both.<br>Find Pekora · *X · watakushi\_ame* · `SD-124`
 - **[▶ Coach a pool player by voice](https://www.youtube.com/watch?v=aaMg-DCegBI)** · ⚪ Unclear<br>Developer Paul Omeally describes calling shots while Skydive handled the mouse in his own eight-ball game. The public preview gives no match result.<br>Pool Champs · *YouTube · Paul Omeally* · `SD-118`
 - **[Recover from getting stuck at sea](https://www.reddit.com/r/singularity/comments/1yl2rsv/chatgpt_skydive_doing_the_craziest_shit_ive_ever/)** · 🟢 Reported done<br>In a follow-up to the first battle, the player says Skydive struggled to disembark and eventually managed. The player had allowed web searches without confirming whether one was used.<br>Rome: Total War Remastered · *Reddit · comment · disembarking* · `SD-111`
 - **[Start a campaign and record the first battle](https://www.reddit.com/r/singularity/comments/1yl2rsv/chatgpt_skydive_doing_the_craziest_shit_ive_ever/)** · 🟢 Reported done<br>The player reported a win in the first battle on hard difficulty. The posted recording omitted the opening menu.<br>Rome: Total War Remastered · *Reddit · post · Julii* · `SD-080`

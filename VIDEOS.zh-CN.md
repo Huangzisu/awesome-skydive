@@ -2,7 +2,7 @@
 
 [← 返回案例库](README.zh-CN.md) · [English](VIDEOS.md)
 
-**43 条原片** / [YouTube · 10](#youtube) / [一分钟内 · 21](#short) / [长视频 · 12](#long)
+**46 条原片** / [YouTube · 11](#youtube) / [一分钟内 · 22](#short) / [长视频 · 13](#long)
 
 点击时间点直达对应操作，也可以按时长选短片。同一视频只收录一次，作者旁的时间为原片总时长。
 
@@ -39,6 +39,11 @@
 
 - [▶ 在日历安排一小时滑雪](https://www.youtube.com/watch?v=dR-TKhsj-Cw) · Notion Calendar · 🟢 自述完成 · `SD-091`
 - [▶ 播放圣诞老歌并放大歌词](https://www.youtube.com/watch?v=dR-TKhsj-Cw) · Spotify · ⚪ 结果未明 · `SD-092`
+
+### [Peter Yang](https://www.youtube.com/watch?v=2lDQHLyMngI) · 11:37
+
+- [▶ 7:24　按曝光量整理近 14 天的帖子](https://www.youtube.com/watch?v=2lDQHLyMngI&t=444s) · X Analytics + CSV + Google Docs · 🟢 自述完成 · `SD-125`
+- [▶ 8:21　找车并开到指定地点](https://www.youtube.com/watch?v=2lDQHLyMngI&t=501s) · Cyberpunk 2077 · 🔴 遇阻 · `SD-126`
 
 ### [Minute Tech](https://www.youtube.com/watch?v=SOpxGGVA0h4) · 1:02
 
@@ -78,6 +83,7 @@
 | 0:35 | [▶ 弹到一半临时加速](https://x.com/altryne/status/2132623118292443409)<br>*altryne* · `SD-027` · [音视频制作](README.zh-CN.md#media) |
 | 0:38 | [▶ 边播放旁白边指向原文](https://x.com/altryne/status/2132623139884654826)<br>*altryne* · `SD-002` · [实时跟随](README.zh-CN.md#live) |
 | 0:40 | [▶ 为机械蝎模型绑定骨骼](https://x.com/emmanuel_2m/status/2132738801915105691)<br>*emmanuel\_2m* · `SD-017` · [设计与制图](README.zh-CN.md#design) |
+| 0:44 | [▶ 看提示后换题并给排除格打叉](https://x.com/watakushi_ame/status/2132628930507280860)<br>*watakushi\_ame* · `SD-124` · [游戏与操控](README.zh-CN.md#games) |
 | 0:45 | [▶ 给说“嗯”的人贴标签](https://x.com/altryne/status/2132623111292145728)<br>*altryne* · `SD-001` · [实时跟随](README.zh-CN.md#live) |
 | 0:46 | [▶ 口述制作长崎行程单](https://x.com/Yuka_23_www/status/2132740468375253465)<br>*Yuka\_23\_www* · `SD-036` · [办公与通信](README.zh-CN.md#office) |
 | 0:48 | [▶ 会议纪要转邮件草稿和日程](https://x.com/shota7180/status/2132650935478628674)<br>*shota7180* · `SD-029` · [办公与通信](README.zh-CN.md#office) |
@@ -128,6 +134,12 @@
 |---:|---|
 | 1:07 | [▶ 新建会话并传入指令](https://x.com/shupeiman/status/2132704174001500580)<br>*shupeiman* · `SD-059` |
 | 3:34 | [▶ 接收测试任务并回到原会话报告](https://x.com/EnviousLabs/status/2132688899231437136)<br>*EnviousLabs* · `SD-056` |
+
+### [桌面操作](README.zh-CN.md#desktop)
+
+| 时长 | 视频与作者 |
+|---:|---|
+| 1:13 | [▶ 把四个浏览页面摆到四角](https://x.com/arsh_goyal/status/2132713996927271325)<br>*arsh\_goyal* · `SD-123` |
 
 时长来自平台元数据，时间点取自作者章节。摘要基于视频简介、章节和原帖，未逐帧核验全部内容。
 
