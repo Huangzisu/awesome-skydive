@@ -6,6 +6,18 @@ A community collection of [OpenAI Skydive](https://openai.com/index/meet-skydive
 
 **[170 cases](#topics)** · **[73 videos](VIDEOS.md)** · **[17 reads](READING.md)** · [10 failures](#blocked)
 
+<a name="realtime"></a>
+
+## Five demos where timing matters
+
+| Live demo | What to watch for |
+|---|---|
+| **[🎙️ Catch “um”](https://x.com/altryne/status/2132623111292145728)**<br>X · 0:45 | It tags the wrong speaker first. Alex says it caught his “um” 13 minutes later, even after a game. |
+| **[🎥 Live replies](https://x.com/altryne/status/2132623132573958642)**<br>X · 0:35 | A viewer doubts the demo works. Skydive spots that very comment and answers aloud through ElevenLabs. |
+| **[✊ Keep score](https://www.macstories.net/stories/openais-skydive-redefines-computer-use-again/)**<br>MacStories report | At an OpenAI demo, two people play rock-paper-scissors on camera. Skydive overlays the score and explains each round. [DLO launch replay · 13:07](https://www.youtube.com/watch?v=1vI-rvDVx7o&t=787s) |
+| **[🎧 DJ duet](https://x.com/_julianschiavo/status/2132605618137727013)**<br>X · 2:50 | The DJ and Skydive share the decks. Watch the two waveforms and track names change as the music plays. |
+| **[🎮 StarCraft II](https://www.youtube.com/watch?v=2lDQHLyMngI&t=40s)**<br>YT ↗ 0:40 | Peter Yang shows a win against the computer. He reports losses on hard difficulty and points to weak control of individual units. |
+
 **[▶ Watch the guess change](https://x.com/altryne/status/2132623125582164135)**　At 0:08 it types *wine glass*. A few strokes later it tries *hourglass*. At 0:12 the game accepts it.
 
 <table>

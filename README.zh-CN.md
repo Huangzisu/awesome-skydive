@@ -6,7 +6,19 @@
 
 **[案例 170](#topics)** · **[视频 73](VIDEOS.zh-CN.md)** · **[文章 17](READING.zh-CN.md)** · [遇阻 10](#blocked)
 
-**[▶ 先看这 21 秒](https://x.com/altryne/status/2132623125582164135)**　0:08 猜酒杯，画面多了几笔，0:10 改猜沙漏，0:12 答对了。
+<a name="realtime"></a>
+
+## 环境不会停下来等模型思考
+
+| 实时演示 | 现场发生了什么 |
+|---|---|
+| **[🎙️ 抓口头禅](https://x.com/altryne/status/2132623111292145728)**<br>X · 0:45 | 首次标错人。Alex 说，隔了 13 分钟，中间还玩了场游戏，他一说“嗯”又触发了标注。 |
+| **[🎥 弹幕互动](https://x.com/altryne/status/2132623132573958642)**<br>X · 0:35 | 观众发弹幕质疑它能不能用。Skydive 读到这条评论，借助 ElevenLabs 当场语音回应。 |
+| **[✊ 实时裁判](https://www.macstories.net/stories/openais-skydive-redefines-computer-use-again/)**<br>MacStories 报道 | OpenAI 演示中，两人对着镜头玩石头剪刀布，画面上逐轮显示比分和判定理由。 [DLO 发布会回看 · 13:07](https://www.youtube.com/watch?v=1vI-rvDVx7o&t=787s) |
+| **[🎧 人机打碟](https://x.com/_julianschiavo/status/2132605618137727013)**<br>X · 2:50 | DJ 和 Skydive 共用一套打碟台，音乐不停。留意两边的波形和曲名变化。 |
+| **[🎮 星际争霸](https://www.youtube.com/watch?v=2lDQHLyMngI&t=40s)**<br>YT ↗ 0:40 | Peter Yang 展示了《星际争霸 II》的胜局。他说困难难度下，微操仍然吃亏。 |
+
+**[▶ 再看这 21 秒](https://x.com/altryne/status/2132623125582164135)**　0:08 猜酒杯，画面多了几笔，0:10 改猜沙漏，0:12 答对了。
 
 <table>
 <tr>

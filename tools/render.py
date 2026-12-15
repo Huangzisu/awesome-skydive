@@ -83,6 +83,38 @@ MOMENTS = {
     "SD-002": (17, "Arrows follow the narration", "箭头跟着旁白走"),
     "SD-027": (20, "Speed up mid-song", "弹到一半喊加速"),
 }
+REALTIME = {
+    "SD-001": (
+        "🎙️ Catch “um”",
+        "🎙️ 抓口头禅",
+        "It tags the wrong speaker first. Alex says it caught his “um” 13 minutes later, even after a game.",
+        "首次标错人。Alex 说，隔了 13 分钟，中间还玩了场游戏，他一说“嗯”又触发了标注。",
+    ),
+    "SD-003": (
+        "🎥 Live replies",
+        "🎥 弹幕互动",
+        "A viewer doubts the demo works. Skydive spots that very comment and answers aloud through ElevenLabs.",
+        "观众发弹幕质疑它能不能用。Skydive 读到这条评论，借助 ElevenLabs 当场语音回应。",
+    ),
+    "SD-113": (
+        "✊ Keep score",
+        "✊ 实时裁判",
+        "At an OpenAI demo, two people play rock-paper-scissors on camera. Skydive overlays the score and explains each round.",
+        "OpenAI 演示中，两人对着镜头玩石头剪刀布，画面上逐轮显示比分和判定理由。",
+    ),
+    "SD-127": (
+        "🎧 DJ duet",
+        "🎧 人机打碟",
+        "The DJ and Skydive share the decks. Watch the two waveforms and track names change as the music plays.",
+        "DJ 和 Skydive 共用一套打碟台，音乐不停。留意两边的波形和曲名变化。",
+    ),
+    "SD-074": (
+        "🎮 StarCraft II",
+        "🎮 星际争霸",
+        "Peter Yang shows a win against the computer. He reports losses on hard difficulty and points to weak control of individual units.",
+        "Peter Yang 展示了《星际争霸 II》的胜局。他说困难难度下，微操仍然吃亏。",
+    ),
+}
 READING_SECTIONS = {
     "field": ("Firsthand accounts and press demos", "亲历记录与媒体演示"),
     "analysis": ("How the interaction changes", "交互方式与技术分析"),
@@ -222,6 +254,39 @@ def gallery(records, videos, n):
     return result + ["</table>"]
 
 
+def realtime_demos(records, videos, cn):
+    n = int(cn)
+    lines = [
+        '<a name="realtime"></a>',
+        "",
+        "## 环境不会停下来等模型思考" if cn else "## Five demos where timing matters",
+        "",
+        "| 实时演示 | 现场发生了什么 |" if cn else "| Live demo | What to watch for |",
+        "|---|---|",
+    ]
+    for code, entry in REALTIME.items():
+        source = records[code]["source"]
+        url = source["url"]
+        note = entry[n + 2]
+        if code == "SD-113":
+            # Viticci attended the press briefing. DLO's watch-along covers the public launch.
+            start = 13 * 60 + 7
+            require(start < videos["SD-147"]["seconds"], "Check the Photo Booth chapter")
+            replay = watch(video_url("SD-147", records, videos), start)
+            credit = source["platform"] + (" 报道" if cn else " report")
+            label = "DLO 发布会回看" if cn else "DLO launch replay"
+            note += f" [{label} · {length(start)}]({replay})"
+        else:
+            key, start = clip_for(code, videos)
+            url = watch(video_url(key, records, videos), start)
+            if start:
+                credit = f"YT ↗ {length(start)}"
+            else:
+                credit = f"X · {length(videos[key]['seconds'])}"
+        lines.append(f"| **[{entry[n]}]({url})**<br>{credit} | {note} |")
+    return lines + [""]
+
+
 def render(records, videos, cn, reading):
     rows = list(records.values())
     n = int(cn)
@@ -287,9 +352,10 @@ def render(records, videos, cn, reading):
             f"**[案例 {len(rows)}]({nav})** · **[视频 {len(videos)}]({index})** · **[文章 {len(reading)}]({articles})** · [遇阻 {len(blocked)}](#blocked)",
         ),
         "",
+        *realtime_demos(records, videos, cn),
         p(
             f"**[▶ Watch the guess change]({records['SD-073']['source']['url']})**　At 0:08 it types *wine glass*. A few strokes later it tries *hourglass*. At 0:12 the game accepts it.",
-            f"**[▶ 先看这 {videos['SD-073']['seconds']} 秒]({records['SD-073']['source']['url']})**　0:08 猜酒杯，画面多了几笔，0:10 改猜沙漏，0:12 答对了。",
+            f"**[▶ 再看这 {videos['SD-073']['seconds']} 秒]({records['SD-073']['source']['url']})**　0:08 猜酒杯，画面多了几笔，0:10 改猜沙漏，0:12 答对了。",
         ),
         "",
         *gallery(records, videos, n),
@@ -455,7 +521,8 @@ def video_index(records, videos, cn, reading):
         ),
         "",
     ]
-    sec("moments", p("Three moments to watch", "先看这三个瞬间"))
+    out += realtime_demos(records, videos, cn)
+    sec("moments", p("Three moments to watch", "再看这三个瞬间"))
     out += [
         p(
             "Three excerpts from one session by Alex Volkov and Peter Gostev. Watch the typed guess, the colored arrows and the mid-song request. Times below refer to the edited clips.",
