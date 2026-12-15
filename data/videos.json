@@ -17,6 +17,14 @@
   "SD-012": {
     "seconds": 998
   },
+  "SD-015": {
+    "seconds": 767,
+    "url": "https://www.youtube.com/watch?v=yBtDKj2aCD0",
+    "credit": "まさおAIじっくり解説ch",
+    "chapters": {
+      "SD-015": 87
+    }
+  },
   "SD-017": {
     "seconds": 40,
     "poster": "https://pbs.twimg.com/amplify_video_thumb/2132738255384686592/img/DAYxz53zILh0NygO.jpg"
@@ -103,5 +111,74 @@
   "SD-076": {
     "seconds": 7,
     "poster": "https://pbs.twimg.com/amplify_video_thumb/2132600454605656065/img/0sRxD8GnsP_QQWFI.jpg"
+  },
+  "SD-081": {
+    "seconds": 551,
+    "chapters": {
+      "SD-081": 88,
+      "SD-082": 165,
+      "SD-083": 369,
+      "SD-084": 446
+    },
+    "poster": "https://i.ytimg.com/vi/91J8-553lLk/mqdefault.jpg"
+  },
+  "SD-085": {
+    "seconds": 266,
+    "chapters": {
+      "SD-085": 0,
+      "SD-086": 55,
+      "SD-087": 79
+    },
+    "poster": "https://i.ytimg.com/vi/2YJkQ2wXHXE/mqdefault.jpg"
+  },
+  "SD-088": {
+    "seconds": 904,
+    "chapters": {
+      "SD-088": 293,
+      "SD-089": 359,
+      "SD-090": 532
+    },
+    "poster": "https://i.ytimg.com/vi/8J3sla7ouzI/mqdefault.jpg"
+  },
+  "SD-091": {
+    "seconds": 98,
+    "chapters": {
+      "SD-091": 0,
+      "SD-092": 0
+    },
+    "poster": "https://i.ytimg.com/vi/dR-TKhsj-Cw/mqdefault.jpg"
+  },
+  "SD-093": {
+    "seconds": 1510,
+    "chapters": {
+      "SD-093": 289,
+      "SD-094": 613,
+      "SD-095": 1074
+    },
+    "poster": "https://i.ytimg.com/vi/TJ3qG4S9fY0/mqdefault.jpg"
+  },
+  "SD-096": {
+    "seconds": 62,
+    "chapters": {
+      "SD-096": 0
+    }
+  },
+  "SD-097": {
+    "seconds": 246,
+    "chapters": {
+      "SD-097": 0
+    }
+  },
+  "SD-118": {
+    "seconds": 460,
+    "chapters": {
+      "SD-118": 0
+    }
+  },
+  "SD-119": {
+    "seconds": 858,
+    "chapters": {
+      "SD-119": 0
+    }
   }
 }
