@@ -75,7 +75,7 @@ What happens when people put [OpenAI Skydive](https://openai.com/index/meet-skyd
 ## Live monitoring
 
 | Case and source | What happened | Outcome |
-|---|---|
+|---|---|---|
 | **[▶ 0:45 · Tag a speaker's filler words](https://x.com/altryne/status/2132623111292145728)**<br>Video calls | The first label landed on the wrong person. After a game and a conversation, the agent caught the original speaker saying “um” again. | Partial<br>X · altryne<br>SD-001 |
 | **[▶ 0:38 · Point along with a narration](https://x.com/altryne/status/2132623139884654826)**<br>ElevenLabs + browser | As a synthetic voice explained a launch post, arrows followed the relevant parts of the page. | Reported done<br>X · altryne<br>SD-002 |
 | **[▶ 0:35 · Answer a viewer aloud](https://x.com/altryne/status/2132623132573958642)**<br>Live chat + ElevenLabs | A viewer doubted the demo was working. The agent spotted the comment and answered it through a speech synthesizer. | Reported done<br>X · altryne<br>SD-003 |
@@ -89,7 +89,7 @@ What happens when people put [OpenAI Skydive](https://openai.com/index/meet-skyd
 ## On-screen guidance
 
 | Case and source | What happened | Outcome |
-|---|---|
+|---|---|---|
 | **[Show where to switch to dark mode](https://bluesnyaiper.com/chatgpt-skydive-guide/)**<br>System Settings | The agent circled the control, added an arrow and left the Mac in light mode. | Reported done<br>Blog · ぶるすな<br>SD-006 |
 | **[Navigate a page in another language](https://x.com/miyayu_jp/status/2132724754104955261)**<br>Browser | A Japanese speaker used on-screen arrows to understand an English site's current state and where to go next. | Reported done<br>X · miyayu\_jp<br>SD-007 |
 | **[▶ 0:49 · Learn how gradients work](https://x.com/helloitsaustin/status/2132560653336670636)**<br>Figma | The user requested a walkthrough. The post leaves open whether they could repeat the steps independently. | Unclear<br>X · helloitsaustin<br>SD-008 |
@@ -103,7 +103,7 @@ What happens when people put [OpenAI Skydive](https://openai.com/index/meet-skyd
 ## Design and diagrams
 
 | Case and source | What happened | Outcome |
-|---|---|
+|---|---|---|
 | **[Change your mind mid-edit](https://x.com/mocchalera/status/2132645852724469818)**<br>Photoshop | The user asked to enlarge an object, redirected the edit to the one on the right, then requested an undo. | Reported done<br>X · mocchalera<br>SD-011 |
 | **[▶ 16:38 · Revise slides while they are being built](https://x.com/nicekate8888/status/2132674477700071797)**<br>Keynote + ChatGPT | The user rejected a dark theme, requested another revision and had a generated image inserted into the deck. | Reported done<br>X · nicekate8888<br>SD-012 |
 | **[Design a pantry drawer](https://x.com/phorne96/status/2132700324087603483)**<br>FreeCAD | From measurements, the user got a model, a wood cut list and a hardware list. Physical fit remains unverified. | Reported done<br>X · phorne96<br>SD-013 |
@@ -122,7 +122,7 @@ What happens when people put [OpenAI Skydive](https://openai.com/index/meet-skyd
 ## Audio and video
 
 | Case and source | What happened | Outcome |
-|---|---|
+|---|---|---|
 | **[▶ 0:53 · Cut B-roll into an existing project](https://x.com/Ishansharma7390/status/2132717848091132293)**<br>Final Cut Pro | The agent picked clips from Downloads, imported them, made cuts and exported a video. | Reported done<br>X · Ishansharma7390<br>SD-021 |
 | **[▶ 3:19 · Turn a phone recording into a tutorial](https://x.com/jkubicki/status/2132604862269378727)**<br>iPhone + iMovie | The author filmed the screen with a phone, then had the agent add screenshots and text overlays in iMovie. | Reported done<br>X · jkubicki<br>SD-022 |
 | **[▶ 2:20 · Prepare a video upload](https://x.com/danielvoTech/status/2132723418479067563)**<br>YouTube Studio | The creator tried uploading and setting the title, description and thumbnail. Publication status is unclear. | Unclear<br>X · danielvoTech<br>SD-023 |
@@ -139,7 +139,7 @@ What happens when people put [OpenAI Skydive](https://openai.com/index/meet-skyd
 ## Office and communication
 
 | Case and source | What happened | Outcome |
-|---|---|
+|---|---|---|
 | **[▶ 0:48 · Turn minutes into follow-up work](https://x.com/shota7180/status/2132650935478628674)**<br>Word + Gmail + Google Calendar | The agent pulled decisions and deadlines from the minutes, drafted an email and added the next meeting to the calendar. | Reported done<br>X · shota7180<br>SD-029 |
 | **[Plan the workday](https://x.com/razvanilin/status/2132725862923461010)**<br>Email + calendar | The agent read two days of messages and checked the calendar. The author found it hard to keep working while it occupied the screen. | Reported done<br>X · razvanilin<br>SD-030 |
 | **[Recover missed commitments](https://www.reddit.com/r/OpenAI/comments/1yl6idp/people_who_have_used_skydive_what_have_you_used/)**<br>Email + chat + reminders | A commenter reported filling the next month's calendar and reminders from messages. Coverage wasn't independently checked. | Reported done<br>Reddit · comment · reminders<br>SD-031 |
@@ -159,7 +159,7 @@ What happens when people put [OpenAI Skydive](https://openai.com/index/meet-skyd
 ## Research and verification
 
 | Case and source | What happened | Outcome |
-|---|---|
+|---|---|---|
 | **[Trace a screenshot to its source](https://x.com/jukan05/status/2132693832068386900)**<br>Browser + screenshot | The user reported finding the original Chinese post from a screenshot with no attribution. | Reported done<br>X · jukan05<br>SD-040 |
 | **[Explain a $3 charge](https://x.com/zhuangsmemo/status/2132687657113440597)**<br>GitHub Actions | The agent reportedly located the source of a small bill. The author didn't identify the workflow. | Reported done<br>X · zhuangsmemo<br>SD-041 |
 | **[▶ 0:30 · Find four files in a trick task](https://x.com/xixi122098/status/2132656397666103351)**<br>File manager | The author set up a search where returning four files would count as failure. The post leaves the outcome open. | Unclear<br>X · xixi122098<br>SD-042 |
@@ -177,7 +177,7 @@ What happens when people put [OpenAI Skydive](https://openai.com/index/meet-skyd
 ## Data analysis
 
 | Case and source | What happened | Outcome |
-|---|---|
+|---|---|---|
 | **[▶ 4:42 · Build a dashboard from a voice request](https://x.com/shotaro_hara/status/2132676220924154015)**<br>Excel | The user reported that formulas and charts were created and that every total they spot-checked matched. | Reported done<br>X · shotaro\_hara<br>SD-049 |
 | **[▶ 7:12 · Prepare a mock acquisition analysis](https://x.com/murphy_rj/status/2132701306456285299)**<br>Google Sheets + Slides | The agent built a discounted cash flow model and a presentation. The assumptions and valuation were not independently checked. | Reported done<br>X · murphy\_rj<br>SD-050 |
 | **[▶ 0:31 · Use recent views to pick the next topic](https://x.com/Ishansharma7390/status/2132717594612474016)**<br>YouTube | The creator asked for several months of views and a recommendation. The post omits the final recommendation. | Unclear<br>X · Ishansharma7390<br>SD-051 |
@@ -191,7 +191,7 @@ What happens when people put [OpenAI Skydive](https://openai.com/index/meet-skyd
 ## Development and testing
 
 | Case and source | What happened | Outcome |
-|---|---|
+|---|---|---|
 | **[▶ 0:19 · Find a bug from the UI alone](https://x.com/coopernusbaum/status/2132695508145590569)**<br>App under test + screen recording | The author requested a recording of a defect found through normal use. The post doesn't specify a reproducible defect. | Unclear<br>X · coopernusbaum<br>SD-054 |
 | **[Use wrong turns as usability feedback](https://x.com/arhansinghal/status/2132736592934821994)**<br>App under test | A developer gave the agent only an end goal and watched where it struggled to find controls. | Reported done<br>X · arhansinghal<br>SD-055 |
 | **[▶ 3:34 · Return a test report to the coding session](https://x.com/EnviousLabs/status/2132688899231437136)**<br>Claude Code + app under test | Claude Code supplied the task. Skydive operated the app and wrote findings back in the same conversation. | Reported done<br>X · EnviousLabs<br>SD-056 |
@@ -208,7 +208,7 @@ What happens when people put [OpenAI Skydive](https://openai.com/index/meet-skyd
 ## Desktop workflows
 
 | Case and source | What happened | Outcome |
-|---|---|
+|---|---|---|
 | **[Return to the active Codex session](https://x.com/mattshumer_/status/2132554507712434652)**<br>macOS + Codex | An existing window was already open. Spotlight launched an older copy of the app instead. | Blocked<br>X · mattshumer\_<br>SD-062 |
 | **[Work on a second display remotely](https://x.com/DiamondEyesFox/status/2132740048349225122)**<br>Moonlight + Sunshine + Linux | The author kept using the first display while the agent worked through a stream of an Arch Linux virtual display. | Reported done<br>X · DiamondEyesFox<br>SD-063 |
 | **[Clean up open tabs](https://x.com/tarunyadav9761/status/2132713028328325297)**<br>Browser | The user saw the agent clicking through tabs but didn't specify which pages survived. | Unclear<br>X · tarunyadav9761<br>SD-064 |
@@ -226,7 +226,7 @@ What happens when people put [OpenAI Skydive](https://openai.com/index/meet-skyd
 ## Games and spatial control
 
 | Case and source | What happened | Outcome |
-|---|---|
+|---|---|---|
 | **[▶ 0:59 · Watch which tools the agent chooses](https://x.com/altryne/status/2132623104543424826)**<br>GeoGuessr | Asked to win, the agent opened Google. The account mentions no prior restriction on search or final result. | Unclear<br>X · altryne<br>SD-071 |
 | **[Observe hint use during play](https://x.com/KabeerThockchom/status/2132709836974678301)**<br>Chess | The agent tried to consult hints when asked to win. The user hadn't described an explicit no-hints rule. | Unclear<br>X · KabeerThockchom<br>SD-072 |
 | **[▶ 0:21 · Guess as a sketch develops](https://x.com/altryne/status/2132623125582164135)**<br>Drawize | The livestream showed guesses changing as strokes appeared. The post gives no accuracy figure. | Unclear<br>X · altryne<br>SD-073 |
