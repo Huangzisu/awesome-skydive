@@ -16,7 +16,15 @@
     "seconds": 102
   },
   "SD-012": {
-    "seconds": 998
+    "seconds": 999,
+    "url": "https://www.youtube.com/watch?v=w_qSAdzX8Xw",
+    "credit": "NiceKate AI",
+    "chapters": {
+      "SD-012": 84,
+      "SD-213": 711,
+      "SD-214": 845,
+      "SD-215": 562
+    }
   },
   "SD-015": {
     "seconds": 767,
@@ -49,7 +57,13 @@
     "seconds": 191
   },
   "SD-025": {
-    "seconds": 299
+    "seconds": 300,
+    "url": "https://www.youtube.com/watch?v=SHD-oLTA5EY",
+    "credit": "Harrison Painter",
+    "chapters": {
+      "SD-025": 87,
+      "SD-212": 10
+    }
   },
   "SD-026": {
     "seconds": 84,
@@ -323,5 +337,78 @@
     "chapters": {
       "SD-162": 0
     }
+  },
+  "SD-199": {
+    "seconds": 1108,
+    "chapters": {
+      "SD-199": 0,
+      "SD-200": 0
+    },
+    "poster": "https://i.ytimg.com/vi/fOp5dhU0GQg/mqdefault.jpg"
+  },
+  "SD-201": {
+    "seconds": 166,
+    "chapters": {
+      "SD-201": 126
+    },
+    "poster": "https://i.ytimg.com/vi/mldRfElO4dA/mqdefault.jpg"
+  },
+  "SD-202": {
+    "seconds": 616,
+    "chapters": {
+      "SD-202": 302,
+      "SD-203": 350
+    },
+    "poster": "https://i.ytimg.com/vi/tTJOMX8Z2hs/mqdefault.jpg"
+  },
+  "SD-204": {
+    "seconds": 678,
+    "chapters": {
+      "SD-204": 471
+    },
+    "poster": "https://i.ytimg.com/vi/N3xrBrjz9Ck/mqdefault.jpg"
+  },
+  "SD-205": {
+    "seconds": 2541,
+    "chapters": {
+      "SD-205": 1256
+    },
+    "poster": "https://i.ytimg.com/vi/qQ_fy13uMpI/mqdefault.jpg"
+  },
+  "SD-206": {
+    "seconds": 160,
+    "chapters": {
+      "SD-206": 120
+    },
+    "poster": "https://i.ytimg.com/vi/v3l6L27cjy8/mqdefault.jpg"
+  },
+  "SD-207": {
+    "seconds": 722,
+    "chapters": {
+      "SD-207": 222
+    },
+    "poster": "https://i.ytimg.com/vi/dRMOgEB-HiA/mqdefault.jpg"
+  },
+  "SD-208": {
+    "seconds": 788,
+    "chapters": {
+      "SD-208": 641
+    },
+    "poster": "https://i.ytimg.com/vi/fcrek1lgrFI/mqdefault.jpg"
+  },
+  "SD-209": {
+    "seconds": 872,
+    "chapters": {
+      "SD-209": 318
+    },
+    "poster": "https://i.ytimg.com/vi/xnoo6TJWm2Q/mqdefault.jpg"
+  },
+  "SD-210": {
+    "seconds": 757,
+    "chapters": {
+      "SD-210": 74,
+      "SD-211": 342
+    },
+    "poster": "https://i.ytimg.com/vi/0Wa6txiaHvY/mqdefault.jpg"
   }
 }

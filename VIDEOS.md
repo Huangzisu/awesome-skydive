@@ -2,7 +2,7 @@
 
 [← All cases](README.md) · [Reading list](READING.md) · [简体中文](VIDEOS.zh-CN.md)
 
-**73 original videos** / [19 on YouTube](#youtube) / [30 under a minute](#short) / [24 longer clips](#long)
+**83 original videos** / [31 on YouTube](#youtube) / [30 under a minute](#short) / [22 longer clips](#long)
 
 Click a YouTube chapter to jump in. Times beside creators are full runtimes. X clips open at the original post.
 
@@ -59,6 +59,13 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 - [▶ 6:09　Trim six seconds from a video copy](https://www.youtube.com/watch?v=91J8-553lLk&t=369s) · QuickTime Player · 🟡 Partial · `SD-083`
 - [▶ 7:26　Model a terracotta coffee mug](https://www.youtube.com/watch?v=91J8-553lLk&t=446s) · Blender · 🟢 Reported done · `SD-084`
 
+### [NiceKate AI](https://www.youtube.com/watch?v=w_qSAdzX8Xw) · 16:39
+
+- [▶ 1:24　Revise slides while they are being built](https://www.youtube.com/watch?v=w_qSAdzX8Xw&t=84s) · Keynote + ChatGPT · 🟢 Reported done · `SD-012`
+- [▶ 11:51　Put a year of CPI figures into Excel](https://www.youtube.com/watch?v=w_qSAdzX8Xw&t=711s) · Google + Excel + NBS website · 🟢 Reported done · `SD-213`
+- [▶ 14:05　Translate a website and mark key points on screen](https://www.youtube.com/watch?v=w_qSAdzX8Xw&t=845s) · Browser translation extension + screen annotations · 🟢 Reported done · `SD-214`
+- [▶ 9:22　Coach the agent through a cat-and-stars web game](https://www.youtube.com/watch?v=w_qSAdzX8Xw&t=562s) · Browser game · ⚪ Unclear · `SD-215`
+
 ### [Every](https://www.youtube.com/watch?v=2YJkQ2wXHXE) · 4:26
 
 - [▶ Move the latest video's metrics into Sheets](https://www.youtube.com/watch?v=2YJkQ2wXHXE) · YouTube Studio + Google Sheets · ⚪ Unclear · `SD-085`
@@ -105,15 +112,35 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 - [▶ 0:32　Rearrange a workday across desktops](https://www.youtube.com/watch?v=KmiMBQhGaac&t=32s) · Terminal + Discord + Slack · 🟢 Reported done · `SD-150`
 - [▶ 2:01　Ask for a second balloon while watching a preview](https://www.youtube.com/watch?v=KmiMBQhGaac&t=121s) · Codex + live preview · ⚪ Unclear · `SD-151`
 
+### [Harrison Painter](https://www.youtube.com/watch?v=SHD-oLTA5EY) · 5:00
+
+- [▶ 1:27　Edit an existing video](https://www.youtube.com/watch?v=SHD-oLTA5EY&t=87s) · DaVinci Resolve · 🟢 Reported done · `SD-025`
+- [▶ 0:10　Paint a dog without AI tools](https://www.youtube.com/watch?v=SHD-oLTA5EY&t=10s) · Photoshop · 🟡 Partial · `SD-212`
+
 ### [Brock Mesarich](https://www.youtube.com/watch?v=XiEGjUuuzh8) · 9:14
 
 - [▶ 3:59　Reorder clips in a live edit](https://www.youtube.com/watch?v=XiEGjUuuzh8&t=239s) · CapCut · ⚪ Unclear · `SD-157`
 - [▶ 5:00　Transfer channel views to a document](https://www.youtube.com/watch?v=XiEGjUuuzh8&t=300s) · YouTube + Google Docs · ⚪ Unclear · `SD-158`
 
+### [AI 겸임교수 이종범](https://www.youtube.com/watch?v=tTJOMX8Z2hs) · 10:16
+
+- [▶ 5:02　Send a KakaoTalk message and clear unread chats](https://www.youtube.com/watch?v=tTJOMX8Z2hs&t=302s) · KakaoTalk · 🟢 Reported done · `SD-202`
+- [▶ 5:50　Write a blog post while redesigning slides](https://www.youtube.com/watch?v=tTJOMX8Z2hs&t=350s) · PowerPoint + Naver Blog · 🟢 Reported done · `SD-203`
+
+### [旁白君 AI 实验室](https://www.youtube.com/watch?v=0Wa6txiaHvY) · 12:37
+
+- [▶ 1:14　Draw lines on a TradingView chart by voice](https://www.youtube.com/watch?v=0Wa6txiaHvY&t=74s) · TradingView · 🟢 Reported done · `SD-210`
+- [▶ 5:42　Draw Sam Altman and revise while drawing](https://www.youtube.com/watch?v=0Wa6txiaHvY&t=342s) · Drawing app · 🟢 Reported done · `SD-211`
+
 ### [Lennox Saint](https://www.youtube.com/watch?v=p-o3cCNQhPc) · 13:29
 
 - [▶ Redraw a profile picture from a reference](https://www.youtube.com/watch?v=p-o3cCNQhPc) · Profile photo · ⚪ Unclear · `SD-149`
 - [▶ 7:29　Move the mouse during a video edit](https://www.youtube.com/watch?v=p-o3cCNQhPc&t=449s) · DaVinci Resolve · 🟡 Partial · `SD-148`
+
+### [Rahul Vaishnav](https://www.youtube.com/watch?v=fOp5dhU0GQg) · 18:28
+
+- [▶ Fill construction paperwork in Procore](https://www.youtube.com/watch?v=fOp5dhU0GQg) · Procore · 🟢 Reported done · `SD-199`
+- [▶ Measure a room and draft a bid](https://www.youtube.com/watch?v=fOp5dhU0GQg) · Takeoff software + documents · 🟢 Reported done · `SD-200`
 
 ### [Max Blade](https://www.youtube.com/watch?v=xPQhHj4Gprw) · 28:26
 
@@ -123,6 +150,14 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 ### [Minute Tech](https://www.youtube.com/watch?v=SOpxGGVA0h4) · 1:02
 
 - [▶ Start drafting before the speaker finishes](https://www.youtube.com/watch?v=SOpxGGVA0h4) · Browser + X · 🟢 Reported done · `SD-096`
+
+### [pointer pointer](https://www.youtube.com/watch?v=v3l6L27cjy8) · 2:40
+
+- [▶ 2:00　Draw a scene with three requests at once](https://www.youtube.com/watch?v=v3l6L27cjy8&t=120s) · On-screen drawing · 🟡 Partial · `SD-206`
+
+### [Terp Tech](https://www.youtube.com/watch?v=mldRfElO4dA) · 2:46
+
+- [▶ 2:06　End the video by stopping OBS](https://www.youtube.com/watch?v=mldRfElO4dA&t=126s) · OBS · 🟢 Reported done · `SD-201`
 
 ### [OpenAI](https://www.youtube.com/watch?v=HyCI00V-rDA) · 4:06
 
@@ -136,13 +171,33 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 - [▶ Coach a pool player by voice](https://www.youtube.com/watch?v=aaMg-DCegBI) · Pool Champs · ⚪ Unclear · `SD-118`
 
+### [カレーちゃんのAI道場【切り抜き】](https://www.youtube.com/watch?v=N3xrBrjz9Ck) · 11:18
+
+- [▶ 7:51　Decorate an on-screen note with stars](https://www.youtube.com/watch?v=N3xrBrjz9Ck&t=471s) · Screen annotations + TextEdit · ⚪ Unclear · `SD-204`
+
+### [WhatAboutSaaS](https://www.youtube.com/watch?v=dRMOgEB-HiA) · 12:02
+
+- [▶ 3:42　Add matching affiliate links to video drafts](https://www.youtube.com/watch?v=dRMOgEB-HiA&t=222s) · YouTube Studio + Amazon · 🟢 Reported done · `SD-207`
+
 ### [まさおAIじっくり解説ch](https://www.youtube.com/watch?v=yBtDKj2aCD0) · 12:47
 
 - [▶ 1:27　Tidy a crowded diagram](https://www.youtube.com/watch?v=yBtDKj2aCD0&t=87s) · Excalidraw · 🟡 Partial · `SD-015`
 
+### [Avenox](https://www.youtube.com/watch?v=fcrek1lgrFI) · 13:08
+
+- [▶ 10:41　Take a test labeled "AI-resistant"](https://www.youtube.com/watch?v=fcrek1lgrFI&t=641s) · Online test · ⚪ Unclear · `SD-208`
+
 ### [Copfy · Lucas Bernardes](https://www.youtube.com/watch?v=2o0pDll1Z3U) · 14:18
 
 - [▶ Try a finger snap while sending mail](https://www.youtube.com/watch?v=2o0pDll1Z3U) · Gmail · 🟢 Reported done · `SD-119`
+
+### [AI超元域](https://www.youtube.com/watch?v=xnoo6TJWm2Q) · 14:32
+
+- [▶ 5:18　Take a screenshot on an OK sign](https://www.youtube.com/watch?v=xnoo6TJWm2Q&t=318s) · Camera + screenshot tool · 🟢 Reported done · `SD-209`
+
+### [じゅりん│AIビジネス活用塾](https://www.youtube.com/watch?v=qQ_fy13uMpI) · 42:21
+
+- [▶ 20:56　Make a postcard from calligraphy and an old photo](https://www.youtube.com/watch?v=qQ_fy13uMpI&t=1256s) · Google Photos + Affinity · 🟢 Reported done · `SD-205`
 
 ### [DLO Brands](https://www.youtube.com/watch?v=1vI-rvDVx7o) · 1:03:15
 
@@ -202,7 +257,6 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 | 1:20 | [▶ Correct the color of a cat mid-edit](https://x.com/CarolMonroe/status/2132719276532412538)<br>*CarolMonroe* · `SD-128` |
 | 1:42 | [▶ Sketch a talk as the speaker dictates](https://x.com/oguzsai/status/2132606925095252092)<br>*oguzsai* · `SD-135` |
 | 4:23 | [▶ Take a photo through a publishing workflow](https://x.com/kajikent/status/2132665504099876877)<br>*kajikent* · `SD-018` |
-| 16:38 | [▶ Revise slides while they are being built](https://x.com/nicekate8888/status/2132674477700071797)<br>*nicekate8888* · `SD-012` |
 
 ### [Audio and video](README.md#media)
 
@@ -213,7 +267,6 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 | 2:50 | [▶ Share a DJ set with Skydive](https://x.com/_julianschiavo/status/2132605618137727013)<br>*\_julianschiavo* · `SD-127` |
 | 3:11 | [▶ Edit a screen recording by voice](https://x.com/KCG3D/status/2132619506459787302)<br>*KCG3D* · `SD-024` |
 | 3:19 | [▶ Turn a phone recording into a tutorial](https://x.com/jkubicki/status/2132604862269378727)<br>*jkubicki* · `SD-022` |
-| 4:59 | [▶ Edit an existing video](https://x.com/HarrisonPainter/status/2132648032617320547)<br>*HarrisonPainter* · `SD-025` |
 | 13:59 | [▶ Build a beat without touching the piano roll](https://x.com/jadenarthurgray/status/2132615112842436676)<br>*jadenarthurgray* · `SD-136` |
 
 ### [Data analysis](README.md#data)
