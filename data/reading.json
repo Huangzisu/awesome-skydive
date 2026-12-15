@@ -78,6 +78,19 @@
     }
   },
   {
+    "section": "field",
+    "url": "https://www.axios.com/2026/12/15/openai-skydive-review-future-computing",
+    "credit": "Axios · Ina Fried",
+    "en": {
+      "title": "What a day of writing by voice feels like",
+      "summary": "Fried and her editor describe the strain of speaking for hours and the few times she reached for the keyboard. Axios discloses a business relationship with OpenAI."
+    },
+    "zh": {
+      "title": "用语音写一天稿是什么感受",
+      "summary": "Fried 和编辑谈到连续说话几个小时后的疲惫。她也写了哪些时候还得用键盘。文末披露了 Axios 与 OpenAI 的商业合作。"
+    }
+  },
+  {
     "section": "analysis",
     "url": "https://notes.nicolasdeville.com/ai/skydive/",
     "credit": "Nic’s notes · Nicolas Deville",
@@ -156,6 +169,19 @@
     }
   },
   {
+    "section": "analysis",
+    "url": "https://www.aydesign.ai/blog/ai-agent-user-interface-skydive",
+    "credit": "AY Designs Team",
+    "en": {
+      "title": "Where is the mouse while the agent types?",
+      "summary": "The team spotted a second pointer inside a text box while the Mac arrow sat elsewhere. They separate the screen capture from their inference about which pointer Skydive controlled."
+    },
+    "zh": {
+      "title": "助手打字时，鼠标指针在哪里",
+      "summary": "团队在输入框里看到了第二个指针，当时 Mac 箭头还在别处。作者把实测位置和对 Skydive 控制哪个指针的推测分开说明。"
+    }
+  },
+  {
     "section": "practice",
     "url": "https://github.com/OnlyTerp/skydive-audio-routing",
     "credit": "OnlyTerp · GitHub",
@@ -218,6 +244,32 @@
     "zh": {
       "title": "哪种任务该用哪种工具",
       "summary": "按前台控制、后台窗口、云端委托分类的使用指南。作者说明发文时团队还没有使用权限。"
+    }
+  },
+  {
+    "section": "practice",
+    "url": "https://github.com/ethangoble/wispr-flow-for-skydive",
+    "credit": "ethangoble · GitHub",
+    "en": {
+      "title": "Check where dictation will land",
+      "summary": "This Wispr Flow guide uses a preview to check which text box has focus before recording. It explains why switching windows too soon can send text to the wrong app."
+    },
+    "zh": {
+      "title": "先确认听写文字会落在哪个输入框",
+      "summary": "这份 Wispr Flow 指南介绍如何在录音前用预览模式检查输入焦点，也解释了为什么过早切换窗口可能把文字送进别的应用。"
+    }
+  },
+  {
+    "section": "practice",
+    "url": "https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/README.en.md",
+    "credit": "MuQY1818 · GitHub",
+    "en": {
+      "title": "How far did the simulated microwave door open?",
+      "summary": "The MuJoCo walkthrough shows how to check the door angle in the run log. The example image comes from a scripted test. An autonomous Skydive run remains unverified."
+    },
+    "zh": {
+      "title": "仿真里的微波炉门拉开了多少度",
+      "summary": "这份 MuJoCo 练习介绍如何从运行日志核对开门角度。示例图来自固定脚本回放，文中未验证 Skydive 能否自主完成。"
     }
   }
 ]
