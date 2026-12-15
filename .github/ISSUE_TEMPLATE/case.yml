@@ -1,0 +1,45 @@
+name: "Share a case · 提交案例"
+description: "Share a public Skydive workflow, failure or correction. 欢迎真实案例、失败经历与勘误。"
+title: "[Case] "
+body:
+  - type: markdown
+    attributes:
+      value: "English or 中文. Please leave out personal details, private screenshots and credentials. 请勿提交隐私信息、私密截图或登录凭证。"
+  - type: input
+    id: source
+    attributes:
+      label: "Public source · 公开来源"
+      description: "Link directly to the original post, demo or comment. 请提供原帖、演示或评论的公开链接。"
+      placeholder: "https://…"
+    validations:
+      required: true
+  - type: textarea
+    id: goal
+    attributes:
+      label: "What was the user trying to do? · 任务目标"
+      description: "Mention the apps involved. For a correction, include the existing SD number. 请写明涉及的软件，勘误时请附案例编号。"
+    validations:
+      required: true
+  - type: dropdown
+    id: outcome
+    attributes:
+      label: "Reported outcome · 作者反馈"
+      options:
+        - "Reported done · 自述完成"
+        - "Partial · 部分完成"
+        - "Blocked · 遇阻"
+        - "Unclear · 结果未明"
+    validations:
+      required: true
+  - type: textarea
+    id: observation
+    attributes:
+      label: "What happened? · 实际经历"
+      description: "Summarize the result in your own words, including any user intervention or unexpected behavior. 请用自己的话简述结果和意外行为。"
+    validations:
+      required: true
+  - type: input
+    id: context
+    attributes:
+      label: "Optional context · 补充背景"
+      description: "Mention a sponsorship, shared demo session or reproduction if relevant. 可注明赞助、同场演示或复测信息。"
