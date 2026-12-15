@@ -2,7 +2,7 @@
 
 [← 返回案例库](README.zh-CN.md) · [英文阅读](READING.zh-CN.md) · [English](VIDEOS.md)
 
-**83 条原片** / [YouTube · 31](#youtube) / [一分钟内 · 30](#short) / [长视频 · 22](#long)
+**84 条原片** / [YouTube · 31](#youtube) / [一分钟内 · 30](#short) / [长视频 · 23](#long)
 
 点击 YouTube 章节直达对应操作。作者旁标注原片总时长，X 短片在原帖中播放。
 
@@ -297,6 +297,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 | 时长 | 视频与作者 |
 |---:|---|
 | 1:00 | [▶ 够不着铁傀儡时，临时翻背包](https://x.com/ValsAI/status/2132614118645612799)<br>*ValsAI* · `SD-144` |
+| 1:06 | [▶ 把夹住的物体移到纸盒上方](https://x.com/joshgruenstein/status/2132690652102037679)<br>*joshgruenstein* · `SD-219` |
 | 1:15 | [▶ 穿过移动的蓝点阵](https://x.com/sir_lemmings/status/2132713458151903379)<br>*sir\_lemmings* · `SD-129` |
 | 2:21 | [▶ 用手机掐表连续换游戏](https://x.com/pallavmac/status/2132662892088418518)<br>*pallavmac* · `SD-142` |
 | 3:16 | [▶ 隔着 iPhone 镜像口述打牌](https://x.com/ishuagra02/status/2132622712229310728)<br>*ishuagra02* · `SD-132` |
