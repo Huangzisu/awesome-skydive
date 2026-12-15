@@ -158,7 +158,7 @@ def render(records, videos, cn):
     out += ['']
     for cat, names in TOPICS.items():
         section(cat,names[n])
-        out.extend([pick('| Case and source | What happened | Outcome |','| 场景与原帖 | 实际经历 | 作者反馈 |'),'|---|---|'])
+        out.extend([pick('| Case and source | What happened | Outcome |','| 场景与原帖 | 实际经历 | 作者反馈 |'),'|---|---|---|'])
         for r in rows:
             if r['category']!=cat:
                 continue

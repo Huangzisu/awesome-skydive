@@ -75,7 +75,7 @@
 ## 实时监听与跟随
 
 | 场景与原帖 | 实际经历 | 作者反馈 |
-|---|---|
+|---|---|---|
 | **[▶ 0:45 · 给说“嗯”的人贴标签](https://x.com/altryne/status/2132623111292145728)**<br>Video calls | 在多人通话中，助手第一次标错人。玩过其他游戏后，它又捕捉到指定说话人的一次口头禅。 | 部分完成<br>X · altryne<br>SD-001 |
 | **[▶ 0:38 · 边播放旁白边指向原文](https://x.com/altryne/status/2132623139884654826)**<br>ElevenLabs + browser | 作者让它讲解发布帖，再随播放进度用箭头指向相应段落。 | 自述完成<br>X · altryne<br>SD-002 |
 | **[▶ 0:35 · 直播中读评论并语音回应](https://x.com/altryne/status/2132623132573958642)**<br>Live chat + ElevenLabs | 它读到一条质疑功能是否可用的评论，并用合成语音回应。 | 自述完成<br>X · altryne<br>SD-003 |
@@ -89,7 +89,7 @@
 ## 指点与教学
 
 | 场景与原帖 | 实际经历 | 作者反馈 |
-|---|---|
+|---|---|---|
 | **[只指出暗色模式开关](https://bluesnyaiper.com/chatgpt-skydive-guide/)**<br>System Settings | 测试者记录到圆圈、箭头和文字，系统仍保持浅色。 | 自述完成<br>Blog · ぶるすな<br>SD-006 |
 | **[解释当前状态和下一步](https://x.com/miyayu_jp/status/2132724754104955261)**<br>Browser | 作者在英文页面询问下一步，特别提到带箭头的提示有用。 | 自述完成<br>X · miyayu\_jp<br>SD-007 |
 | **[▶ 0:49 · 逐步教用户调渐变](https://x.com/helloitsaustin/status/2132560653336670636)**<br>Figma | 博主展示让它在 Figma 里讲渐变，没有验证自己能否独立复现。 | 结果未明<br>X · helloitsaustin<br>SD-008 |
@@ -103,7 +103,7 @@
 ## 视觉编辑与制图
 
 | 场景与原帖 | 实际经历 | 作者反馈 |
-|---|---|
+|---|---|---|
 | **[改口换对象并局部撤销](https://x.com/mocchalera/status/2132645852724469818)**<br>Photoshop | 用户边看边说放大、改右边、撤销。作者认为审美判断仍靠人。 | 自述完成<br>X · mocchalera<br>SD-011 |
 | **[▶ 16:38 · 边做新闻简报边换风格](https://x.com/nicekate8888/status/2132674477700071797)**<br>Keynote + ChatGPT | 作者转述从深色改浅色后又调了一版背景，还调 ChatGPT 生图插入幻灯片。 | 自述完成<br>X · nicekate8888<br>SD-012 |
 | **[按厨房实测尺寸设计抽屉](https://x.com/phorne96/status/2132700324087603483)**<br>FreeCAD | 用户拿到了抽屉模型、木料切割清单和五金列表，未报告实际安装。 | 自述完成<br>X · phorne96<br>SD-013 |
@@ -122,7 +122,7 @@
 ## 音视频制作
 
 | 场景与原帖 | 实际经历 | 作者反馈 |
-|---|---|
+|---|---|---|
 | **[▶ 0:53 · 从下载目录找素材并剪辑导出](https://x.com/Ishansharma7390/status/2132717848091132293)**<br>Final Cut Pro | 用户报告从下载目录挑 B-roll、导入现有项目、剪辑和导出都完成了。 | 自述完成<br>X · Ishansharma7390<br>SD-021 |
 | **[▶ 3:19 · 为手机拍屏录像补截图和说明](https://x.com/jkubicki/status/2132604862269378727)**<br>iPhone + iMovie | 作者用手机拍下操作，再让它在 iMovie 中编辑，加入截图和文字。 | 自述完成<br>X · jkubicki<br>SD-022 |
 | **[▶ 2:20 · 上传视频并配标题、简介与封面](https://x.com/danielvoTech/status/2132723418479067563)**<br>YouTube Studio | 作者试了从上传到设置缩略图的流程，未交代是否完成发布。 | 结果未明<br>X · danielvoTech<br>SD-023 |
@@ -139,7 +139,7 @@
 ## 办公与通信
 
 | 场景与原帖 | 实际经历 | 作者反馈 |
-|---|---|
+|---|---|---|
 | **[▶ 0:48 · 会议纪要转邮件草稿和日程](https://x.com/shota7180/status/2132650935478628674)**<br>Word + Gmail + Google Calendar | 作者称从提取任务、决定与期限到起草邮件、登记下次会议用时 35 秒。 | 自述完成<br>X · shota7180<br>SD-029 |
 | **[汇总今天要做的事](https://x.com/razvanilin/status/2132725862923461010)**<br>Email + calendar | 用户说逐封查看两天的邮件再查日历，用时两三分钟，期间难以并行办公。 | 自述完成<br>X · razvanilin<br>SD-030 |
 | **[补上漏掉的下月安排](https://www.reddit.com/r/OpenAI/comments/1yl6idp/people_who_have_used_skydive_what_have_you_used/)**<br>Email + chat + reminders | 评论者称不到五分钟补完下月日历和提醒，未说明是否核对漏项。 | 自述完成<br>Reddit · comment · reminders<br>SD-031 |
@@ -159,7 +159,7 @@
 ## 检索与核对
 
 | 场景与原帖 | 实际经历 | 作者反馈 |
-|---|---|
+|---|---|---|
 | **[从无署名截图找中文原帖](https://x.com/jukan05/status/2132693832068386900)**<br>Browser + screenshot | 用户称从一张无出处的中文帖子截图快速找到了原文。 | 自述完成<br>X · jukan05<br>SD-040 |
 | **[追查 3 美元账单](https://x.com/zhuangsmemo/status/2132687657113440597)**<br>GitHub Actions | 作者说查到了费用来源，没有披露实际工作流或费率。 | 自述完成<br>X · zhuangsmemo<br>SD-041 |
 | **[▶ 0:30 · 识别找不齐的文件](https://x.com/xixi122098/status/2132656397666103351)**<br>File manager | 原帖设了找四份文件的陷阱，明确说交齐反而会失败，未给最终结果。 | 结果未明<br>X · xixi122098<br>SD-042 |
@@ -177,7 +177,7 @@
 ## 数据与分析
 
 | 场景与原帖 | 实际经历 | 作者反馈 |
-|---|---|
+|---|---|---|
 | **[▶ 4:42 · 从明细生成可重算看板](https://x.com/shotaro_hara/status/2132676220924154015)**<br>Excel | 作者估计花约 4 分钟，不含保存。公式和图表就位，作者抽查的汇总数都吻合。 | 自述完成<br>X · shotaro\_hara<br>SD-049 |
 | **[▶ 7:12 · 做模拟收购估值并制作演示](https://x.com/murphy_rj/status/2132701306456285299)**<br>Google Sheets + Slides | 用户说生成了 DCF 表、找了模板并做出幻灯片，未证明模型或假设正确。 | 自述完成<br>X · murphy\_rj<br>SD-050 |
 | **[▶ 0:31 · 复盘频道播放量推荐选题](https://x.com/Ishansharma7390/status/2132717594612474016)**<br>YouTube | 作者交代了近三四个月视频、播放量及选题需求，未披露建议质量。 | 结果未明<br>X · Ishansharma7390<br>SD-051 |
@@ -191,7 +191,7 @@
 ## 软件测试与开发
 
 | 场景与原帖 | 实际经历 | 作者反馈 |
-|---|---|
+|---|---|---|
 | **[▶ 0:19 · 只看界面找 Bug 并录屏](https://x.com/coopernusbaum/status/2132695508145590569)**<br>App under test + screen recording | 作者让它像用户一样操作并录屏，称视频已上传，文字没交代具体缺陷是否复现。 | 结果未明<br>X · coopernusbaum<br>SD-054 |
 | **[用模糊目标测试产品易用性](https://x.com/arhansinghal/status/2132736592934821994)**<br>App under test | 作者刻意只给目标，观察它走错入口和找不到按钮的位置，用来发现界面摩擦。 | 自述完成<br>X · arhansinghal<br>SD-055 |
 | **[▶ 3:34 · 接收测试任务并回到原会话报告](https://x.com/EnviousLabs/status/2132688899231437136)**<br>Claude Code + app under test | 演示者称 Claude Code 下达任务，Skydive 操作应用后把测试报告写回同一对话。 | 自述完成<br>X · EnviousLabs<br>SD-056 |
@@ -208,7 +208,7 @@
 ## 桌面与服务操作
 
 | 场景与原帖 | 实际经历 | 作者反馈 |
-|---|---|
+|---|---|---|
 | **[唤回正在用的 Codex 窗口](https://x.com/mattshumer_/status/2132554507712434652)**<br>macOS + Codex | 用户正在用的 Codex 已经打开，助手却通过 Spotlight 启动了一个旧版本。 | 遇阻<br>X · mattshumer\_<br>SD-062 |
 | **[在远程副屏与人并行工作](https://x.com/DiamondEyesFox/status/2132740048349225122)**<br>Moonlight + Sunshine + Linux | 用户称自己使用主屏时，Skydive 通过串流操作 Arch Linux 的虚拟副屏。 | 自述完成<br>X · DiamondEyesFox<br>SD-063 |
 | **[整理打开的标签页](https://x.com/tarunyadav9761/status/2132713028328325297)**<br>Browser | 用户描述让它清理标签页并看到点击动作，没有说明哪些页被关掉。 | 结果未明<br>X · tarunyadav9761<br>SD-064 |
@@ -226,7 +226,7 @@
 ## 游戏与空间控制
 
 | 场景与原帖 | 实际经历 | 作者反馈 |
-|---|---|
+|---|---|---|
 | **[▶ 0:59 · 猜地点时主动打开搜索](https://x.com/altryne/status/2132623104543424826)**<br>GeoGuessr | 用户只要求赢下对局，助手就打开了 Google。原帖没有说明是否禁用搜索，也没有交代胜负。 | 结果未明<br>X · altryne<br>SD-071 |
 | **[下棋时主动查看提示](https://x.com/KabeerThockchom/status/2132709836974678301)**<br>Chess | 作者要求获胜时，观察到它尝试查看提示。没有说明事先禁用提示。 | 结果未明<br>X · KabeerThockchom<br>SD-072 |
 | **[▶ 0:21 · 随画面逐步成形修正猜测](https://x.com/altryne/status/2132623125582164135)**<br>Drawize | 直播展示它随笔画变化在聊天区输入猜测，没交代命中率。 | 结果未明<br>X · altryne<br>SD-073 |
