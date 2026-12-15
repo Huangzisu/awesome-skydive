@@ -3,6 +3,7 @@ import argparse
 import datetime
 import json
 from collections import Counter
+from html import escape
 from pathlib import Path
 import re
 from urllib.parse import urlparse
@@ -26,12 +27,14 @@ OUTCOMES = {
     'blocked': ('Blocked', '遇阻'),
     'unknown': ('Unclear', '结果未明'),
 }
-# Hand-picked starting points. The links and source credits come from the records.
+# Keep featured titles short enough for a three-column GitHub gallery.
 PICKS = {
-    'SD-001': ('Can it remember whose voice to listen for after a game?', '玩过一局游戏后，还记得该听谁说话吗？'),
-    'SD-013': ('From pantry measurements to a drawer model and cut list', '量完厨房尺寸，直接拿到抽屉模型和下料单'),
-    'SD-054': ('Find a bug by using an app and record what happened', '只看界面找 Bug，并录下操作过程'),
-    'SD-062': ('The right app was already open. The agent launched an old copy.', '想继续原来的会话，助手却打开了旧版 Codex'),
+    'SD-017': ('Rig a 3D scorpion', '给机械蝎子绑定骨骼'),
+    'SD-054': ('Hunt for bugs in a live app', '只看界面，能找到 Bug 吗？'),
+    'SD-049': ('Build an Excel dashboard', '一句话做出 Excel 看板'),
+    'SD-026': ('Start a track in Ableton', '用语音在 Ableton 里编曲'),
+    'SD-028': ('Turn research into a video', '把查资料的过程剪成视频'),
+    'SD-076': ('A 7-second Minecraft fail', '挖钻石翻车的 7 秒录像'),
 }
 
 def require(condition, message):
@@ -66,13 +69,53 @@ def load():
         records[code] = item
     return records
 
-def render(records, cn):
+def load_videos(records):
+    videos = json.loads((ROOT/'data/videos.json').read_text(encoding='utf-8'))
+    seen = set()
+    for code, media in videos.items():
+        require(code in records and records[code]['source']['platform'] == 'X', code)
+        require(type(media['seconds']) is int and media['seconds'] > 0, code)
+        url = records[code]['source']['url']
+        require(url not in seen, f'Repeated video source for {code}')
+        seen.add(url)
+        if 'poster' in media:
+            require(re.fullmatch(r'https://pbs\.twimg\.com/[\w./-]+\.jpg',media['poster']), code)
+    for code in PICKS:
+        require('poster' in videos.get(code, {}), f'Missing poster for {code}')
+    return videos
+
+def duration(media):
+    minutes, seconds = divmod(media['seconds'], 60)
+    return f'{minutes}:{seconds:02}'
+
+def gallery(records, videos, n):
+    result = ['<table>']
+    codes = list(PICKS)
+    for start in range(0, len(codes), 3):
+        result.append('<tr>')
+        for code in codes[start:start+3]:
+            title = escape(PICKS[code][n])
+            source = records[code]['source']
+            href = escape(source['url'])
+            credit = escape(source['credit'].lstrip('@'))
+            poster = escape(videos[code]['poster'])
+            runtime = duration(videos[code])
+            result.extend([
+                '<td width="33%" valign="bottom">',
+                f'<a href="{href}"><img src="{poster}" alt="{title}" width="300"></a><br>',
+                f'<a href="{href}"><strong>▶ {title}</strong></a><br>',
+                f'<sub>{runtime} · X / {credit}</sub>',
+                '</td>',
+            ])
+        result.append('</tr>')
+    return result + ['</table>']
+
+def render(records, videos, cn):
     rows = list(records.values())
     n = int(cn)
     lang = 'zh' if cn else 'en'
     counts = Counter(r['category'] for r in rows)
-    urls = len({r['source']['url'] for r in rows})
-    posts = len({r['source']['url'] for r in rows if r['source']['platform']=='X'})
+    index = 'VIDEOS.zh-CN.md' if cn else 'VIDEOS.md'
     def pick(en, zh):
         return zh if cn else en
     def link(r, label):
@@ -87,16 +130,15 @@ def render(records, cn):
         pick('**English** · [简体中文](README.zh-CN.md)', '[English](README.md) · **简体中文**') + '　/　'
         + pick('[Submit a case]', '[提交案例]') + f'({issue})　/　'
         + pick('[Get the data]', '[下载数据]') + '(data/cases.jsonl)', '',
-        pick('A community collection of [OpenAI Skydive](https://openai.com/index/meet-skydive/) workflows, demos and failures. Each entry links back to the person who tried it.',
-             '一份由社区整理的 [OpenAI Skydive](https://openai.com/index/meet-skydive/) 使用案例集。收录真实操作、公开演示和失败经历，每条都附原始来源。'), '',
-        pick(f'**{len(rows)} cases** across **{len(counts)} categories** · {urls} source links, including {posts} posts on X.',
-             f'**{len(rows)} 个案例** · **{len(counts)} 类场景** · {urls} 个来源链接，其中包含 {posts} 条 X 帖子。'), '',
-        pick('## Start here','## 从这几条看起'), '',
+        pick('What happens when people put [OpenAI Skydive](https://openai.com/index/meet-skydive/) to work on their Macs?',
+             '大家都在用 [OpenAI Skydive](https://openai.com/index/meet-skydive/) 操作 Mac 做什么？'), '',
+        pick(f'**[{len(videos)} videos]({index})** · **[{len(rows)} cases](#browse-by-task)** · **{len(counts)} categories** · [Where it broke](#blocked)',
+             f'**[{len(videos)} 条视频]({index})** · **[{len(rows)} 个案例](#按任务浏览)** · **{len(counts)} 类场景** · [遇阻案例](#blocked)'), '',
+        pick('## Skydive in action','## 精选视频'), '',
+        *gallery(records, videos, n), '',
+        pick(f'**[Browse all {len(videos)} videos →]({index})** · Click a thumbnail to watch the original post on X.',
+             f'**[查看全部 {len(videos)} 条视频 →]({index})** · 点击封面，前往 X 原帖播放。'),
     ]
-    for code, desc in PICKS.items():
-        if code in records:
-            r = records[code]
-            out.append(f"- **{r['apps']}** · {link(r, desc[n])}")
     out += ['',pick('## Browse by task','## 按任务浏览'),'',
             '| '+pick('Interaction and creation | Research and control','互动与创作 | 研究与操作')+' |','|---|---|']
     keys = list(TOPICS)
@@ -123,7 +165,8 @@ def render(records, cn):
             s,c = r['source'],r[lang]
             credit = s['credit'].replace('@', '') if s['platform']=='X' else s['credit']
             credit = credit.replace('_',r'\_')
-            out.append(f"| **{link(r,c['title'])}**<br>{r['apps']} | {c['summary']} | {labels(r)}<br>{s['platform']} · {credit}<br>{r['id']} |")
+            prefix = f"▶ {duration(videos[r['id']])} · " if r['id'] in videos else ''
+            out.append(f"| **{link(r,prefix+c['title'])}**<br>{r['apps']} | {c['summary']} | {labels(r)}<br>{s['platform']} · {credit}<br>{r['id']} |")
         out.extend(['',pick('[Back to categories](#browse-by-task)','[返回分类](#按任务浏览)'), ''])
     section('method',pick('How we select cases','收录方法'))
     out += [pick('The initial collection covers December 14–15, 2026. It draws on first-person accounts and demos in English, Chinese and Japanese from X, Reddit, Hacker News, GitHub and personal blogs. We exclude wish lists and reposts that add no observations.',
@@ -139,19 +182,48 @@ def render(records, cn):
                  '本项目由社区独立维护，与 OpenAI 无隶属关系。[MIT 许可证](LICENSE)适用于仓库内的原创代码和编辑内容。外链原帖与媒体的权利归原作者所有。'), '']
     return '\n'.join(out)
 
+def video_index(records, videos, cn):
+    n = int(cn)
+    lang = 'zh' if cn else 'en'
+    out = ['# Skydive 视频索引' if cn else '# Skydive video index', '',
+           '[← 返回案例库](README.zh-CN.md) · [English](VIDEOS.md)' if cn else
+           '[← All cases](README.md) · [简体中文](VIDEOS.zh-CN.md)', '',
+           f'共 {len(videos)} 条，按场景分组，每组从短到长。点击标题前往 X 原帖。时长取整到秒，指整段视频的长度。' if cn else
+           f'{len(videos)} videos grouped by task, shortest first in each group. Titles open the original posts on X. Times are full clip lengths rounded to the nearest second.', '',
+           '标记依据为原帖的视频附件信息。部分视频涉及多个任务，反馈按原作者描述整理。' if cn else
+           'The video tag comes from attachment metadata. A clip may cover multiple tasks. Outcomes reflect the author’s report.', '']
+    for key, name in TOPICS.items():
+        codes = sorted((c for c in videos if records[c]['category']==key),
+                       key=lambda c: videos[c]['seconds'])
+        if not codes:
+            continue
+        out.extend(['## '+name[n], '',
+                    '| 时长 | 视频原帖 | 场景 | 作者 |' if cn else '| Length | Watch on X | App or context | Creator |',
+                    '|---:|---|---|---|'])
+        for code in codes:
+            r = records[code]
+            title = r[lang]['title']
+            s = r['source']
+            credit = s['credit'].lstrip('@').replace('_',r'\_')
+            out.append(f"| {duration(videos[code])} | [▶ {title}]({s['url']}) | {r['apps']} | {credit} |")
+        out.append('')
+    return '\n'.join(out)
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--check',action='store_true',help='Fail if the checked-in reading lists are stale')
     args = parser.parse_args()
     records = load()
-    for name,cn in [('README.md',False),('README.zh-CN.md',True)]:
-        path = ROOT/name
-        output = render(records,cn)
-        if args.check:
-            require(output == path.read_text(encoding='utf-8'), f'Run python3 tools/render.py to update {name}')
-        else:
-            path.write_text(output,encoding='utf-8')
-    print(f'{len(records)} cases · {len(set(r["source"]["url"] for r in records.values()))} distinct sources · two reading lists')
+    videos = load_videos(records)
+    for prefix, renderer in [('README', render), ('VIDEOS', video_index)]:
+        for suffix,cn in [('.md',False),('.zh-CN.md',True)]:
+            path = ROOT/(prefix+suffix)
+            output = renderer(records,videos,cn)
+            if args.check:
+                require(output == path.read_text(encoding='utf-8'), f'Run python3 tools/render.py to update {path.name}')
+            else:
+                path.write_text(output,encoding='utf-8')
+    print(f'{len(records)} cases · {len(videos)} videos · {len(PICKS)} featured')
 
 if __name__ == '__main__':
     main()
