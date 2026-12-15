@@ -19,15 +19,15 @@
 <code>0:40</code> X
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/shotaro_hara/status/2132676220924154015" title="@shotaro_hara"><img src="https://pbs.twimg.com/amplify_video_thumb/2132675188391354368/img/cG_IrdN2SdcbZzQq.jpg" alt="Excel 看板 · @shotaro_hara" width="300"></a><br>
-<a href="https://x.com/shotaro_hara/status/2132676220924154015" title="@shotaro_hara"><strong>▶ Excel 看板</strong></a><br>
+<a href="https://x.com/shotaro_hara/status/2132676220924154015" title="@shotaro_hara"><img src="https://pbs.twimg.com/amplify_video_thumb/2132675188391354368/img/cG_IrdN2SdcbZzQq.jpg" alt="搭建看板 · @shotaro_hara" width="300"></a><br>
+<a href="https://x.com/shotaro_hara/status/2132676220924154015" title="@shotaro_hara"><strong>▶ 搭建看板</strong></a><br>
 <code>4:42</code> X
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://www.youtube.com/watch?v=91J8-553lLk&amp;t=165s" title="Beau Johnson"><img src="https://i.ytimg.com/vi/91J8-553lLk/mqdefault.jpg" alt="多出的 $7 · Beau Johnson" width="300"></a><br>
-<a href="https://www.youtube.com/watch?v=91J8-553lLk&amp;t=165s" title="Beau Johnson"><strong>▶ 多出的 $7</strong></a><br>
+<a href="https://www.youtube.com/watch?v=91J8-553lLk&amp;t=165s" title="Beau Johnson"><img src="https://i.ytimg.com/vi/91J8-553lLk/mqdefault.jpg" alt="多写 $7 · Beau Johnson" width="300"></a><br>
+<a href="https://www.youtube.com/watch?v=91J8-553lLk&amp;t=165s" title="Beau Johnson"><strong>▶ 多写 $7</strong></a><br>
 <code>9:11</code> YT
 </td>
 <td width="33%" valign="top">
@@ -51,11 +51,11 @@
 
 | 互动与创作 | 研究与操作 |
 |---|---|
-| [实时监听与跟随](#live) · 7 | [检索与核对](#research) · 12 |
+| [实时跟随](#live) · 7 | [检索与核对](#research) · 12 |
 | [指点与教学](#guidance) · 6 | [数据与分析](#data) · 8 |
-| [视觉编辑与制图](#design) · 13 | [软件测试与开发](#development) · 10 |
-| [音视频制作](#media) · 15 | [桌面与服务操作](#desktop) · 15 |
-| [办公与通信](#office) · 20 | [游戏与空间控制](#games) · 14 |
+| [设计与制图](#design) · 13 | [开发与测试](#development) · 10 |
+| [音视频制作](#media) · 15 | [桌面操作](#desktop) · 15 |
+| [办公与通信](#office) · 20 | [游戏与操控](#games) · 14 |
 
 🟢 自述完成　🟡 部分完成　🔴 遇阻　⚪ 结果未明
 
@@ -74,7 +74,7 @@
 
 <a name="live"></a>
 
-## 实时监听与跟随 · 7
+## 实时跟随 · 7
 
 - **[▶ 给说“嗯”的人贴标签](https://x.com/altryne/status/2132623111292145728)** · 🟡 部分完成<br>在多人通话中，助手第一次标错人。玩过其他游戏后，它又捕捉到指定说话人的一次口头禅。<br>Video calls · *X · altryne* · `SD-001`
 - **[在摄像头画面上给两人记分](https://www.macstories.net/stories/openais-skydive-redefines-computer-use-again/)** · 🟢 自述完成<br>记者在同场 OpenAI 演示中看到，Skydive 跟着两人玩石头剪刀布的实时画面逐轮计分，并叠加说明。<br>Photo Booth · *MacStories · Federico Viticci* · `SD-113`
@@ -113,7 +113,7 @@
 
 <a name="design"></a>
 
-## 视觉编辑与制图 · 13
+## 设计与制图 · 13
 
 - **[改口换对象并局部撤销](https://x.com/mocchalera/status/2132645852724469818)** · 🟢 自述完成<br>用户边看边说放大、改右边、撤销。作者认为审美判断仍靠人。<br>Photoshop · *X · mocchalera* · `SD-011`
 - **[按厨房实测尺寸设计抽屉](https://x.com/phorne96/status/2132700324087603483)** · 🟢 自述完成<br>用户拿到了抽屉模型、木料切割清单和五金列表，未报告实际安装。<br>FreeCAD · *X · phorne96* · `SD-013`
@@ -246,7 +246,7 @@
 
 <a name="development"></a>
 
-## 软件测试与开发 · 10
+## 开发与测试 · 10
 
 - **[▶ 改价后核对页面和源文件](https://www.youtube.com/watch?v=91J8-553lLk&t=165s)** · 🟡 部分完成<br>按钮和合计都显示 7 美元，文件里却多了一处 $7。测试者指出确切位置后，Skydive 只删了两个字符，随后由 Codex 检查两种杯型。<br>TextEdit + Safari · *YouTube · Beau Johnson* · `SD-082`
 - **[现场口述搭建 RSS 快捷指令](https://www.macstories.net/stories/openais-skydive-redefines-computer-use-again/)** · 🟡 部分完成<br>在 OpenAI 媒体演示中，Federico Viticci 亲自提出读取 MacStories 最新文章。Skydive 找到订阅源、配置并运行快捷指令，停在苹果授权窗口。<br>Shortcuts + RSS · *MacStories · Federico Viticci* · `SD-112`
@@ -269,7 +269,7 @@
 
 <a name="desktop"></a>
 
-## 桌面与服务操作 · 15
+## 桌面操作 · 15
 
 - **[唤回正在用的 Codex 窗口](https://x.com/mattshumer_/status/2132554507712434652)** · 🔴 遇阻<br>用户正在用的 Codex 已经打开，助手却通过 Spotlight 启动了一个旧版本。<br>macOS + Codex · *X · mattshumer\_* · `SD-062`
 - **[在家用 iPhone 接着操作 Mac](https://github.com/honzasanford-vangst/skydive-remote)** · 🟢 自述完成<br>第三方遥控工具的维护者用一部 iPhone 和一台 Mac 测试，在家中网络实现了语音输入、查看实时画面和继续原会话。<br>Skydive Remote + iPhone · *GitHub · honzasanford-vangst* · `SD-117`
@@ -297,7 +297,7 @@
 
 <a name="games"></a>
 
-## 游戏与空间控制 · 14
+## 游戏与操控 · 14
 
 - **[自己读帮助学会陌生游戏](https://community.openai.com/t/meet-skydive-use-your-computer-at-the-speed-of-thought/1431315/4)** · 🟢 自述完成<br>游戏开发者没教规则。按其描述，Skydive 主动查阅帮助并学会对战，作者认为它打得有竞争力，没给具体战绩。<br>Hearthline · *OpenAI Community · aprendendo.next* · `SD-098`
 - **[▶ 在对局中要求放慢操作](https://www.youtube.com/watch?v=2YJkQ2wXHXE&t=55s)** · 🟡 部分完成<br>Every 设计师 Tyler Nishida 担心操作太快引起账号限制，主动要求减速。作者没有提供减速前后的测量值。<br>Hearthstone · *YouTube · Every* · `SD-086`

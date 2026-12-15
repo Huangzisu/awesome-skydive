@@ -66,27 +66,27 @@
 
 | 时长 | 视频与作者 |
 |---:|---|
-| 0:07 | [▶ 在地形变化时寻找钻石](https://x.com/EthanClinick/status/2132602105131311249)<br>*EthanClinick* · `SD-076` · [游戏与空间控制](README.zh-CN.md#games) |
+| 0:07 | [▶ 在地形变化时寻找钻石](https://x.com/EthanClinick/status/2132602105131311249)<br>*EthanClinick* · `SD-076` · [游戏与操控](README.zh-CN.md#games) |
 | 0:15 | [▶ 读发布讨论后起草点评](https://x.com/dhruvprad/status/2132737772356243653)<br>*dhruvprad* · `SD-044` · [检索与核对](README.zh-CN.md#research) |
-| 0:19 | [▶ 只看界面找 Bug 并录屏](https://x.com/coopernusbaum/status/2132695508145590569)<br>*coopernusbaum* · `SD-054` · [软件测试与开发](README.zh-CN.md#development) |
-| 0:21 | [▶ 随画面逐步成形修正猜测](https://x.com/altryne/status/2132623125582164135)<br>*altryne* · `SD-073` · [游戏与空间控制](README.zh-CN.md#games) |
+| 0:19 | [▶ 只看界面找 Bug 并录屏](https://x.com/coopernusbaum/status/2132695508145590569)<br>*coopernusbaum* · `SD-054` · [开发与测试](README.zh-CN.md#development) |
+| 0:21 | [▶ 随画面逐步成形修正猜测](https://x.com/altryne/status/2132623125582164135)<br>*altryne* · `SD-073` · [游戏与操控](README.zh-CN.md#games) |
 | 0:24 | [▶ 把查资料过程剪成视频](https://x.com/ytaro_re/status/2132637634711421017)<br>*ytaro\_re* · `SD-028` · [音视频制作](README.zh-CN.md#media) |
-| 0:30 | [▶ 画肖像并返工表情](https://x.com/pathikghugare/status/2132732674460815730)<br>*pathikghugare* · `SD-019` · [视觉编辑与制图](README.zh-CN.md#design) |
+| 0:30 | [▶ 画肖像并返工表情](https://x.com/pathikghugare/status/2132732674460815730)<br>*pathikghugare* · `SD-019` · [设计与制图](README.zh-CN.md#design) |
 | 0:30 | [▶ 识别找不齐的文件](https://x.com/xixi122098/status/2132656397666103351)<br>*xixi122098* · `SD-042` · [检索与核对](README.zh-CN.md#research) |
 | 0:31 | [▶ 复盘频道播放量推荐选题](https://x.com/Ishansharma7390/status/2132717594612474016)<br>*Ishansharma7390* · `SD-051` · [数据与分析](README.zh-CN.md#data) |
-| 0:35 | [▶ 直播中读评论并语音回应](https://x.com/altryne/status/2132623132573958642)<br>*altryne* · `SD-003` · [实时监听与跟随](README.zh-CN.md#live) |
+| 0:35 | [▶ 直播中读评论并语音回应](https://x.com/altryne/status/2132623132573958642)<br>*altryne* · `SD-003` · [实时跟随](README.zh-CN.md#live) |
 | 0:35 | [▶ 弹到一半临时加速](https://x.com/altryne/status/2132623118292443409)<br>*altryne* · `SD-027` · [音视频制作](README.zh-CN.md#media) |
-| 0:38 | [▶ 边播放旁白边指向原文](https://x.com/altryne/status/2132623139884654826)<br>*altryne* · `SD-002` · [实时监听与跟随](README.zh-CN.md#live) |
-| 0:40 | [▶ 为机械蝎模型绑定骨骼](https://x.com/emmanuel_2m/status/2132738801915105691)<br>*emmanuel\_2m* · `SD-017` · [视觉编辑与制图](README.zh-CN.md#design) |
-| 0:45 | [▶ 给说“嗯”的人贴标签](https://x.com/altryne/status/2132623111292145728)<br>*altryne* · `SD-001` · [实时监听与跟随](README.zh-CN.md#live) |
+| 0:38 | [▶ 边播放旁白边指向原文](https://x.com/altryne/status/2132623139884654826)<br>*altryne* · `SD-002` · [实时跟随](README.zh-CN.md#live) |
+| 0:40 | [▶ 为机械蝎模型绑定骨骼](https://x.com/emmanuel_2m/status/2132738801915105691)<br>*emmanuel\_2m* · `SD-017` · [设计与制图](README.zh-CN.md#design) |
+| 0:45 | [▶ 给说“嗯”的人贴标签](https://x.com/altryne/status/2132623111292145728)<br>*altryne* · `SD-001` · [实时跟随](README.zh-CN.md#live) |
 | 0:46 | [▶ 口述制作长崎行程单](https://x.com/Yuka_23_www/status/2132740468375253465)<br>*Yuka\_23\_www* · `SD-036` · [办公与通信](README.zh-CN.md#office) |
 | 0:48 | [▶ 会议纪要转邮件草稿和日程](https://x.com/shota7180/status/2132650935478628674)<br>*shota7180* · `SD-029` · [办公与通信](README.zh-CN.md#office) |
 | 0:49 | [▶ 逐步教用户调渐变](https://x.com/helloitsaustin/status/2132560653336670636)<br>*helloitsaustin* · `SD-008` · [指点与教学](README.zh-CN.md#guidance) |
-| 0:52 | [▶ 开发后换阵营试玩并评估平衡](https://x.com/turtleand_world/status/2132714985482530882)<br>*turtleand\_world* · `SD-057` · [软件测试与开发](README.zh-CN.md#development) |
+| 0:52 | [▶ 开发后换阵营试玩并评估平衡](https://x.com/turtleand_world/status/2132714985482530882)<br>*turtleand\_world* · `SD-057` · [开发与测试](README.zh-CN.md#development) |
 | 0:53 | [▶ 从下载目录找素材并剪辑导出](https://x.com/Ishansharma7390/status/2132717848091132293)<br>*Ishansharma7390* · `SD-021` · [音视频制作](README.zh-CN.md#media) |
 | 0:55 | [▶ 从单据录入费用](https://x.com/posi_posi8/status/2132684845482655897)<br>*posi\_posi8* · `SD-035` · [办公与通信](README.zh-CN.md#office) |
 | 0:59 | [▶ 定位频道第三新的视频](https://x.com/tyfarrago/status/2132698257834803685)<br>*tyfarrago* · `SD-048` · [检索与核对](README.zh-CN.md#research) |
-| 0:59 | [▶ 猜地点时主动打开搜索](https://x.com/altryne/status/2132623104543424826)<br>*altryne* · `SD-071` · [游戏与空间控制](README.zh-CN.md#games) |
+| 0:59 | [▶ 猜地点时主动打开搜索](https://x.com/altryne/status/2132623104543424826)<br>*altryne* · `SD-071` · [游戏与操控](README.zh-CN.md#games) |
 
 <a name="long"></a>
 
@@ -98,7 +98,7 @@
 |---:|---|
 | 1:42 | [▶ 口头要求标图中关键水平线](https://x.com/manan_0308/status/2132683311378247786)<br>*manan\_0308* · `SD-010` |
 
-### [视觉编辑与制图](README.zh-CN.md#design)
+### [设计与制图](README.zh-CN.md#design)
 
 | 时长 | 视频与作者 |
 |---:|---|
@@ -122,7 +122,7 @@
 | 4:42 | [▶ 从明细生成可重算看板](https://x.com/shotaro_hara/status/2132676220924154015)<br>*shotaro\_hara* · `SD-049` |
 | 7:12 | [▶ 做模拟收购估值并制作演示](https://x.com/murphy_rj/status/2132701306456285299)<br>*murphy\_rj* · `SD-050` |
 
-### [软件测试与开发](README.zh-CN.md#development)
+### [开发与测试](README.zh-CN.md#development)
 
 | 时长 | 视频与作者 |
 |---:|---|

@@ -11,16 +11,16 @@ from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parents[1]
 TOPICS = {
-    "live": ("Live monitoring", "实时监听与跟随"),
+    "live": ("Live monitoring", "实时跟随"),
     "guidance": ("On-screen guidance", "指点与教学"),
-    "design": ("Design and diagrams", "视觉编辑与制图"),
+    "design": ("Design and diagrams", "设计与制图"),
     "media": ("Audio and video", "音视频制作"),
     "office": ("Office and communication", "办公与通信"),
     "research": ("Research and verification", "检索与核对"),
     "data": ("Data analysis", "数据与分析"),
-    "development": ("Development and testing", "软件测试与开发"),
-    "desktop": ("Desktop workflows", "桌面与服务操作"),
-    "games": ("Games and spatial control", "游戏与空间控制"),
+    "development": ("Development and testing", "开发与测试"),
+    "desktop": ("Desktop workflows", "桌面操作"),
+    "games": ("Games and spatial control", "游戏与操控"),
 }
 OUTCOMES = {
     "reported": ("Reported done", "自述完成"),
@@ -73,8 +73,8 @@ def load():
 PICKS = {
     "SD-054": ("UI bug hunt", "找 Bug"),
     "SD-017": ("Rig a scorpion", "骨骼绑定"),
-    "SD-049": ("Excel dashboard", "Excel 看板"),
-    "SD-082": ("A stray $7", "多出的 $7"),
+    "SD-049": ("Excel dashboard", "搭建看板"),
+    "SD-082": ("A stray $7", "多写 $7"),
     "SD-091": ("Schedule a ski trip", "安排滑雪"),
     "SD-093": ("SVG to Keynote", "做幻灯片"),
 }
