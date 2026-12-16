@@ -1,6 +1,6 @@
 # Skydive 视频索引
 
-[按职业](OCCUPATIONS.zh-CN.md) · [按行业](INDUSTRIES.zh-CN.md) · [← 返回案例库](README.zh-CN.md) · [按应用查找](APPS.zh-CN.md) · [延伸阅读](READING.zh-CN.md) · [English](VIDEOS.md)
+[← 返回案例库](README.zh-CN.md) · [按应用查找](APPS.zh-CN.md) · [延伸阅读](READING.zh-CN.md) · [English](VIDEOS.md)
 
 **324 条原片** · [YouTube · 115](#youtube) · [B 站 · 46](#bilibili) · [X 短片 · 71](#short) · [X 长视频 · 86](#long) · [文内录屏 · 6](#embedded)
 

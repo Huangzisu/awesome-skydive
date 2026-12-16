@@ -2,7 +2,7 @@
 
 [简体中文](CONTRIBUTING.zh-CN.md) · [Share a case](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml) · [Report a correction](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=correction.yml)
 
-**A link and a few sentences are enough.** Use the issue form in English or Chinese. Include the goal, the software and what actually happened. A failed attempt or a human correction can make a great example. You can also pick a [job family](OCCUPATIONS.md#gaps) or [industry](INDUSTRIES.md#gaps) that needs examples.
+**A link and a few sentences are enough.** Use the issue form in English or Chinese. Include the goal, the software and what actually happened. A failed attempt or a human correction can make a great example. Browse the [categories](README.md#topics) for similar examples.
 
 ## Choose a source
 
@@ -23,7 +23,7 @@ python3 tools/submit.py new your-short-slug
 
 Fill in just `submissions/your-short-slug.json`. The URL above is already indexed. Lookup includes alternate video links, supporting sources and the same session. It prints the recording ID after ▶. Use that ID in `video.of`.
 
-**A real example of the boundary.** [SD-248](data/CASES-0001-0250.md#sd-248) changes a CES shortlist. [SD-611](data/CASES-0501-0750.md#sd-611) compares neighborhoods in the same recording. A new hotel search can have a separate goal. A translated repost of the event selection stays with SD-248. [Find a gap or check a profession and app](data/onet/README.md#browse).
+**A real example of the boundary.** [SD-248](data/CASES-0001-0250.md#sd-248) changes a CES shortlist. [SD-611](data/CASES-0501-0750.md#sd-611) compares neighborhoods in the same recording. A new hotel search can have a separate goal. A translated repost of the event selection stays with SD-248.
 
 | Field | What to enter |
 |---|---|
@@ -33,7 +33,6 @@ Fill in just `submissions/your-short-slug.json`. The URL above is already indexe
 | `en` and `zh` | Each has a short `title` and a concrete `summary`. An issue is fine for a single language. |
 | `source` | `platform`, `credit`, `date` in YYYY-MM-DD, and a direct HTTPS `url`. Use `@handle` for X. An optional `session` groups different links to the same run. |
 | `environment` | Required only for `robotics`. Use `hardware` or `simulation`. Note any scripted subroutines, demonstrations or human corrections. |
-| `work` | Optional. See [job and industry evidence](data/onet/README.md). For a patient-side booking, use `{"industry":"62","side":"customer"}`. If unsure, leave this out. |
 | `video` | Optional except for YouTube and Bilibili. See below. |
 | `distinct` | For an existing source, name the nearest case and explain the different goal in the PR file. The existing SD-611 example would cite SD-248 and describe the separate neighborhood comparison. |
 
@@ -65,7 +64,7 @@ Use a short subject that names the task or correction. In the body, give the sou
 |---|---|
 | Add a task | `data(robotics): document a mid-motion target change in MuJoCo` |
 | Correct evidence | `fix(SD-080): credit the player who recorded the campaign` |
-| Improve an index | `feat(occupations): filter demonstrations by job and software` |
+| Improve an index | `feat(catalog): browse demos by app and topic` |
 
 ## Review and maintain
 

@@ -2,7 +2,7 @@
 
 [Contribute](../CONTRIBUTING.md) · [贡献指南](../CONTRIBUTING.zh-CN.md)
 
-Choose one category and a topic from the same row group. Job and industry labels are optional. 选一个主类和该类内的细分主题。职业、行业标签可选。
+Choose one category and a topic from the same row group. 选一个场景和该场景下的细分主题。
 
 ## Live interaction · 实时互动
 

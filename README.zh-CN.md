@@ -1,6 +1,6 @@
 # ![Awesome Skydive](assets/awesome-skydive.svg)
 
-[English](README.md) · **[按职业](OCCUPATIONS.zh-CN.md)** · **[按行业](INDUSTRIES.zh-CN.md)** · [按任务](#topics) · [按应用](APPS.zh-CN.md) · [提交案例](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml) · [数据](data/cases.jsonl) · [贡献指南](CONTRIBUTING.zh-CN.md)
+[English](README.md) · **[按场景](#topics)** · [工作实例](#work) · [按应用](APPS.zh-CN.md) · [提交案例](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml) · [数据](data/cases.jsonl) · [贡献指南](CONTRIBUTING.zh-CN.md)
 
 [OpenAI Skydive](https://openai.com/index/meet-skydive/) 社区案例库。跟着原始演示和一手记录，看大家尝试了什么、何时接手、最后发生了什么。
 
@@ -47,32 +47,19 @@
 
 <a name="work"></a>
 
-## 按职业或行业找演示
+## 工作场景速览
 
-**[O*NET® 职业目录](OCCUPATIONS.zh-CN.md)** · 379 条案例直接对应 80 个职业的任务，覆盖有任务说明的 22 个大类中的 13 类。[查看还缺哪些实测](OCCUPATIONS.zh-CN.md#gaps)。
-
-| O*NET | 原始案例 |
+| 场景 | 现场记录 |
 |---|---|
-| [广告](OCCUPATIONS.zh-CN.md#soc-11) | **[▶ YouTube · 4:40](https://www.youtube.com/watch?v=Y3P_zFj69wY&t=280s)**　Meta 广告按购买金额排名，第一名已停投。数字随后进入邮件草稿。 |
-| [建筑](OCCUPATIONS.zh-CN.md#soc-17) | **[▶ X · 0:43](https://x.com/akionionio/status/2133023877047767311)**　FreeCAD 里先改窗宽，再给住宅模型的入口加雨棚。 |
-| [印前](OCCUPATIONS.zh-CN.md#soc-51) | **[▶ X · 0:33](https://x.com/cybrgalaxy/status/2132882874785251557)**　店主把方图改成圆形水晶挂饰的印刷文件。未展示实物。 |
-| [地理](OCCUPATIONS.zh-CN.md#soc-19) | **[▶ X · 2:26](https://x.com/kyle_e_walker/status/2132592022380745062)**　用 R 按县绘制住房价值地图。2:40 调整筛选范围，大片县被筛掉。 |
-| [销售](OCCUPATIONS.zh-CN.md#soc-41) | **[▶ YouTube · 8:59](https://www.youtube.com/watch?v=s-Gtj6s0Tb4&t=539s)**　Google 文档列出潜在客户，单列待核实的联系人。未展示实际联络。 |
-| [招聘](OCCUPATIONS.zh-CN.md#soc-43) | **[LinkedIn](https://kr.linkedin.com/posts/yongwoo-kevin-kim-3875836a_manager-applied-ai-architects-activity-7538579728664870912-K2bj)**　Kim 称自己全程用语音发布了这条带申请入口的领英招聘帖。 |
-| [录单](OCCUPATIONS.zh-CN.md#soc-43) | **[Naver Blog](https://m.blog.naver.com/namjoop2/224516903043)**　三张收据填进测试表的 15 栏，合计 57,200 韩元。 |
-| [导游](OCCUPATIONS.zh-CN.md#soc-39) | **[▶ YouTube · 7:23](https://www.youtube.com/watch?v=Yq6-ars5k9U&t=443s)**　地图移动时，助手给镰仓一日游的四站编号。建议的车程未核实。 |
-| [维修](OCCUPATIONS.zh-CN.md#soc-49) | **[X](https://x.com/watakushi_ame/status/2132630721961578642)**　排查打印机连接时，助手关掉 Wi-Fi，自己也断线了。用户动手重连。 |
-
-- **有直接实测**　[管理](OCCUPATIONS.zh-CN.md#soc-11) (1) · [商业与财务](OCCUPATIONS.zh-CN.md#soc-13) (18) · [计算机与数学](OCCUPATIONS.zh-CN.md#soc-15) (62) · [建筑与工程](OCCUPATIONS.zh-CN.md#soc-17) (22) · [自然与社会科学](OCCUPATIONS.zh-CN.md#soc-19) (2) · [教育与图书馆](OCCUPATIONS.zh-CN.md#soc-25) (9) · [艺术、设计、娱乐、体育与媒体](OCCUPATIONS.zh-CN.md#soc-27) (192) · [个人照护与服务](OCCUPATIONS.zh-CN.md#soc-39) (1) · [销售](OCCUPATIONS.zh-CN.md#soc-41) (6) · [办公室与行政支持](OCCUPATIONS.zh-CN.md#soc-43) (85) · [施工与采掘](OCCUPATIONS.zh-CN.md#soc-47) (2) · [安装、维护与维修](OCCUPATIONS.zh-CN.md#soc-49) (1) · [生产](OCCUPATIONS.zh-CN.md#soc-51) (9)
-- **待补直接实测**　[社区与社会服务](OCCUPATIONS.zh-CN.md#soc-21) · [法律](OCCUPATIONS.zh-CN.md#soc-23) · [医疗专业与技术](OCCUPATIONS.zh-CN.md#soc-29) · [医疗支持](OCCUPATIONS.zh-CN.md#soc-31) · [公共安全](OCCUPATIONS.zh-CN.md#soc-33) · [餐饮制作与服务](OCCUPATIONS.zh-CN.md#soc-35) · [建筑清洁与场地维护](OCCUPATIONS.zh-CN.md#soc-37) · [农林渔业](OCCUPATIONS.zh-CN.md#soc-45) · [运输与物料搬运](OCCUPATIONS.zh-CN.md#soc-53)
-
-**[全部 20 个行业](INDUSTRIES.zh-CN.md)** · 6 个有从业侧记录。[为其他行业补充实测](INDUSTRIES.zh-CN.md#gaps)。
-
-- **有从业侧记录**　[制造业](INDUSTRIES.zh-CN.md#industry-31) (1) · [信息与传媒](INDUSTRIES.zh-CN.md#industry-51) (64) · [房地产与租赁](INDUSTRIES.zh-CN.md#industry-53) (3) · [专业、科学与技术服务](INDUSTRIES.zh-CN.md#industry-54) (2) · [教育服务](INDUSTRIES.zh-CN.md#industry-61) (4) · [其他服务（公共管理除外）](INDUSTRIES.zh-CN.md#industry-81) (1)
-- **仅用户侧或模拟**　[建筑施工](INDUSTRIES.zh-CN.md#industry-23) · [零售](INDUSTRIES.zh-CN.md#industry-44) · [运输与仓储](INDUSTRIES.zh-CN.md#industry-48) · [金融与保险](INDUSTRIES.zh-CN.md#industry-52) · [行政与支持服务](INDUSTRIES.zh-CN.md#industry-56) · [医疗与社会援助](INDUSTRIES.zh-CN.md#industry-62) · [艺术、娱乐与休闲](INDUSTRIES.zh-CN.md#industry-71) · [住宿与餐饮](INDUSTRIES.zh-CN.md#industry-72) · [政府](INDUSTRIES.zh-CN.md#industry-93)
-- **还没有案例**　[农林渔猎](INDUSTRIES.zh-CN.md#industry-11) · [采矿、采石与油气开采](INDUSTRIES.zh-CN.md#industry-21) · [公用事业](INDUSTRIES.zh-CN.md#industry-22) · [批发](INDUSTRIES.zh-CN.md#industry-42) · [公司与企业管理](INDUSTRIES.zh-CN.md#industry-55)
-
-[患者挂号](INDUSTRIES.zh-CN.md#industry-62)是医疗行业的用户体验。[诊所端排班](OCCUPATIONS.zh-CN.md#soc-31)要看工作人员的操作。[数据来源与许可](data/onet/README.md)
+| [广告](#data) | **[▶ YouTube · 4:40](https://www.youtube.com/watch?v=Y3P_zFj69wY&t=280s)**　Meta 广告按购买金额排名，第一名已停投。数字随后进入邮件草稿。 |
+| [建筑](#engineering) | **[▶ X · 0:43](https://x.com/akionionio/status/2133023877047767311)**　FreeCAD 里先改窗宽，再给住宅模型的入口加雨棚。 |
+| [印前](#engineering) | **[▶ X · 0:33](https://x.com/cybrgalaxy/status/2132882874785251557)**　店主把方图改成圆形水晶挂饰的印刷文件。未展示实物。 |
+| [地理](#data) | **[▶ X · 2:26](https://x.com/kyle_e_walker/status/2132592022380745062)**　用 R 按县绘制住房价值地图。2:40 调整筛选范围，大片县被筛掉。 |
+| [销售](#research) | **[▶ YouTube · 8:59](https://www.youtube.com/watch?v=s-Gtj6s0Tb4&t=539s)**　Google 文档列出潜在客户，单列待核实的联系人。未展示实际联络。 |
+| [招聘](#office) | **[LinkedIn](https://kr.linkedin.com/posts/yongwoo-kevin-kim-3875836a_manager-applied-ai-architects-activity-7538579728664870912-K2bj)**　Kim 称自己全程用语音发布了这条带申请入口的领英招聘帖。 |
+| [录单](#office) | **[Naver Blog](https://m.blog.naver.com/namjoop2/224516903043)**　三张收据填进测试表的 15 栏，合计 57,200 韩元。 |
+| [导游](#research) | **[▶ YouTube · 7:23](https://www.youtube.com/watch?v=Yq6-ars5k9U&t=443s)**　地图移动时，助手给镰仓一日游的四站编号。建议的车程未核实。 |
+| [维修](#desktop) | **[X](https://x.com/watakushi_ame/status/2132630721961578642)**　排查打印机连接时，助手关掉 Wi-Fi，自己也断线了。用户动手重连。 |
 
 <a name="realtime"></a>
 
@@ -133,7 +120,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 ## 按任务浏览
 
-每个案例只归入一个主要任务。共 13 组、60 个细分主题。也可[按职业或行业找](#work)。
+每个案例只归入一个主要任务。共 13 组、60 个细分主题。
 
 | 互动与日常任务 | 创作、工程与操作 |
 |---|---|
@@ -147,7 +134,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 🟢 自述完成　🟡 部分完成　🔴 遇阻　⚪ 结果未明
 
-点标题看原帖，点编号看实际结果、证据边界和对应的职业任务。展开细分主题可查看更多案例。
+点标题看原帖，点编号看实际结果、作者和补充证据。展开细分主题可查看更多案例。
 
 <a name="find-and-check"></a>
 
@@ -1561,4 +1548,4 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 欢迎[提交案例](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml)或[发起 Pull Request](CONTRIBUTING.zh-CN.md)。请附公开来源与实际结果，尤其欢迎失败案例和勘误。
 
-本项目由社区独立维护，与 OpenAI 无隶属关系。[MIT 许可证](LICENSE)适用于仓库内的原创代码和编辑内容。外链原帖与媒体归原作者所有。[O*NET 数据署名与 CC BY 4.0 许可](data/onet/README.md)。
+本项目由社区独立维护，与 OpenAI 无隶属关系。[MIT 许可证](LICENSE)适用于仓库内的原创代码和编辑内容。外链原帖与媒体归原作者所有。

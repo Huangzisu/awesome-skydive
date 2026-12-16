@@ -45,11 +45,6 @@ body:
       description: "Where can a reviewer check the action and result? 请指明原片中关键操作及结果出现的位置。"
       placeholder: "04:29–06:04"
   - type: input
-    id: work
-    attributes:
-      label: "Job or industry · 职业或行业（可选）"
-      description: "Describe the setting. Is this staff, a customer or a practice site? 写行业和角色即可，可注明从业侧、用户侧或练习。"
-  - type: input
     id: context
     attributes:
       label: "Optional context · 补充背景"

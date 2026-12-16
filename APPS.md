@@ -2,7 +2,7 @@
 
 # Skydive by app
 
-[Occupations](OCCUPATIONS.md) · [Industries](INDUSTRIES.md) · [← All cases](README.md) · [Videos](VIDEOS.md) · [简体中文](APPS.zh-CN.md)
+[← All cases](README.md) · [Videos](VIDEOS.md) · [简体中文](APPS.zh-CN.md)
 
 **628 apps and interfaces · 840 distinct tasks**
 

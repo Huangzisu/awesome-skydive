@@ -1,6 +1,6 @@
 # Skydive on video
 
-[Occupations](OCCUPATIONS.md) · [Industries](INDUSTRIES.md) · [← All cases](README.md) · [Browse by app](APPS.md) · [Reading list](READING.md) · [简体中文](VIDEOS.zh-CN.md)
+[← All cases](README.md) · [Browse by app](APPS.md) · [Reading list](READING.md) · [简体中文](VIDEOS.zh-CN.md)
 
 **324 original videos** · [YouTube · 115](#youtube) · [Bilibili · 46](#bilibili) · [X shorts · 71](#short) · [Longer X clips · 86](#long) · [In posts · 6](#embedded)
 

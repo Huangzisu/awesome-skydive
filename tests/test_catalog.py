@@ -1,9 +1,7 @@
 """Offline regression checks for the catalog, index and the one-file contributor path."""
 
 from collections import Counter
-from contextlib import redirect_stdout
 from copy import deepcopy
-from io import StringIO
 import json
 from pathlib import Path
 import re
@@ -13,7 +11,7 @@ import unittest
 from unittest.mock import patch
 from urllib.parse import urlsplit
 
-from tools import onet, render, submit, work
+from tools import catalog, render, submit
 
 
 ROOT = render.ROOT
@@ -100,42 +98,6 @@ class CatalogTests(unittest.TestCase):
                     self.assertIn(row["source"]["url"], page)
                     self.assertIn(render.watch(render.video_url(key, self.rows, self.media), time), page)
 
-    def test_crosswalk_scope(self):
-        ref = render.CROSSWALK
-        self.assertEqual(len(ref.families), 23)
-        self.assertEqual(len(ref.with_tasks), 22)
-        self.assertEqual(len(ref.industries), 20)
-        self.assertNotIn("55", ref.with_tasks)
-        for suffix in [".md", ".zh-CN.md"]:
-            for name, stem, names in [("OCCUPATIONS", "soc", ref.families),
-                                      ("INDUSTRIES", "industry", ref.industries)]:
-                doc = self.pages[name + suffix]
-                self.assertEqual(set(re.findall(f'<a name="{stem}-([0-9]+)"', doc)), set(names))
-                self.assertIn("CC BY 4.0", doc)
-                self.assertIn("template=case.yml&work=", doc)
-
-    def test_no_double_counting(self):
-        sample = {"a": {"work": {"direct": [5503, 5509, 21828], "related": [9069]}},
-                  "b": {"work": {"related": [9069]}},
-                  "c": {"work": {"industry": "62", "side": "customer"}}}
-        stats = render.CROSSWALK.codes(sample)
-        self.assertEqual(stats.direct, {"a"})
-        self.assertEqual(stats.related_only, {"b"})
-        self.assertEqual(stats.direct_families, 2)
-        self.assertEqual(stats.direct_roles, 2)
-        self.assertEqual(stats.family["19"], {"direct": {"a"}, "related": {"b"}})
-        self.assertEqual(stats.sectors["62"]["customer"], ["c"])
-        self.assertEqual(stats.work_sectors, 0)
-        self.assertFalse(stats.family["31"]["direct"])
-
-    def test_mapping_errors(self):
-        for tag in [{}, {"direct": [999999]}, {"direct": [True]}, {"direct": [5503, 5503]},
-                    {"direct": [5503], "related": [5503]}, {"occupation": "19"},
-                    {"industry": "11"}, {"side": "work"}, {"industry": "00", "side": "work"},
-                    {"industry": "62", "side": "unknown"}]:
-            with self.subTest(tag=tag), self.assertRaises(ValueError):
-                render.CROSSWALK.validate(tag, "test")
-
     def test_unknown_topic_and_robot_environment(self):
         record = deepcopy(self.rows["SD-226"])
         for change in [{"topic": "unrelated"}, {"environment": "maybe"}, {"environment": None}]:
@@ -175,35 +137,9 @@ class CatalogTests(unittest.TestCase):
         report = self.rows["SD-080"]["source"]["url"]
         self.assertIn("SD-111", submit.find_sources(self.rows, report, self.media, include_session=True))
 
-    def test_occupational_filters_and_deduplication(self):
-        def results(*args):
-            stream = StringIO()
-            with redirect_stdout(stream):
-                onet.main([*args, "--jsonl"])
-            codes = [json.loads(line)["id"] for line in stream.getvalue().splitlines()]
-            self.assertEqual(len(codes), len(set(codes)))
-            return set(codes)
-
-        stats = render.CROSSWALK.codes(self.rows)
-        self.assertEqual(results("--match", "direct"), stats.direct)
-        self.assertEqual(results("--match", "related"), stats.related_only)
-        self.assertEqual(results("--match", "unmapped"), self.rows.keys() - stats.direct - stats.related_only)
-        self.assertEqual(results("--family", "19", "--match", "direct"), stats.family["19"]["direct"])
-        self.assertEqual(results("--industry", "62", "--side", "work"), set(stats.sectors["62"]["work"]))
-        self.assertIn("SD-410", results("--task", "5503", "--video", "--app", "R"))
-        self.assertEqual(results("--app", "X"), set(render.grouped_apps(self.rows)["X"]))
-        self.assertNotIn("SD-378", results("--industry", "62", "--match", "direct"))
-        self.assertEqual(results("--family", "55"), set())
-
-    def test_related_task_in_a_different_family(self):
-        row = {"work": {"direct": [9352], "related": [16520]}}
-        self.assertEqual(onet.matching_tasks(row), ("direct", [9352]))
-        self.assertEqual(onet.matching_tasks(row, {16520}), ("related", [16520]))
-        self.assertEqual(onet.matching_tasks(row, {5503}), ("unmapped", []))
-
     def test_reject_duplicate_keys_and_ids(self):
         with self.assertRaises(ValueError):
-            work.parse('{"seconds": 1, "seconds": 2}')
+            catalog.parse('{"seconds": 1, "seconds": 2}')
         example = self.rows["SD-001"]
         with self.assertRaises(ValueError):
             render.validate_records([example, example])
@@ -213,7 +149,6 @@ class CatalogTests(unittest.TestCase):
     def proposal(self):
         example = deepcopy(self.rows["SD-248"])
         example.pop("id")
-        example.pop("work", None)
         example["source"].pop("session", None)
         example["en"]["title"] = "Additional chapter for the offline test"
         example["zh"]["title"] = "仅用于离线测试的另一章节"

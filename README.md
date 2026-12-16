@@ -1,6 +1,6 @@
 # ![Awesome Skydive](assets/awesome-skydive.svg)
 
-[简体中文](README.zh-CN.md) · **[Occupations](OCCUPATIONS.md)** · **[Industries](INDUSTRIES.md)** · [Tasks](#topics) · [Apps](APPS.md) · [Submit a case](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml) · [Get the data](data/cases.jsonl) · [Contribute](CONTRIBUTING.md)
+[简体中文](README.zh-CN.md) · **[Categories](#topics)** · [At work](#work) · [Apps](APPS.md) · [Submit a case](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml) · [Get the data](data/cases.jsonl) · [Contribute](CONTRIBUTING.md)
 
 Community examples of [OpenAI Skydive](https://openai.com/index/meet-skydive/). Follow the original demos and firsthand accounts to see what people tried, where they stepped in and how it ended.
 
@@ -47,32 +47,19 @@ Community examples of [OpenAI Skydive](https://openai.com/index/meet-skydive/). 
 
 <a name="work"></a>
 
-## Find a demo by job or industry
+## Skydive at work
 
-**[O*NET® occupations](OCCUPATIONS.md)** · 379 cases match tasks in 80 occupations across 13 of 22 job families. [Find a gap to fill](OCCUPATIONS.md#gaps).
-
-| O*NET | Firsthand example |
+| Workflow | What happened |
 |---|---|
-| [Ads](OCCUPATIONS.md#soc-11) | **[▶ YouTube · 4:40](https://www.youtube.com/watch?v=Y3P_zFj69wY&t=280s)**　A paused campaign tops the Meta Ads ranking by purchase value. The figures reach an email draft. |
-| [Drafting](OCCUPATIONS.md#soc-17) | **[▶ X · 0:43](https://x.com/akionionio/status/2133023877047767311)**　A canopy appears in a FreeCAD house model after the window is widened. |
-| [Printing](OCCUPATIONS.md#soc-51) | **[▶ X · 0:33](https://x.com/cybrgalaxy/status/2132882874785251557)**　A shop owner turns square artwork into a circular ornament file. No physical print is shown. |
-| [Geography](OCCUPATIONS.md#soc-19) | **[▶ X · 2:26](https://x.com/kyle_e_walker/status/2132592022380745062)**　County housing values appear on an R map. Watch the filter change at 2:40. |
-| [Sales](OCCUPATIONS.md#soc-41) | **[▶ YouTube · 8:59](https://www.youtube.com/watch?v=s-Gtj6s0Tb4&t=539s)**　A Google Doc lists prospects and flags contacts to check. No outreach is shown. |
-| [Recruiting](OCCUPATIONS.md#soc-43) | **[LinkedIn](https://kr.linkedin.com/posts/yongwoo-kevin-kim-3875836a_manager-applied-ai-architects-activity-7538579728664870912-K2bj)**　Kim says he posted this job opening on LinkedIn entirely by voice. |
-| [Data entry](OCCUPATIONS.md#soc-43) | **[Naver Blog](https://m.blog.naver.com/namjoop2/224516903043)**　Three receipts become 15 fields and a ₩57,200 total on a test form. |
-| [Tours](OCCUPATIONS.md#soc-39) | **[▶ YouTube · 7:23](https://www.youtube.com/watch?v=Yq6-ars5k9U&t=443s)**　Four stops on a Kamakura itinerary are numbered as the map moves. Travel times are unverified. |
-| [Repair](OCCUPATIONS.md#soc-49) | **[X](https://x.com/watakushi_ame/status/2132630721961578642)**　While diagnosing a printer connection, Skydive takes itself offline. The user turns Wi-Fi back on. |
-
-- **Direct matches**　[Management](OCCUPATIONS.md#soc-11) (1) · [Business and Financial Operations](OCCUPATIONS.md#soc-13) (18) · [Computer and Mathematical](OCCUPATIONS.md#soc-15) (62) · [Architecture and Engineering](OCCUPATIONS.md#soc-17) (22) · [Life, Physical, and Social Science](OCCUPATIONS.md#soc-19) (2) · [Educational Instruction and Library](OCCUPATIONS.md#soc-25) (9) · [Arts, Design, Entertainment, Sports, and Media](OCCUPATIONS.md#soc-27) (192) · [Personal Care and Service](OCCUPATIONS.md#soc-39) (1) · [Sales and Related](OCCUPATIONS.md#soc-41) (6) · [Office and Administrative Support](OCCUPATIONS.md#soc-43) (85) · [Construction and Extraction](OCCUPATIONS.md#soc-47) (2) · [Installation, Maintenance, and Repair](OCCUPATIONS.md#soc-49) (1) · [Production](OCCUPATIONS.md#soc-51) (9)
-- **Still looking**　[Community and Social Service](OCCUPATIONS.md#soc-21) · [Legal](OCCUPATIONS.md#soc-23) · [Healthcare Practitioners and Technical](OCCUPATIONS.md#soc-29) · [Healthcare Support](OCCUPATIONS.md#soc-31) · [Protective Service](OCCUPATIONS.md#soc-33) · [Food Preparation and Serving Related](OCCUPATIONS.md#soc-35) · [Building and Grounds Cleaning and Maintenance](OCCUPATIONS.md#soc-37) · [Farming, Fishing, and Forestry](OCCUPATIONS.md#soc-45) · [Transportation and Material Moving](OCCUPATIONS.md#soc-53)
-
-**[All 20 industries](INDUSTRIES.md)** · 6 have examples from the provider side. [Contribute to the others](INDUSTRIES.md#gaps).
-
-- **Provider side**　[Manufacturing](INDUSTRIES.md#industry-31) (1) · [Information](INDUSTRIES.md#industry-51) (64) · [Real Estate and Rental and Leasing](INDUSTRIES.md#industry-53) (3) · [Professional, Scientific, and Technical Services](INDUSTRIES.md#industry-54) (2) · [Educational Services](INDUSTRIES.md#industry-61) (4) · [Other Services (Except Public Administration)](INDUSTRIES.md#industry-81) (1)
-- **Customer or practice only**　[Construction](INDUSTRIES.md#industry-23) · [Retail Trade](INDUSTRIES.md#industry-44) · [Transportation and Warehousing](INDUSTRIES.md#industry-48) · [Finance and Insurance](INDUSTRIES.md#industry-52) · [Administrative and Support Services](INDUSTRIES.md#industry-56) · [Health Care and Social Assistance](INDUSTRIES.md#industry-62) · [Arts, Entertainment, and Recreation](INDUSTRIES.md#industry-71) · [Accommodation and Food Services](INDUSTRIES.md#industry-72) · [Government](INDUSTRIES.md#industry-93)
-- **No examples yet**　[Agriculture, Forestry, Fishing, and Hunting](INDUSTRIES.md#industry-11) · [Mining, Quarrying, and Oil and Gas Extraction](INDUSTRIES.md#industry-21) · [Utilities](INDUSTRIES.md#industry-22) · [Wholesale Trade](INDUSTRIES.md#industry-42) · [Management of Companies and Enterprises](INDUSTRIES.md#industry-55)
-
-A booking on the [patient side](INDUSTRIES.md#industry-62) leaves [clinic scheduling](OCCUPATIONS.md#soc-31) open for a staff demo. [Sources and licensing](data/onet/README.md)
+| [Ads](#data) | **[▶ YouTube · 4:40](https://www.youtube.com/watch?v=Y3P_zFj69wY&t=280s)**　A paused campaign tops the Meta Ads ranking by purchase value. The figures reach an email draft. |
+| [Drafting](#engineering) | **[▶ X · 0:43](https://x.com/akionionio/status/2133023877047767311)**　A canopy appears in a FreeCAD house model after the window is widened. |
+| [Printing](#engineering) | **[▶ X · 0:33](https://x.com/cybrgalaxy/status/2132882874785251557)**　A shop owner turns square artwork into a circular ornament file. No physical print is shown. |
+| [Geography](#data) | **[▶ X · 2:26](https://x.com/kyle_e_walker/status/2132592022380745062)**　County housing values appear on an R map. Watch the filter change at 2:40. |
+| [Sales](#research) | **[▶ YouTube · 8:59](https://www.youtube.com/watch?v=s-Gtj6s0Tb4&t=539s)**　A Google Doc lists prospects and flags contacts to check. No outreach is shown. |
+| [Recruiting](#office) | **[LinkedIn](https://kr.linkedin.com/posts/yongwoo-kevin-kim-3875836a_manager-applied-ai-architects-activity-7538579728664870912-K2bj)**　Kim says he posted this job opening on LinkedIn entirely by voice. |
+| [Data entry](#office) | **[Naver Blog](https://m.blog.naver.com/namjoop2/224516903043)**　Three receipts become 15 fields and a ₩57,200 total on a test form. |
+| [Tours](#research) | **[▶ YouTube · 7:23](https://www.youtube.com/watch?v=Yq6-ars5k9U&t=443s)**　Four stops on a Kamakura itinerary are numbered as the map moves. Travel times are unverified. |
+| [Repair](#desktop) | **[X](https://x.com/watakushi_ame/status/2132630721961578642)**　While diagnosing a printer connection, Skydive takes itself offline. The user turns Wi-Fi back on. |
 
 <a name="realtime"></a>
 
@@ -133,7 +120,7 @@ OpenAI’s [original computer-using agent](https://openai.com/index/computer-usi
 
 ## Browse by task
 
-Every case has one primary task. Browse 13 groups and 60 subtopics, or [find a job or industry](#work).
+Every case has one primary task. Browse 13 groups and 60 subtopics.
 
 | Interaction and daily work | Design, engineering and controls |
 |---|---|
@@ -147,7 +134,7 @@ Every case has one primary task. Browse 13 groups and 60 subtopics, or [find a j
 
 🟢 Reported done　🟡 Partial　🔴 Blocked　⚪ Unclear
 
-Open a title for the source or a case ID for the outcome, caveats and job links. Expand a topic for more examples.
+Open a title for the source or a case ID for notes and outcomes. Expand a topic for more examples.
 
 <a name="find-and-check"></a>
 
@@ -1561,4 +1548,4 @@ A source can cover several tasks. The same video counts once, even if it has sev
 
 [Share a case](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml) with the source and the outcome, or [send a pull request](CONTRIBUTING.md). Failed attempts and corrections are especially useful.
 
-Independent community project, unaffiliated with OpenAI. The [MIT license](LICENSE) covers original code and editorial material. Linked posts and media belong to their authors. [O*NET data credits and CC BY 4.0](data/onet/README.md).
+Independent community project, unaffiliated with OpenAI. The [MIT license](LICENSE) covers original code and editorial material. Linked posts and media belong to their authors.

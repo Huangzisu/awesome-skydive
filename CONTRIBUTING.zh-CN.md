@@ -2,7 +2,7 @@
 
 [English](CONTRIBUTING.md) · [提交案例](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml) · [勘误或请求移除](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=correction.yml)
 
-**有原始链接和几句话就能投稿。** 直接用中文或英文填 Issue，写明用什么软件、想做什么、实际做到哪一步。失败、人工接手和意外恢复都欢迎。也可以从[缺少实测的职业](OCCUPATIONS.zh-CN.md#gaps)或[行业](INDUSTRIES.zh-CN.md#gaps)选一个方向。
+**有原始链接和几句话就能投稿。** 直接用中文或英文填 Issue，写明用什么软件、想做什么、实际做到哪一步。失败、人工接手和意外恢复都欢迎。可先从[场景分类](README.zh-CN.md#topics)找相似案例。
 
 ## 怎样选案例
 
@@ -23,7 +23,7 @@ python3 tools/submit.py new your-short-slug
 
 把 `your-short-slug` 换成自己的简短英文文件名。只填写 `submissions/your-short-slug.json`。查重会一起查原片、补充材料和同场演示。▶ 后的编号是录屏主编号，引用已有视频时填进 `video.of`。
 
-**如何判断是不是新任务？** [SD-248](data/CASES-0001-0250.zh-CN.md#sd-248) 是改选 CES 活动，[SD-611](data/CASES-0501-0750.zh-CN.md#sd-611) 是同一原片里看酒店周边街区。目标不同可以分开收。换个平台转发、加字幕或另剪同一次改选过程，都补在原案例里。[按职业与应用查重或找征集方向](data/onet/README.md#browse)。
+**如何判断是不是新任务？** [SD-248](data/CASES-0001-0250.zh-CN.md#sd-248) 是改选 CES 活动，[SD-611](data/CASES-0501-0750.zh-CN.md#sd-611) 是同一原片里看酒店周边街区。目标不同可以分开收。换个平台转发、加字幕或另剪同一次改选过程，都补在原案例里。
 
 | 字段 | 填写方式 |
 |---|---|
@@ -33,7 +33,6 @@ python3 tools/submit.py new your-short-slug
 | `en` 与 `zh` | 分别填写简短的 `title` 和具体的 `summary`。只写一种语言可以直接交 Issue。 |
 | `source` | 平台 `platform`、作者 `credit`、日期 `date`（YYYY-MM-DD）和原始 HTTPS 链接 `url`。X 署名用 `@用户名`。同一场演示的不同链接可用 `session` 关联。 |
 | `environment` | 仅机器人案例必填。真机用 `hardware`，仿真用 `simulation`。注明预置动作、人工示范和纠正。 |
-| `work` | 可选。参照[职业与行业标注](data/onet/README.md)。例如患者挂号填 `{"industry":"62","side":"customer"}`。拿不准可留空。 |
 | `video` | YouTube 和 B 站必填，其他平台按证据填写，见下表。 |
 | `distinct` | 已有来源需要引用最接近的编号并解释新目标。以已收录的 SD-611 为例，可注明“SD-248 是改选活动，这段是看酒店周边街区”。 |
 
@@ -65,7 +64,7 @@ git commit -m "data(services): document the ticket selection and the manual hand
 |---|---|
 | 补充案例 | `data(robotics): document a mid-motion target change in MuJoCo` |
 | 修正证据 | `fix(SD-080): credit the player who recorded the campaign` |
-| 改进索引 | `feat(occupations): filter demonstrations by job and software` |
+| 改进索引 | `feat(catalog): browse demos by app and topic` |
 
 ## 维护者合入
 
