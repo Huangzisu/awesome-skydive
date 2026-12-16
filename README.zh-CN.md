@@ -63,17 +63,14 @@
 | [导游](OCCUPATIONS.zh-CN.md#soc-39) | **[▶ YouTube · 7:23](https://www.youtube.com/watch?v=Yq6-ars5k9U&t=443s)**　地图移动时，助手给镰仓一日游的四站编号。建议的车程未核实。 |
 | [维修](OCCUPATIONS.zh-CN.md#soc-49) | **[X](https://x.com/watakushi_ame/status/2132630721961578642)**　排查打印机连接时，助手关掉 Wi-Fi，自己也断线了。用户动手重连。 |
 
-- **商业与公共服务**　[管理](OCCUPATIONS.zh-CN.md#soc-11) · [商业与财务](OCCUPATIONS.zh-CN.md#soc-13) · [社区与社会服务](OCCUPATIONS.zh-CN.md#soc-21) · [法律](OCCUPATIONS.zh-CN.md#soc-23) · [公共安全](OCCUPATIONS.zh-CN.md#soc-33) · [销售](OCCUPATIONS.zh-CN.md#soc-41) · [办公室与行政支持](OCCUPATIONS.zh-CN.md#soc-43)
-- **科学、工程与教育**　[计算机与数学](OCCUPATIONS.zh-CN.md#soc-15) · [建筑与工程](OCCUPATIONS.zh-CN.md#soc-17) · [自然与社会科学](OCCUPATIONS.zh-CN.md#soc-19) · [教育与图书馆](OCCUPATIONS.zh-CN.md#soc-25) · [艺术、设计、娱乐、体育与媒体](OCCUPATIONS.zh-CN.md#soc-27)
-- **医疗与生活服务**　[医疗专业与技术](OCCUPATIONS.zh-CN.md#soc-29) · [医疗支持](OCCUPATIONS.zh-CN.md#soc-31) · [餐饮制作与服务](OCCUPATIONS.zh-CN.md#soc-35) · [建筑清洁与场地维护](OCCUPATIONS.zh-CN.md#soc-37) · [个人照护与服务](OCCUPATIONS.zh-CN.md#soc-39)
-- **现场与生产**　[农林渔业](OCCUPATIONS.zh-CN.md#soc-45) · [施工与采掘](OCCUPATIONS.zh-CN.md#soc-47) · [安装、维护与维修](OCCUPATIONS.zh-CN.md#soc-49) · [生产](OCCUPATIONS.zh-CN.md#soc-51) · [运输与物料搬运](OCCUPATIONS.zh-CN.md#soc-53)
+- **有直接实测**　[管理](OCCUPATIONS.zh-CN.md#soc-11) (1) · [商业与财务](OCCUPATIONS.zh-CN.md#soc-13) (18) · [计算机与数学](OCCUPATIONS.zh-CN.md#soc-15) (62) · [建筑与工程](OCCUPATIONS.zh-CN.md#soc-17) (22) · [自然与社会科学](OCCUPATIONS.zh-CN.md#soc-19) (2) · [教育与图书馆](OCCUPATIONS.zh-CN.md#soc-25) (9) · [艺术、设计、娱乐、体育与媒体](OCCUPATIONS.zh-CN.md#soc-27) (192) · [个人照护与服务](OCCUPATIONS.zh-CN.md#soc-39) (1) · [销售](OCCUPATIONS.zh-CN.md#soc-41) (6) · [办公室与行政支持](OCCUPATIONS.zh-CN.md#soc-43) (85) · [施工与采掘](OCCUPATIONS.zh-CN.md#soc-47) (2) · [安装、维护与维修](OCCUPATIONS.zh-CN.md#soc-49) (1) · [生产](OCCUPATIONS.zh-CN.md#soc-51) (9)
+- **待补直接实测**　[社区与社会服务](OCCUPATIONS.zh-CN.md#soc-21) · [法律](OCCUPATIONS.zh-CN.md#soc-23) · [医疗专业与技术](OCCUPATIONS.zh-CN.md#soc-29) · [医疗支持](OCCUPATIONS.zh-CN.md#soc-31) · [公共安全](OCCUPATIONS.zh-CN.md#soc-33) · [餐饮制作与服务](OCCUPATIONS.zh-CN.md#soc-35) · [建筑清洁与场地维护](OCCUPATIONS.zh-CN.md#soc-37) · [农林渔业](OCCUPATIONS.zh-CN.md#soc-45) · [运输与物料搬运](OCCUPATIONS.zh-CN.md#soc-53)
 
 **[全部 20 个行业](INDUSTRIES.zh-CN.md)** · 6 个有从业侧记录。[为其他行业补充实测](INDUSTRIES.zh-CN.md#gaps)。
 
-- [农林渔猎](INDUSTRIES.zh-CN.md#industry-11) · [采矿、采石与油气开采](INDUSTRIES.zh-CN.md#industry-21) · [公用事业](INDUSTRIES.zh-CN.md#industry-22) · [建筑施工](INDUSTRIES.zh-CN.md#industry-23) · [制造业](INDUSTRIES.zh-CN.md#industry-31)
-- [批发](INDUSTRIES.zh-CN.md#industry-42) · [零售](INDUSTRIES.zh-CN.md#industry-44) · [运输与仓储](INDUSTRIES.zh-CN.md#industry-48) · [信息与传媒](INDUSTRIES.zh-CN.md#industry-51) · [金融与保险](INDUSTRIES.zh-CN.md#industry-52)
-- [房地产与租赁](INDUSTRIES.zh-CN.md#industry-53) · [专业、科学与技术服务](INDUSTRIES.zh-CN.md#industry-54) · [公司与企业管理](INDUSTRIES.zh-CN.md#industry-55) · [行政与支持服务](INDUSTRIES.zh-CN.md#industry-56) · [教育服务](INDUSTRIES.zh-CN.md#industry-61)
-- [医疗与社会援助](INDUSTRIES.zh-CN.md#industry-62) · [艺术、娱乐与休闲](INDUSTRIES.zh-CN.md#industry-71) · [住宿与餐饮](INDUSTRIES.zh-CN.md#industry-72) · [其他服务（公共管理除外）](INDUSTRIES.zh-CN.md#industry-81) · [政府](INDUSTRIES.zh-CN.md#industry-93)
+- **有从业侧记录**　[制造业](INDUSTRIES.zh-CN.md#industry-31) (1) · [信息与传媒](INDUSTRIES.zh-CN.md#industry-51) (64) · [房地产与租赁](INDUSTRIES.zh-CN.md#industry-53) (3) · [专业、科学与技术服务](INDUSTRIES.zh-CN.md#industry-54) (2) · [教育服务](INDUSTRIES.zh-CN.md#industry-61) (4) · [其他服务（公共管理除外）](INDUSTRIES.zh-CN.md#industry-81) (1)
+- **仅用户侧或模拟**　[建筑施工](INDUSTRIES.zh-CN.md#industry-23) · [零售](INDUSTRIES.zh-CN.md#industry-44) · [运输与仓储](INDUSTRIES.zh-CN.md#industry-48) · [金融与保险](INDUSTRIES.zh-CN.md#industry-52) · [行政与支持服务](INDUSTRIES.zh-CN.md#industry-56) · [医疗与社会援助](INDUSTRIES.zh-CN.md#industry-62) · [艺术、娱乐与休闲](INDUSTRIES.zh-CN.md#industry-71) · [住宿与餐饮](INDUSTRIES.zh-CN.md#industry-72) · [政府](INDUSTRIES.zh-CN.md#industry-93)
+- **还没有案例**　[农林渔猎](INDUSTRIES.zh-CN.md#industry-11) · [采矿、采石与油气开采](INDUSTRIES.zh-CN.md#industry-21) · [公用事业](INDUSTRIES.zh-CN.md#industry-22) · [批发](INDUSTRIES.zh-CN.md#industry-42) · [公司与企业管理](INDUSTRIES.zh-CN.md#industry-55)
 
 [患者挂号](INDUSTRIES.zh-CN.md#industry-62)是医疗行业的用户体验。[诊所端排班](OCCUPATIONS.zh-CN.md#soc-31)要看工作人员的操作。[数据来源与许可](data/onet/README.md)
 

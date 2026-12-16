@@ -1,7 +1,9 @@
 """Offline regression checks for the catalog, index and the one-file contributor path."""
 
 from collections import Counter
+from contextlib import redirect_stdout
 from copy import deepcopy
+from io import StringIO
 import json
 from pathlib import Path
 import re
@@ -11,7 +13,7 @@ import unittest
 from unittest.mock import patch
 from urllib.parse import urlsplit
 
-from tools import render, submit, work
+from tools import onet, render, submit, work
 
 
 ROOT = render.ROOT
@@ -150,6 +152,54 @@ class CatalogTests(unittest.TestCase):
                             key("https://www.bilibili.com/video/BV1111111111"))
         self.assertNotEqual(key("https://reddit.com/r/test/comments/a/comment/c1"),
                             key("https://reddit.com/r/test/comments/a/comment/c2"))
+        self.assertEqual(key("https://redd.it/abc"), key("https://old.reddit.com/r/test/comments/abc/title/"))
+        self.assertEqual(key("https://reddit.com/r/test/comments/a/title/?comment=c1"),
+                         key("https://reddit.com/r/test/comments/a/comment/c1/"))
+
+    def test_alternate_media_and_session_lookup(self):
+        hits = submit.find_sources(self.rows, "https://youtu.be/Yq6-ars5k9U?t=443", self.media)
+        self.assertTrue({"SD-303", "SD-304", "SD-595"} <= set(hits))
+        parent = "SD-015"
+        url = render.video_url(parent, self.rows, self.media)
+        proposal = self.proposal()
+        proposal["source"].update(platform="YouTube", url=url, credit=self.media[parent]["credit"])
+        proposal["video"] = {"of": parent, "start": 1}
+        for reason in ("SD-015", "Different from SD-0150", "No evidence"):
+            proposal["distinct"] = reason
+            with self.assertRaises(ValueError):
+                submit.stage(self.rows, self.media, {"wrong": proposal})
+        proposal["distinct"] = "A different chapter from SD-015"
+        records, media, ids = submit.stage(self.rows, self.media, {"example": proposal})
+        self.assertEqual(render.source_group(records[parent]), render.source_group(records[ids["example"]]))
+        self.assertIn(ids["example"], media[parent]["chapters"])
+        report = self.rows["SD-080"]["source"]["url"]
+        self.assertIn("SD-111", submit.find_sources(self.rows, report, self.media, include_session=True))
+
+    def test_occupational_filters_and_deduplication(self):
+        def results(*args):
+            stream = StringIO()
+            with redirect_stdout(stream):
+                onet.main([*args, "--jsonl"])
+            codes = [json.loads(line)["id"] for line in stream.getvalue().splitlines()]
+            self.assertEqual(len(codes), len(set(codes)))
+            return set(codes)
+
+        stats = render.CROSSWALK.codes(self.rows)
+        self.assertEqual(results("--match", "direct"), stats.direct)
+        self.assertEqual(results("--match", "related"), stats.related_only)
+        self.assertEqual(results("--match", "unmapped"), self.rows.keys() - stats.direct - stats.related_only)
+        self.assertEqual(results("--family", "19", "--match", "direct"), stats.family["19"]["direct"])
+        self.assertEqual(results("--industry", "62", "--side", "work"), set(stats.sectors["62"]["work"]))
+        self.assertIn("SD-410", results("--task", "5503", "--video", "--app", "R"))
+        self.assertEqual(results("--app", "X"), set(render.grouped_apps(self.rows)["X"]))
+        self.assertNotIn("SD-378", results("--industry", "62", "--match", "direct"))
+        self.assertEqual(results("--family", "55"), set())
+
+    def test_related_task_in_a_different_family(self):
+        row = {"work": {"direct": [9352], "related": [16520]}}
+        self.assertEqual(onet.matching_tasks(row), ("direct", [9352]))
+        self.assertEqual(onet.matching_tasks(row, {16520}), ("related", [16520]))
+        self.assertEqual(onet.matching_tasks(row, {5503}), ("unmapped", []))
 
     def test_reject_duplicate_keys_and_ids(self):
         with self.assertRaises(ValueError):

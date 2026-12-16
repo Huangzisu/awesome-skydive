@@ -166,15 +166,15 @@ class Coverage:
         def p(en, zh):
             return zh if cn else en
 
-        def links(names, dest, stem, keys):
-            return " · ".join(f"[{names[k][n]}]({dest}#{stem}-{k})" for k in keys.split())
+        def group(label, names, dest, stem, counts):
+            if not counts:
+                return []
+            links = []
+            for key, count in counts:
+                total = f" ({count})" if count else ""
+                links.append(f"[{names[key][n]}]({dest}#{stem}-{key}){total}")
+            return [f"- **{label}**　" + " · ".join(links)]
 
-        rows = [
-            ("Business & public services", "商业与公共服务", "11 13 21 23 33 41 43"),
-            ("Science, engineering & education", "科学、工程与教育", "15 17 19 25 27"),
-            ("Health & everyday services", "医疗与生活服务", "29 31 35 37 39"),
-            ("Field work & production", "现场与生产", "45 47 49 51 53"),
-        ]
         out = [
             '<a name="work"></a>', "",
             p("## Find a demo by job or industry", "## 按职业或行业找演示"), "",
@@ -186,14 +186,25 @@ class Coverage:
               f"[查看还缺哪些实测]({jobs}#gaps)。"), "",
             *examples,
         ]
-        for en, zh, keys in rows:
-            out.append(f"- **{p(en, zh)}**　" + links(self.ref.families, jobs, "soc", keys))
+        jobs_with_tasks = [(key, len(matches["direct"])) for key, matches in self.family.items()
+                           if key in self.ref.with_tasks]
+        for present, label in [(True, p("Direct matches", "有直接实测")),
+                               (False, p("Still looking", "待补直接实测"))]:
+            out += group(label, self.ref.families, jobs, "soc",
+                         [(key, count) for key, count in jobs_with_tasks if bool(count) == present])
         out += ["", p(f"**[All {len(self.sectors)} industries]({industries})** · {self.work_sectors} have examples "
                       f"from the provider side. [Contribute to the others]({industries}#gaps).",
                       f"**[全部 {len(self.sectors)} 个行业]({industries})** · {self.work_sectors} 个有从业侧记录。"
                       f"[为其他行业补充实测]({industries}#gaps)。"), ""]
-        for keys in ("11 21 22 23 31", "42 44 48 51 52", "53 54 55 56 61", "62 71 72 81 93"):
-            out.append("- " + links(self.ref.industries, industries, "industry", keys))
+        for group_id, label in [("work", p("Provider side", "有从业侧记录")),
+                                ("other", p("Customer or practice only", "仅用户侧或模拟")),
+                                ("empty", p("No examples yet", "还没有案例"))]:
+            selected = []
+            for key, sides in self.sectors.items():
+                kind = "work" if sides["work"] else "other" if any(sides.values()) else "empty"
+                if group_id == kind:
+                    selected.append((key, len(sides["work"])))
+            out += group(label, self.ref.industries, industries, "industry", selected)
         return out + ["", p(f"A booking on the [patient side]({industries}#industry-62) leaves [clinic scheduling]({jobs}#soc-31) open for a staff demo. "
                              f"[Sources and licensing](data/onet/README.md)",
                              f"[患者挂号]({industries}#industry-62)是医疗行业的用户体验。[诊所端排班]({jobs}#soc-31)要看工作人员的操作。"
@@ -266,6 +277,10 @@ class Coverage:
                   f"**{len(self.direct)} distinct cases** match {len(self.tasks)} tasks in {self.direct_roles} occupations.",
                   f"有任务说明的 {len(self.ref.with_tasks)} 个职业大类里，**{self.direct_families} 类有直接案例**。"
                   f"去重后共 **{len(self.direct)} 条案例**，对应 {self.direct_roles} 个职业的 {len(self.tasks)} 项任务。"), "",
+                p(f"Another {len(self.related_only)} cases have only a related match. "
+                  f"[Filter by job, app or outcome](data/onet/README.md#browse).",
+                  f"另有 {len(self.related_only)} 条只有相近操作。"
+                  f"[按职业、软件或结果筛选](data/onet/README.md#browse)。"), "",
                 p(f"[O*NET® 31.1](data/onet/README.md) covers {total_roles:,} occupations with {len(self.ref.role_of):,} task descriptions. "
                   f"The [official directory]({ONLINE}/find/family) also includes family 55, which has no task descriptions in this release.",
                   f"[O*NET® 31.1](data/onet/README.md) 中 {total_roles:,} 个职业有任务说明，共 {len(self.ref.role_of):,} 项。"

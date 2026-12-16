@@ -33,9 +33,19 @@ def path_for(slug):
     return path
 
 
-def find_sources(records, url):
+def find_sources(records, url, videos=None, include_session=False):
+    """Identify the same original across canonical URLs, recordings and follow-ups."""
     key = render.source_key(url)
-    return [i for i, item in records.items() if render.source_key(item["source"]["url"]) == key]
+    hits = {i for i, item in records.items() if render.source_key(item["source"]["url"]) == key}
+    for parent, media in (videos or {}).items():
+        if render.source_key(render.video_url(parent, records, videos)) == key:
+            hits.update(media.get("chapters", {parent: 0}))
+    hits.update(code for code, (_, _, link) in render.FOLLOWUPS.items()
+                if code in records and render.source_key(link) == key)
+    if include_session:
+        sessions = {render.source_group(records[i]) for i in hits}
+        hits.update(i for i, item in records.items() if render.source_group(item) in sessions)
+    return [code for code in records if code in hits]
 
 
 def attach(videos, records, code, video):
@@ -52,8 +62,8 @@ def attach(videos, records, code, video):
         anchor = records[parent]["source"]
         work.require(source["url"] == render.video_url(parent, records, videos),
                      "Use the original recording URL for a chapter")
-        if "session" in anchor:
-            source.setdefault("session", anchor["session"])
+        if "session" in anchor or anchor["url"] != source["url"]:
+            source.setdefault("session", render.source_group(records[parent]))
         media = videos[parent]
         work.require("embedded" not in media, "Use a maintainer review for shared embedded clips")
         chapters = media.setdefault("chapters", {parent: 0})
@@ -78,10 +88,11 @@ def stage(records, videos, proposals):
         work.require(isinstance(item, dict) and "id" not in item, f"{slug} must omit id")
         media = item.pop("video", None)
         reason = item.pop("distinct", "")
-        matches = find_sources(records, item["source"]["url"])
+        matches = find_sources(records, item["source"]["url"], videos)
         if matches:
             hint = ", ".join(matches)
-            work.require(work.plain(reason) and any(code in reason for code in matches),
+            cited = set(re.findall(r"(?<![A-Za-z0-9])SD-\d+(?![A-Za-z0-9])", reason)) if work.plain(reason) else set()
+            work.require(cited.intersection(matches) and re.search(r"[^\W_]", re.sub(r"SD-\d+", "", reason)),
                          f"{slug} shares a source with {hint}. Explain the different task in distinct "
                          "and cite the closest existing ID")
         serial += 1
@@ -141,13 +152,17 @@ def main(argv=None):
     if args.command == "find":
         query = args.query
         if query.startswith(("https://", "http://")):
-            ids = find_sources(records, query)
+            ids = find_sources(records, query, videos, include_session=True)
         else:
             ids = [code for code, r in records.items()
                    if query.casefold() in json.dumps(r, ensure_ascii=False).casefold()]
         for code in ids:
             item = records[code]
             print(code, item["en"]["title"], "·", item["zh"]["title"], "·", item["source"]["url"])
+            parent, start = render.clip_for(code, videos)
+            if parent in videos:
+                url = render.video_url(parent, records, videos)
+                print(f"  ▶ {parent} · {render.length(start)} · {render.watch(url, start)}")
         print(f"{len(ids)} matching cases")
         return
     if args.command == "accept":

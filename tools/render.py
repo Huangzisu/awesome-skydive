@@ -48,14 +48,17 @@ def source_key(url):
     if host in {"youtube.com", "m.youtube.com", "youtu.be"}:
         video = parse_qs(u.query).get("v", [u.path.rstrip("/").split("/")[-1]])[0]
         return "yt:" + video
-    if host == "bilibili.com":
+    if host in {"bilibili.com", "m.bilibili.com"}:
         return "bili:" + u.path.strip("/") + ":" + parse_qs(u.query).get("p", ["1"])[0]
-    if host in {"reddit.com", "old.reddit.com"}:
+    if host == "redd.it" and u.path.strip("/"):
+        return "reddit:" + u.path.strip("/")
+    if host in {"reddit.com", "old.reddit.com", "m.reddit.com"}:
         path = u.path.strip("/").split("/")
         if "comments" in path:
             path = path[path.index("comments") + 1:]
-            if len(path) >= 3:
-                return "reddit:" + path[0] + ":" + path[-1]
+            if path:
+                comment = path[-1] if len(path) >= 3 else parse_qs(u.query).get("comment", [""])[0]
+                return "reddit:" + path[0] + (":" + comment if comment else "")
     query = [(k, v) for k, v in parse_qs(u.query).items()
              if not k.startswith("utm_") and k not in {"fbclid", "gclid"}]
     return host + u.path.rstrip("/") + str(sorted(query))

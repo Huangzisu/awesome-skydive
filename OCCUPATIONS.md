@@ -6,6 +6,8 @@
 
 **13 of 22 families** with task descriptions have direct matches. **379 distinct cases** match 156 tasks in 80 occupations.
 
+Another 124 cases have only a related match. [Filter by job, app or outcome](data/onet/README.md#browse).
+
 [O*NET® 31.1](data/onet/README.md) covers 923 occupations with 18,838 task descriptions. The [official directory](https://www.onetonline.org/find/family) also includes family 55, which has no task descriptions in this release.
 
 **Direct** means the source describes an attempt at that action, including failed attempts and demos. **Related only** means a similar step or different role. Each case counts once per family, with direct taking priority. One case can span families. The match says nothing about the author’s job or the success of the task.

@@ -21,7 +21,9 @@ python3 tools/submit.py find 'Excalidraw'
 python3 tools/submit.py new your-short-slug
 ```
 
-Fill in just `submissions/your-short-slug.json`. The commands above use an existing recording for the lookup example. Use your own source for the submission.
+Fill in just `submissions/your-short-slug.json`. The URL above is already indexed. Lookup includes alternate video links, supporting sources and the same session. It prints the recording ID after ▶. Use that ID in `video.of`.
+
+**A real example of the boundary.** [SD-248](data/CASES-0001-0250.md#sd-248) changes a CES shortlist. [SD-611](data/CASES-0501-0750.md#sd-611) compares neighborhoods in the same recording. A new hotel search can have a separate goal. A translated repost of the event selection stays with SD-248. [Find a gap or check a profession and app](data/onet/README.md#browse).
 
 | Field | What to enter |
 |---|---|
@@ -33,7 +35,7 @@ Fill in just `submissions/your-short-slug.json`. The commands above use an exist
 | `environment` | Required only for `robotics`. Use `hardware` or `simulation`. Note any scripted subroutines, demonstrations or human corrections. |
 | `work` | Optional. See [job and industry evidence](data/onet/README.md). For a patient-side booking, use `{"industry":"62","side":"customer"}`. If unsure, leave this out. |
 | `video` | Optional except for YouTube and Bilibili. See below. |
-| `distinct` | For an existing source, name the nearest case and explain the different goal in the PR file. For instance, `SD-248 covers event selection. This part looks for a hotel on a map.` |
+| `distinct` | For an existing source, name the nearest case and explain the different goal in the PR file. The existing SD-611 example would cite SD-248 and describe the separate neighborhood comparison. |
 
 ```sh
 python3 tools/submit.py check
@@ -49,18 +51,28 @@ Use a subject describing your own change. In the PR, give the original source, k
 |---|---|
 | New YouTube recording, creator's chapter | `{"seconds":461,"start":306}` |
 | New YouTube recording, cue located in the footage | `{"seconds":461,"start":306,"timing":"observed"}` |
-| An additional task in an indexed recording | `{"of":"SD-248","start":361}` |
+| Existing example, SD-611 shares SD-248’s recording | `{"of":"SD-248","start":361}` |
 | X post, second attachment | `{"seconds":40,"attachment":2}` |
 | Original recording hosted within an article | `{"seconds":198,"embedded":true}` |
 
 Use the full duration in whole seconds. Start is the cue in seconds, zero when no reliable point is available. Link the canonical YouTube watch page without a timestamp. For Bilibili use the BV URL and keep `?p=2` for part two, with that part’s duration. Verify X has a video. A still image or finished artifact alone does not establish how it was made. If a clip is hosted separately, send both links and credits in the PR.
 
+## Write a useful commit
+
+Use a short subject that names the task or correction. In the body, give the source, a cue or paragraph, the outcome and the closest existing task. Keep proposals and renderer changes in separate commits when possible.
+
+| Change | Example from the catalog |
+|---|---|
+| Add a task | `data(robotics): document a mid-motion target change in MuJoCo` |
+| Correct evidence | `fix(SD-080): credit the player who recorded the campaign` |
+| Improve an index | `feat(occupations): filter demonstrations by job and software` |
+
 ## Review and maintain
 
 1. Check the original, the task and the closest existing records. A maintainer can apply a reviewed file with `python3 tools/submit.py accept your-short-slug`. It validates first, allocates the next ID, joins chapters, renders the pages and removes the consumed proposal. It does not commit, push or merge. If proposals depend on each other, accept the original recording first.
-2. For corrections, update the record in [cases.jsonl](data/cases.jsonl) in place. Keep IDs stable. Add one entry per recording in [videos.json](data/videos.json), keyed by its first case. See SD-081 for chapters, SD-015 for an article with separate video credit, and SD-231 for multiple attachments. Use a public poster URL only for a featured clip.
-3. [Apps](APPS.md) use exact display names. Update `sections` and `aliases` in [apps.json](data/apps.json) for new directory entries. The [reading list](data/reading.json) accepts `field`, `analysis` and `practice`. The first item per section is featured. A tutorial by itself adds no case.
-4. Regenerate after canonical edits. Review all changed data and pages together. Separate source corrections, new records and tooling when practical. A useful title might be `fix(SD-315): point to the author's replacement video`. Put verification and uncertainty in the commit body.
+2. For corrections, update the record in [cases.jsonl](data/cases.jsonl) in place. Keep IDs stable. Add one entry per recording in [videos.json](data/videos.json), keyed by its first case. See SD-081 for chapters, SD-015 for an article with separate video credit, and SD-231 for multiple attachments. Use original public preview URLs for covers. Put follow-ups and transcript links in [references.json](data/references.json). They add no case or video. Mark estimated transcript cues with `"timing":"transcript"` in the recording entry and link the transcript against the primary case ID.
+3. [Apps](APPS.md) use exact display names. Update `sections` and `aliases` in [apps.json](data/apps.json) for new directory entries. Unlisted tools appear under Other interfaces. The [reading list](data/reading.json) accepts `field`, `analysis` and `practice`. The first item per section is featured. A tutorial by itself adds no case.
+4. Regenerate after canonical edits. Review all changes, including both languages and any new `data/CASES-*.md` files. Case notes are generated in stable ranges of 250 IDs.
 
 ```sh
 python3 tools/render.py

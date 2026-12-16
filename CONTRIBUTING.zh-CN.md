@@ -21,7 +21,9 @@ python3 tools/submit.py find 'Excalidraw'
 python3 tools/submit.py new your-short-slug
 ```
 
-把 `your-short-slug` 换成自己的简短英文文件名。只填写 `submissions/your-short-slug.json`。
+把 `your-short-slug` 换成自己的简短英文文件名。只填写 `submissions/your-short-slug.json`。查重会一起查原片、补充材料和同场演示。▶ 后的编号是录屏主编号，引用已有视频时填进 `video.of`。
+
+**如何判断是不是新任务？** [SD-248](data/CASES-0001-0250.zh-CN.md#sd-248) 是改选 CES 活动，[SD-611](data/CASES-0501-0750.zh-CN.md#sd-611) 是同一原片里看酒店周边街区。目标不同可以分开收。换个平台转发、加字幕或另剪同一次改选过程，都补在原案例里。[按职业与应用查重或找征集方向](data/onet/README.md#browse)。
 
 | 字段 | 填写方式 |
 |---|---|
@@ -33,7 +35,7 @@ python3 tools/submit.py new your-short-slug
 | `environment` | 仅机器人案例必填。真机用 `hardware`，仿真用 `simulation`。注明预置动作、人工示范和纠正。 |
 | `work` | 可选。参照[职业与行业标注](data/onet/README.md)。例如患者挂号填 `{"industry":"62","side":"customer"}`。拿不准可留空。 |
 | `video` | YouTube 和 B 站必填，其他平台按证据填写，见下表。 |
-| `distinct` | 已有来源需要引用最接近的案例编号并解释新目标。例如“SD-248 是筛选会议，这段是用地图查酒店”。 |
+| `distinct` | 已有来源需要引用最接近的编号并解释新目标。以已收录的 SD-611 为例，可注明“SD-248 是改选活动，这段是看酒店周边街区”。 |
 
 ```sh
 python3 tools/submit.py check
@@ -49,18 +51,28 @@ git commit -m "data(services): document the ticket selection and the manual hand
 |---|---|
 | 新 YouTube 原片，定位到作者章节 | `{"seconds":461,"start":306}` |
 | 新 YouTube 原片，自行核画面定位 | `{"seconds":461,"start":306,"timing":"observed"}` |
-| 补已有原片的另一个任务 | `{"of":"SD-248","start":361}` |
+| 已收录的 SD-611 与 SD-248 共用一条原片 | `{"of":"SD-248","start":361}` |
 | X 同帖第二段视频 | `{"seconds":40,"attachment":2}` |
 | 文章页面自带的操作录屏 | `{"seconds":198,"embedded":true}` |
 
 时长填整片秒数，起点也用秒，没有可靠时间点时用 0。YouTube 填不带时间参数的 watch 原链。B 站多分 P 视频保留对应 `?p=2` 等参数，时长填该分 P 的长度。X 先确认附件是视频。只有成片或截图时，避免推测制作过程。文章与视频分开发布时，在 PR 留下两条链接和署名。
 
+## 怎么写提交说明
+
+标题点出任务或要修的问题。正文附原始链接、定位时间或段落、结果，以及和已有案例的区别。投稿与生成工具改动尽量分开提交。
+
+| 改动 | 库中的例子 |
+|---|---|
+| 补充案例 | `data(robotics): document a mid-motion target change in MuJoCo` |
+| 修正证据 | `fix(SD-080): credit the player who recorded the campaign` |
+| 改进索引 | `feat(occupations): filter demonstrations by job and software` |
+
 ## 维护者合入
 
 1. 先核原帖、独立目标与最相近的已有记录。运行 `python3 tools/submit.py accept your-short-slug`，校验通过后会分配编号、合并视频章节、生成页面并移除已采用的投稿文件。脚本只改本地文件。相互依赖的投稿先合入首个原片。
-2. 勘误在 [cases.jsonl](data/cases.jsonl) 原位修改，保留编号。[videos.json](data/videos.json) 每条原片仅一项，用首个案例编号作键。多章节见 SD-081，原文配独立视频见 SD-015，多附件见 SD-231。精选封面仅引用公开预览地址。
-3. [应用索引](APPS.zh-CN.md)按显示名精确匹配。在[应用表](data/apps.json)的 `sections` 和 `aliases` 维护应用和别名。[英文阅读](data/reading.json)分为亲历 `field`、分析 `analysis` 与教程 `practice`，每组首条在首页显示。单独的教程不增加案例数。
-4. 改完数据后运行下列命令。建议把来源修正、案例新增和工具改动分成独立提交。提交标题写具体，例如 `fix(SD-315): point to the author's replacement video`，正文补充复核位置与限制。
+2. 勘误在 [cases.jsonl](data/cases.jsonl) 原位修改，保留编号。[videos.json](data/videos.json) 每条原片仅一项，用首个案例编号作键。多章节见 SD-081，原文配独立视频见 SD-015，多附件见 SD-231。封面仅引用公开预览地址。补充材料和逐字稿放到 [references.json](data/references.json)，不增加案例和视频数。依逐字稿估算的时间点在原片记录中标明 `"timing":"transcript"`，并为录屏主编号关联逐字稿。
+3. [应用索引](APPS.zh-CN.md)按显示名精确匹配。在[应用表](data/apps.json)的 `sections` 和 `aliases` 维护应用和别名。未收录的工具归入其他界面。[延伸阅读](data/reading.json)分为亲历 `field`、分析 `analysis` 与教程 `practice`，每组首条在首页显示。单独的教程不增加案例数。
+4. 改完数据后运行下列命令，核对两种语言的页面以及新生成的 `data/CASES-*.md` 记录页。每 250 个编号一组，已有链接保持稳定。
 
 ```sh
 python3 tools/render.py
