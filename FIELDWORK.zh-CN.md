@@ -310,7 +310,7 @@ TORA 用已有课件做内部培训视频。助手没听完旁白就要导出，
 
 产品联合创始人 · *LinkedIn · Hyeonji Hwang* · 2026-12-16 · [`SD-880`](data/CASES-0751-1000.zh-CN.md#sd-880) · [Smoretalk 官网列出公司代表及产品 Latent Studio](https://smoretalk.io/en)
 
-Hyeonji Hwang 说，在为 Latent Studio 新功能准备 Meta 广告时，Skydive 用 Notion 自带的搜索功能查找现成的策略文档，没能找到。最后由她本人找出文档交给助手。原帖未披露投放效果。
+Hyeonji Hwang 说，为 Latent Studio 新功能准备 Meta 广告时，助手在 Notion 里没找到策略文档，她亲自找出交给助手。为避免抢走电脑焦点，她用手机指挥其他助手。未披露投放效果。
 
 **本人自述**　联合创始人最后亲自找出策略文档。失败发生在检索环节，投放结果未知。
 

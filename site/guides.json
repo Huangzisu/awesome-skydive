@@ -258,5 +258,21 @@
       [12, "Green, then a 212 ms result", "变绿后显示 212 毫秒"],
       [23, "216 ms on the result screen", "结果页显示 216 毫秒"]
     ]
+  },
+  "SD-1046": {
+    "title": ["Aim Trainer · changing locations", "Aim Trainer · 逐个定位"],
+    "steps": [
+      [10, "28 left", "还剩 28 个"],
+      [20, "Eight left", "还剩 8 个"],
+      [25, "526 ms per target", "每个平均 526 毫秒"]
+    ]
+  },
+  "SD-1047": {
+    "title": ["Air Traffic Control · watch the red jet", "空管游戏 · 看右上方红飞机"],
+    "steps": [
+      [18, "The two paths cross", "红黄航线交叉"],
+      [19, "The red jet is selected", "选中红飞机"],
+      [20, "The jet follows a new line", "改道后飞机开始转弯"]
+    ]
   }
 }

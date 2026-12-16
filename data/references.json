@@ -864,5 +864,136 @@
     "cases": [
       "SD-364"
     ]
+  },
+  {
+    "url": "https://www.youtube.com/shorts/hoVXNvKX5zY",
+    "en": "Luke describes the correction and stop",
+    "zh": "作者说明如何纠正，以及在哪里叫停",
+    "cases": [
+      "SD-1048"
+    ]
+  },
+  {
+    "url": "https://www.youtube.com/shorts/UrWD2CJm5DE",
+    "en": "Luke describes moving the hat",
+    "zh": "作者说明帽子位置的调整",
+    "cases": [
+      "SD-1049"
+    ]
+  },
+  {
+    "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1613067",
+    "en": "A slower attempt that evening",
+    "zh": "作者当晚的复试",
+    "cases": [
+      "SD-1052"
+    ]
+  },
+  {
+    "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1610159",
+    "en": "The post with the two title fragments",
+    "zh": "同一作者发出的帖子",
+    "cases": [
+      "SD-1054"
+    ]
+  },
+  {
+    "url": "https://media.masao.ai/chatgpt-skydive-how-to-use/",
+    "en": "Masao’s account with three video links",
+    "zh": "作者带三个时间点的复盘",
+    "cases": [
+      "SD-1056"
+    ]
+  },
+  {
+    "url": "https://transcript-files.spotifycdn.com/2rTISG1cxo9k3I8ZvErMXg/0Req82QqVpug8IyZU74hkB/transcript.srt",
+    "en": "Episode 877 · timed transcript (SRT)",
+    "zh": "第 877 期 · 官方时间轴字幕（SRT）",
+    "cases": [
+      "SD-521",
+      "SD-1057",
+      "SD-1058",
+      "SD-1059"
+    ]
+  },
+  {
+    "url": "https://x.com/ytiskw/status/2132671586146848789",
+    "en": "The author identifies the product in the same thread",
+    "zh": "同串引用的产品说明",
+    "cases": [
+      "SD-1062"
+    ]
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=Y3x0B2ePwjk",
+    "en": "Volkov explains the request to pick comments",
+    "zh": "作者说明 Peter 先要求选读评论",
+    "cases": [
+      "SD-003"
+    ]
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=t9iQQ-eBUtI",
+    "en": "The creators describe preparing the narration",
+    "zh": "作者说明讲稿如何生成",
+    "cases": [
+      "SD-002"
+    ]
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=742uU4adANo",
+    "en": "The creators describe the tempo request",
+    "zh": "作者说明中途提速的要求",
+    "cases": [
+      "SD-027"
+    ]
+  },
+  {
+    "url": "https://www.platformer.news/openais-skydive-feels-like-the-future/",
+    "en": "Casey Newton on the press demonstration",
+    "zh": "Casey Newton 记录的媒体演示",
+    "cases": [
+      "SD-113"
+    ]
+  },
+  {
+    "url": "https://www.youtube.com/shorts/VVFuaZOCMVE",
+    "en": "Bernardes describes one attempt",
+    "zh": "作者讲述其中一次尝试",
+    "cases": [
+      "SD-119"
+    ]
+  },
+  {
+    "url": "https://www.reddit.com/r/OpenAI/comments/1ylkukx/i_let_chatgpt_take_over_my_computer_with_openai/",
+    "en": "The author describes continuing the slideshow",
+    "zh": "作者说明加棋盘后仍在翻图",
+    "cases": [
+      "SD-313"
+    ]
+  },
+  {
+    "url": "https://www.youtube.com/shorts/Ldkrn9dBLh8",
+    "en": "The opening request included sending",
+    "zh": "作者说明开头已经要求发送",
+    "cases": [
+      "SD-442"
+    ]
+  },
+  {
+    "url": "https://www.youtube.com/shorts/t6eunkMBmrQ",
+    "en": "The creator describes the initial quantity",
+    "zh": "作者交代最初要求的件数",
+    "cases": [
+      "SD-624"
+    ]
+  },
+  {
+    "url": "https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac",
+    "en": "OpenAI describes the 50% usage pause",
+    "zh": "OpenAI 说明首次达到 50% 的暂停规则",
+    "cases": [
+      "SD-443"
+    ]
   }
 ]

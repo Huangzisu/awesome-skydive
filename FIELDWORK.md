@@ -310,7 +310,7 @@ Skydive checked Discord for pending requests, saved and inspected a ZIP of cours
 
 Product co-founder · *LinkedIn · Hyeonji Hwang* · 2026-12-16 · [`SD-880`](data/CASES-0751-1000.md#sd-880) · [Smoretalk identifies its representative and product](https://smoretalk.io/en)
 
-Hyeonji Hwang reports that while preparing Meta ads for a new Latent Studio feature, Skydive tried Notion search and failed to find an existing strategy document. Hwang found the plan and supplied it. The post gives no campaign results.
+Hyeonji Hwang says Skydive failed to find a Notion strategy document for a Latent Studio campaign. She located it herself. To avoid taking focus from Skydive on the Mac, she used her phone to direct other assistants. The post gives no ad performance results.
 
 **Firsthand report**　The founder had to locate the campaign strategy herself. The outcome concerns document retrieval alone.
 

@@ -38,6 +38,7 @@
     "url": "https://www.youtube.com/watch?v=yBtDKj2aCD0",
     "credit": "まさおAIじっくり解説ch",
     "chapters": {
+      "SD-1056": 62,
       "SD-015": 87,
       "SD-490": 526
     },
@@ -1374,7 +1375,11 @@
   },
   "SD-532": {
     "seconds": 45,
-    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132916392991318016/img/SNwrpp4IWaAxqTfg.jpg"
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132916392991318016/img/SNwrpp4IWaAxqTfg.jpg",
+    "chapters": {
+      "SD-532": 0,
+      "SD-1047": 0
+    }
   },
   "SD-533": {
     "seconds": 201,
@@ -2459,5 +2464,26 @@
   "SD-1045": {
     "seconds": 25,
     "poster": "https://pbs.twimg.com/amplify_video_thumb/2132627313963745280/img/ywUIlVwPHhdjI0VV.jpg"
+  },
+  "SD-1046": {
+    "seconds": 26,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2133055771445170177/img/520epA9wItA1EvmK.jpg"
+  },
+  "SD-1048": {
+    "seconds": 466,
+    "chapters": {
+      "SD-1048": 176,
+      "SD-1049": 229
+    },
+    "poster": "https://i.ytimg.com/vi/foXNiJt5I9U/mqdefault.jpg"
+  },
+  "SD-1067": {
+    "seconds": 1426,
+    "url": "https://www.youtube.com/watch?v=yc1IZy0VZTg",
+    "credit": "FlowNordics",
+    "chapters": {
+      "SD-1067": 542
+    },
+    "poster": "https://i.ytimg.com/vi/yc1IZy0VZTg/mqdefault.jpg"
   }
 }

@@ -158,8 +158,8 @@ REALTIME = {
     "SD-003": (
         "🎥 Live replies",
         "🎥 弹幕互动",
-        "At 0:16 a viewer doubts the demo works. Skydive reads the comment and answers aloud through ElevenLabs.",
-        "0:16 观众发弹幕质疑它能不能用。Skydive 读到这条评论，借助 ElevenLabs 语音回应。",
+        "Peter asks for reactions to selected comments. A skeptical viewer’s message appears at 0:16. The reply at 0:19 uses ElevenLabs.",
+        "Peter 先要求挑几条评论回应。0:16 画面中有观众质疑演示，0:19 回复标明语音来自 ElevenLabs。",
     ),
     "SD-856": (
         "💵 Count banknotes",
