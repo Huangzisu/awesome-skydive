@@ -15,7 +15,7 @@ body:
       label: "Request · 反馈类型"
       options:
         - "Evidence or outcome · 来源或结果"
-        - "Job, industry or topic · 职业、行业或主题"
+        - "Category or topic · 场景或细分主题"
         - "Broken source · 链接失效"
         - "Duplicate · 重复"
         - "Removal or privacy · 移除或隐私"

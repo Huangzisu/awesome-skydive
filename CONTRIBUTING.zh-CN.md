@@ -11,19 +11,31 @@
 - 同时查来源编号和任务。转载、翻译、同场剪辑合并到已有记录。一段视频中互相独立的目标可以分开收录。后续纠正优先补在原案例里。
 - 不提交设想、没有来源的结论、隐私、登录凭证或第三方媒体文件。请求移除时提供案例编号即可。
 
+## 怎样选场景
+
+先用一句话写下用户想做的事，再从[场景表](data/TOPICS.md)选一对 `category` 和 `topic`。有些任务用的是同一款软件，目的却不同。
+
+- [在地图上安排行程](data/CASES-0251-0500.zh-CN.md#sd-303) 归 `travel/routes`，[在地图上筛房产中介](data/CASES-0001-0250.zh-CN.md#sd-242) 归 `property/listings`。
+- [在剪辑过程中动鼠标测试接管](data/CASES-0001-0250.zh-CN.md#sd-148) 归 `multitasking/resume`，[删除首个镜头并查看时间线](data/CASES-0251-0500.zh-CN.md#sd-344) 归 `media/editing`。
+
+找不到合适场景时，直接用 Issue 描述目标。维护者可以据此补分类。
+
 ## 只改一个文件提交 PR
 
 在仓库根目录运行，Python 3.9 及以上即可，无需联网或安装依赖。下面用库里已有的 CES 视频示范查重。
 
 ```sh
 python3 tools/submit.py find 'https://youtu.be/YLgachxBf2Q?t=350'
-python3 tools/submit.py find 'Excalidraw'
+python3 tools/submit.py topics travel
+python3 tools/submit.py find --category travel --app 'Google Maps' --video
 python3 tools/submit.py new your-short-slug
 ```
 
 把 `your-short-slug` 换成自己的简短英文文件名。只填写 `submissions/your-short-slug.json`。查重会一起查原片、补充材料和同场演示。▶ 后的编号是录屏主编号，引用已有视频时填进 `video.of`。
 
 **如何判断是不是新任务？** [SD-248](data/CASES-0001-0250.zh-CN.md#sd-248) 是改选 CES 活动，[SD-611](data/CASES-0501-0750.zh-CN.md#sd-611) 是同一原片里看酒店周边街区。目标不同可以分开收。换个平台转发、加字幕或另剪同一次改选过程，都补在原案例里。
+
+用 `topics` 列出所有选项。`find` 支持中文、英文、原始链接和编号，可加 `--topic`、`--status`、`--video` 等筛选条件。`--app` 精确匹配应用名及已知别名。`--jsonl` 只输出匹配的原始记录。查重时先查完整来源，再按任务筛选，以免遗漏同场记录。
 
 | 字段 | 填写方式 |
 |---|---|
@@ -46,13 +58,13 @@ git commit -m "data(services): document the ticket selection and the manual hand
 
 ## 视频怎么填
 
-| 情况 | 投稿文件中 `video` 的值 |
-|---|---|
-| 新 YouTube 原片，定位到作者章节 | `{"seconds":461,"start":306}` |
-| 新 YouTube 原片，自行核画面定位 | `{"seconds":461,"start":306,"timing":"observed"}` |
-| 已收录的 SD-611 与 SD-248 共用一条原片 | `{"of":"SD-248","start":361}` |
-| X 同帖第二段视频 | `{"seconds":40,"attachment":2}` |
-| 文章页面自带的操作录屏 | `{"seconds":198,"embedded":true}` |
+从下面选一种，填入 `video` 字段。
+
+- **YouTube 作者章节**　`{"seconds":461,"start":306}`
+- **自己核对画面找的起点**　在上例对象中添加 `"timing":"observed"`。
+- **同一原片的另一项任务**　如 SD-611 复用 SD-248 的视频，填 `{"of":"SD-248","start":361}`。
+- **X 同帖第二段视频**　`{"seconds":40,"attachment":2}`
+- **文章自带的操作录屏**　`{"seconds":198,"embedded":true}`
 
 时长填整片秒数，起点也用秒，没有可靠时间点时用 0。YouTube 填不带时间参数的 watch 原链。B 站多分 P 视频保留对应 `?p=2` 等参数，时长填该分 P 的长度。X 先确认附件是视频。只有成片或截图时，避免推测制作过程。文章与视频分开发布时，在 PR 留下两条链接和署名。
 
@@ -71,7 +83,8 @@ git commit -m "data(services): document the ticket selection and the manual hand
 1. 先核原帖、独立目标与最相近的已有记录。运行 `python3 tools/submit.py accept your-short-slug`，校验通过后会分配编号、合并视频章节、生成页面并移除已采用的投稿文件。脚本只改本地文件。相互依赖的投稿先合入首个原片。
 2. 勘误在 [cases.jsonl](data/cases.jsonl) 原位修改，保留编号。[videos.json](data/videos.json) 每条原片仅一项，用首个案例编号作键。多章节见 SD-081，原文配独立视频见 SD-015，多附件见 SD-231。封面仅引用公开预览地址。补充材料和逐字稿放到 [references.json](data/references.json)，不增加案例和视频数。依逐字稿估算的时间点在原片记录中标明 `"timing":"transcript"`，并为录屏主编号关联逐字稿。
 3. [应用索引](APPS.zh-CN.md)按显示名精确匹配。在[应用表](data/apps.json)的 `sections` 和 `aliases` 维护应用和别名。未收录的工具归入其他界面。[延伸阅读](data/reading.json)分为亲历 `field`、分析 `analysis` 与教程 `practice`，每组首条在首页显示。单独的教程不增加案例数。
-4. 改完数据后运行下列命令，核对两种语言的页面以及新生成的 `data/CASES-*.md` 记录页。每 250 个编号一组，已有链接保持稳定。
+4. [topics.json](data/topics.json) 定义场景、主题和选择说明。[navigation.json](data/navigation.json) 决定分组、展示顺序和每类精选编号。新场景放入一组，沿用已有场景的链接，每个细分主题都要有真实案例。首页和视频页会分别统计任务数和原片数。
+5. 改完数据后运行下列命令，核对两种语言的页面以及新生成的 `data/CASES-*.md` 记录页。每 250 个编号一组，已有链接保持稳定。
 
 ```sh
 python3 tools/render.py

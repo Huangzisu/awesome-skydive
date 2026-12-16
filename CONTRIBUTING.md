@@ -11,19 +11,31 @@
 - Search by source ID **and** task. A repost, translation or highlight of the same action belongs with its original. Distinct goals within one recording can share a source. A follow-up can clarify the result without adding a case.
 - Leave out hypothetical uses, unsourced claims, personal data, private screenshots, credentials and copies of third-party media. For removal requests, provide just the case ID.
 
+## Choose a category
+
+Describe the user's goal in one sentence. Choose a `category` and a matching `topic` from the [task guide](data/TOPICS.md). Two tasks in the same app can belong in different sections.
+
+- [Planning a route on a map](data/CASES-0251-0500.md#sd-303) belongs in `travel/routes`. [Comparing real estate agencies on a map](data/CASES-0001-0250.md#sd-242) goes in `property/listings`.
+- [Interrupting an edit to test handoff](data/CASES-0001-0250.md#sd-148) goes in `multitasking/resume`. [Removing the first clip to check the timeline](data/CASES-0251-0500.md#sd-344) goes in `media/editing`.
+
+If a task doesn't fit, describe it in an issue. A maintainer can add a category once there is a real example.
+
 ## Open a one-file PR
 
 This path keeps concurrent contributions independent. Python 3.9+ with the standard library is enough. Run from the repository root. The tools work offline.
 
 ```sh
 python3 tools/submit.py find 'https://youtu.be/YLgachxBf2Q?t=350'
-python3 tools/submit.py find 'Excalidraw'
+python3 tools/submit.py topics travel
+python3 tools/submit.py find --category travel --app 'Google Maps' --video
 python3 tools/submit.py new your-short-slug
 ```
 
 Fill in just `submissions/your-short-slug.json`. The URL above is already indexed. Lookup includes alternate video links, supporting sources and the same session. It prints the recording ID after ▶. Use that ID in `video.of`.
 
 **A real example of the boundary.** [SD-248](data/CASES-0001-0250.md#sd-248) changes a CES shortlist. [SD-611](data/CASES-0501-0750.md#sd-611) compares neighborhoods in the same recording. A new hotel search can have a separate goal. A translated repost of the event selection stays with SD-248.
+
+Run `topics` to see every category and topic. Search with `find` by URL, ID or text in either language. Combine `--topic`, `--status` and `--video` to narrow results. Use `--app` for exact names and known aliases, or `--jsonl` to return only matching records. Check the source without filters first to catch related tasks in other categories.
 
 | Field | What to enter |
 |---|---|
@@ -46,13 +58,13 @@ Use a subject describing your own change. In the PR, give the original source, k
 
 ## Record a video
 
-| Source | Example `video` object in a submission |
-|---|---|
-| New YouTube recording, creator's chapter | `{"seconds":461,"start":306}` |
-| New YouTube recording, cue located in the footage | `{"seconds":461,"start":306,"timing":"observed"}` |
-| Existing example, SD-611 shares SD-248’s recording | `{"of":"SD-248","start":361}` |
-| X post, second attachment | `{"seconds":40,"attachment":2}` |
-| Original recording hosted within an article | `{"seconds":198,"embedded":true}` |
+Pick one format for the `video` field.
+
+- **YouTube chapter provided by the creator**　`{"seconds":461,"start":306}`
+- **Cue verified in the footage**　Add `"timing":"observed"` to the object above.
+- **A new task in the same recording**　SD-611 shares SD-248’s recording with `{"of":"SD-248","start":361}`.
+- **Second clip in an X post**　`{"seconds":40,"attachment":2}`
+- **Article with an embedded recording**　`{"seconds":198,"embedded":true}`
 
 Use the full duration in whole seconds. Start is the cue in seconds, zero when no reliable point is available. Link the canonical YouTube watch page without a timestamp. For Bilibili use the BV URL and keep `?p=2` for part two, with that part’s duration. Verify X has a video. A still image or finished artifact alone does not establish how it was made. If a clip is hosted separately, send both links and credits in the PR.
 
@@ -71,7 +83,8 @@ Use a short subject that names the task or correction. In the body, give the sou
 1. Check the original, the task and the closest existing records. A maintainer can apply a reviewed file with `python3 tools/submit.py accept your-short-slug`. It validates first, allocates the next ID, joins chapters, renders the pages and removes the consumed proposal. It does not commit, push or merge. If proposals depend on each other, accept the original recording first.
 2. For corrections, update the record in [cases.jsonl](data/cases.jsonl) in place. Keep IDs stable. Add one entry per recording in [videos.json](data/videos.json), keyed by its first case. See SD-081 for chapters, SD-015 for an article with separate video credit, and SD-231 for multiple attachments. Use original public preview URLs for covers. Put follow-ups and transcript links in [references.json](data/references.json). They add no case or video. Mark estimated transcript cues with `"timing":"transcript"` in the recording entry and link the transcript against the primary case ID.
 3. [Apps](APPS.md) use exact display names. Update `sections` and `aliases` in [apps.json](data/apps.json) for new directory entries. Unlisted tools appear under Other interfaces. The [reading list](data/reading.json) accepts `field`, `analysis` and `practice`. The first item per section is featured. A tutorial by itself adds no case.
-4. Regenerate after canonical edits. Review all changes, including both languages and any new `data/CASES-*.md` files. Case notes are generated in stable ranges of 250 IDs.
+4. [topics.json](data/topics.json) holds category names, topics and selection advice. [navigation.json](data/navigation.json) sets the section order and featured case IDs. Place each new category in one section, preserve existing links and include a real example for every topic. The case and video directories count tasks and original recordings separately.
+5. Regenerate after canonical edits. Review all changes, including both languages and any new `data/CASES-*.md` files. Case notes are generated in stable ranges of 250 IDs.
 
 ```sh
 python3 tools/render.py

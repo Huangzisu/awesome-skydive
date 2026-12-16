@@ -17,7 +17,8 @@ body:
     id: goal
     attributes:
       label: "What was the user trying to do? · 任务目标"
-      description: "Mention the apps involved. For a correction, include the existing SD number. 请写明涉及的软件，勘误时请附案例编号。"
+      description: "Describe the goal and the apps involved in your own words. No category codes needed. 用自己的话描述目标和用到的软件即可，无需填写分类代码。"
+      placeholder: "Check the neighborhood before choosing a hotel in Google Maps. 选酒店前，先在 Google 地图上看周边街区。"
     validations:
       required: true
   - type: dropdown

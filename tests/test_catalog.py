@@ -1,7 +1,9 @@
 """Offline regression checks for the catalog, index and the one-file contributor path."""
 
 from collections import Counter
+from contextlib import redirect_stdout
 from copy import deepcopy
+from io import StringIO
 import json
 from pathlib import Path
 import re
@@ -197,6 +199,37 @@ class CatalogTests(unittest.TestCase):
             render.validate_records([example, example])
         with self.assertRaises(ValueError):
             render.validate_records([{**example, "id": "SD-0001"}])
+
+    def test_find_source_then_filter_chapters_by_goal(self):
+        url = "https://youtu.be/YLgachxBf2Q?t=350"
+        hits = submit.matching_cases(self.rows, self.media, url)
+        self.assertTrue({"SD-248", "SD-611", "SD-612", "SD-613"} <= set(hits))
+        travel = submit.matching_cases(self.rows, self.media, url, category="travel", video=True)
+        self.assertTrue({"SD-248", "SD-611"} <= set(travel))
+        self.assertFalse({"SD-612", "SD-613"}.intersection(travel))
+        narrowed = submit.matching_cases(self.rows, self.media, url, category="travel", topic="itinerary",
+                                          app="google maps", status="partial", video=True)
+        self.assertIn("SD-611", narrowed)
+        self.assertNotIn("SD-248", narrowed)
+
+    def test_find_app_aliases_and_reject_wrong_topic(self):
+        excel = submit.matching_cases(self.rows, self.media, app="Microsoft Excel")
+        self.assertEqual(excel, submit.matching_cases(self.rows, self.media, app="Excel"))
+        self.assertIn("SD-049", excel)
+        self.assertNotIn("SD-049", submit.matching_cases(self.rows, self.media, app="X"))
+        self.assertIn("SD-303", submit.matching_cases(self.rows, self.media, "差旅出行"))
+        for options in ({}, {"category": "travel", "topic": "expenses"}, {"topic": "typo"}):
+            with self.subTest(options=options), self.assertRaises(ValueError):
+                submit.matching_cases(self.rows, self.media, **options)
+
+    def test_topic_listing_and_machine_readable_search(self):
+        with redirect_stdout(StringIO()) as output:
+            submit.main(["topics", "travel"])
+        self.assertIn("itinerary", output.getvalue())
+        self.assertNotIn("expenses", output.getvalue())
+        with redirect_stdout(StringIO()) as output:
+            submit.main(["find", "SD-611", "--category", "travel", "--video", "--jsonl"])
+        self.assertEqual(json.loads(output.getvalue()), self.rows["SD-611"])
 
     def proposal(self):
         example = deepcopy(self.rows["SD-248"])

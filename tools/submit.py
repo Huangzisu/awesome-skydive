@@ -1,6 +1,7 @@
 """Review a new case without reserving an SD number or editing generated pages."""
 
 import argparse
+from collections import Counter
 from copy import deepcopy
 import json
 import re
@@ -46,6 +47,57 @@ def find_sources(records, url, videos=None, include_session=False):
         sessions = {render.source_group(records[i]) for i in hits}
         hits.update(i for i, item in records.items() if render.source_group(item) in sessions)
     return [code for code in records if code in hits]
+
+
+def list_topics(records, category=None):
+    """Show valid values for a proposal without making contributors inspect JSON."""
+    sizes = Counter((r["category"], r["topic"]) for r in records.values())
+    for key, (en, zh) in render.TOPICS.items():
+        if category and key != category:
+            continue
+        print(f"{key} · {en} · {zh}")
+        for slug, labels in render.CATEGORIES[key]["topics"].items():
+            print(f"  {slug} · {labels[0]} · {labels[1]} · {sizes[key, slug]}")
+
+
+def matching_cases(records, videos, query="", *, category=None, topic=None, app=None,
+                   status=None, video=False):
+    """Combine source or text search with exact category, topic, app and outcome filters."""
+    catalog.require(query.strip() or category or topic or app or status or video,
+                    "Provide a search term, source URL or filter. Use topics to list categories.")
+    if category:
+        catalog.require(category in render.CATEGORIES, f"Unknown category: {category}")
+    if topic:
+        options = [category] if category else render.CATEGORIES
+        catalog.require(any(topic in render.CATEGORIES[key]["topics"] for key in options),
+                        f"Unknown topic: {topic}. Run tools/submit.py topics to see valid pairs.")
+    candidates = records
+    if query.startswith(("https://", "http://")):
+        candidates = find_sources(records, query, videos, include_session=True)
+        query = ""
+    if app:
+        aliases = {alias.casefold(): name for alias, name in render.APP_ALIASES.items()}
+        target = aliases.get(app.casefold(), app).casefold()
+        using = {code for name, codes in render.grouped_apps(records).items()
+                 if name.casefold() == target for code in codes}
+    if video:
+        filmed = {child for key, media in videos.items() for child in media.get("chapters", {key: 0})}
+    matches = []
+    for code in candidates:
+        row = records[code]
+        cat, sub = row["category"], row["topic"]
+        if (category and cat != category) or (topic and sub != topic):
+            continue
+        if (status and row["status"] != status) or (app and code not in using) or (video and code not in filmed):
+            continue
+        if query:
+            fields = (code, cat, sub, row["apps"], row["status"], *row["source"].values(),
+                      *row["en"].values(), *row["zh"].values(), *render.TOPICS[cat],
+                      *render.CATEGORIES[cat]["topics"][sub])
+            if not any(query.casefold() in text.casefold() for text in fields):
+                continue
+        matches.append(code)
+    return matches
 
 
 def attach(videos, records, code, video):
@@ -136,7 +188,16 @@ def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest="command", required=True)
     sub.add_parser("new", help="Create a single ID-free submission").add_argument("slug")
-    sub.add_parser("find", help="Find existing tasks by URL or text").add_argument("query")
+    topics = sub.add_parser("topics", help="List valid categories and topics with case counts")
+    topics.add_argument("category", nargs="?", choices=render.TOPICS)
+    find = sub.add_parser("find", help="Find cases by URL, text, task, app or outcome")
+    find.add_argument("query", nargs="?", default="", help="Source URL, case ID or text in English or Chinese")
+    find.add_argument("--category", choices=render.TOPICS, metavar="CATEGORY")
+    find.add_argument("--topic", help="A topic from the topics command")
+    find.add_argument("--app", help="Exact app name or known alias, ignoring case")
+    find.add_argument("--status", choices=render.OUTCOMES)
+    find.add_argument("--video", action="store_true", help="Only cases with a recording or chapter")
+    find.add_argument("--jsonl", action="store_true", help="Print matching case records as JSON Lines")
     sub.add_parser("check", help="Validate all pending submissions without writing")
     sub.add_parser("accept", help="Apply reviewed submissions locally").add_argument("slugs", nargs="+")
     args = parser.parse_args(argv)
@@ -148,22 +209,26 @@ def main(argv=None):
         print(path.relative_to(ROOT))
         return
     records = render.load()
+    if args.command == "topics":
+        list_topics(records, args.category)
+        return
     videos = render.load_videos(records)
     if args.command == "find":
-        query = args.query
-        if query.startswith(("https://", "http://")):
-            ids = find_sources(records, query, videos, include_session=True)
-        else:
-            ids = [code for code, r in records.items()
-                   if query.casefold() in json.dumps(r, ensure_ascii=False).casefold()]
+        ids = matching_cases(records, videos, args.query.strip(), category=args.category, topic=args.topic,
+                             app=args.app, status=args.status, video=args.video)
         for code in ids:
             item = records[code]
-            print(code, item["en"]["title"], "·", item["zh"]["title"], "·", item["source"]["url"])
+            if args.jsonl:
+                print(json.dumps(item, ensure_ascii=False))
+                continue
+            print(code, f"{item['category']}/{item['topic']}", "·", item["status"], "·",
+                  item["en"]["title"], "·", item["zh"]["title"], "·", item["source"]["url"])
             parent, start = render.clip_for(code, videos)
             if parent in videos:
                 url = render.video_url(parent, records, videos)
                 print(f"  ▶ {parent} · {render.length(start)} · {render.watch(url, start)}")
-        print(f"{len(ids)} matching cases")
+        if not args.jsonl:
+            print(f"{len(ids)} matching cases")
         return
     if args.command == "accept":
         catalog.require(len(set(args.slugs)) == len(args.slugs), "Repeated submission slug")
