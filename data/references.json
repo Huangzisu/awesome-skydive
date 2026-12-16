@@ -454,5 +454,13 @@
     "cases": [
       "SD-496"
     ]
+  },
+  {
+    "url": "https://x.com/Maticated/status/2133065639724208498",
+    "en": "The author explains which decisions they made by voice",
+    "zh": "作者补充说明如何口头指定检查和删除的文件",
+    "cases": [
+      "SD-882"
+    ]
   }
 ]
