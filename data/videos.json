@@ -2340,5 +2340,56 @@
     "chapters": {
       "SD-992": 75
     }
+  },
+  "SD-993": {
+    "seconds": 236,
+    "embedded": true
+  },
+  "SD-994": {
+    "seconds": 88,
+    "embedded": true
+  },
+  "SD-995": {
+    "seconds": 54
+  },
+  "SD-996": {
+    "seconds": 70,
+    "embedded": true
+  },
+  "SD-1000": {
+    "seconds": 39,
+    "embedded": true
+  },
+  "SD-1001": {
+    "seconds": 52,
+    "embedded": true
+  },
+  "SD-1002": {
+    "seconds": 106,
+    "embedded": true
+  },
+  "SD-1003": {
+    "seconds": 40,
+    "embedded": true
+  },
+  "SD-1004": {
+    "seconds": 80,
+    "embedded": true
+  },
+  "SD-1005": {
+    "seconds": 109
+  },
+  "SD-1010": {
+    "seconds": 168
+  },
+  "SD-1011": {
+    "seconds": 179
+  },
+  "SD-1012": {
+    "seconds": 53
+  },
+  "SD-1013": {
+    "seconds": 71,
+    "embedded": true
   }
 }
