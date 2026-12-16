@@ -4,7 +4,7 @@
 
 [← 全部案例](README.zh-CN.md) · [行业](INDUSTRIES.zh-CN.md) · [应用](APPS.zh-CN.md) · [征集方向](#gaps) · [English](OCCUPATIONS.md)
 
-有任务说明的 22 个职业大类里，**10 类有直接案例**。去重后共 **354 条案例**，对应 61 个职业的 111 项任务。
+有任务说明的 22 个职业大类里，**10 类有直接案例**。去重后共 **356 条案例**，对应 61 个职业的 113 项任务。
 
 [O*NET® 31.1](data/onet/README.md) 中 923 个职业有任务说明，共 18,838 项。[官方目录](https://www.onetonline.org/find/family)另列 55 类，该版无对应任务说明。
 
@@ -15,12 +15,12 @@
 | [11 · 管理](#soc-11)<br>直接覆盖 1 / 56 个职业 | **1** | 4 |
 | [13 · 商业与财务](#soc-13)<br>直接覆盖 7 / 48 个职业 | **20** | 9 |
 | [15 · 计算机与数学](#soc-15)<br>直接覆盖 9 / 36 个职业 | **44** | 14 |
-| [17 · 建筑与工程](#soc-17)<br>直接覆盖 5 / 56 个职业 | **21** | 30 |
+| [17 · 建筑与工程](#soc-17)<br>直接覆盖 5 / 56 个职业 | **22** | 30 |
 | [19 · 自然与社会科学](#soc-19)<br>直接覆盖 2 / 60 个职业 | **2** | 3 |
 | [21 · 社区与社会服务](#soc-21)<br>直接覆盖 0 / 14 个职业 | **0** | 0 |
 | [23 · 法律](#soc-23)<br>直接覆盖 0 / 7 个职业 | **0** | 1 |
 | [25 · 教育与图书馆](#soc-25)<br>直接覆盖 3 / 62 个职业 | **6** | 8 |
-| [27 · 艺术、设计、娱乐、体育与媒体](#soc-27)<br>直接覆盖 19 / 40 个职业 | **184** | 31 |
+| [27 · 艺术、设计、娱乐、体育与媒体](#soc-27)<br>直接覆盖 19 / 40 个职业 | **185** | 33 |
 | [29 · 医疗专业与技术](#soc-29)<br>直接覆盖 0 / 89 个职业 | **0** | 0 |
 | [31 · 医疗支持](#soc-31)<br>直接覆盖 0 / 19 个职业 | **0** | 0 |
 | [33 · 公共安全](#soc-33)<br>直接覆盖 0 / 26 个职业 | **0** | 0 |
@@ -414,6 +414,12 @@
 
 ### [机器人工程师](https://www.onetonline.org/link/summary/17-2199.08) · `17-2199.08`
 
+<a name="task-16515"></a>
+
+**为特定机器人任务编写程序** · Task 16515
+
+- 仿真 · [同一页上，一边按颜色揭杯子，一边把数字排到最大](https://github.com/HexaFuture/SkyRUA/blob/4c8f20d9cdb4d613744b767376524b624034990c/README.md) · 自述完成 · GitHub · HexaFuture · [`SD-564`](data/CASES-0501-0750.zh-CN.md#sd-564)
+
 <a name="task-16520"></a>
 
 **操作实体机器人** · Task 16520
@@ -432,6 +438,7 @@
 
 **配置或测试机器人应用** · Task 21057
 
+- 相近 · 仿真 · [机械臂移动中，把目标从红蓝两键换成黄绿](https://github.com/Roboparty/skydive-RUA/blob/5e46a81c79d4e45299a443f65b309224b4fd960b/docs/transport.md#development-evidence) · 部分完成 · GitHub · RoboParty · [`SD-840`](data/CASES-0751-1000.zh-CN.md#sd-840)
 - 相近 · 仿真 · [▶ 模拟遥控车先开到红球旁，再圈出远处的书架](https://x.com/hm0429/status/2132888993708818762) · 自述完成 · X · hm0429 · [`SD-803`](data/CASES-0751-1000.zh-CN.md#sd-803)
 - 相近 · 仿真 · [用空垫交换两块积木，每搬一次按键确认](https://github.com/by-luckk/skydive-robot-harness/blob/072c5001f63f32ecae0e04af49aff2e846c6b4a0/reference/swap_blocks/turns.csv) · 自述完成 · GitHub · by-luckk · [`SD-800`](data/CASES-0751-1000.zh-CN.md#sd-800)
 - 相近 · 仿真 · [左右臂各取一只碗，依次叠进中间那只](https://github.com/by-luckk/skydive-robot-harness/blob/072c5001f63f32ecae0e04af49aff2e846c6b4a0/reference/stack_bowls/turns.csv) · 自述完成 · GitHub · by-luckk · [`SD-799`](data/CASES-0751-1000.zh-CN.md#sd-799)
@@ -866,6 +873,7 @@
 **为机构的社交账号准备更新** · Task 23951
 
 - [同事刚发出合写的报道，就取回链接拟几条推广帖](https://www.axios.com/2026/12/15/openai-skydive-review-future-computing) · 自述完成 · Axios · Ina Fried · [`SD-379`](data/CASES-0251-0500.zh-CN.md#sd-379)
+- 相近 · [▶ 从制作封面、整理素材到上传视频并填标题与简介](https://www.bilibili.com/video/BV15FUKz7EZs) · 自述完成 · Bilibili · DK弥彦 · [`SD-838`](data/CASES-0751-1000.zh-CN.md#sd-838)
 - 相近 · [▶ 直播中发帖早了一步，下一版才补上股票代码](https://finance.yahoo.com/video/openais-skydive-wows-users-watch-the-yf-demo-212301839.html) · 自述完成 · Yahoo Finance · Deirdre Bosa · [`SD-696`](data/CASES-0501-0750.zh-CN.md#sd-696)
 - 相近 · [▶ 玩割草游戏时更换正在直播的封面](https://www.youtube.com/watch?v=xPQhHj4Gprw&t=244s) · 自述完成 · YouTube · Max Blade · [`SD-606`](data/CASES-0501-0750.zh-CN.md#sd-606)
 - 相近 · [▶ 一段连续录屏里切换多个平台发帖](https://x.com/rileybrown/status/2132604277881176326) · 部分完成 · X · rileybrown · [`SD-534`](data/CASES-0501-0750.zh-CN.md#sd-534)
@@ -940,6 +948,7 @@
 
 **翻译书面资料** · Task 9331
 
+- 相近 · [切到网页版邮箱翻译邮件](https://note.com/ludicmind/n/n6813bbf4ad97) · 自述完成 · note · ludicmind · [`SD-839`](data/CASES-0751-1000.zh-CN.md#sd-839)
 - 相近 · [▶ 用英文和 Claude 聊新闻，再用中文弹窗总结](https://www.youtube.com/watch?v=xnoo6TJWm2Q&t=412s) · 自述完成 · YouTube · AI超元域 · [`SD-653`](data/CASES-0501-0750.zh-CN.md#sd-653)
 - 相近 · [在 LINE 用日语口述，回复自动写成英语](https://x.com/MizumotoAtsushi/status/2133013978502889939) · 自述完成 · X · MizumotoAtsushi · [`SD-479`](data/CASES-0251-0500.zh-CN.md#sd-479)
 - 相近 · [▶ 翻译官网并在屏幕上划重点](https://www.youtube.com/watch?v=w_qSAdzX8Xw&t=845s) · 自述完成 · YouTube · NiceKate AI · [`SD-214`](data/CASES-0001-0250.zh-CN.md#sd-214)
@@ -951,6 +960,12 @@
 - [▶ 两人聊火锅，画面两侧分别出现中英文字幕](https://x.com/mosesxu/status/2132764943862911130) · 自述完成 · X · mosesxu · [`SD-789`](data/CASES-0751-1000.zh-CN.md#sd-789)
 
 ### [音视频技术员](https://www.onetonline.org/link/summary/27-4011.00) · `27-4011.00`
+
+<a name="task-3990"></a>
+
+**压缩与存储音视频** · Task 3990
+
+- [把对战录像剪短、压缩，再写帖上传 Reddit](https://www.reddit.com/r/singularity/comments/1yl2rsv/chatgpt_skydive_doing_the_craziest_shit_ive_ever/) · 自述完成 · Reddit · ReadSeparate · [`SD-836`](data/CASES-0751-1000.zh-CN.md#sd-836)
 
 <a name="task-18649"></a>
 

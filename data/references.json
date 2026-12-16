@@ -320,5 +320,13 @@
     "cases": [
       "SD-835"
     ]
+  },
+  {
+    "url": "https://github.com/Roboparty/skydive-RUA/blob/5e46a81c79d4e45299a443f65b309224b4fd960b/docs/steer.mp4",
+    "en": "Simulation replay file",
+    "zh": "仿真回放文件",
+    "cases": [
+      "SD-840"
+    ]
   }
 ]

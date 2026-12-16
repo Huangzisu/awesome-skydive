@@ -18,7 +18,7 @@
 | [42 · 批发](#industry-42) | **0** | 0 / 0 |
 | [44 · 零售](#industry-44) | **1** | 18 / 1 |
 | [48 · 运输与仓储](#industry-48) | **0** | 9 / 2 |
-| [51 · 信息与传媒](#industry-51) | **61** | 3 / 1 |
+| [51 · 信息与传媒](#industry-51) | **61** | 3 / 2 |
 | [52 · 金融与保险](#industry-52) | **0** | 1 / 6 |
 | [53 · 房地产与租赁](#industry-53) | **3** | 2 / 2 |
 | [54 · 专业、科学与技术服务](#industry-54) | **2** | 0 / 7 |
@@ -30,7 +30,7 @@
 | [72 · 住宿与餐饮](#industry-72) | **0** | 7 / 1 |
 | [81 · 其他服务（公共管理除外）](#industry-81) | **1** | 0 / 0 |
 | [93 · 政府](#industry-93) | **0** | 5 / 0 |
-| **合计** | **75** | 50 / 42 |
+| **合计** | **75** | 50 / 43 |
 
 <a name="gaps"></a>
 
@@ -271,8 +271,9 @@
 - [把在 X 上看到的 Gemini API 优惠领到账户里](https://x.com/shupeiman/status/2133039648956154236) · 自述完成 · X · shupeiman · [`SD-500`](data/CASES-0251-0500.zh-CN.md#sd-500)
 - [迁移节目并终止旧订阅](https://x.com/MSFMorahan/status/2132712850993131785) · 自述完成 · X · MSFMorahan · [`SD-070`](data/CASES-0001-0250.zh-CN.md#sd-070)
 
-**练习与模拟 · 1**
+**练习与模拟 · 2**
 
+- [▶ 从制作封面、整理素材到上传视频并填标题与简介](https://www.bilibili.com/video/BV15FUKz7EZs) · 自述完成 · Bilibili · DK弥彦 · [`SD-838`](data/CASES-0751-1000.zh-CN.md#sd-838)
 - [▶ 用群聊给四个助手分工，做一条一分钟的短片](https://www.youtube.com/watch?v=LG134x00LiI) · 自述完成 · YouTube · AgentMsgr · [`SD-477`](data/CASES-0251-0500.zh-CN.md#sd-477)
 
 征集 · [在出版后台核验勘误是否生效](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+51+%C2%B7+%E4%BF%A1%E6%81%AF%E4%B8%8E%E4%BC%A0%E5%AA%92)

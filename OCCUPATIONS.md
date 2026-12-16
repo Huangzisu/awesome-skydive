@@ -4,7 +4,7 @@
 
 [← All cases](README.md) · [Industries](INDUSTRIES.md) · [Apps](APPS.md) · [Open calls](#gaps) · [简体中文](OCCUPATIONS.zh-CN.md)
 
-**10 of 22 families** with task descriptions have direct matches. **354 distinct cases** match 111 tasks in 61 occupations.
+**10 of 22 families** with task descriptions have direct matches. **356 distinct cases** match 113 tasks in 61 occupations.
 
 [O*NET® 31.1](data/onet/README.md) covers 923 occupations with 18,838 task descriptions. The [official directory](https://www.onetonline.org/find/family) also includes family 55, which has no task descriptions in this release.
 
@@ -15,12 +15,12 @@
 | [11 · Management](#soc-11)<br>1 of 56 roles matched | **1** | 4 |
 | [13 · Business and Financial Operations](#soc-13)<br>7 of 48 roles matched | **20** | 9 |
 | [15 · Computer and Mathematical](#soc-15)<br>9 of 36 roles matched | **44** | 14 |
-| [17 · Architecture and Engineering](#soc-17)<br>5 of 56 roles matched | **21** | 30 |
+| [17 · Architecture and Engineering](#soc-17)<br>5 of 56 roles matched | **22** | 30 |
 | [19 · Life, Physical, and Social Science](#soc-19)<br>2 of 60 roles matched | **2** | 3 |
 | [21 · Community and Social Service](#soc-21)<br>0 of 14 roles matched | **0** | 0 |
 | [23 · Legal](#soc-23)<br>0 of 7 roles matched | **0** | 1 |
 | [25 · Educational Instruction and Library](#soc-25)<br>3 of 62 roles matched | **6** | 8 |
-| [27 · Arts, Design, Entertainment, Sports, and Media](#soc-27)<br>19 of 40 roles matched | **184** | 31 |
+| [27 · Arts, Design, Entertainment, Sports, and Media](#soc-27)<br>19 of 40 roles matched | **185** | 33 |
 | [29 · Healthcare Practitioners and Technical](#soc-29)<br>0 of 89 roles matched | **0** | 0 |
 | [31 · Healthcare Support](#soc-31)<br>0 of 19 roles matched | **0** | 0 |
 | [33 · Protective Service](#soc-33)<br>0 of 26 roles matched | **0** | 0 |
@@ -414,6 +414,12 @@ Wanted · [Video Game Designers](https://www.onetonline.org/link/summary/15-1255
 
 ### [Robotics Engineers](https://www.onetonline.org/link/summary/17-2199.08) · `17-2199.08`
 
+<a name="task-16515"></a>
+
+**Write code for a specific robotics task** · Task 16515
+
+- Simulation · [Uncover three colors and arrange digits on one page](https://github.com/HexaFuture/SkyRUA/blob/4c8f20d9cdb4d613744b767376524b624034990c/README.md) · Reported done · GitHub · HexaFuture · [`SD-564`](data/CASES-0501-0750.md#sd-564)
+
 <a name="task-16520"></a>
 
 **Operate a physical robot** · Task 16520
@@ -432,6 +438,7 @@ Wanted · [Video Game Designers](https://www.onetonline.org/link/summary/15-1255
 
 **Configure or test a robotic application** · Task 21057
 
+- Related · Simulation · [Switch from red and blue to yellow and green mid-motion](https://github.com/Roboparty/skydive-RUA/blob/5e46a81c79d4e45299a443f65b309224b4fd960b/docs/transport.md#development-evidence) · Partial · GitHub · RoboParty · [`SD-840`](data/CASES-0751-1000.md#sd-840)
 - Related · Simulation · [▶ Drive to a red ball, then point out a bookshelf in RoomPilot](https://x.com/hm0429/status/2132888993708818762) · Reported done · X · hm0429 · [`SD-803`](data/CASES-0751-1000.md#sd-803)
 - Related · Simulation · [Swap two blocks using a spare pad and three confirmations](https://github.com/by-luckk/skydive-robot-harness/blob/072c5001f63f32ecae0e04af49aff2e846c6b4a0/reference/swap_blocks/turns.csv) · Reported done · GitHub · by-luckk · [`SD-800`](data/CASES-0751-1000.md#sd-800)
 - Related · Simulation · [Stack the two outer bowls in the middle one](https://github.com/by-luckk/skydive-robot-harness/blob/072c5001f63f32ecae0e04af49aff2e846c6b4a0/reference/stack_bowls/turns.csv) · Reported done · GitHub · by-luckk · [`SD-799`](data/CASES-0751-1000.md#sd-799)
@@ -866,6 +873,7 @@ Wanted · [Librarians and Media Collections Specialists](https://www.onetonline.
 **Prepare updates for an organization’s social channels** · Task 23951
 
 - [Turn a just-published story into a series of social posts](https://www.axios.com/2026/12/15/openai-skydive-review-future-computing) · Reported done · Axios · Ina Fried · [`SD-379`](data/CASES-0251-0500.md#sd-379)
+- Related · [▶ Package and upload the demo to Bilibili](https://www.bilibili.com/video/BV15FUKz7EZs) · Reported done · Bilibili · DK弥彦 · [`SD-838`](data/CASES-0751-1000.md#sd-838)
 - Related · [▶ The post goes live before the ticker is added](https://finance.yahoo.com/video/openais-skydive-wows-users-watch-the-yf-demo-212301839.html) · Reported done · Yahoo Finance · Deirdre Bosa · [`SD-696`](data/CASES-0501-0750.md#sd-696)
 - Related · [▶ Update a livestream thumbnail during a game](https://www.youtube.com/watch?v=xPQhHj4Gprw&t=244s) · Reported done · YouTube · Max Blade · [`SD-606`](data/CASES-0501-0750.md#sd-606)
 - Related · [▶ Move a post across platforms in one recording](https://x.com/rileybrown/status/2132604277881176326) · Partial · X · rileybrown · [`SD-534`](data/CASES-0501-0750.md#sd-534)
@@ -940,6 +948,7 @@ Wanted · [Librarians and Media Collections Specialists](https://www.onetonline.
 
 **Translate written material** · Task 9331
 
+- Related · [Open webmail to translate an email](https://note.com/ludicmind/n/n6813bbf4ad97) · Reported done · note · ludicmind · [`SD-839`](data/CASES-0751-1000.md#sd-839)
 - Related · [▶ Discuss AI news in English and show the summary in Chinese](https://www.youtube.com/watch?v=xnoo6TJWm2Q&t=412s) · Reported done · YouTube · AI超元域 · [`SD-653`](data/CASES-0501-0750.md#sd-653)
 - Related · [Dictate a LINE reply in Japanese and get English text](https://x.com/MizumotoAtsushi/status/2133013978502889939) · Reported done · X · MizumotoAtsushi · [`SD-479`](data/CASES-0251-0500.md#sd-479)
 - Related · [▶ Translate a website and mark key points on screen](https://www.youtube.com/watch?v=w_qSAdzX8Xw&t=845s) · Reported done · YouTube · NiceKate AI · [`SD-214`](data/CASES-0001-0250.md#sd-214)
@@ -951,6 +960,12 @@ Wanted · [Librarians and Media Collections Specialists](https://www.onetonline.
 - [▶ Give two players separate Chinese and English captions](https://x.com/mosesxu/status/2132764943862911130) · Reported done · X · mosesxu · [`SD-789`](data/CASES-0751-1000.md#sd-789)
 
 ### [Audio and Video Technicians](https://www.onetonline.org/link/summary/27-4011.00) · `27-4011.00`
+
+<a name="task-3990"></a>
+
+**Compress and store audio or video** · Task 3990
+
+- [Trim and compress a battle recording to fit Reddit](https://www.reddit.com/r/singularity/comments/1yl2rsv/chatgpt_skydive_doing_the_craziest_shit_ive_ever/) · Reported done · Reddit · ReadSeparate · [`SD-836`](data/CASES-0751-1000.md#sd-836)
 
 <a name="task-18649"></a>
 

@@ -94,7 +94,7 @@ YouTube 和 B 站链接有章节时可直达对应操作。X 链接打开原帖�
 | 1:10 | [▶ 把绿块叠在红块上](https://x.com/PLUS_W8VE/status/2132810554477867477)<br>X · *PLUS\_W8VE* · 第 1 段 |
 | 2:42 | [▶ 先放积木，再把球装进同一个盒子](https://x.com/DJiafei/status/2132760093397492181)<br>X · *DJiafei* |
 | 1:00 | [▶ 装好服务器后，自检报错再重试](https://x.com/YusenTheBot/status/2132692381476753865)<br>X · *YusenTheBot* |
-| 1:56 | [▶ 0:00 挑出圆柱，放进棕色盒子](https://x.com/aravindr93/status/2132662449820336511)<br>[▶ 0:52 红块已经夹起来了，临时改口要黄色](https://x.com/aravindr93/status/2132662449820336511)<br>X · *aravindr93* |
+| 1:56 | [▶ 挑出圆柱，放进棕色盒子](https://x.com/aravindr93/status/2132662449820336511)<br>[▶ 0:52 红块已经夹起来了，临时改口要黄色](https://x.com/aravindr93/status/2132662449820336511)<br>X · *aravindr93* |
 | 1:07 | [▶ 让 G1 把红瓶搬到绿色平台](https://x.com/Shi_Soul/status/2132712395860762666) · [原文](https://x.com/Shi_Soul/status/2132712541721854301)<br>X · *Shi\_Soul* · 第 2 段 |
 
 <a name="moments"></a>
@@ -769,6 +769,8 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 | 7:28 | [▶ 1:52 遮住窗口十秒，切回来没再说话，它从 4 接着点](https://www.bilibili.com/video/BV1JAUGzzEnG?t=112) · [`SD-713`](data/CASES-0501-0750.zh-CN.md#sd-713)<br>[▶ 4:36 幻灯片做到一半喊停，改做网页并加上折线图](https://www.bilibili.com/video/BV1JAUGzzEnG?t=276) · [`SD-589`](data/CASES-0501-0750.zh-CN.md#sd-589)<br>[▶ 5:51 给自己的视频改字幕、调速度、放大画面](https://www.bilibili.com/video/BV1JAUGzzEnG?t=351) · [`SD-590`](data/CASES-0501-0750.zh-CN.md#sd-590)<br>*Mike\_AI* · [实时互动](README.zh-CN.md#live) · [音视频制作](README.zh-CN.md#media) |
 | 6:26 | [▶ 0:06 手势没看清，直接在桌面写字请人重比](https://www.bilibili.com/video/BV167UuzaEHN?t=6) · [`SD-398`](data/CASES-0251-0500.zh-CN.md#sd-398)<br>[▶ 0:35 让 AutoCAD 画自行车，画完两只轮子就催它快点](https://www.bilibili.com/video/BV167UuzaEHN?t=35) · [`SD-399`](data/CASES-0251-0500.zh-CN.md#sd-399)<br>*Token杰-自然智群* · [实时互动](README.zh-CN.md#live) · [工程与制造](README.zh-CN.md#engineering) |
 | 7:46 | [▶ 1:32 把网页上的产品截图放进邮件](https://www.bilibili.com/video/BV1HDUTzwE7p?t=92) · [`SD-271`](data/CASES-0251-0500.zh-CN.md#sd-271)<br>[▶ 4:17 查一周天气，做图导出 PDF，再标出指定日期](https://www.bilibili.com/video/BV1HDUTzwE7p?t=257) · [`SD-272`](data/CASES-0251-0500.zh-CN.md#sd-272)<br>*Rico的AI搞钱指南* · [办公与通信](README.zh-CN.md#office) · [数据与分析](README.zh-CN.md#data) |
+| 16:30 | [▶ 通过 iPhone 镜像玩金铲铲](https://www.bilibili.com/video/BV15FUKz7EZs) · [`SD-193`](data/CASES-0001-0250.zh-CN.md#sd-193)<br>[▶ 从制作封面、整理素材到上传视频并填标题与简介](https://www.bilibili.com/video/BV15FUKz7EZs) · [`SD-838`](data/CASES-0751-1000.zh-CN.md#sd-838)<br>*DK弥彦* · [游戏与操控](README.zh-CN.md#games) · [音视频制作](README.zh-CN.md#media) |
+| 16:15 | [▶ 代刷《蔚蓝档案》日常](https://www.bilibili.com/video/BV1xqUNzAEUB) · [`SD-190`](data/CASES-0001-0250.zh-CN.md#sd-190)<br>[▶ 游戏录屏没开声音，改用小框显示口令](https://www.bilibili.com/video/BV1xqUNzAEUB) · [`SD-837`](data/CASES-0751-1000.zh-CN.md#sd-837)<br>*超绝最可爱白蓝酱* · [游戏与操控](README.zh-CN.md#games) · [实时互动](README.zh-CN.md#live) |
 | 3:34 | [▶ 试玩开发者自己的 P0NIC，遇到攻击就回溯时间](https://www.bilibili.com/video/BV1cYUMzYE2Q) · [`SD-735`](data/CASES-0501-0750.zh-CN.md#sd-735)<br>*BenignX* · [游戏与操控](README.zh-CN.md#games) |
 | 1:01 | [▶ 读讲稿读到一半，把第一条重点连同出处记进 Tormie](https://www.bilibili.com/video/BV1qsU3zvE1L) · [`SD-734`](data/CASES-0501-0750.zh-CN.md#sd-734)<br>*cubxxw* · [实时互动](README.zh-CN.md#live) |
 | 30:28 | [▶ 从 25 层已有存档接着打，到 51 层落败](https://www.bilibili.com/video/BV17BUKzHEan) · [`SD-725`](data/CASES-0501-0750.zh-CN.md#sd-725)<br>*當然我依然愛你* · [游戏与操控](README.zh-CN.md#games) |
@@ -806,10 +808,8 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 | 5:23 | [▶ 语音指挥刷绝区零日常](https://www.bilibili.com/video/BV12dUPzcEdm) · [`SD-196`](data/CASES-0001-0250.zh-CN.md#sd-196)<br>*蕾哈娜* · [游戏与操控](README.zh-CN.md#games) |
 | 3:53 | [▶ 照着照片给自家猫建模](https://www.bilibili.com/video/BV1GdUczeEYm) · [`SD-195`](data/CASES-0001-0250.zh-CN.md#sd-195)<br>*酒念你么* · [设计与制图](README.zh-CN.md#design) |
 | 2:37 | [▶ 审阅 PCB 并把结论发到群里](https://www.bilibili.com/video/BV1pzUczLEYN) · [`SD-194`](data/CASES-0001-0250.zh-CN.md#sd-194)<br>*CY-CHENYUE* · [工程与制造](README.zh-CN.md#engineering) |
-| 16:30 | [▶ 通过 iPhone 镜像玩金铲铲](https://www.bilibili.com/video/BV15FUKz7EZs) · [`SD-193`](data/CASES-0001-0250.zh-CN.md#sd-193)<br>*DK弥彦* · [游戏与操控](README.zh-CN.md#games) |
 | 10:31 | [▶ 用键盘飞穿越机绕两座山](https://www.bilibili.com/video/BV1AAUNz4E2s) · [`SD-192`](data/CASES-0001-0250.zh-CN.md#sd-192)<br>*FPVSIM* · [游戏与操控](README.zh-CN.md#games) |
 | 3:49 | [▶ 从零仿真图像传感器像素阵列](https://www.bilibili.com/video/BV1eLUAzzEhj) · [`SD-191`](data/CASES-0001-0250.zh-CN.md#sd-191)<br>*6霉硬币CUJOH* · [工程与制造](README.zh-CN.md#engineering) |
-| 16:15 | [▶ 代刷《蔚蓝档案》日常](https://www.bilibili.com/video/BV1xqUNzAEUB) · [`SD-190`](data/CASES-0001-0250.zh-CN.md#sd-190)<br>*超绝最可爱白蓝酱* · [游戏与操控](README.zh-CN.md#games) |
 | 39:35 | [▶ 自主通关《杀戮尖塔》进阶二](https://www.bilibili.com/video/BV1s6UNzcECN) · [`SD-189`](data/CASES-0001-0250.zh-CN.md#sd-189)<br>*nnzbw* · [游戏与操控](README.zh-CN.md#games) |
 | 15:10 | [▶ 让它打一小时《文明6》](https://www.bilibili.com/video/BV1zGUNzJEBG) · [`SD-188`](data/CASES-0001-0250.zh-CN.md#sd-188)<br>*Osc7* · [游戏与操控](README.zh-CN.md#games) |
 
@@ -931,7 +931,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 | 1:11 | [▶ 把桌上的笔竖着插进笔筒，机械臂再归位](https://x.com/zhoudaquan21/status/2133024259069083917)<br>*zhoudaquan21* · [`SD-558`](data/CASES-0501-0750.zh-CN.md#sd-558) |
 | 1:28 | [▶ 把杯子放在杯垫中央](https://x.com/PLUS_W8VE/status/2132810554477867477)<br>*PLUS\_W8VE* · 第 2 段 · [`SD-232`](data/CASES-0001-0250.zh-CN.md#sd-232) |
 | 1:40 | [▶ 模拟遥控车先开到红球旁，再圈出远处的书架](https://x.com/hm0429/status/2132888993708818762)<br>*hm0429* · [`SD-803`](data/CASES-0751-1000.zh-CN.md#sd-803) |
-| 1:56 | [▶ 0:00 挑出圆柱，放进棕色盒子](https://x.com/aravindr93/status/2132662449820336511) · [`SD-234`](data/CASES-0001-0250.zh-CN.md#sd-234)<br>[▶ 0:52 红块已经夹起来了，临时改口要黄色](https://x.com/aravindr93/status/2132662449820336511) · [`SD-228`](data/CASES-0001-0250.zh-CN.md#sd-228)<br>*aravindr93* |
+| 1:56 | [▶ 挑出圆柱，放进棕色盒子](https://x.com/aravindr93/status/2132662449820336511) · [`SD-234`](data/CASES-0001-0250.zh-CN.md#sd-234)<br>[▶ 0:52 红块已经夹起来了，临时改口要黄色](https://x.com/aravindr93/status/2132662449820336511) · [`SD-228`](data/CASES-0001-0250.zh-CN.md#sd-228)<br>*aravindr93* |
 | 2:00 | [▶ 用两条机械臂装圣诞礼盒](https://x.com/nikhilabm/status/2132725993974743377)<br>*nikhilabm* · [`SD-226`](data/CASES-0001-0250.zh-CN.md#sd-226) |
 | 2:42 | [▶ 先放积木，再把球装进同一个盒子](https://x.com/DJiafei/status/2132760093397492181)<br>*DJiafei* · [`SD-230`](data/CASES-0001-0250.zh-CN.md#sd-230) |
 | 2:49 | [▶ 0:28 第一轮没过，后九轮都把指定颜色的积木放进了箱子](https://x.com/shw1nm/status/2133056982315946185) · [`SD-555`](data/CASES-0501-0750.zh-CN.md#sd-555)<br>*shw1nm* |
@@ -1014,7 +1014,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 | 1:24 | [▶ 从空工程开始做音乐](https://x.com/davenotik/status/2132613836007981367)<br>*davenotik* · [`SD-026`](data/CASES-0001-0250.zh-CN.md#sd-026) |
 | 2:20 | [▶ 上传视频并配标题、简介与封面](https://x.com/danielvoTech/status/2132723418479067563)<br>*danielvoTech* · [`SD-023`](data/CASES-0001-0250.zh-CN.md#sd-023) |
 | 2:50 | [▶ 和 Skydive 一起打碟](https://x.com/_julianschiavo/status/2132605618137727013)<br>*\_julianschiavo* · [`SD-127`](data/CASES-0001-0250.zh-CN.md#sd-127) |
-| 3:11 | [▶ 0:00 从录屏到成片](https://x.com/KCG3D/status/2132619506459787302) · [`SD-024`](data/CASES-0001-0250.zh-CN.md#sd-024)<br>[▶ 2:01 车还在往前开，口头纠偏来得及吗？](https://x.com/KCG3D/status/2132619506459787302) · [`SD-408`](data/CASES-0251-0500.zh-CN.md#sd-408)<br>[▶ 2:53 只改第二句，听到发布口令后再发出去](https://x.com/KCG3D/status/2132619506459787302) · [`SD-409`](data/CASES-0251-0500.zh-CN.md#sd-409)<br>*KCG3D* |
+| 3:11 | [▶ 从录屏到成片](https://x.com/KCG3D/status/2132619506459787302) · [`SD-024`](data/CASES-0001-0250.zh-CN.md#sd-024)<br>[▶ 2:01 车还在往前开，口头纠偏来得及吗？](https://x.com/KCG3D/status/2132619506459787302) · [`SD-408`](data/CASES-0251-0500.zh-CN.md#sd-408)<br>[▶ 2:53 只改第二句，听到发布口令后再发出去](https://x.com/KCG3D/status/2132619506459787302) · [`SD-409`](data/CASES-0251-0500.zh-CN.md#sd-409)<br>*KCG3D* |
 | 3:19 | [▶ 为手机拍屏录像补截图和说明](https://x.com/jkubicki/status/2132604862269378727)<br>*jkubicki* · [`SD-022`](data/CASES-0001-0250.zh-CN.md#sd-022) |
 | 4:08 | [▶ 接上相机，录屏写稿再剪成健身竖屏短片](https://x.com/greybtc/status/2132756191449338010)<br>*greybtc* · [`SD-292`](data/CASES-0251-0500.zh-CN.md#sd-292) |
 | 13:59 | [▶ 口述编曲时，怎么描述凭手感做的动作](https://x.com/jadenarthurgray/status/2132615112842436676)<br>*jadenarthurgray* · [`SD-136`](data/CASES-0001-0250.zh-CN.md#sd-136) |

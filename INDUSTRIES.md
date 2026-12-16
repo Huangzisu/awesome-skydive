@@ -18,7 +18,7 @@ Each case with a clear industry context appears once here. Work means a task on 
 | [42 · Wholesale Trade](#industry-42) | **0** | 0 / 0 |
 | [44 · Retail Trade](#industry-44) | **1** | 18 / 1 |
 | [48 · Transportation and Warehousing](#industry-48) | **0** | 9 / 2 |
-| [51 · Information](#industry-51) | **61** | 3 / 1 |
+| [51 · Information](#industry-51) | **61** | 3 / 2 |
 | [52 · Finance and Insurance](#industry-52) | **0** | 1 / 6 |
 | [53 · Real Estate and Rental and Leasing](#industry-53) | **3** | 2 / 2 |
 | [54 · Professional, Scientific, and Technical Services](#industry-54) | **2** | 0 / 7 |
@@ -30,7 +30,7 @@ Each case with a clear industry context appears once here. Work means a task on 
 | [72 · Accommodation and Food Services](#industry-72) | **0** | 7 / 1 |
 | [81 · Other Services (Except Public Administration)](#industry-81) | **1** | 0 / 0 |
 | [93 · Government](#industry-93) | **0** | 5 / 0 |
-| **Total** | **75** | 50 / 42 |
+| **Total** | **75** | 50 / 43 |
 
 <a name="gaps"></a>
 
@@ -271,8 +271,9 @@ Wanted · [Reschedule a delivery after a route change](https://github.com/Wanli-
 - [Claim a Gemini API credit offer spotted on X](https://x.com/shupeiman/status/2133039648956154236) · Reported done · X · shupeiman · [`SD-500`](data/CASES-0251-0500.md#sd-500)
 - [Migrate a show and end the old subscription](https://x.com/MSFMorahan/status/2132712850993131785) · Reported done · X · MSFMorahan · [`SD-070`](data/CASES-0001-0250.md#sd-070)
 
-**Practice or simulation · 1**
+**Practice or simulation · 2**
 
+- [▶ Package and upload the demo to Bilibili](https://www.bilibili.com/video/BV15FUKz7EZs) · Reported done · Bilibili · DK弥彦 · [`SD-838`](data/CASES-0751-1000.md#sd-838)
 - [▶ Coordinate four agents to make a one-minute video](https://www.youtube.com/watch?v=LG134x00LiI) · Reported done · YouTube · AgentMsgr · [`SD-477`](data/CASES-0251-0500.md#sd-477)
 
 Wanted · [Check a correction in a publication’s CMS](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+51+%C2%B7+Information)

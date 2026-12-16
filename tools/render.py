@@ -304,7 +304,7 @@ READING_SECTIONS = {
 # Put two distinctive examples in view. The rest are one click away.
 LEADS = {
     "live": ("SD-547", "SD-789", "SD-536", "SD-417"),
-    "robotics": ("SD-558", "SD-559", "SD-226", "SD-803", "SD-228", "SD-229"),
+    "robotics": ("SD-558", "SD-559", "SD-226", "SD-840", "SD-803", "SD-228", "SD-229"),
     "guidance": ("SD-330", "SD-356"),
     "design": ("SD-454", "SD-128"),
     "services": ("SD-381", "SD-238"),
@@ -1093,7 +1093,7 @@ def video_index(records, videos, cn, reading):
                 cat = records[child]["category"]
                 if cat not in topics:
                     topics.append(cat)
-                when = length(start) + " " if start or len(video.get("chapters", {})) > 1 else ""
+                when = length(start) + " " if start else ""
                 task = f"[▶ {when}{title}]({watch(url, start)})"
                 task += source_link(child, records, url, cn)
                 if "chapters" in video and not environment:

@@ -4,7 +4,7 @@
 
 Community examples of [OpenAI Skydive](https://openai.com/index/meet-skydive/). Follow the original demos and firsthand accounts to see what people tried, where they stepped in and how it ended.
 
-**[835 cases](#topics)** · **[324 videos](VIDEOS.md)** · **[36 reads](READING.md)** · [33 failures](#blocked) · [Latest](data/CASES-0751-1000.md) · [🤖 Robotics](#robotics) · [🔎 Visual review](#find-and-check)
+**[840 cases](#topics)** · **[324 videos](VIDEOS.md)** · **[36 reads](READING.md)** · [33 failures](#blocked) · [Latest](data/CASES-0751-1000.md) · [🤖 Robotics](#robotics) · [🔎 Visual review](#find-and-check)
 
 <table>
 <tr>
@@ -49,7 +49,7 @@ Community examples of [OpenAI Skydive](https://openai.com/index/meet-skydive/). 
 
 ## Find a demo by job or industry
 
-**[O*NET® occupations](OCCUPATIONS.md)** · 354 cases match tasks in 61 occupations across 10 of 22 job families. [Find a gap to fill](OCCUPATIONS.md#gaps).
+**[O*NET® occupations](OCCUPATIONS.md)** · 356 cases match tasks in 61 occupations across 10 of 22 job families. [Find a gap to fill](OCCUPATIONS.md#gaps).
 
 | O*NET | Firsthand example |
 |---|---|
@@ -137,12 +137,12 @@ Every case has one primary task. Browse 13 groups and 59 subtopics, or [find a j
 
 | Interaction and daily work | Design, engineering and controls |
 |---|---|
-| [Live interaction](#live) · 85 | [Design and illustration](#design) · 102 |
-| [Robotics & Embodied AI](#robotics) · 35 | [Engineering and fabrication](#engineering) · 21 |
-| [On-screen guidance](#guidance) · 35 | [Audio and video](#media) · 86 |
+| [Live interaction](#live) · 86 | [Design and illustration](#design) · 102 |
+| [Robotics & Embodied AI](#robotics) · 36 | [Engineering and fabrication](#engineering) · 21 |
+| [On-screen guidance](#guidance) · 35 | [Audio and video](#media) · 88 |
 | [Search and verification](#research) · 75 | [Development and testing](#development) · 51 |
 | [Shopping and booking](#services) · 34 | [Desktop workflows](#desktop) · 72 |
-| [Office and communication](#office) · 102 | [Games and controls](#games) · 93 |
+| [Office and communication](#office) · 103 | [Games and controls](#games) · 93 |
 | [Data analysis](#data) · 44 | [How we select cases](#method) |
 
 🟢 Reported done　🟡 Partial　🔴 Blocked　⚪ Unclear
@@ -213,7 +213,7 @@ Open a title for the source or a case ID for the outcome, caveats and job links.
 
 <a name="live"></a>
 
-## Live interaction · 85
+## Live interaction · 86
 
 - **[▶ Pause a video with an open palm and resume with a fist](https://x.com/AlchainHust/status/2132725733269348396)** · 🟢 Reported done<br>The gesture rules appear at 0:15. At 0:29 the author holds up a palm and the night scene freezes. After a fist gesture the picture advances by 0:32. The player is out of full screen at 0:35. The author reports a slight lag.<br>Webcam + Bilibili · *X · AlchainHust* · [`SD-547`](data/CASES-0501-0750.md#sd-547)
 - **[▶ Give two players separate Chinese and English captions](https://x.com/mosesxu/status/2132764943862911130)** · 🟢 Reported done<br>At 0:52 the camera view labels Sam and Han. Skydive asks which language to use for Sam. Chinese text appears on the right at 1:16. At 1:52 and 2:26 English captions about hot pot appear on the left. Translation accuracy is unverified.<br>Webcam + bilingual captions · *X · mosesxu* · [`SD-789`](data/CASES-0751-1000.md#sd-789)
@@ -265,8 +265,9 @@ Open a title for the source or a case ID for the outcome, caveats and job links.
 </details>
 
 <details>
-<summary><strong>Dictation and corrections · 13</strong></summary>
+<summary><strong>Dictation and corrections · 14</strong></summary>
 
+- **[▶ Show spoken instructions in a text box during play](https://www.bilibili.com/video/BV1xqUNzAEUB)** · 🟢 Reported done · *Bilibili · 超绝最可爱白蓝酱* · [`SD-837`](data/CASES-0751-1000.md#sd-837)
 - **[▶ Dictate notes, move them into the show rundown and add emphasis](https://www.youtube.com/watch?v=hi9qzouwN4s&t=495s)** · 🟢 Reported done · *YouTube · Tom Merritt · Daily Tech News Show* · [`SD-814`](data/CASES-0751-1000.md#sd-814)
 - **[Fill a spreadsheet, type in Discord and send email without a keyboard](https://x.com/Perth_libe/status/2132802823645761912)** · 🟢 Reported done · *X · Perth\_libe* · [`SD-776`](data/CASES-0751-1000.md#sd-776)
 - **[Dictate a post and catch a mix-up between X and Rex](https://x.com/se_eiji/status/2132644604449329228)** · 🟢 Reported done · *X · se\_eiji* · [`SD-747`](data/CASES-0501-0750.md#sd-747)
@@ -335,7 +336,7 @@ Open a title for the source or a case ID for the outcome, caveats and job links.
 
 <a name="robotics"></a>
 
-## Robotics & Embodied AI · 35
+## Robotics & Embodied AI · 36
 
 <table>
 <tr>
@@ -393,8 +394,9 @@ Open a title for the source or a case ID for the outcome, caveats and job links.
 
 </details>
 
-### Simulation · 26
+### Simulation · 27
 
+- **[Switch from red and blue to yellow and green mid-motion](https://github.com/Roboparty/skydive-RUA/blob/5e46a81c79d4e45299a443f65b309224b4fd960b/docs/transport.md#development-evidence)** · 🟡 Partial<br>RoboParty used a custom client. In seed 77 the simulated arm switched from red and blue to yellow and green mid-motion and pressed the new pair. Eight decisions took 19.62 seconds of simulation time. Three of nine development runs passed across two layouts and several versions. Another stalled after yellow.<br>RUA 0.3 + MuJoCo · *GitHub · RoboParty* · [`SD-840`](data/CASES-0751-1000.md#sd-840) · [Simulation replay file](https://github.com/Roboparty/skydive-RUA/blob/5e46a81c79d4e45299a443f65b309224b4fd960b/docs/steer.mp4)
 - **[▶ Drive to a red ball, then point out a bookshelf in RoomPilot](https://x.com/hm0429/status/2132888993708818762)** · 🟢 Reported done<br>At 0:37, the simulated car stops at the red ball and RoomPilot displays “Goal reached.” Asked to find a bookshelf, Skydive switches to the front camera at 0:56. At 1:35 the shelf is circled on screen while the car is still by the table.<br>RoomPilot · *X · hm0429* · [`SD-803`](data/CASES-0751-1000.md#sd-803)
 - **[▶ Switch from red to yellow mid-grasp](https://x.com/aravindr93/status/2132662449820336511)** · 🟢 Reported done<br>At 1:17 the operator asks for yellow while the arm is holding red. It puts red down at 1:23. By 1:43 yellow is on the tower. The author says voice exchanges play at normal speed and other footage at 2×.<br>Panda Bench · *X · aravindr93* · [`SD-228`](data/CASES-0001-0250.md#sd-228)
 - **[▶ Recover from a failed server boot](https://x.com/YusenTheBot/status/2132692381476753865)** · 🟢 Reported done<br>The simulator offers preset assembly actions. At 0:50 the power-on test flags a disconnected lead. Both connections register at 0:54. At 0:59 all 17 checks pass and the GPU is online.<br>Robot Use · Server assembly · *X · YusenTheBot* · [`SD-229`](data/CASES-0001-0250.md#sd-229)
@@ -681,15 +683,16 @@ Open a title for the source or a case ID for the outcome, caveats and job links.
 
 <a name="office"></a>
 
-## Office and communication · 102
+## Office and communication · 103
 
 - **[Publish a LinkedIn hiring post for OpenAI Korea by voice](https://kr.linkedin.com/posts/yongwoo-kevin-kim-3875836a_manager-applied-ai-architects-activity-7538579728664870912-K2bj)** · 🟢 Reported done<br>Kim says he used only his voice and Skydive to publish this LinkedIn post. It names the Manager, Applied AI Architects role and links to the job application. Kim only credits Skydive with publishing the post.<br>LinkedIn · *LinkedIn · Yongwoo (Kevin) Kim* · [`SD-748`](data/CASES-0501-0750.md#sd-748)
 - **[Transfer three receipts into fifteen expense fields](https://m.blog.naver.com/namjoop2/224516903043)** · 🟢 Reported done<br>The author put café, bookstore and taxi receipts to the left of a test form. They report that Skydive chose categories from dropdowns, filled fifteen fields, totaled ₩57,200 and clicked Submit as requested. The post does not establish a reimbursement.<br>Expense form · *Naver Blog · 랜슬롯 (namjoop2)* · [`SD-755`](data/CASES-0751-1000.md#sd-755)
 - **[Turn spoken hours into signed timesheets](https://www.reddit.com/r/OpenAI/comments/1yl2aei/comment/19u4wa92r5n43/)** · 🟢 Reported done<br>The commenter dictated hours across two weeks. Skydive reportedly reused the prior workbook and file naming convention, filled and signed the sheets, and drafted the usual email. The user pressed Tab to approve sending.<br>Excel + email · *Reddit · britjumper* · [`SD-104`](data/CASES-0001-0250.md#sd-104)
 
 <details>
-<summary><strong>Email and chat · 28</strong></summary>
+<summary><strong>Email and chat · 29</strong></summary>
 
+- **[Open webmail to translate an email](https://note.com/ludicmind/n/n6813bbf4ad97)** · 🟢 Reported done · *note · ludicmind* · [`SD-839`](data/CASES-0751-1000.md#sd-839)
 - **[▶ Prioritize eight messages in a simulated inbox](https://www.youtube.com/watch?v=fcrek1lgrFI&t=186s)** · 🟢 Reported done · *YouTube · Avenox* · [`SD-785`](data/CASES-0751-1000.md#sd-785)
 - **[Create a PDF and send it by email](https://www.mactechnews.de/news/article/OpenAI-zeigt-Skydive-Den-ganzen-Mac-per-KI-steuern-schneller-als-jeder-Mensch-190774.html#newscomment1661569)** · 🟢 Reported done · *MacTechNews · JeDI* · [`SD-783`](data/CASES-0751-1000.md#sd-783)
 - **[▶ Save a Gmail follow-up list in the wrong Notes folder](https://www.youtube.com/watch?v=s-Gtj6s0Tb4&t=355s)** · 🟡 Partial · *YouTube · Jason Fleagle · AI Tutorials · AI News* · [`SD-762`](data/CASES-0751-1000.md#sd-762)
@@ -1086,7 +1089,7 @@ Open a title for the source or a case ID for the outcome, caveats and job links.
 
 <a name="media"></a>
 
-## Audio and video · 86
+## Audio and video · 88
 
 - **[▶ Sing a swing beat and watch it become MIDI drums](https://www.youtube.com/watch?v=DwIkADNk6Uo&t=221s)** · 🟢 Reported done<br>Maines says he sang the rhythm to Skydive and watched it program a drum part in REAPER. His voice demonstration begins at 3:41 and the MIDI chapter starts at 3:55. There is no note-by-note comparison.<br>REAPER + MIDI · *YouTube · Tim Maines* · [`SD-529`](data/CASES-0501-0750.md#sd-529)
 - **[▶ Share a DJ set with Skydive](https://x.com/_julianschiavo/status/2132605618137727013)** · 🟢 Reported done<br>The DJ plays alongside Skydive. Watch both waveforms and the track labels as the mix changes. The clip gives no measure of beat alignment.<br>DJ decks · *X · \_julianschiavo* · [`SD-127`](data/CASES-0001-0250.md#sd-127)
@@ -1196,8 +1199,10 @@ Open a title for the source or a case ID for the outcome, caveats and job links.
 </details>
 
 <details>
-<summary><strong>Playback and publishing · 10</strong></summary>
+<summary><strong>Playback and publishing · 12</strong></summary>
 
+- **[▶ Package and upload the demo to Bilibili](https://www.bilibili.com/video/BV15FUKz7EZs)** · 🟢 Reported done · *Bilibili · DK弥彦* · [`SD-838`](data/CASES-0751-1000.md#sd-838)
+- **[Trim and compress a battle recording to fit Reddit](https://www.reddit.com/r/singularity/comments/1yl2rsv/chatgpt_skydive_doing_the_craziest_shit_ive_ever/)** · 🟢 Reported done · *Reddit · ReadSeparate* · [`SD-836`](data/CASES-0751-1000.md#sd-836)
 - **[▶ Make the cover and upload a Sanguosha gameplay video](https://www.bilibili.com/video/BV1B5UTzdELZ)** · 🟢 Reported done · *Bilibili · 城猫* · [`SD-660`](data/CASES-0501-0750.md#sd-660)
 - **[▶ Record and upload a slow Minesweeper session by voice](https://www.bilibili.com/video/BV1LBUPzCEMB)** · 🟢 Reported done · *Bilibili · chaostang* · [`SD-659`](data/CASES-0501-0750.md#sd-659)
 - **[▶ Record clicks in Gemini and publish a narrated clip on Bilibili](https://www.bilibili.com/video/BV1nRUTzbEvG)** · 🟢 Reported done · *Bilibili · OK鼠仔* · [`SD-640`](data/CASES-0501-0750.md#sd-640)
@@ -1473,7 +1478,7 @@ Open a title for the source or a case ID for the outcome, caveats and job links.
 - **[▶ Play an hour of Civilization VI](https://www.bilibili.com/video/BV1zGUNzJEBG)** · 🟡 Partial · *Bilibili · Osc7* · [`SD-188`](data/CASES-0001-0250.md#sd-188)
 - **[Fight a 20-unit battle](https://www.reddit.com/r/singularity/comments/1yl2rsv/comment/19u4yxta4tuyp/)** · 🟢 Reported done · *Reddit · Nikolor* · [`SD-176`](data/CASES-0001-0250.md#sd-176)
 - **[Recover from getting stuck at sea](https://www.reddit.com/r/singularity/comments/1yl2rsv/comment/19u502gpbje9u/)** · 🟢 Reported done · *Reddit · ReadSeparate* · [`SD-111`](data/CASES-0001-0250.md#sd-111)
-- **[Start a campaign and record the first battle](https://www.reddit.com/r/singularity/comments/1yl2rsv/chatgpt_skydive_doing_the_craziest_shit_ive_ever/)** · 🟢 Reported done · *Reddit · post · Julii* · [`SD-080`](data/CASES-0001-0250.md#sd-080)
+- **[Start a campaign and record the first battle](https://www.reddit.com/r/singularity/comments/1yl2rsv/chatgpt_skydive_doing_the_craziest_shit_ive_ever/)** · 🟢 Reported done · *Reddit · ReadSeparate* · [`SD-080`](data/CASES-0001-0250.md#sd-080)
 - **[Compare performance by difficulty](https://x.com/petergyang/status/2132709803478905193)** · [▶ Watch](https://www.youtube.com/watch?v=2lDQHLyMngI&t=40s) · 🟡 Partial · *X · petergyang* · [`SD-074`](data/CASES-0001-0250.md#sd-074)
 
 </details>
