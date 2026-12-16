@@ -2,9 +2,9 @@
 
 **[▶ Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en)** · [← All cases](README.md) · **[By task](#topics)** · [By app](APPS.md) · [Reading list](READING.md) · [简体中文](VIDEOS.zh-CN.md)
 
-**328 original videos** · [YouTube · 119](#youtube) · [Bilibili · 47](#bilibili) · [X shorts · 71](#short) · [Longer X clips · 85](#long) · [In posts · 6](#embedded)
+**341 original videos** · [YouTube · 120](#youtube) · [Bilibili · 50](#bilibili) · [X shorts · 73](#short) · [Longer X clips · 86](#long) · [In posts · 12](#embedded)
 
-[🤖 Robotics across platforms · 24](#robotics) · [Timing](#realtime) · [Visual review](#find-and-check)
+[🤖 Robotics across platforms · 36](#robotics) · [Timing](#realtime) · [Visual review](#find-and-check)
 
 YouTube and Bilibili links include chapter times where available. X links open the post. Use the clip number and seek manually. Durations cover the recording or the linked part of a series. Case IDs open the notes.
 
@@ -18,13 +18,13 @@ Counts show original videos. A video can span several tasks. Each section shows 
 
 **Daily life**<br>[Travel 16](#watch-travel) · [Shopping 9](#watch-shopping) · [Food and dining 6](#watch-food) · [Tickets and support 2](#watch-services) · [Family and care 1](#watch-care) · [Public services 3](#watch-civic)
 
-**Work**<br>[Mail and meetings 17](#watch-office) · [Documents and forms 11](#watch-documents) · [Finance 16](#watch-finance) · [Sales, ads and hiring 6](#watch-business) · [Writing and publishing 9](#watch-publishing) · [Property and construction 5](#watch-property)
+**Work**<br>[Mail and meetings 17](#watch-office) · [Documents and forms 11](#watch-documents) · [Finance 17](#watch-finance) · [Sales, ads and hiring 6](#watch-business) · [Writing and publishing 9](#watch-publishing) · [Property and construction 5](#watch-property)
 
 **Learning and research**<br>[Education 6](#watch-education) · [Research 19](#watch-research) · [Visual search and review 9](#watch-visual) · [Data analysis 17](#watch-data)
 
 **Creative work**<br>[Drawing and design 43](#watch-design) · [Photo editing 7](#watch-photo) · [3D and animation 11](#watch-modeling) · [Video production 41](#watch-media) · [Music and audio 15](#watch-music) · [Streaming and podcasts 9](#watch-streaming)
 
-**Tech**<br>[Development 6](#watch-development) · [Testing and debugging 9](#watch-testing) · [AI collaboration 14](#watch-agents) · [Engineering and print 12](#watch-engineering) · [Desktop and IT 9](#watch-desktop) · [Connected devices 10](#watch-devices) · [Robotics & Embodied AI 24](#robotics)
+**Tech**<br>[Development 6](#watch-development) · [Testing and debugging 9](#watch-testing) · [AI collaboration 14](#watch-agents) · [Engineering and print 12](#watch-engineering) · [Desktop and IT 9](#watch-desktop) · [Connected devices 10](#watch-devices) · [Robotics & Embodied AI 36](#robotics)
 
 **Games and sport**<br>[Boards and puzzles 24](#watch-tabletop) · [Action and strategy 37](#watch-games) · [Sports 2](#watch-sports)
 
@@ -84,14 +84,18 @@ Counts show original videos. A video can span several tasks. Each section shows 
 
 <a name="robotics"></a>
 
-## Robotics & Embodied AI · 24
+## Robotics & Embodied AI · 36
 
 [Real robots ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=robotics&env=hardware) · [Simulation ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=robotics&env=simulation) · [All robot cases and outcomes](README.md#robotics)
 
-### Real robots · 9
+### Real robots · 13
 
 | Length | Video and creator |
 |---:|---|
+| 1:32 | [▶ Steer Voxel toward waste bins using an office camera](https://x.com/make_robot_go/status/2133093693548539976) · 🟡 [Partial](data/CASES-0751-1000.md#sd-871)<br>X · *make\_robot\_go* |
+| 0:53 | [▶ Move a marker from the desk into a mug through a browser](https://x.com/coksi_pella/status/2133070779948700012) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-870)<br>X · *coksi\_pella* |
+| 2:53 | [▶ 1:21 Approach a green package using head and wrist views](https://www.bilibili.com/video/BV1nwUGzgEHS?t=81) · 🟡 [Partial](data/CASES-0751-1000.md#sd-868)<br>Bilibili · *猪百岁儿* |
+| 9:24 | [▶ 3:09 Stack orange and blue blocks on red with one Franka arm](https://www.bilibili.com/video/BV1PYUgz3Evx?t=189) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-867)<br>Bilibili · *折月\_\_* |
 | 17:12 | [▶ 11:30 Try flying a drone through a mirrored iPhone](https://www.youtube.com/watch?v=LWGo6K3vrM0&t=690s) · 🟡 [Partial](data/CASES-0501-0750.md#sd-569)<br>YouTube · *Paul J Lipsky* |
 | 0:16 | [▶ Turn a wheeled quadruped toward the driveway](https://x.com/taylorhou/status/2132929720824041853) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-563)<br>X · *taylorhou* |
 | 1:07 | [▶ Try to pick up a yellow cube with a dexterous hand](https://x.com/HaoZhe1451/status/2132894316800647406) · 🔴 [Blocked](data/CASES-0501-0750.md#sd-561)<br>X · *HaoZhe1451* |
@@ -102,10 +106,18 @@ Counts show original videos. A video can span several tasks. Each section shows 
 | 2:00 | [▶ Pack a Christmas gift box with two arms](https://x.com/nikhilabm/status/2132725993974743377) · 🟢 [Reported done](data/CASES-0001-0250.md#sd-226)<br>X · *nikhilabm* |
 | 1:06 | [▶ Drop an orange block into a cardboard box](https://x.com/joshgruenstein/status/2132690652102037679) · 🟢 [Reported done](data/CASES-0001-0250.md#sd-219)<br>X · *joshgruenstein* |
 
-### Simulation · 15
+### Simulation · 23
 
 | Length | Video and creator |
 |---:|---|
+| 1:40 | [▶ Use a set square to line up three blocks](https://by-luckk.github.io/skydive-robot-harness/#align_blocks) · 🔴 [Blocked](data/CASES-0751-1000.md#sd-878)<br>GitHub Pages · *by-luckk* |
+| 2:48 | [▶ Pack a random layout with every item facing left](https://by-luckk.github.io/skydive-robot-harness/#pack_objects_into_box_random) · 🟡 [Partial](data/CASES-0751-1000.md#sd-877)<br>GitHub Pages · *by-luckk* |
+| 3:59 | [▶ Send toy cars, watches and wooden toys to three assigned baskets](https://by-luckk.github.io/skydive-robot-harness/#classify_objects_by_language) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-876)<br>GitHub Pages · *by-luckk* |
+| 6:18 | [▶ Return tools to fitted slots, then check the score against DONE](https://by-luckk.github.io/skydive-robot-harness/#store_tools_in_toolbox) · 🔴 [Blocked](data/CASES-0751-1000.md#sd-875)<br>GitHub Pages · *by-luckk* |
+| 2:20 | [▶ Match a picture, pick from the belt and load a basket](https://by-luckk.github.io/skydive-robot-harness/#pick_from_conveyor_by_image) · 🔴 [Blocked](data/CASES-0751-1000.md#sd-874)<br>GitHub Pages · *by-luckk* |
+| 1:29 | [▶ Remember the first conveyor item and grab its match on the next pass](https://by-luckk.github.io/skydive-robot-harness/#match_and_pick_from_conveyor) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-873)<br>GitHub Pages · *by-luckk* |
+| 0:42 | [▶ Recreate a fruit table and move an orange over a plate](https://x.com/ARXrobotics/status/2132931639974273124) · 🟡 [Partial](data/CASES-0751-1000.md#sd-872)<br>X · *ARXrobotics* |
+| 40:04 | [▶ 37:31 Ask a simulated gripper to pick up a pen](https://www.bilibili.com/video/BV1iJUTzWEhP?t=2251) · ⚪ [Unclear](data/CASES-0751-1000.md#sd-869)<br>Bilibili · *盒子桥* |
 | 1:40 | [▶ Drive to a red ball, then point out a bookshelf in RoomPilot](https://x.com/hm0429/status/2132888993708818762) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-803)<br>X · *hm0429* |
 | 0:40 | [▶ Attempt a workpiece insertion with a simulated wheeled quadruped](https://www.bilibili.com/video/BV1dSUgzbEgo) · ⚪ [Unclear](data/CASES-0501-0750.md#sd-639)<br>Bilibili · *\_拉普拉斯兽\_* |
 | 2:02 | [▶ Clear a simulated table without specifying where the blocks go](https://www.bilibili.com/video/BV1B7UTz9EPV) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-638)<br>Bilibili · *\_拉普拉斯兽\_* |
@@ -684,6 +696,10 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 - [▶ Enter four ADP charges and attach the PDF in QuickBooks](https://www.youtube.com/watch?v=mbeRalPfjo8) · QuickBooks Online · 🟢 Reported done · [`SD-247`](data/CASES-0001-0250.md#sd-247)
 
+### [荒井悠輔](https://www.youtube.com/watch?v=TWp85G6pMGM) · 5:37
+
+- [▶ 2:40　Turn a monthly profit and loss table into an analysis memo](https://www.youtube.com/watch?v=TWp85G6pMGM&t=160s) · freee · 🟢 Reported done · [`SD-863`](data/CASES-0751-1000.md#sd-863)
+
 ### [Taha El Harti · Making AI Useful](https://www.youtube.com/watch?v=9FVsNFxLh-E) · 6:00
 
 - [▶ 3:16　Dictate a community reply while waiting for a thumbnail](https://www.youtube.com/watch?v=9FVsNFxLh-E&t=196s) · Higgsfield + Skool · 🟡 Partial · [`SD-628`](data/CASES-0501-0750.md#sd-628)
@@ -819,6 +835,9 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 | 7:46 | [▶ 1:32 Put a screenshot of a product page into an email](https://www.bilibili.com/video/BV1HDUTzwE7p?t=92) · [`SD-271`](data/CASES-0251-0500.md#sd-271)<br>[▶ 4:17 Turn a week of weather into an annotated PDF](https://www.bilibili.com/video/BV1HDUTzwE7p?t=257) · [`SD-272`](data/CASES-0251-0500.md#sd-272)<br>*Rico的AI搞钱指南* · [Mail and meetings](README.md#office) · [Data analysis](README.md#data) |
 | 16:30 | [▶ Play a mobile autobattler through iPhone Mirroring](https://www.bilibili.com/video/BV15FUKz7EZs) · [`SD-193`](data/CASES-0001-0250.md#sd-193)<br>[▶ Package and upload the demo to Bilibili](https://www.bilibili.com/video/BV15FUKz7EZs) · [`SD-838`](data/CASES-0751-1000.md#sd-838)<br>*DK弥彦* · [Action and strategy](README.md#games) · [Video production](README.md#media) |
 | 16:15 | [▶ Run Blue Archive dailies](https://www.bilibili.com/video/BV1xqUNzAEUB) · [`SD-190`](data/CASES-0001-0250.md#sd-190)<br>[▶ Show spoken instructions in a text box during play](https://www.bilibili.com/video/BV1xqUNzAEUB) · [`SD-837`](data/CASES-0751-1000.md#sd-837)<br>*超绝最可爱白蓝酱* · [Action and strategy](README.md#games) · [Dictation and translation](README.md#voice) |
+| 40:04 | [▶ 37:31 Ask a simulated gripper to pick up a pen](https://www.bilibili.com/video/BV1iJUTzWEhP?t=2251) · [`SD-869`](data/CASES-0751-1000.md#sd-869)<br>*盒子桥* · [Robotics & Embodied AI](README.md#robotics) |
+| 2:53 | [▶ 1:21 Approach a green package using head and wrist views](https://www.bilibili.com/video/BV1nwUGzgEHS?t=81) · [`SD-868`](data/CASES-0751-1000.md#sd-868)<br>*猪百岁儿* · [Robotics & Embodied AI](README.md#robotics) |
+| 9:24 | [▶ 3:09 Stack orange and blue blocks on red with one Franka arm](https://www.bilibili.com/video/BV1PYUgz3Evx?t=189) · [`SD-867`](data/CASES-0751-1000.md#sd-867)<br>*折月\_\_* · [Robotics & Embodied AI](README.md#robotics) |
 | 7:51 | [▶ Answer live commentary while playing Slay the Spire 2](https://www.bilibili.com/video/BV1xym2z1ETr) · [`SD-848`](data/CASES-0751-1000.md#sd-848)<br>*JyuLab* · [Boards and puzzles](README.md#tabletop) |
 | 3:34 | [▶ Play a developer’s own game and trigger its rewind ability](https://www.bilibili.com/video/BV1cYUMzYE2Q) · [`SD-735`](data/CASES-0501-0750.md#sd-735)<br>*BenignX* · [Action and strategy](README.md#games) |
 | 1:01 | [▶ Save the first highlight with its source and timestamp](https://www.bilibili.com/video/BV1qsU3zvE1L) · [`SD-734`](data/CASES-0501-0750.md#sd-734)<br>*cubxxw* · [Task switching](README.md#multitasking) |
@@ -874,6 +893,12 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 | 0:26 | [▶ Compare two passes of the same beauty filter in Jianying](https://m.weibo.cn/2/detail/5376679832979431)<br>*小王同学\_DrEV* · [`SD-648`](data/CASES-0501-0750.md#sd-648) · [Video production](README.md#media) |
 | 3:18 | [▶ The post goes live before the ticker is added](https://finance.yahoo.com/video/openais-skydive-wows-users-watch-the-yf-demo-212301839.html)<br>*Deirdre Bosa* · [`SD-696`](data/CASES-0501-0750.md#sd-696) · [Task switching](README.md#multitasking) |
 | 1:15 | [▶ Look up a MacBook’s specs and collect price quotes on an HTML page](https://kr.linkedin.com/posts/kjh941213_openai-skydive-aiagent-activity-7538444710021898240-RB7C)<br>*Jaehyun KIM* · [`SD-746`](data/CASES-0501-0750.md#sd-746) · [Shopping](README.md#shopping) |
+| 1:29 | [▶ Remember the first conveyor item and grab its match on the next pass](https://by-luckk.github.io/skydive-robot-harness/#match_and_pick_from_conveyor)<br>*by-luckk* · [`SD-873`](data/CASES-0751-1000.md#sd-873) · [Robotics & Embodied AI](README.md#robotics) |
+| 2:20 | [▶ Match a picture, pick from the belt and load a basket](https://by-luckk.github.io/skydive-robot-harness/#pick_from_conveyor_by_image)<br>*by-luckk* · [`SD-874`](data/CASES-0751-1000.md#sd-874) · [Robotics & Embodied AI](README.md#robotics) |
+| 6:18 | [▶ Return tools to fitted slots, then check the score against DONE](https://by-luckk.github.io/skydive-robot-harness/#store_tools_in_toolbox)<br>*by-luckk* · [`SD-875`](data/CASES-0751-1000.md#sd-875) · [Robotics & Embodied AI](README.md#robotics) |
+| 3:59 | [▶ Send toy cars, watches and wooden toys to three assigned baskets](https://by-luckk.github.io/skydive-robot-harness/#classify_objects_by_language)<br>*by-luckk* · [`SD-876`](data/CASES-0751-1000.md#sd-876) · [Robotics & Embodied AI](README.md#robotics) |
+| 2:48 | [▶ Pack a random layout with every item facing left](https://by-luckk.github.io/skydive-robot-harness/#pack_objects_into_box_random)<br>*by-luckk* · [`SD-877`](data/CASES-0751-1000.md#sd-877) · [Robotics & Embodied AI](README.md#robotics) |
+| 1:40 | [▶ Use a set square to line up three blocks](https://by-luckk.github.io/skydive-robot-harness/#align_blocks)<br>*by-luckk* · [`SD-878`](data/CASES-0751-1000.md#sd-878) · [Robotics & Embodied AI](README.md#robotics) |
 
 <a name="short"></a>
 
@@ -926,6 +951,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 | 0:40 | [▶ 0:15 Control Bilibili playback with four hand gestures](https://x.com/AlchainHust/status/2132725733269348396) · [`SD-547`](data/CASES-0501-0750.md#sd-547)<br>*AlchainHust* · [Live reactions](README.md#live) |
 | 0:42 | [▶ Carry suggestions into a GitHub edit](https://x.com/mustafaergisi/status/2132631802858856933)<br>*mustafaergisi* · [`SD-134`](data/CASES-0001-0250.md#sd-134) · [AI collaboration](README.md#agents) |
 | 0:42 | [▶ Draft a message to someone else’s live Skydive session](https://x.com/argofowl/status/2132587383703117961)<br>*argofowl* · [`SD-327`](data/CASES-0251-0500.md#sd-327) · [Streaming and podcasts](README.md#streaming) |
+| 0:42 | [▶ Recreate a fruit table and move an orange over a plate](https://x.com/ARXrobotics/status/2132931639974273124)<br>*ARXrobotics* · [`SD-872`](data/CASES-0751-1000.md#sd-872) · [Robotics & Embodied AI](README.md#robotics) |
 | 0:44 | [▶ Restart a puzzle and mark ruled-out cells](https://x.com/watakushi_ame/status/2132628930507280860)<br>*watakushi\_ame* · [`SD-124`](data/CASES-0001-0250.md#sd-124) · [Boards and puzzles](README.md#tabletop) |
 | 0:45 | [▶ Catch “um” again after a game](https://x.com/altryne/status/2132623111292145728)<br>*altryne* · [`SD-001`](data/CASES-0001-0250.md#sd-001) · [Live reactions](README.md#live) |
 | 0:45 | [▶ Turn near misses in a game into a highlight reel](https://x.com/jxnlco/status/2132916897314488359)<br>*jxnlco* · [`SD-532`](data/CASES-0501-0750.md#sd-532) · [Video production](README.md#media) |
@@ -942,6 +968,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 | 0:52 | [▶ Lay down a kick and enter notes in a piano roll](https://x.com/stefan_rem/status/2132625650066641139)<br>*stefan\_rem* · [`SD-373`](data/CASES-0251-0500.md#sd-373) · [Music and audio](README.md#music) |
 | 0:53 | [▶ Cut B-roll into an existing project](https://x.com/Ishansharma7390/status/2132717848091132293)<br>*Ishansharma7390* · [`SD-021`](data/CASES-0001-0250.md#sd-021) · [Video production](README.md#media) |
 | 0:53 | [▶ Adapt a school commute lesson for three age groups](https://x.com/lnest_p/status/2132653494448631857)<br>*lnest\_p* · Clip 1 · [`SD-412`](data/CASES-0251-0500.md#sd-412) · [Education](README.md#education) |
+| 0:53 | [▶ Move a marker from the desk into a mug through a browser](https://x.com/coksi_pella/status/2133070779948700012)<br>*coksi\_pella* · [`SD-870`](data/CASES-0751-1000.md#sd-870) · [Robotics & Embodied AI](README.md#robotics) |
 | 0:54 | [▶ 0:06 Knock over Skydive’s virtual tower in the living room](https://x.com/h4nkdog/status/2132846356817485995) · [`SD-417`](data/CASES-0251-0500.md#sd-417)<br>[▶ 0:22 Play one chessboard with clicks on one side and pinches on the other](https://x.com/h4nkdog/status/2132846356817485995) · [`SD-418`](data/CASES-0251-0500.md#sd-418)<br>[▶ 0:39 Place virtual decorations on a real tree](https://x.com/h4nkdog/status/2132846356817485995) · [`SD-419`](data/CASES-0251-0500.md#sd-419)<br>[▶ 0:44 Stage a magic trick with virtual blocks in a living room](https://x.com/h4nkdog/status/2132846356817485995) · [`SD-485`](data/CASES-0251-0500.md#sd-485)<br>*h4nkdog* · [Live reactions](README.md#live) · [Boards and puzzles](README.md#tabletop) |
 | 0:55 | [▶ Enter expenses](https://x.com/posi_posi8/status/2132684845482655897)<br>*posi\_posi8* · [`SD-035`](data/CASES-0001-0250.md#sd-035) · [Finance](README.md#finance) |
 | 0:58 | [▶ Read on-screen replies aloud](https://x.com/BenjaminBadejo/status/2132640651036512478)<br>*BenjaminBadejo* · [`SD-140`](data/CASES-0001-0250.md#sd-140) · [Accessibility](README.md#accessibility) |
@@ -1144,6 +1171,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 | 1:10 | [▶ Stack green on red](https://x.com/PLUS_W8VE/status/2132810554477867477)<br>*PLUS\_W8VE* · Clip 1 · [`SD-231`](data/CASES-0001-0250.md#sd-231) |
 | 1:11 | [▶ Stand a pen in a holder and return the arm home](https://x.com/zhoudaquan21/status/2133024259069083917)<br>*zhoudaquan21* · [`SD-558`](data/CASES-0501-0750.md#sd-558) |
 | 1:28 | [▶ Center a cup on a coaster](https://x.com/PLUS_W8VE/status/2132810554477867477)<br>*PLUS\_W8VE* · Clip 2 · [`SD-232`](data/CASES-0001-0250.md#sd-232) |
+| 1:32 | [▶ Steer Voxel toward waste bins using an office camera](https://x.com/make_robot_go/status/2133093693548539976)<br>*make\_robot\_go* · [`SD-871`](data/CASES-0751-1000.md#sd-871) |
 | 1:40 | [▶ Drive to a red ball, then point out a bookshelf in RoomPilot](https://x.com/hm0429/status/2132888993708818762)<br>*hm0429* · [`SD-803`](data/CASES-0751-1000.md#sd-803) |
 | 1:56 | [▶ Sort cylinders into the brown tray](https://x.com/aravindr93/status/2132662449820336511) · [`SD-234`](data/CASES-0001-0250.md#sd-234)<br>[▶ 0:52 Switch from red to yellow mid-grasp](https://x.com/aravindr93/status/2132662449820336511) · [`SD-228`](data/CASES-0001-0250.md#sd-228)<br>*aravindr93* |
 | 2:00 | [▶ Pack a Christmas gift box with two arms](https://x.com/nikhilabm/status/2132725993974743377)<br>*nikhilabm* · [`SD-226`](data/CASES-0001-0250.md#sd-226) |
@@ -1424,12 +1452,13 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 <a name="watch-finance"></a>
 
-## Finance · 16
+## Finance · 17
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=finance) · [All cases and outcomes](README.md#finance) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
+| 5:37 | [▶ 2:40 Turn a monthly profit and loss table into an analysis memo](https://www.youtube.com/watch?v=TWp85G6pMGM&t=160s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-863)<br>YouTube · *荒井悠輔* |
 | 21:08 | [▶ 2:27 Review revenue in Sheets, then draft a business plan](https://www.youtube.com/watch?v=5lp-J5XDZ9w&t=147s) · 🟡 [Partial](data/CASES-0501-0750.md#sd-726)<br>YouTube · *코드팩토리* |
 | 10:09 | [▶ Recover from a mistyped bank address and compare three yen rates](https://www.youtube.com/watch?v=Ny5PicSTNOs) · [Account](https://www.techrabbit.biz/50922/) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-585)<br>YouTube · *科技兔* |
 | 1:06 | [▶ Export a tax return packet from a remote Windows PC](https://x.com/sabaaji0113/status/2132777120263016641) · 🟢 [Reported done](data/CASES-0251-0500.md#sd-496)<br>X · *sabaaji0113* |

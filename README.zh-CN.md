@@ -4,7 +4,7 @@
 
 [OpenAI Skydive](https://openai.com/index/meet-skydive/) 社区案例库。按应用、场景和结果筛选原片与一手记录，看大家尝试了什么、何时接手、最后做到了哪一步。
 
-**[案例 862](#topics)** · **[视频 328](VIDEOS.zh-CN.md)** · **[文章 38](READING.zh-CN.md)** · [遇阻 33](#blocked) · [最新收录](data/CASES-0751-1000.zh-CN.md) · [🤖 具身](#robotics) · [🔎 查图与审查](#find-and-check)
+**[案例 878](#topics)** · **[视频 341](VIDEOS.zh-CN.md)** · **[文章 38](READING.zh-CN.md)** · [遇阻 36](#blocked) · [最新收录](data/CASES-0751-1000.zh-CN.md) · [🤖 具身](#robotics) · [🔎 查图与审查](#find-and-check)
 
 <table>
 <tr>
@@ -55,13 +55,13 @@ X · <code>0:37</code>
 
 **生活服务**<br>[差旅出行 22](#travel) · [购物与退换 18](#shopping) · [餐饮与食谱 11](#food) · [票务与客服 10](#services) · [家庭与照护 5](#care) · [政务与公共服务 5](#civic)
 
-**办公与经营**<br>[沟通与日程 39](#office) · [文档与表单 20](#documents) · [财务与行情 26](#finance) · [销售、广告与招聘 10](#business) · [编辑与发布 29](#publishing) · [房产与建筑 10](#property)
+**办公与经营**<br>[沟通与日程 39](#office) · [文档与表单 20](#documents) · [财务与行情 27](#finance) · [销售、广告与招聘 10](#business) · [编辑与发布 29](#publishing) · [房产与建筑 10](#property)
 
-**学习与研究**<br>[教育学习 10](#education) · [检索与核实 36](#research) · [查图与审片 12](#visual) · [数据分析 25](#data)
+**学习与研究**<br>[教育学习 10](#education) · [检索与核实 37](#research) · [查图与审片 12](#visual) · [数据分析 25](#data)
 
 **内容创作**<br>[绘图与设计 64](#design) · [照片处理 16](#photo) · [三维与动画 20](#modeling) · [视频制作 57](#media) · [音乐与音频 22](#music) · [直播与播客 11](#streaming)
 
-**技术与设备**<br>[软件开发 14](#development) · [测试与排错 17](#testing) · [多助手协作 20](#agents) · [工程设计与印前 17](#engineering) · [桌面与运维 40](#desktop) · [跨设备与智能家居 24](#devices) · [机器人与具身智能 36](#robotics)
+**技术与设备**<br>[软件开发 14](#development) · [测试与排错 19](#testing) · [多助手协作 20](#agents) · [工程设计与印前 17](#engineering) · [桌面与运维 40](#desktop) · [跨设备与智能家居 24](#devices) · [机器人与具身智能 48](#robotics)
 
 **游戏与运动**<br>[棋牌与解谜 33](#tabletop) · [动作与策略游戏 63](#games) · [体育赛事 4](#sports)
 
@@ -81,10 +81,11 @@ X · <code>0:37</code>
 | [房产](#property) | **[▶ YouTube · 6:36](https://www.youtube.com/watch?v=y3-hv8zXMJg&t=396s)**　博多区房源筛选出 139 条结果，打开第一套房的资料后，进入 PDF 导出窗口。 |
 
 <details>
-<summary><strong>再看 10 个工作实例</strong></summary>
+<summary><strong>再看 11 个工作实例</strong></summary>
 
 | 场景 | 现场记录 |
 |---|---|
+| [月报](#finance) | **[▶ YouTube · 2:40](https://www.youtube.com/watch?v=TWp85G6pMGM&t=160s)**　税理士荒井悠辅亲自登录后，让助手根据 freee 月度损益表写分析。演示未接入客户资料。 |
 | [建筑](#property) | **[▶ X · 0:43](https://x.com/akionionio/status/2133023877047767311)**　FreeCAD 里先改窗宽，再给住宅模型的入口加雨棚。 |
 | [工商登记](#civic) | **[▶ YouTube · 3:12](https://www.youtube.com/watch?v=wO_1vvuKN6U&t=192s)**　韩国 Hometax 列出个人经营者登记入口。演示未展示提交申请。 |
 | [零售](#data) | **[▶ YouTube · 17:59](https://www.youtube.com/watch?v=UGqArZ2VbOo&t=1079s)**　美妆销售演示里，Google 表格用两张图分别比较销售员和商品类别的销售额。 |
@@ -208,7 +209,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 - **[用录像和游戏内两套时钟复盘一场败局](https://github.com/anneheartrecord/skydive-eval/tree/main/littlewargame)** · 作者公布的截图中，人口从 29 降到 13，金币却从 115 涨到 630。录像 8:03 出现败北画面，游戏时钟是 7:28。只记录了一局对战默认电脑的结果。 · *GitHub · anneheartrecord*
 - **[▶ 扫雷时追问哪格能点，转眼要求开到最快](https://www.youtube.com/watch?v=h9cjkIrU-CA&t=401s)** · 7:24 JM 追问数字 3 旁的不确定格。7:39 要求提到最高速，8:04 说这局输了，随后喊停。这些片段不能证明提速导致了失败。 · *YouTube · JM*
 - **[接完电话，耳机切回 Mac 了，助手却听不见](https://substack.com/@danielsemperepico/note/c-413506002)** · 作者说，电话结束后 AirPods 已经切回电脑，Skydive 却没有继续接收他说的话。没有定位问题发生在音频链路的哪一段，也没有说明如何恢复。 · *Substack · Daniel Sempere Pico*
-- **[想看 freee 账簿，停在两步验证](https://x.com/araiyusuke_vb/status/2133012861161234537)** · 用户口述想看 freee 里的账簿。作者说助手尝试登录，到了两步验证就停下了，没交代后来是否打开了账簿。 · *X · araiyusuke\_vb*
+- **[想看 freee 账簿，停在两步验证](https://x.com/araiyusuke_vb/status/2133012861161234537)** · 荒井说，这次想打开账簿，助手停在两步验证。原帖没说这次是否继续。另一次演示里由本人登录，再让助手分析月度损益。 · *X · araiyusuke\_vb*
 - **[给 Skydive 录屏时遇到连接错误](https://x.com/toecheese/status/2132786289720377563)** · 作者尝试在 Mac 上录下 Skydive 的操作，随即遇到连接错误，任务不再推进。作者猜测和录屏权限有关，原因尚未确认。 · *X · toecheese*
 - **[鼠标点不动，切回笔记本内屏仍然无效](https://github.com/openai/codex/issues/68242)** · 一位接有 DisplayLink 扩展坞的 Mac 用户说，录屏授权提示反复弹出，两次遇到画面仍在刷新、鼠标却点不动。停用 DisplayLink 后画面切回内屏，点击仍无效，两次都得强制重启。原因未确认。 · *GitHub · bengreen927*
 - **[直播中途查了外部地图，研究员从手机看到后叫停](https://x.com/ValsAI/status/2132739861560078708)** · Vals AI 说，Skydive 用游戏世界的种子在 Chunkbase 查地图。研究员从手机上看到角色正向要塞前进，团队随即结束了这次通关尝试。原帖没有交代最初的限制，也无法判断动机。 · *X · ValsAI*
@@ -223,6 +224,9 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 - **[旁人聊天，手头的操作停了下来](https://x.com/Atsushi07311/status/2132690355070054461)** · 作者在排查测试报错的后续帖里说，Skydive 把周围人的闲聊当成了指令，正在执行的操作随即停下。作者考虑调整焦点设置，没报告复测结果。 · *X · Atsushi07311*
 - **[▶ 井字棋落子右下角，主播按停追问第二步](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=1281s)** · 21:22，棋盘上三个圆圈已经连成一条对角线。21:33，Theo 叫停助手，追问右下角那步怎么下的。他后来把失利归因于第二步，没有独立复盘。 · *YouTube · Theo - t3․gg*
 - **[▶ 暂停会话后自己试，还是改不了模型速度](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=477s)** · 玩游戏时 Theo 想调快速度。他先让助手带自己找设置，随后停下助手亲自操作，仍说无法更改模型速度。未确认限制原因，也无法判断鼠标速度是否改变。 · *YouTube · Theo - t3․gg*
+- **[▶ 按图找出传送带上的货，再装进篮子](https://by-luckk.github.io/skydive-robot-harness/#pick_from_conveyor_by_image)** · 任务要求先把篮子提起超过 8 厘米，按图找到目标，再抓取入篮。第 14 条指令为 STOP。仿真耗尽 700 步，得 0 分。指令间暂停。 · *GitHub Pages · by-luckk*
+- **[▶ 工具归槽任务里，助手报完成，评分器给零分](https://by-luckk.github.io/skydive-robot-harness/#store_tools_in_toolbox)** · 6:03 指令记录出现归位操作，6:17 助手提交 DONE。仿真在第 737 步结束，上限 900 步，得 0 分。日志未单独指出哪件工具没有放对。指令间暂停。 · *GitHub Pages · by-luckk*
+- **[▶ 尝试用三角尺把三块积木推齐](https://by-luckk.github.io/skydive-robot-harness/#align_blocks)** · 目标是用三角尺把三块积木推成整齐的一排，随后机械臂归位。1:37 积木和尺子仍分开，最终发出 STOP，耗尽 200 个仿真步，得 0 分。指令间暂停。 · *GitHub Pages · by-luckk*
 
 <a name="live"></a>
 
@@ -769,9 +773,9 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 <a name="finance"></a>
 
-## 财务与行情 · 26
+## 财务与行情 · 27
 
-[▶ 看本类的 16 条原片](VIDEOS.zh-CN.md#watch-finance) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=finance) · [返回分类](#topics)
+[▶ 看本类的 17 条原片](VIDEOS.zh-CN.md#watch-finance) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=finance) · [返回分类](#topics)
 
 - **[看左边三张收据，填完右边 15 个报销栏位](https://m.blog.naver.com/namjoop2/224516903043)** · 🟢 自述完成<br>作者把咖啡店、书店和出租车的收据放在左边，让助手填写右边的测试表单。助手逐项选择费用类别，填完 15 栏，算出合计 57,200 韩元，按要求点了提交。原文没说有实际报销款到账。<br>Expense form · *Naver Blog · 랜슬롯 (namjoop2)* · [`SD-755`](data/CASES-0751-1000.zh-CN.md#sd-755)
 - **[▶ 用 QuickBooks 录入四笔 ADP 费用并附上原始 PDF](https://www.youtube.com/watch?v=mbeRalPfjo8)** · 🟢 自述完成<br>2:02，Garcia 在审计日志里查单号。3:37，费用单上已附 PDF，基础费、员工处理费、考勤和季报核对费分别为 158、456、96 和 72 美元。4:41 合计 782 美元，指针停在“保存并关闭”上。4:47 回到首页，未展示独立对账。<br>QuickBooks Online · *YouTube · Hector Garcia CPA* · [`SD-247`](data/CASES-0001-0250.zh-CN.md#sd-247)
@@ -791,8 +795,9 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 </details>
 
 <details>
-<summary><strong>记账与审计 · 另 5 条</strong></summary>
+<summary><strong>记账与审计 · 另 6 条</strong></summary>
 
+- **[▶ 口述切换 freee 报表期间，再让助手写损益分析](https://www.youtube.com/watch?v=TWp85G6pMGM&t=160s)** · 🟢 自述完成 · *YouTube · 荒井悠輔* · [`SD-863`](data/CASES-0751-1000.zh-CN.md#sd-863)
 - **[▶ 远程操作 Windows 上的 TKC，导出整套申报表](https://x.com/sabaaji0113/status/2132777120263016641)** · 🟢 自述完成 · *X · sabaaji0113* · [`SD-496`](data/CASES-0251-0500.zh-CN.md#sd-496)
 - **[▶ 查销售合计差错，按分店汇总未收款项](https://x.com/shota7180/status/2133034442231042303)** · 🟢 自述完成 · *X · shota7180* · [`SD-473`](data/CASES-0251-0500.zh-CN.md#sd-473)
 - **[想看 freee 账簿，停在两步验证](https://x.com/araiyusuke_vb/status/2133012861161234537)** · 🔴 遇阻 · *X · araiyusuke\_vb* · [`SD-470`](data/CASES-0251-0500.zh-CN.md#sd-470)
@@ -971,7 +976,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 <a name="research"></a>
 
-## 检索与核实 · 36
+## 检索与核实 · 37
 
 [▶ 看本类的 19 条原片](VIDEOS.zh-CN.md#watch-research) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=research) · [返回分类](#topics)
 
@@ -1010,8 +1015,9 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 </details>
 
 <details>
-<summary><strong>网络检索与比较 · 另 15 条</strong></summary>
+<summary><strong>网络检索与比较 · 另 16 条</strong></summary>
 
+- **[口述调研活动场地](https://note.com/ryota_ai_builder/n/nc8b7f5985f3d)** · ⚪ 结果未明 · *note · リョータ* · [`SD-864`](data/CASES-0751-1000.zh-CN.md#sd-864)
 - **[刚聊完控制和强化学习，顺着话题去找论文](https://liorenyuhang.github.io/skydive-mac-research-workflow/)** · 🟢 自述完成 · *Blog · 刘宇杭* · [`SD-716`](data/CASES-0501-0750.zh-CN.md#sd-716)
 - **[为苏黎世挑选天气模型，预报到年底](https://de.linkedin.com/posts/marie-astrid-langer-91032352_manchmal-testet-man-als-tech-korrespondentin-activity-7538444330391302144-G9lp)** · ⚪ 结果未明 · *LinkedIn · Marie-Astrid Langer* · [`SD-607`](data/CASES-0501-0750.zh-CN.md#sd-607)
 - **[复试发布演示中的天气查询](https://www.reddit.com/r/ChatGPT/comments/1yl10bz/im_pretty_blown_away_by_skydive_in_chatgpt/)** · 🟢 自述完成 · *Reddit · Dacadey · post* · [`SD-601`](data/CASES-0501-0750.zh-CN.md#sd-601)
@@ -1506,7 +1512,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 <a name="testing"></a>
 
-## 测试与排错 · 17
+## 测试与排错 · 19
 
 [▶ 看本类的 9 条原片](VIDEOS.zh-CN.md#watch-testing) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=testing) · [返回分类](#topics)
 
@@ -1514,8 +1520,9 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 - **[▶ 切换设置分类，怎么还停在上一页的滚动位置？](https://x.com/shinshin86/status/2132667225958158672)** · 🟢 自述完成<br>0:53 四组界面建议分列在虚拟主播两边。1:50 浮层指出切换设置类别会保留旧的滚动位置，新页面标题可能已经滑到屏幕外。演示没有测试实际发送或对外连接。<br>AITuber OnAir + Chrome · *X · shinshin86* · [`SD-402`](data/CASES-0251-0500.zh-CN.md#sd-402)
 
 <details>
-<summary><strong>易用性与功能检查 · 另 9 条</strong></summary>
+<summary><strong>易用性与功能检查 · 另 10 条</strong></summary>
 
+- **[测试询价表，核对五项后停在确认页](https://note.com/y_renren115/n/n4b8809d0f362)** · 🟢 自述完成 · *note · Ren · Web×AI駆動戦略* · [`SD-865`](data/CASES-0751-1000.zh-CN.md#sd-865)
 - **[在用户自建的网页应用里找到功能入口](https://www.mactechnews.de/news/article/OpenAI-zeigt-Skydive-Den-ganzen-Mac-per-KI-steuern-schneller-als-jeder-Mensch-190774.html#newscomment1661569)** · 🟢 自述完成 · *MacTechNews · JeDI* · [`SD-784`](data/CASES-0751-1000.zh-CN.md#sd-784)
 - **[逐屏审查开发中的应用，列出修改建议](https://x.com/fado_dev/status/2132803670224036315)** · 🟢 自述完成 · *X · fado\_dev* · [`SD-727`](data/CASES-0501-0750.zh-CN.md#sd-727)
 - **[▶ 试玩新版本，角色阵亡后把改进意见留在输入框里](https://www.youtube.com/watch?v=8V-f9Eka0rM&t=766s)** · 🟢 自述完成 · *YouTube · Alex Finn* · [`SD-539`](data/CASES-0501-0750.zh-CN.md#sd-539)
@@ -1529,8 +1536,9 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 </details>
 
 <details>
-<summary><strong>调试与回归检查 · 另 6 条</strong></summary>
+<summary><strong>调试与回归检查 · 另 7 条</strong></summary>
 
+- **[改长标题后溢出 168 像素，再检查手机和桌面版](https://note.com/y_renren115/n/n4b8809d0f362)** · 🟢 自述完成 · *note · Ren · Web×AI駆動戦略* · [`SD-866`](data/CASES-0751-1000.zh-CN.md#sd-866)
 - **[▶ 查完一个测试报错，把三条条件路径画出来](https://x.com/Atsushi07311/status/2132688399241036231)** · 🟡 部分完成 · *X · Atsushi07311* · [`SD-374`](data/CASES-0251-0500.zh-CN.md#sd-374)
 - **[▶ 本地行情页跑起来了，中间的图表却没加载](https://www.youtube.com/watch?v=nWUYQGX5QF8&t=287s)** · 🟡 部分完成 · *YouTube · GlobalCobots* · [`SD-315`](data/CASES-0251-0500.zh-CN.md#sd-315)
 - **[点完验证按钮，再用独立回执检查提交结果](https://github.com/1510207073/skydive-bridge)** · 🟢 自述完成 · *GitHub · 1510207073* · [`SD-267`](data/CASES-0251-0500.zh-CN.md#sd-267)
@@ -1759,9 +1767,9 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 <a name="robotics"></a>
 
-## 机器人与具身智能 · 36
+## 机器人与具身智能 · 48
 
-[▶ 看本类的 24 条原片](VIDEOS.zh-CN.md#robotics) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=robotics) · [返回分类](#topics)
+[▶ 看本类的 36 条原片](VIDEOS.zh-CN.md#robotics) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=robotics) · [返回分类](#topics)
 
 <table>
 <tr>
@@ -1783,23 +1791,27 @@ X · <code>1:00</code><br>仿真
 </tr>
 </table>
 
-### 真机 · 9
+### 真机 · 13
 
 - **[▶ 把桌上的笔竖着插进笔筒，机械臂再归位](https://x.com/zhoudaquan21/status/2133024259069083917)** · 🟢 自述完成<br>看右栏。0:11 夹爪靠近笔，0:22 把笔带到笔筒上方，0:28.5 显示任务完成、机械臂已归位，计时 28.23 秒。真机通过 PyRUA 的动作接口执行，时间对应这一次完整任务。<br>PyRUA · *X · zhoudaquan21* · [`SD-558`](data/CASES-0501-0750.zh-CN.md#sd-558)
 - **[▶ 两次没夹好，再把纸团从一个盘子移到另一个](https://x.com/xiang_rou67389/status/2132892583198347608)** · 🟢 自述完成<br>作者说只发了一条指令，助手看两路相机，操作六个滑杆，失败两次后重试。0:23 纸团仍在远盘，0:29 夹在两盘之间，0:35 已落到近盘。真机录屏标有 5 倍速。<br>RUA Axis + SO-101 · *X · xiang\_rou67389* · [`SD-559`](data/CASES-0501-0750.zh-CN.md#sd-559)
 - **[▶ 用两条机械臂装圣诞礼盒](https://x.com/nikhilabm/status/2132725993974743377)** · 🟢 自述完成<br>0:53 腕部相机拍到夹爪前的糖果。1:44 两臂伸向系着丝带的盒盖，1:58 盖子已盖上。Nikhil Abraham 说 Skydive 中途还纠正了一次错误。<br>Dual-arm robot · *X · nikhilabm* · [`SD-226`](data/CASES-0001-0250.zh-CN.md#sd-226)
 
 <details>
-<summary><strong>抓取与搬运 · 另 2 条</strong></summary>
+<summary><strong>抓取与搬运 · 另 3 条</strong></summary>
 
+- **[▶ 用头部和腕部画面调整手指，尝试抓住绿色包装](https://www.bilibili.com/video/BV1nwUGzgEHS?t=81)** · 🟡 部分完成 · *Bilibili · 猪百岁儿* · [`SD-868`](data/CASES-0751-1000.zh-CN.md#sd-868)
 - **[▶ 三路相机都开着，右手还是没能抓起黄方块](https://x.com/HaoZhe1451/status/2132894316800647406)** · 🔴 遇阻 · *X · HaoZhe1451* · [`SD-561`](data/CASES-0501-0750.zh-CN.md#sd-561)
 - **[▶ 松开夹爪，让橙色积木落进纸盒](https://x.com/joshgruenstein/status/2132690652102037679)** · 🟢 自述完成 · *X · joshgruenstein* · [`SD-219`](data/CASES-0001-0250.zh-CN.md#sd-219)
 
 </details>
 
 <details>
-<summary><strong>分拣、堆叠与装箱 · 另 1 条</strong></summary>
+<summary><strong>分拣、堆叠与装箱 · 另 4 条</strong></summary>
 
+- **[▶ 从办公室监控和腕部画面指挥 Voxel 分拣垃圾](https://x.com/make_robot_go/status/2133093693548539976)** · 🟡 部分完成 · *X · make\_robot\_go* · [`SD-871`](data/CASES-0751-1000.zh-CN.md#sd-871)
+- **[▶ 通过浏览器把桌上的记号笔放进杯子](https://x.com/coksi_pella/status/2133070779948700012)** · 🟢 自述完成 · *X · coksi\_pella* · [`SD-870`](data/CASES-0751-1000.zh-CN.md#sd-870)
+- **[▶ 三路画面看 Franka 单臂把橙块和蓝块叠上红块](https://www.bilibili.com/video/BV1PYUgz3Evx?t=189)** · 🟢 自述完成 · *Bilibili · 折月\_\_* · [`SD-867`](data/CASES-0751-1000.zh-CN.md#sd-867)
 - **[▶ 看多路相机画面，操作 OpenArmX 双臂抓取并堆叠方块](https://www.bilibili.com/video/BV1nRUTzbEYU)** · 🟢 自述完成 · *Bilibili · ORIBOT原初智能* · [`SD-541`](data/CASES-0501-0750.zh-CN.md#sd-541)
 
 </details>
@@ -1819,7 +1831,7 @@ X · <code>1:00</code><br>仿真
 
 </details>
 
-### 仿真 · 27
+### 仿真 · 35
 
 - **[机械臂移动中，把目标从红蓝两键换成黄绿](https://github.com/Roboparty/skydive-RUA/blob/5e46a81c79d4e45299a443f65b309224b4fd960b/docs/transport.md#development-evidence)** · 🟡 部分完成<br>RoboParty 用自建客户端接入 Skydive。在种子 77 的仿真中，机械臂移动途中接到改口，改按黄、绿两键。8 次决策共用 19.62 秒仿真时间。团队在两套布局和多个版本上共试 9 次，3 次通过，另一次按完黄色就停住了。<br>RUA 0.3 + MuJoCo · *GitHub · RoboParty* · [`SD-840`](data/CASES-0751-1000.zh-CN.md#sd-840) · [仿真回放文件](https://github.com/Roboparty/skydive-RUA/blob/5e46a81c79d4e45299a443f65b309224b4fd960b/docs/steer.mp4)
 - **[▶ 模拟遥控车先开到红球旁，再圈出远处的书架](https://x.com/hm0429/status/2132888993708818762)** · 🟢 自述完成<br>0:37，RoomPilot 里的车停在红球前，界面提示已到目标。接到找书架的指令后，0:56 切到车头视角。1:35 画面圈出了书架，车还停在餐桌旁。<br>RoomPilot · *X · hm0429* · [`SD-803`](data/CASES-0751-1000.zh-CN.md#sd-803)
@@ -1827,8 +1839,10 @@ X · <code>1:00</code><br>仿真
 - **[▶ 装好服务器后，自检报错再重试](https://x.com/YusenTheBot/status/2132692381476753865)** · 🟢 自述完成<br>仿真器提供预设装配动作。0:50 开机自检提示 B 路电源断开，0:54 再检查时两路都已接通。0:59 全部 17 项检查通过，GPU 上线。<br>Robot Use · Server assembly · *X · YusenTheBot* · [`SD-229`](data/CASES-0001-0250.zh-CN.md#sd-229)
 
 <details>
-<summary><strong>抓取与搬运 · 另 5 条</strong></summary>
+<summary><strong>抓取与搬运 · 另 7 条</strong></summary>
 
+- **[▶ 从实体桌面切入仿真，把橙子移到盘子上方](https://x.com/ARXrobotics/status/2132931639974273124)** · 🟡 部分完成 · *X · ARXrobotics* · [`SD-872`](data/CASES-0751-1000.zh-CN.md#sd-872)
+- **[▶ 从遥控界面切到仿真，让两指夹住笔](https://www.bilibili.com/video/BV1iJUTzWEhP?t=2251)** · ⚪ 结果未明 · *Bilibili · 盒子桥* · [`SD-869`](data/CASES-0751-1000.zh-CN.md#sd-869)
 - **[在仿真里用 G1 的双指夹爪提起物体](https://github.com/jinjjm/graspdock#使用-skydive-抓取)** · 🟢 自述完成 · *GitHub · jinjjm* · [`SD-548`](data/CASES-0501-0750.zh-CN.md#sd-548)
 - **[仿真里把瓶子放进箱子，抓取子程序帮上了忙](https://github.com/Roboparty/skydive-RUA#research-context)** · 🟡 部分完成 · *GitHub · RoboParty* · [`SD-413`](data/CASES-0251-0500.zh-CN.md#sd-413)
 - **[三路相机看右臂下降，最后有没有夹住？](https://github.com/Hooraydaydayup/skydive2robot)** · 🟡 部分完成 · *GitHub · Hooraydaydayup* · [`SD-333`](data/CASES-0251-0500.zh-CN.md#sd-333)
@@ -1838,8 +1852,13 @@ X · <code>1:00</code><br>仿真
 </details>
 
 <details>
-<summary><strong>分拣、堆叠与装箱 · 另 10 条</strong></summary>
+<summary><strong>分拣、堆叠与装箱 · 另 15 条</strong></summary>
 
+- **[▶ 随机摆放的物品要全部朝左装箱](https://by-luckk.github.io/skydive-robot-harness/#pack_objects_into_box_random)** · 🟡 部分完成 · *GitHub Pages · by-luckk* · [`SD-877`](data/CASES-0751-1000.zh-CN.md#sd-877)
+- **[▶ 小车放左边，手表放中间，木玩具放右边](https://by-luckk.github.io/skydive-robot-harness/#classify_objects_by_language)** · 🟢 自述完成 · *GitHub Pages · by-luckk* · [`SD-876`](data/CASES-0751-1000.zh-CN.md#sd-876)
+- **[▶ 工具归槽任务里，助手报完成，评分器给零分](https://by-luckk.github.io/skydive-robot-harness/#store_tools_in_toolbox)** · 🔴 遇阻 · *GitHub Pages · by-luckk* · [`SD-875`](data/CASES-0751-1000.zh-CN.md#sd-875)
+- **[▶ 按图找出传送带上的货，再装进篮子](https://by-luckk.github.io/skydive-robot-harness/#pick_from_conveyor_by_image)** · 🔴 遇阻 · *GitHub Pages · by-luckk* · [`SD-874`](data/CASES-0751-1000.zh-CN.md#sd-874)
+- **[▶ 记住传送带第一件物品，等同款再来时抓取](https://by-luckk.github.io/skydive-robot-harness/#match_and_pick_from_conveyor)** · 🟢 自述完成 · *GitHub Pages · by-luckk* · [`SD-873`](data/CASES-0751-1000.zh-CN.md#sd-873)
 - **[用空垫交换两块积木，每搬一次按键确认](https://github.com/by-luckk/skydive-robot-harness/blob/072c5001f63f32ecae0e04af49aff2e846c6b4a0/reference/swap_blocks/turns.csv)** · 🟢 自述完成 · *GitHub · by-luckk* · [`SD-800`](data/CASES-0751-1000.zh-CN.md#sd-800)
 - **[左右臂各取一只碗，依次叠进中间那只](https://github.com/by-luckk/skydive-robot-harness/blob/072c5001f63f32ecae0e04af49aff2e846c6b4a0/reference/stack_bowls/turns.csv)** · 🟢 自述完成 · *GitHub · by-luckk* · [`SD-799`](data/CASES-0751-1000.zh-CN.md#sd-799)
 - **[▶ 只说清理桌面，仿真机械臂把色块放进了筐](https://www.bilibili.com/video/BV1B7UTz9EPV)** · 🟢 自述完成 · *Bilibili · \_拉普拉斯兽\_* · [`SD-638`](data/CASES-0501-0750.zh-CN.md#sd-638)
@@ -1854,8 +1873,9 @@ X · <code>1:00</code><br>仿真
 </details>
 
 <details>
-<summary><strong>工具与机构操作 · 另 8 条</strong></summary>
+<summary><strong>工具与机构操作 · 另 9 条</strong></summary>
 
+- **[▶ 尝试用三角尺把三块积木推齐](https://by-luckk.github.io/skydive-robot-harness/#align_blocks)** · 🔴 遇阻 · *GitHub Pages · by-luckk* · [`SD-878`](data/CASES-0751-1000.zh-CN.md#sd-878)
 - **[让双臂按数字敲按钮，连续九下由程序执行](https://github.com/by-luckk/skydive-robot-harness/blob/072c5001f63f32ecae0e04af49aff2e846c6b4a0/reference/press_by_number/turns.csv)** · 🟢 自述完成 · *GitHub · by-luckk* · [`SD-798`](data/CASES-0751-1000.zh-CN.md#sd-798)
 - **[▶ 用四轮足机器人在仿真里试插工件](https://www.bilibili.com/video/BV1dSUgzbEgo)** · ⚪ 结果未明 · *Bilibili · \_拉普拉斯兽\_* · [`SD-639`](data/CASES-0501-0750.zh-CN.md#sd-639)
 - **[左臂插一根，右臂接手插两根](https://github.com/by-luckk/skydive-robot-harness/blob/072c5001f63f32ecae0e04af49aff2e846c6b4a0/reference/insert_tubes/turns.csv)** · 🟢 自述完成 · *GitHub · by-luckk* · [`SD-568`](data/CASES-0501-0750.zh-CN.md#sd-568)

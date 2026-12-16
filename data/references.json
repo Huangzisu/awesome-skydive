@@ -377,5 +377,34 @@
     "cases": [
       "SD-850"
     ]
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=Fo5z7v7pCNI",
+    "en": "Linden explains the division of work",
+    "zh": "Linden 说明两套工具如何分工",
+    "cases": [
+      "SD-130"
+    ]
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=TWp85G6pMGM&t=87s",
+    "en": "Separate freee demonstration by Arai",
+    "zh": "荒井另一次 freee 演示",
+    "cases": [
+      "SD-470"
+    ]
+  },
+  {
+    "url": "https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/latest/episodes.csv",
+    "en": "Selected runs and scores at review time",
+    "zh": "核验时的回放与评分表",
+    "cases": [
+      "SD-873",
+      "SD-874",
+      "SD-875",
+      "SD-876",
+      "SD-877",
+      "SD-878"
+    ]
   }
 ]

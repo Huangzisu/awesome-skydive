@@ -2,9 +2,9 @@
 
 **[▶ 打开视频筛选器 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh)** · [← 返回案例库](README.zh-CN.md) · **[按场景](#topics)** · [按应用](APPS.zh-CN.md) · [延伸阅读](READING.zh-CN.md) · [English](VIDEOS.md)
 
-**328 条原片** · [YouTube · 119](#youtube) · [B 站 · 47](#bilibili) · [X 短片 · 71](#short) · [X 长视频 · 85](#long) · [文内录屏 · 6](#embedded)
+**341 条原片** · [YouTube · 120](#youtube) · [B 站 · 50](#bilibili) · [X 短片 · 73](#short) · [X 长视频 · 86](#long) · [文内录屏 · 12](#embedded)
 
-[🤖 跨平台机器人演示 · 24](#robotics) · [实时互动](#realtime) · [查图与审查](#find-and-check)
+[🤖 跨平台机器人演示 · 36](#robotics) · [实时互动](#realtime) · [查图与审查](#find-and-check)
 
 YouTube 和 B 站链接有章节时可直达对应操作。X 链接打开原帖，请按片段序号和时间定位。时长为整段原片或所链接分集的长度。点案例编号可读实测结果。
 
@@ -18,13 +18,13 @@ YouTube 和 B 站链接有章节时可直达对应操作。X 链接打开原帖�
 
 **生活服务**<br>[差旅出行 16](#watch-travel) · [购物与退换 9](#watch-shopping) · [餐饮与食谱 6](#watch-food) · [票务与客服 2](#watch-services) · [家庭与照护 1](#watch-care) · [政务与公共服务 3](#watch-civic)
 
-**办公与经营**<br>[沟通与日程 17](#watch-office) · [文档与表单 11](#watch-documents) · [财务与行情 16](#watch-finance) · [销售、广告与招聘 6](#watch-business) · [编辑与发布 9](#watch-publishing) · [房产与建筑 5](#watch-property)
+**办公与经营**<br>[沟通与日程 17](#watch-office) · [文档与表单 11](#watch-documents) · [财务与行情 17](#watch-finance) · [销售、广告与招聘 6](#watch-business) · [编辑与发布 9](#watch-publishing) · [房产与建筑 5](#watch-property)
 
 **学习与研究**<br>[教育学习 6](#watch-education) · [检索与核实 19](#watch-research) · [查图与审片 9](#watch-visual) · [数据分析 17](#watch-data)
 
 **内容创作**<br>[绘图与设计 43](#watch-design) · [照片处理 7](#watch-photo) · [三维与动画 11](#watch-modeling) · [视频制作 41](#watch-media) · [音乐与音频 15](#watch-music) · [直播与播客 9](#watch-streaming)
 
-**技术与设备**<br>[软件开发 6](#watch-development) · [测试与排错 9](#watch-testing) · [多助手协作 14](#watch-agents) · [工程设计与印前 12](#watch-engineering) · [桌面与运维 9](#watch-desktop) · [跨设备与智能家居 10](#watch-devices) · [机器人与具身智能 24](#robotics)
+**技术与设备**<br>[软件开发 6](#watch-development) · [测试与排错 9](#watch-testing) · [多助手协作 14](#watch-agents) · [工程设计与印前 12](#watch-engineering) · [桌面与运维 9](#watch-desktop) · [跨设备与智能家居 10](#watch-devices) · [机器人与具身智能 36](#robotics)
 
 **游戏与运动**<br>[棋牌与解谜 24](#watch-tabletop) · [动作与策略游戏 37](#watch-games) · [体育赛事 2](#watch-sports)
 
@@ -84,14 +84,18 @@ YouTube 和 B 站链接有章节时可直达对应操作。X 链接打开原帖�
 
 <a name="robotics"></a>
 
-## 机器人与具身智能 · 24
+## 机器人与具身智能 · 36
 
 [真机 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=robotics&env=hardware) · [仿真 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=robotics&env=simulation) · [查看机器人案例与结果](README.zh-CN.md#robotics)
 
-### 真机 · 9
+### 真机 · 13
 
 | 时长 | 视频与作者 |
 |---:|---|
+| 1:32 | [▶ 从办公室监控和腕部画面指挥 Voxel 分拣垃圾](https://x.com/make_robot_go/status/2133093693548539976) · 🟡 [部分完成](data/CASES-0751-1000.zh-CN.md#sd-871)<br>X · *make\_robot\_go* |
+| 0:53 | [▶ 通过浏览器把桌上的记号笔放进杯子](https://x.com/coksi_pella/status/2133070779948700012) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-870)<br>X · *coksi\_pella* |
+| 2:53 | [▶ 1:21 用头部和腕部画面调整手指，尝试抓住绿色包装](https://www.bilibili.com/video/BV1nwUGzgEHS?t=81) · 🟡 [部分完成](data/CASES-0751-1000.zh-CN.md#sd-868)<br>Bilibili · *猪百岁儿* |
+| 9:24 | [▶ 3:09 三路画面看 Franka 单臂把橙块和蓝块叠上红块](https://www.bilibili.com/video/BV1PYUgz3Evx?t=189) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-867)<br>Bilibili · *折月\_\_* |
 | 17:12 | [▶ 11:30 借助 iPhone 镜像试飞无人机](https://www.youtube.com/watch?v=LWGo6K3vrM0&t=690s) · 🟡 [部分完成](data/CASES-0501-0750.zh-CN.md#sd-569)<br>YouTube · *Paul J Lipsky* |
 | 0:16 | [▶ 从车库门转向车道，用轮腿机器人看路](https://x.com/taylorhou/status/2132929720824041853) · 🟢 [自述完成](data/CASES-0501-0750.zh-CN.md#sd-563)<br>X · *taylorhou* |
 | 1:07 | [▶ 三路相机都开着，右手还是没能抓起黄方块](https://x.com/HaoZhe1451/status/2132894316800647406) · 🔴 [遇阻](data/CASES-0501-0750.zh-CN.md#sd-561)<br>X · *HaoZhe1451* |
@@ -102,10 +106,18 @@ YouTube 和 B 站链接有章节时可直达对应操作。X 链接打开原帖�
 | 2:00 | [▶ 用两条机械臂装圣诞礼盒](https://x.com/nikhilabm/status/2132725993974743377) · 🟢 [自述完成](data/CASES-0001-0250.zh-CN.md#sd-226)<br>X · *nikhilabm* |
 | 1:06 | [▶ 松开夹爪，让橙色积木落进纸盒](https://x.com/joshgruenstein/status/2132690652102037679) · 🟢 [自述完成](data/CASES-0001-0250.zh-CN.md#sd-219)<br>X · *joshgruenstein* |
 
-### 仿真 · 15
+### 仿真 · 23
 
 | 时长 | 视频与作者 |
 |---:|---|
+| 1:40 | [▶ 尝试用三角尺把三块积木推齐](https://by-luckk.github.io/skydive-robot-harness/#align_blocks) · 🔴 [遇阻](data/CASES-0751-1000.zh-CN.md#sd-878)<br>GitHub Pages · *by-luckk* |
+| 2:48 | [▶ 随机摆放的物品要全部朝左装箱](https://by-luckk.github.io/skydive-robot-harness/#pack_objects_into_box_random) · 🟡 [部分完成](data/CASES-0751-1000.zh-CN.md#sd-877)<br>GitHub Pages · *by-luckk* |
+| 3:59 | [▶ 小车放左边，手表放中间，木玩具放右边](https://by-luckk.github.io/skydive-robot-harness/#classify_objects_by_language) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-876)<br>GitHub Pages · *by-luckk* |
+| 6:18 | [▶ 工具归槽任务里，助手报完成，评分器给零分](https://by-luckk.github.io/skydive-robot-harness/#store_tools_in_toolbox) · 🔴 [遇阻](data/CASES-0751-1000.zh-CN.md#sd-875)<br>GitHub Pages · *by-luckk* |
+| 2:20 | [▶ 按图找出传送带上的货，再装进篮子](https://by-luckk.github.io/skydive-robot-harness/#pick_from_conveyor_by_image) · 🔴 [遇阻](data/CASES-0751-1000.zh-CN.md#sd-874)<br>GitHub Pages · *by-luckk* |
+| 1:29 | [▶ 记住传送带第一件物品，等同款再来时抓取](https://by-luckk.github.io/skydive-robot-harness/#match_and_pick_from_conveyor) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-873)<br>GitHub Pages · *by-luckk* |
+| 0:42 | [▶ 从实体桌面切入仿真，把橙子移到盘子上方](https://x.com/ARXrobotics/status/2132931639974273124) · 🟡 [部分完成](data/CASES-0751-1000.zh-CN.md#sd-872)<br>X · *ARXrobotics* |
+| 40:04 | [▶ 37:31 从遥控界面切到仿真，让两指夹住笔](https://www.bilibili.com/video/BV1iJUTzWEhP?t=2251) · ⚪ [结果未明](data/CASES-0751-1000.zh-CN.md#sd-869)<br>Bilibili · *盒子桥* |
 | 1:40 | [▶ 模拟遥控车先开到红球旁，再圈出远处的书架](https://x.com/hm0429/status/2132888993708818762) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-803)<br>X · *hm0429* |
 | 0:40 | [▶ 用四轮足机器人在仿真里试插工件](https://www.bilibili.com/video/BV1dSUgzbEgo) · ⚪ [结果未明](data/CASES-0501-0750.zh-CN.md#sd-639)<br>Bilibili · *\_拉普拉斯兽\_* |
 | 2:02 | [▶ 只说清理桌面，仿真机械臂把色块放进了筐](https://www.bilibili.com/video/BV1B7UTz9EPV) · 🟢 [自述完成](data/CASES-0501-0750.zh-CN.md#sd-638)<br>Bilibili · *\_拉普拉斯兽\_* |
@@ -684,6 +696,10 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 - [▶ 用 QuickBooks 录入四笔 ADP 费用并附上原始 PDF](https://www.youtube.com/watch?v=mbeRalPfjo8) · QuickBooks Online · 🟢 自述完成 · [`SD-247`](data/CASES-0001-0250.zh-CN.md#sd-247)
 
+### [荒井悠輔](https://www.youtube.com/watch?v=TWp85G6pMGM) · 5:37
+
+- [▶ 2:40　口述切换 freee 报表期间，再让助手写损益分析](https://www.youtube.com/watch?v=TWp85G6pMGM&t=160s) · freee · 🟢 自述完成 · [`SD-863`](data/CASES-0751-1000.zh-CN.md#sd-863)
+
 ### [Taha El Harti · Making AI Useful](https://www.youtube.com/watch?v=9FVsNFxLh-E) · 6:00
 
 - [▶ 3:16　等封面时切到 Skool，口述一条社区回复](https://www.youtube.com/watch?v=9FVsNFxLh-E&t=196s) · Higgsfield + Skool · 🟡 部分完成 · [`SD-628`](data/CASES-0501-0750.zh-CN.md#sd-628)
@@ -819,6 +835,9 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 | 7:46 | [▶ 1:32 把网页上的产品截图放进邮件](https://www.bilibili.com/video/BV1HDUTzwE7p?t=92) · [`SD-271`](data/CASES-0251-0500.zh-CN.md#sd-271)<br>[▶ 4:17 查一周天气，做图导出 PDF，再标出指定日期](https://www.bilibili.com/video/BV1HDUTzwE7p?t=257) · [`SD-272`](data/CASES-0251-0500.zh-CN.md#sd-272)<br>*Rico的AI搞钱指南* · [沟通与日程](README.zh-CN.md#office) · [数据分析](README.zh-CN.md#data) |
 | 16:30 | [▶ 通过 iPhone 镜像玩金铲铲](https://www.bilibili.com/video/BV15FUKz7EZs) · [`SD-193`](data/CASES-0001-0250.zh-CN.md#sd-193)<br>[▶ 从制作封面、整理素材到上传视频并填标题与简介](https://www.bilibili.com/video/BV15FUKz7EZs) · [`SD-838`](data/CASES-0751-1000.zh-CN.md#sd-838)<br>*DK弥彦* · [动作与策略游戏](README.zh-CN.md#games) · [视频制作](README.zh-CN.md#media) |
 | 16:15 | [▶ 代刷《蔚蓝档案》日常](https://www.bilibili.com/video/BV1xqUNzAEUB) · [`SD-190`](data/CASES-0001-0250.zh-CN.md#sd-190)<br>[▶ 游戏录屏没开声音，改用小框显示口令](https://www.bilibili.com/video/BV1xqUNzAEUB) · [`SD-837`](data/CASES-0751-1000.zh-CN.md#sd-837)<br>*超绝最可爱白蓝酱* · [动作与策略游戏](README.zh-CN.md#games) · [听写与翻译](README.zh-CN.md#voice) |
+| 40:04 | [▶ 37:31 从遥控界面切到仿真，让两指夹住笔](https://www.bilibili.com/video/BV1iJUTzWEhP?t=2251) · [`SD-869`](data/CASES-0751-1000.zh-CN.md#sd-869)<br>*盒子桥* · [机器人与具身智能](README.zh-CN.md#robotics) |
+| 2:53 | [▶ 1:21 用头部和腕部画面调整手指，尝试抓住绿色包装](https://www.bilibili.com/video/BV1nwUGzgEHS?t=81) · [`SD-868`](data/CASES-0751-1000.zh-CN.md#sd-868)<br>*猪百岁儿* · [机器人与具身智能](README.zh-CN.md#robotics) |
+| 9:24 | [▶ 3:09 三路画面看 Franka 单臂把橙块和蓝块叠上红块](https://www.bilibili.com/video/BV1PYUgz3Evx?t=189) · [`SD-867`](data/CASES-0751-1000.zh-CN.md#sd-867)<br>*折月\_\_* · [机器人与具身智能](README.zh-CN.md#robotics) |
 | 7:51 | [▶ 边打《杀戮尖塔 2》边接话回应吐槽](https://www.bilibili.com/video/BV1xym2z1ETr) · [`SD-848`](data/CASES-0751-1000.zh-CN.md#sd-848)<br>*JyuLab* · [棋牌与解谜](README.zh-CN.md#tabletop) |
 | 3:34 | [▶ 试玩开发者自己的 P0NIC，遇到攻击就回溯时间](https://www.bilibili.com/video/BV1cYUMzYE2Q) · [`SD-735`](data/CASES-0501-0750.zh-CN.md#sd-735)<br>*BenignX* · [动作与策略游戏](README.zh-CN.md#games) |
 | 1:01 | [▶ 读讲稿读到一半，把第一条重点连同出处记进 Tormie](https://www.bilibili.com/video/BV1qsU3zvE1L) · [`SD-734`](data/CASES-0501-0750.zh-CN.md#sd-734)<br>*cubxxw* · [多任务与接管](README.zh-CN.md#multitasking) |
@@ -874,6 +893,12 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 | 0:26 | [▶ 同一段素材加美颜，核对 14 项结果](https://m.weibo.cn/2/detail/5376679832979431)<br>*小王同学\_DrEV* · [`SD-648`](data/CASES-0501-0750.zh-CN.md#sd-648) · [视频制作](README.zh-CN.md#media) |
 | 3:18 | [▶ 直播中发帖早了一步，下一版才补上股票代码](https://finance.yahoo.com/video/openais-skydive-wows-users-watch-the-yf-demo-212301839.html)<br>*Deirdre Bosa* · [`SD-696`](data/CASES-0501-0750.zh-CN.md#sd-696) · [多任务与接管](README.zh-CN.md#multitasking) |
 | 1:15 | [▶ 先查自己这台 MacBook 的配置，再把网上报价做成网页](https://kr.linkedin.com/posts/kjh941213_openai-skydive-aiagent-activity-7538444710021898240-RB7C)<br>*Jaehyun KIM* · [`SD-746`](data/CASES-0501-0750.zh-CN.md#sd-746) · [购物与退换](README.zh-CN.md#shopping) |
+| 1:29 | [▶ 记住传送带第一件物品，等同款再来时抓取](https://by-luckk.github.io/skydive-robot-harness/#match_and_pick_from_conveyor)<br>*by-luckk* · [`SD-873`](data/CASES-0751-1000.zh-CN.md#sd-873) · [机器人与具身智能](README.zh-CN.md#robotics) |
+| 2:20 | [▶ 按图找出传送带上的货，再装进篮子](https://by-luckk.github.io/skydive-robot-harness/#pick_from_conveyor_by_image)<br>*by-luckk* · [`SD-874`](data/CASES-0751-1000.zh-CN.md#sd-874) · [机器人与具身智能](README.zh-CN.md#robotics) |
+| 6:18 | [▶ 工具归槽任务里，助手报完成，评分器给零分](https://by-luckk.github.io/skydive-robot-harness/#store_tools_in_toolbox)<br>*by-luckk* · [`SD-875`](data/CASES-0751-1000.zh-CN.md#sd-875) · [机器人与具身智能](README.zh-CN.md#robotics) |
+| 3:59 | [▶ 小车放左边，手表放中间，木玩具放右边](https://by-luckk.github.io/skydive-robot-harness/#classify_objects_by_language)<br>*by-luckk* · [`SD-876`](data/CASES-0751-1000.zh-CN.md#sd-876) · [机器人与具身智能](README.zh-CN.md#robotics) |
+| 2:48 | [▶ 随机摆放的物品要全部朝左装箱](https://by-luckk.github.io/skydive-robot-harness/#pack_objects_into_box_random)<br>*by-luckk* · [`SD-877`](data/CASES-0751-1000.zh-CN.md#sd-877) · [机器人与具身智能](README.zh-CN.md#robotics) |
+| 1:40 | [▶ 尝试用三角尺把三块积木推齐](https://by-luckk.github.io/skydive-robot-harness/#align_blocks)<br>*by-luckk* · [`SD-878`](data/CASES-0751-1000.zh-CN.md#sd-878) · [机器人与具身智能](README.zh-CN.md#robotics) |
 
 <a name="short"></a>
 
@@ -926,6 +951,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 | 0:40 | [▶ 0:15 用四种手势控制 B 站播放器](https://x.com/AlchainHust/status/2132725733269348396) · [`SD-547`](data/CASES-0501-0750.zh-CN.md#sd-547)<br>*AlchainHust* · [实时响应](README.zh-CN.md#live) |
 | 0:42 | [▶ 把 ChatGPT 的建议带到 GitHub 修改文件](https://x.com/mustafaergisi/status/2132631802858856933)<br>*mustafaergisi* · [`SD-134`](data/CASES-0001-0250.zh-CN.md#sd-134) · [多助手协作](README.zh-CN.md#agents) |
 | 0:42 | [▶ 一边看别人直播用 Skydive，一边让自己的助手写弹幕](https://x.com/argofowl/status/2132587383703117961)<br>*argofowl* · [`SD-327`](data/CASES-0251-0500.zh-CN.md#sd-327) · [直播与播客](README.zh-CN.md#streaming) |
+| 0:42 | [▶ 从实体桌面切入仿真，把橙子移到盘子上方](https://x.com/ARXrobotics/status/2132931639974273124)<br>*ARXrobotics* · [`SD-872`](data/CASES-0751-1000.zh-CN.md#sd-872) · [机器人与具身智能](README.zh-CN.md#robotics) |
 | 0:44 | [▶ 看提示后换题并给排除格打叉](https://x.com/watakushi_ame/status/2132628930507280860)<br>*watakushi\_ame* · [`SD-124`](data/CASES-0001-0250.zh-CN.md#sd-124) · [棋牌与解谜](README.zh-CN.md#tabletop) |
 | 0:45 | [▶ 玩过一轮游戏，还记得给说“嗯”的人贴标签](https://x.com/altryne/status/2132623111292145728)<br>*altryne* · [`SD-001`](data/CASES-0001-0250.zh-CN.md#sd-001) · [实时响应](README.zh-CN.md#live) |
 | 0:45 | [▶ 在游戏录像中找出险些失误的瞬间，剪成集锦](https://x.com/jxnlco/status/2132916897314488359)<br>*jxnlco* · [`SD-532`](data/CASES-0501-0750.zh-CN.md#sd-532) · [视频制作](README.zh-CN.md#media) |
@@ -942,6 +968,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 | 0:52 | [▶ 从底鼓开始编节拍，打开钢琴卷帘加音符](https://x.com/stefan_rem/status/2132625650066641139)<br>*stefan\_rem* · [`SD-373`](data/CASES-0251-0500.zh-CN.md#sd-373) · [音乐与音频](README.zh-CN.md#music) |
 | 0:53 | [▶ 从下载目录找素材并剪辑导出](https://x.com/Ishansharma7390/status/2132717848091132293)<br>*Ishansharma7390* · [`SD-021`](data/CASES-0001-0250.zh-CN.md#sd-021) · [视频制作](README.zh-CN.md#media) |
 | 0:53 | [▶ 把同一个通学主题做成低、中、高年级三版教材](https://x.com/lnest_p/status/2132653494448631857)<br>*lnest\_p* · 第 1 段 · [`SD-412`](data/CASES-0251-0500.zh-CN.md#sd-412) · [教育学习](README.zh-CN.md#education) |
+| 0:53 | [▶ 通过浏览器把桌上的记号笔放进杯子](https://x.com/coksi_pella/status/2133070779948700012)<br>*coksi\_pella* · [`SD-870`](data/CASES-0751-1000.zh-CN.md#sd-870) · [机器人与具身智能](README.zh-CN.md#robotics) |
 | 0:54 | [▶ 0:06 助手在客厅搭虚拟积木，人伸手把塔推倒](https://x.com/h4nkdog/status/2132846356817485995) · [`SD-417`](data/CASES-0251-0500.zh-CN.md#sd-417)<br>[▶ 0:22 同一盘棋，人戴头显捏棋子，助手在 Mac 上点格子](https://x.com/h4nkdog/status/2132846356817485995) · [`SD-418`](data/CASES-0251-0500.zh-CN.md#sd-418)<br>[▶ 0:39 把二维点击变成客厅圣诞树上的虚拟挂饰](https://x.com/h4nkdog/status/2132846356817485995) · [`SD-419`](data/CASES-0251-0500.zh-CN.md#sd-419)<br>[▶ 0:44 在客厅里用虚拟积木变魔术](https://x.com/h4nkdog/status/2132846356817485995) · [`SD-485`](data/CASES-0251-0500.zh-CN.md#sd-485)<br>*h4nkdog* · [实时响应](README.zh-CN.md#live) · [棋牌与解谜](README.zh-CN.md#tabletop) |
 | 0:55 | [▶ 从单据录入费用](https://x.com/posi_posi8/status/2132684845482655897)<br>*posi\_posi8* · [`SD-035`](data/CASES-0001-0250.zh-CN.md#sd-035) · [财务与行情](README.zh-CN.md#finance) |
 | 0:58 | [▶ 把屏幕上的回复读出来](https://x.com/BenjaminBadejo/status/2132640651036512478)<br>*BenjaminBadejo* · [`SD-140`](data/CASES-0001-0250.zh-CN.md#sd-140) · [辅助功能](README.zh-CN.md#accessibility) |
@@ -1144,6 +1171,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 | 1:10 | [▶ 把绿块叠在红块上](https://x.com/PLUS_W8VE/status/2132810554477867477)<br>*PLUS\_W8VE* · 第 1 段 · [`SD-231`](data/CASES-0001-0250.zh-CN.md#sd-231) |
 | 1:11 | [▶ 把桌上的笔竖着插进笔筒，机械臂再归位](https://x.com/zhoudaquan21/status/2133024259069083917)<br>*zhoudaquan21* · [`SD-558`](data/CASES-0501-0750.zh-CN.md#sd-558) |
 | 1:28 | [▶ 把杯子放在杯垫中央](https://x.com/PLUS_W8VE/status/2132810554477867477)<br>*PLUS\_W8VE* · 第 2 段 · [`SD-232`](data/CASES-0001-0250.zh-CN.md#sd-232) |
+| 1:32 | [▶ 从办公室监控和腕部画面指挥 Voxel 分拣垃圾](https://x.com/make_robot_go/status/2133093693548539976)<br>*make\_robot\_go* · [`SD-871`](data/CASES-0751-1000.zh-CN.md#sd-871) |
 | 1:40 | [▶ 模拟遥控车先开到红球旁，再圈出远处的书架](https://x.com/hm0429/status/2132888993708818762)<br>*hm0429* · [`SD-803`](data/CASES-0751-1000.zh-CN.md#sd-803) |
 | 1:56 | [▶ 挑出圆柱，放进棕色盒子](https://x.com/aravindr93/status/2132662449820336511) · [`SD-234`](data/CASES-0001-0250.zh-CN.md#sd-234)<br>[▶ 0:52 仿真机械臂夹住红块后，临时改口要黄色](https://x.com/aravindr93/status/2132662449820336511) · [`SD-228`](data/CASES-0001-0250.zh-CN.md#sd-228)<br>*aravindr93* |
 | 2:00 | [▶ 用两条机械臂装圣诞礼盒](https://x.com/nikhilabm/status/2132725993974743377)<br>*nikhilabm* · [`SD-226`](data/CASES-0001-0250.zh-CN.md#sd-226) |
@@ -1424,12 +1452,13 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 <a name="watch-finance"></a>
 
-## 财务与行情 · 16
+## 财务与行情 · 17
 
 [筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=finance) · [本类全部案例和结果](README.zh-CN.md#finance) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
+| 5:37 | [▶ 2:40 口述切换 freee 报表期间，再让助手写损益分析](https://www.youtube.com/watch?v=TWp85G6pMGM&t=160s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-863)<br>YouTube · *荒井悠輔* |
 | 21:08 | [▶ 2:27 在 Sheets 分析营收，再到 Docs 写经营计划](https://www.youtube.com/watch?v=5lp-J5XDZ9w&t=147s) · 🟡 [部分完成](data/CASES-0501-0750.zh-CN.md#sd-726)<br>YouTube · *코드팩토리* |
 | 10:09 | [▶ 输错银行网址后自行纠正，核对三家日元现钞卖出价](https://www.youtube.com/watch?v=Ny5PicSTNOs) · [原文](https://www.techrabbit.biz/50922/) · 🟢 [自述完成](data/CASES-0501-0750.zh-CN.md#sd-585)<br>YouTube · *科技兔* |
 | 1:06 | [▶ 远程操作 Windows 上的 TKC，导出整套申报表](https://x.com/sabaaji0113/status/2132777120263016641) · 🟢 [自述完成](data/CASES-0251-0500.zh-CN.md#sd-496)<br>X · *sabaaji0113* |

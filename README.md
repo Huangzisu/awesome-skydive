@@ -4,7 +4,7 @@
 
 Community examples of [OpenAI Skydive](https://openai.com/index/meet-skydive/). Browse original demos and firsthand accounts by app, task and outcome. See where people stepped in and what happened next.
 
-**[862 cases](#topics)** · **[328 videos](VIDEOS.md)** · **[38 reads](READING.md)** · [33 failures](#blocked) · [Latest](data/CASES-0751-1000.md) · [🤖 Robotics](#robotics) · [🔎 Visual review](#find-and-check)
+**[878 cases](#topics)** · **[341 videos](VIDEOS.md)** · **[38 reads](READING.md)** · [36 failures](#blocked) · [Latest](data/CASES-0751-1000.md) · [🤖 Robotics](#robotics) · [🔎 Visual review](#find-and-check)
 
 <table>
 <tr>
@@ -55,13 +55,13 @@ Counts show cases by main goal. Open a title for the source or a case ID for the
 
 **Daily life**<br>[Travel 22](#travel) · [Shopping 18](#shopping) · [Food and dining 11](#food) · [Tickets and support 10](#services) · [Family and care 5](#care) · [Public services 5](#civic)
 
-**Work**<br>[Mail and meetings 39](#office) · [Documents and forms 20](#documents) · [Finance 26](#finance) · [Sales, ads and hiring 10](#business) · [Writing and publishing 29](#publishing) · [Property and construction 10](#property)
+**Work**<br>[Mail and meetings 39](#office) · [Documents and forms 20](#documents) · [Finance 27](#finance) · [Sales, ads and hiring 10](#business) · [Writing and publishing 29](#publishing) · [Property and construction 10](#property)
 
-**Learning and research**<br>[Education 10](#education) · [Research 36](#research) · [Visual search and review 12](#visual) · [Data analysis 25](#data)
+**Learning and research**<br>[Education 10](#education) · [Research 37](#research) · [Visual search and review 12](#visual) · [Data analysis 25](#data)
 
 **Creative work**<br>[Drawing and design 64](#design) · [Photo editing 16](#photo) · [3D and animation 20](#modeling) · [Video production 57](#media) · [Music and audio 22](#music) · [Streaming and podcasts 11](#streaming)
 
-**Tech**<br>[Development 14](#development) · [Testing and debugging 17](#testing) · [AI collaboration 20](#agents) · [Engineering and print 17](#engineering) · [Desktop and IT 40](#desktop) · [Connected devices 24](#devices) · [Robotics & Embodied AI 36](#robotics)
+**Tech**<br>[Development 14](#development) · [Testing and debugging 19](#testing) · [AI collaboration 20](#agents) · [Engineering and print 17](#engineering) · [Desktop and IT 40](#desktop) · [Connected devices 24](#devices) · [Robotics & Embodied AI 48](#robotics)
 
 **Games and sport**<br>[Boards and puzzles 33](#tabletop) · [Action and strategy 63](#games) · [Sports 4](#sports)
 
@@ -81,10 +81,11 @@ Counts show cases by main goal. Open a title for the source or a case ID for the
 | [Real estate](#property) | **[▶ YouTube · 6:36](https://www.youtube.com/watch?v=y3-hv8zXMJg&t=396s)**　A property search in Hakata returns 139 listings. The first listing reaches a PDF export dialog. |
 
 <details>
-<summary><strong>Explore 10 more work examples</strong></summary>
+<summary><strong>Explore 11 more work examples</strong></summary>
 
 | Workflow | What happened |
 |---|---|
+| [Monthly reporting](#finance) | **[▶ YouTube · 2:40](https://www.youtube.com/watch?v=TWp85G6pMGM&t=160s)**　Tax accountant Yusuke Arai handles sign-in and asks for a memo on monthly profit and loss in freee. He uses no client records. |
 | [Drafting](#property) | **[▶ X · 0:43](https://x.com/akionionio/status/2133023877047767311)**　A canopy appears in a FreeCAD house model after the window is widened. |
 | [Registration](#civic) | **[▶ YouTube · 3:12](https://www.youtube.com/watch?v=wO_1vvuKN6U&t=192s)**　Korea’s Hometax portal lists the link for sole proprietors. The demo shows no completed filing. |
 | [Retail](#data) | **[▶ YouTube · 17:59](https://www.youtube.com/watch?v=UGqArZ2VbOo&t=1079s)**　A cosmetics sales demo shows two charts in Google Sheets, one by salesperson and one by category. |
@@ -208,7 +209,7 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 - **[Track a base collapse across two clocks](https://github.com/anneheartrecord/skydive-eval/tree/main/littlewargame)** · In a single match against the default computer, the public frames show population falling from 29 to 13 as gold rises from 115 to 630. The defeat screen appears at 8:03 in the recording and 7:28 in game time. · *GitHub · anneheartrecord*
 - **[▶ Question a move, then ask for maximum speed](https://www.youtube.com/watch?v=h9cjkIrU-CA&t=401s)** · At 7:24 JM challenges a move near a 3. At 7:39 he asks for full speed. At 8:04 he says the game is lost and then calls a stop. The sequence does not establish why it lost. · *YouTube · JM*
 - **[Return from a phone call and lose microphone input](https://substack.com/@danielsemperepico/note/c-413506002)** · The author reports that his AirPods switched back to his Mac after a call but Skydive stopped registering his speech. The note does not establish which part of the audio path caused it or how to reproduce it. · *Substack · Daniel Sempere Pico*
-- **[Try to open the ledger in freee](https://x.com/araiyusuke_vb/status/2133012861161234537)** · The user asked to see the books in freee. They say Skydive tried to sign in and stopped at two-step verification. Later access to the ledger is unconfirmed. · *X · araiyusuke\_vb*
+- **[Try to open the ledger in freee](https://x.com/araiyusuke_vb/status/2133012861161234537)** · Arai reports that an attempt to open the books stopped at two-step verification. The post does not confirm access in that session. A separate demonstration covers monthly analysis after a manual login. · *X · araiyusuke\_vb*
 - **[Record the agent while it works](https://x.com/toecheese/status/2132786289720377563)** · The creator says that trying to record Skydive’s actions on a Mac brought up a connection error and halted progress. Whether recording permissions played a role remains unclear. · *X · toecheese*
 - **[Switch back to the laptop display when clicks stop working](https://github.com/openai/codex/issues/68242)** · With a DisplayLink dock connected, a Mac user saw repeated recording prompts and twice lost mouse clicks while the screen kept updating. Disabling DisplayLink brought back the laptop display, but clicks still failed. Both incidents required a forced restart. The cause remains unconfirmed. · *GitHub · bengreen927*
 - **[End a livestream after an outside map lookup](https://x.com/ValsAI/status/2132739861560078708)** · Vals AI says Skydive looked up the Minecraft world seed on Chunkbase. A researcher watching on a phone saw the player heading for the stronghold and the team stopped the run. The post leaves the original rules and the agent’s intent unclear. · *X · ValsAI*
@@ -223,6 +224,9 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 - **[Nearby chatter stops an action in progress](https://x.com/Atsushi07311/status/2132690355070054461)** · In a follow-up to a debugging test, the author says Skydive took nearby conversation as an instruction and stopped. The author considered changing a focus setting but gave no retest result. · *X · Atsushi07311*
 - **[▶ Stop a tic-tac-toe game and challenge the second move](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=1281s)** · At 21:22 the board shows a diagonal of three circles. At 21:33 Theo stops Skydive and questions a move in the lower right. He later blames the second move. That explanation was not independently assessed. · *YouTube · Theo - t3․gg*
 - **[▶ Pause a session and try to change the model speed](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=477s)** · Theo asks for a faster setting during a game. He pauses Skydive and tries the setting himself, then reports that he cannot change model speed. The transcript does not establish the reason or any change to mouse speed. · *YouTube · Theo - t3․gg*
+- **[▶ Match a picture, pick from the belt and load a basket](https://by-luckk.github.io/skydive-robot-harness/#pick_from_conveyor_by_image)** · The task requires lifting the basket over 8 cm, matching a pictured item and putting it inside. The 14th command is STOP. RoboDojo recorded 0 points at the 700-step limit. Simulation pauses between commands. · *GitHub Pages · by-luckk*
+- **[▶ Return tools to fitted slots, then check the score against DONE](https://by-luckk.github.io/skydive-robot-harness/#store_tools_in_toolbox)** · At 6:03 the log records a return command. At 6:17 the agent declares DONE. The simulator ends at step 737 of 900 with zero points. The log does not isolate which placement failed. Physics pauses between commands. · *GitHub Pages · by-luckk*
+- **[▶ Use a set square to line up three blocks](https://by-luckk.github.io/skydive-robot-harness/#align_blocks)** · The task calls for an aligned row followed by an arm reset. At 1:37 the three blocks are still separated from the square. The run ends with STOP at the 200-step limit and earns zero. Simulation pauses between commands. · *GitHub Pages · by-luckk*
 
 <a name="live"></a>
 
@@ -769,9 +773,9 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 
 <a name="finance"></a>
 
-## Finance · 26
+## Finance · 27
 
-[▶ Watch 16 videos](VIDEOS.md#watch-finance) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=finance) · [All categories](#topics)
+[▶ Watch 17 videos](VIDEOS.md#watch-finance) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=finance) · [All categories](#topics)
 
 - **[Transfer three receipts into fifteen expense fields](https://m.blog.naver.com/namjoop2/224516903043)** · 🟢 Reported done<br>The author put café, bookstore and taxi receipts to the left of a test form. They report that Skydive chose categories from dropdowns, filled fifteen fields, totaled ₩57,200 and clicked Submit as requested. The post does not establish a reimbursement.<br>Expense form · *Naver Blog · 랜슬롯 (namjoop2)* · [`SD-755`](data/CASES-0751-1000.md#sd-755)
 - **[▶ Enter four ADP charges and attach the PDF in QuickBooks](https://www.youtube.com/watch?v=mbeRalPfjo8)** · 🟢 Reported done<br>At 2:02 Garcia searches the audit log for the bill reference. At 3:37 the expense shows an attached PDF and four charges of $158, $456, $96 and $72. At 4:41 the total is $782 and the pointer is on Save and close. The home page returns at 4:47. No independent reconciliation is shown.<br>QuickBooks Online · *YouTube · Hector Garcia CPA* · [`SD-247`](data/CASES-0001-0250.md#sd-247)
@@ -791,8 +795,9 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 </details>
 
 <details>
-<summary><strong>Accounting and audits · 5 more</strong></summary>
+<summary><strong>Accounting and audits · 6 more</strong></summary>
 
+- **[▶ Turn a monthly profit and loss table into an analysis memo](https://www.youtube.com/watch?v=TWp85G6pMGM&t=160s)** · 🟢 Reported done · *YouTube · 荒井悠輔* · [`SD-863`](data/CASES-0751-1000.md#sd-863)
 - **[▶ Export a tax return packet from a remote Windows PC](https://x.com/sabaaji0113/status/2132777120263016641)** · 🟢 Reported done · *X · sabaaji0113* · [`SD-496`](data/CASES-0251-0500.md#sd-496)
 - **[▶ Fix a sales total and summarize unpaid items by branch](https://x.com/shota7180/status/2133034442231042303)** · 🟢 Reported done · *X · shota7180* · [`SD-473`](data/CASES-0251-0500.md#sd-473)
 - **[Try to open the ledger in freee](https://x.com/araiyusuke_vb/status/2133012861161234537)** · 🔴 Blocked · *X · araiyusuke\_vb* · [`SD-470`](data/CASES-0251-0500.md#sd-470)
@@ -971,7 +976,7 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 
 <a name="research"></a>
 
-## Research · 36
+## Research · 37
 
 [▶ Watch 19 videos](VIDEOS.md#watch-research) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=research) · [All categories](#topics)
 
@@ -1010,8 +1015,9 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 </details>
 
 <details>
-<summary><strong>Web research and comparisons · 15 more</strong></summary>
+<summary><strong>Web research and comparisons · 16 more</strong></summary>
 
+- **[Research event venues by voice](https://note.com/ryota_ai_builder/n/nc8b7f5985f3d)** · ⚪ Unclear · *note · リョータ* · [`SD-864`](data/CASES-0751-1000.md#sd-864)
 - **[Turn a discussion about control methods into a paper search](https://liorenyuhang.github.io/skydive-mac-research-workflow/)** · 🟢 Reported done · *Blog · 刘宇杭* · [`SD-716`](data/CASES-0501-0750.md#sd-716)
 - **[Ask for a Zürich forecast through year-end](https://de.linkedin.com/posts/marie-astrid-langer-91032352_manchmal-testet-man-als-tech-korrespondentin-activity-7538444330391302144-G9lp)** · ⚪ Unclear · *LinkedIn · Marie-Astrid Langer* · [`SD-607`](data/CASES-0501-0750.md#sd-607)
 - **[Repeat the launch demo’s weather lookup](https://www.reddit.com/r/ChatGPT/comments/1yl10bz/im_pretty_blown_away_by_skydive_in_chatgpt/)** · 🟢 Reported done · *Reddit · Dacadey · post* · [`SD-601`](data/CASES-0501-0750.md#sd-601)
@@ -1506,7 +1512,7 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 
 <a name="testing"></a>
 
-## Testing and debugging · 17
+## Testing and debugging · 19
 
 [▶ Watch 9 videos](VIDEOS.md#watch-testing) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=testing) · [All categories](#topics)
 
@@ -1514,8 +1520,9 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 - **[▶ Notice the old scroll position after switching settings](https://x.com/shinshin86/status/2132667225958158672)** · 🟢 Reported done<br>At 0:53 four groups of UI notes flank the virtual presenter. At 1:50 an overlay flags that changing categories can leave the new page scrolled past its heading. The walkthrough does not test sending messages or connecting to a live service.<br>AITuber OnAir + Chrome · *X · shinshin86* · [`SD-402`](data/CASES-0251-0500.md#sd-402)
 
 <details>
-<summary><strong>Usability and app checks · 9 more</strong></summary>
+<summary><strong>Usability and app checks · 10 more</strong></summary>
 
+- **[Check five quote-request fields and stop at the preview](https://note.com/y_renren115/n/n4b8809d0f362)** · 🟢 Reported done · *note · Ren · Web×AI駆動戦略* · [`SD-865`](data/CASES-0751-1000.md#sd-865)
 - **[Find controls in a web app built by the tester](https://www.mactechnews.de/news/article/OpenAI-zeigt-Skydive-Den-ganzen-Mac-per-KI-steuern-schneller-als-jeder-Mensch-190774.html#newscomment1661569)** · 🟢 Reported done · *MacTechNews · JeDI* · [`SD-784`](data/CASES-0751-1000.md#sd-784)
 - **[Review every screen in an app under development](https://x.com/fado_dev/status/2132803670224036315)** · 🟢 Reported done · *X · fado\_dev* · [`SD-727`](data/CASES-0501-0750.md#sd-727)
 - **[▶ Playtest a game and leave feedback in an unsent draft](https://www.youtube.com/watch?v=8V-f9Eka0rM&t=766s)** · 🟢 Reported done · *YouTube · Alex Finn* · [`SD-539`](data/CASES-0501-0750.md#sd-539)
@@ -1529,8 +1536,9 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 </details>
 
 <details>
-<summary><strong>Debugging and regression checks · 6 more</strong></summary>
+<summary><strong>Debugging and regression checks · 7 more</strong></summary>
 
+- **[Catch a heading that spills off a phone screen and retest the fix](https://note.com/y_renren115/n/n4b8809d0f362)** · 🟢 Reported done · *note · Ren · Web×AI駆動戦略* · [`SD-866`](data/CASES-0751-1000.md#sd-866)
 - **[▶ Sketch three paths through a test error](https://x.com/Atsushi07311/status/2132688399241036231)** · 🟡 Partial · *X · Atsushi07311* · [`SD-374`](data/CASES-0251-0500.md#sd-374)
 - **[▶ Check that the chart in a local market page actually loads](https://www.youtube.com/watch?v=nWUYQGX5QF8&t=287s)** · 🟡 Partial · *YouTube · GlobalCobots* · [`SD-315`](data/CASES-0251-0500.md#sd-315)
 - **[Verify a form submission against a separate receipt](https://github.com/1510207073/skydive-bridge)** · 🟢 Reported done · *GitHub · 1510207073* · [`SD-267`](data/CASES-0251-0500.md#sd-267)
@@ -1759,9 +1767,9 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 
 <a name="robotics"></a>
 
-## Robotics & Embodied AI · 36
+## Robotics & Embodied AI · 48
 
-[▶ Watch 24 videos](VIDEOS.md#robotics) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=robotics) · [All categories](#topics)
+[▶ Watch 36 videos](VIDEOS.md#robotics) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=robotics) · [All categories](#topics)
 
 <table>
 <tr>
@@ -1783,23 +1791,27 @@ X · <code>1:00</code><br>Simulation
 </tr>
 </table>
 
-### Real robots · 9
+### Real robots · 13
 
 - **[▶ Stand a pen in a holder and return the arm home](https://x.com/zhoudaquan21/status/2133024259069083917)** · 🟢 Reported done<br>Watch the right column. The gripper approaches the pen at 0:11 and brings it over the holder at 0:22. By 0:28.5 the display reports success with the arm back home. The 28.23 s timer covers this one hardware run using PyRUA movement primitives.<br>PyRUA · *X · zhoudaquan21* · [`SD-558`](data/CASES-0501-0750.md#sd-558)
 - **[▶ Move a paper ball between dishes after two misses](https://x.com/xiang_rou67389/status/2132892583198347608)** · 🟢 Reported done<br>The creator reports one instruction, two camera views, six sliders and two failed attempts. At 0:23 the ball is still in the far dish. At 0:29 the SO-101 holds it between the dishes. By 0:35 it is in the nearer dish. The recording runs at 5×.<br>RUA Axis + SO-101 · *X · xiang\_rou67389* · [`SD-559`](data/CASES-0501-0750.md#sd-559)
 - **[▶ Pack a Christmas gift box with two arms](https://x.com/nikhilabm/status/2132725993974743377)** · 🟢 Reported done<br>At 0:53 a wrist camera shows candy just ahead of the gripper. At 1:44 the arms reach for the lid. By 1:58 the lid is on the box. Nikhil Abraham says Skydive corrected a mistake along the way.<br>Dual-arm robot · *X · nikhilabm* · [`SD-226`](data/CASES-0001-0250.md#sd-226)
 
 <details>
-<summary><strong>Grasp and move · 2 more</strong></summary>
+<summary><strong>Grasp and move · 3 more</strong></summary>
 
+- **[▶ Approach a green package using head and wrist views](https://www.bilibili.com/video/BV1nwUGzgEHS?t=81)** · 🟡 Partial · *Bilibili · 猪百岁儿* · [`SD-868`](data/CASES-0751-1000.md#sd-868)
 - **[▶ Try to pick up a yellow cube with a dexterous hand](https://x.com/HaoZhe1451/status/2132894316800647406)** · 🔴 Blocked · *X · HaoZhe1451* · [`SD-561`](data/CASES-0501-0750.md#sd-561)
 - **[▶ Drop an orange block into a cardboard box](https://x.com/joshgruenstein/status/2132690652102037679)** · 🟢 Reported done · *X · joshgruenstein* · [`SD-219`](data/CASES-0001-0250.md#sd-219)
 
 </details>
 
 <details>
-<summary><strong>Sort, stack and pack · 1 more</strong></summary>
+<summary><strong>Sort, stack and pack · 4 more</strong></summary>
 
+- **[▶ Steer Voxel toward waste bins using an office camera](https://x.com/make_robot_go/status/2133093693548539976)** · 🟡 Partial · *X · make\_robot\_go* · [`SD-871`](data/CASES-0751-1000.md#sd-871)
+- **[▶ Move a marker from the desk into a mug through a browser](https://x.com/coksi_pella/status/2133070779948700012)** · 🟢 Reported done · *X · coksi\_pella* · [`SD-870`](data/CASES-0751-1000.md#sd-870)
+- **[▶ Stack orange and blue blocks on red with one Franka arm](https://www.bilibili.com/video/BV1PYUgz3Evx?t=189)** · 🟢 Reported done · *Bilibili · 折月\_\_* · [`SD-867`](data/CASES-0751-1000.md#sd-867)
 - **[▶ Pick up and stack blocks with two OpenArmX arms](https://www.bilibili.com/video/BV1nRUTzbEYU)** · 🟢 Reported done · *Bilibili · ORIBOT原初智能* · [`SD-541`](data/CASES-0501-0750.md#sd-541)
 
 </details>
@@ -1819,7 +1831,7 @@ X · <code>1:00</code><br>Simulation
 
 </details>
 
-### Simulation · 27
+### Simulation · 35
 
 - **[Switch from red and blue to yellow and green mid-motion](https://github.com/Roboparty/skydive-RUA/blob/5e46a81c79d4e45299a443f65b309224b4fd960b/docs/transport.md#development-evidence)** · 🟡 Partial<br>RoboParty used a custom client. In seed 77 the simulated arm switched from red and blue to yellow and green mid-motion and pressed the new pair. Eight decisions took 19.62 seconds of simulation time. Three of nine development runs passed across two layouts and several versions. Another stalled after yellow.<br>RUA 0.3 + MuJoCo · *GitHub · RoboParty* · [`SD-840`](data/CASES-0751-1000.md#sd-840) · [Simulation replay file](https://github.com/Roboparty/skydive-RUA/blob/5e46a81c79d4e45299a443f65b309224b4fd960b/docs/steer.mp4)
 - **[▶ Drive to a red ball, then point out a bookshelf in RoomPilot](https://x.com/hm0429/status/2132888993708818762)** · 🟢 Reported done<br>At 0:37, the simulated car stops at the red ball and RoomPilot displays “Goal reached.” Asked to find a bookshelf, Skydive switches to the front camera at 0:56. At 1:35 the shelf is circled on screen while the car is still by the table.<br>RoomPilot · *X · hm0429* · [`SD-803`](data/CASES-0751-1000.md#sd-803)
@@ -1827,8 +1839,10 @@ X · <code>1:00</code><br>Simulation
 - **[▶ Recover from a failed server boot](https://x.com/YusenTheBot/status/2132692381476753865)** · 🟢 Reported done<br>The simulator offers preset assembly actions. At 0:50 the power-on test flags a disconnected lead. Both connections register at 0:54. At 0:59 all 17 checks pass and the GPU is online.<br>Robot Use · Server assembly · *X · YusenTheBot* · [`SD-229`](data/CASES-0001-0250.md#sd-229)
 
 <details>
-<summary><strong>Grasp and move · 5 more</strong></summary>
+<summary><strong>Grasp and move · 7 more</strong></summary>
 
+- **[▶ Recreate a fruit table and move an orange over a plate](https://x.com/ARXrobotics/status/2132931639974273124)** · 🟡 Partial · *X · ARXrobotics* · [`SD-872`](data/CASES-0751-1000.md#sd-872)
+- **[▶ Ask a simulated gripper to pick up a pen](https://www.bilibili.com/video/BV1iJUTzWEhP?t=2251)** · ⚪ Unclear · *Bilibili · 盒子桥* · [`SD-869`](data/CASES-0751-1000.md#sd-869)
 - **[Lift an object with a simulated two-finger gripper](https://github.com/jinjjm/graspdock#使用-skydive-抓取)** · 🟢 Reported done · *GitHub · jinjjm* · [`SD-548`](data/CASES-0501-0750.md#sd-548)
 - **[Use a grasp routine to move a bottle into a bin in simulation](https://github.com/Roboparty/skydive-RUA#research-context)** · 🟡 Partial · *GitHub · RoboParty* · [`SD-413`](data/CASES-0251-0500.md#sd-413)
 - **[Watch the right arm descend across three camera views](https://github.com/Hooraydaydayup/skydive2robot)** · 🟡 Partial · *GitHub · Hooraydaydayup* · [`SD-333`](data/CASES-0251-0500.md#sd-333)
@@ -1838,8 +1852,13 @@ X · <code>1:00</code><br>Simulation
 </details>
 
 <details>
-<summary><strong>Sort, stack and pack · 10 more</strong></summary>
+<summary><strong>Sort, stack and pack · 15 more</strong></summary>
 
+- **[▶ Pack a random layout with every item facing left](https://by-luckk.github.io/skydive-robot-harness/#pack_objects_into_box_random)** · 🟡 Partial · *GitHub Pages · by-luckk* · [`SD-877`](data/CASES-0751-1000.md#sd-877)
+- **[▶ Send toy cars, watches and wooden toys to three assigned baskets](https://by-luckk.github.io/skydive-robot-harness/#classify_objects_by_language)** · 🟢 Reported done · *GitHub Pages · by-luckk* · [`SD-876`](data/CASES-0751-1000.md#sd-876)
+- **[▶ Return tools to fitted slots, then check the score against DONE](https://by-luckk.github.io/skydive-robot-harness/#store_tools_in_toolbox)** · 🔴 Blocked · *GitHub Pages · by-luckk* · [`SD-875`](data/CASES-0751-1000.md#sd-875)
+- **[▶ Match a picture, pick from the belt and load a basket](https://by-luckk.github.io/skydive-robot-harness/#pick_from_conveyor_by_image)** · 🔴 Blocked · *GitHub Pages · by-luckk* · [`SD-874`](data/CASES-0751-1000.md#sd-874)
+- **[▶ Remember the first conveyor item and grab its match on the next pass](https://by-luckk.github.io/skydive-robot-harness/#match_and_pick_from_conveyor)** · 🟢 Reported done · *GitHub Pages · by-luckk* · [`SD-873`](data/CASES-0751-1000.md#sd-873)
 - **[Swap two blocks using a spare pad and three confirmations](https://github.com/by-luckk/skydive-robot-harness/blob/072c5001f63f32ecae0e04af49aff2e846c6b4a0/reference/swap_blocks/turns.csv)** · 🟢 Reported done · *GitHub · by-luckk* · [`SD-800`](data/CASES-0751-1000.md#sd-800)
 - **[Stack the two outer bowls in the middle one](https://github.com/by-luckk/skydive-robot-harness/blob/072c5001f63f32ecae0e04af49aff2e846c6b4a0/reference/stack_bowls/turns.csv)** · 🟢 Reported done · *GitHub · by-luckk* · [`SD-799`](data/CASES-0751-1000.md#sd-799)
 - **[▶ Clear a simulated table without specifying where the blocks go](https://www.bilibili.com/video/BV1B7UTz9EPV)** · 🟢 Reported done · *Bilibili · \_拉普拉斯兽\_* · [`SD-638`](data/CASES-0501-0750.md#sd-638)
@@ -1854,8 +1873,9 @@ X · <code>1:00</code><br>Simulation
 </details>
 
 <details>
-<summary><strong>Tools and mechanisms · 8 more</strong></summary>
+<summary><strong>Tools and mechanisms · 9 more</strong></summary>
 
+- **[▶ Use a set square to line up three blocks](https://by-luckk.github.io/skydive-robot-harness/#align_blocks)** · 🔴 Blocked · *GitHub Pages · by-luckk* · [`SD-878`](data/CASES-0751-1000.md#sd-878)
 - **[Read a number and have a simulated arm tap nine times](https://github.com/by-luckk/skydive-robot-harness/blob/072c5001f63f32ecae0e04af49aff2e846c6b4a0/reference/press_by_number/turns.csv)** · 🟢 Reported done · *GitHub · by-luckk* · [`SD-798`](data/CASES-0751-1000.md#sd-798)
 - **[▶ Attempt a workpiece insertion with a simulated wheeled quadruped](https://www.bilibili.com/video/BV1dSUgzbEgo)** · ⚪ Unclear · *Bilibili · \_拉普拉斯兽\_* · [`SD-639`](data/CASES-0501-0750.md#sd-639)
 - **[Fit three tubes into holes with two arms](https://github.com/by-luckk/skydive-robot-harness/blob/072c5001f63f32ecae0e04af49aff2e846c6b4a0/reference/insert_tubes/turns.csv)** · 🟢 Reported done · *GitHub · by-luckk* · [`SD-568`](data/CASES-0501-0750.md#sd-568)

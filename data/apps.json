@@ -528,13 +528,16 @@
       "机器人与仿真",
       [
         "ARX X5",
+        "ARXbot",
         "BiGym 2.0",
         "Drone app",
         "Dual-Arm Dexterous Piano Robot",
         "Dual-arm hand control panel",
         "Dual-arm robot",
+        "Franka",
         "GraspDock",
         "Isaac Sim",
+        "Metal arms",
         "MolmoAct2 · YAM",
         "MotrixSim",
         "MuJoCo",
@@ -544,6 +547,7 @@
         "Pickup test simulator",
         "PyRUA",
         "RoboDojo",
+        "Robot arm simulator",
         "Robot Use · Server assembly",
         "RoboTwin 2.0",
         "RoomPilot",
@@ -558,6 +562,8 @@
         "SO-101",
         "Sonny · 6-DOF control",
         "Unitree G1",
+        "Unitree G1-D",
+        "Voxel",
         "Wheeled quadruped"
       ]
     ],
