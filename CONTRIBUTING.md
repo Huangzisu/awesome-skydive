@@ -20,6 +20,19 @@ Before submitting, [search all cases](https://wanli-lee.github.io/awesome-skydiv
 - Search by source ID **and** task. A repost, translation or highlight of the same action belongs with its original. Distinct goals within one recording can share a source. A follow-up can clarify the result without adding a case.
 - Leave out hypothetical uses, unsourced claims, personal data, private screenshots, credentials and copies of third-party media. For removal requests, provide just the case ID.
 
+## Which library fits?
+
+Submit the task once. Tell us how to repeat the operation, what happened, and which steps the source actually shows. Include failures, human interventions and changes of mind. Location is optional. Do not infer it from language or the author’s profile.
+
+| Library | What belongs here |
+| --- | --- |
+| [Public demos](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=demo) | A concrete attempt with a public source. Practice environments, fictional clients and sample data are welcome. **Demo** links to an indexed recording. **Reported** covers accounts with no indexed video, such as a post, screenshots or podcast. |
+| [Real-world work](FIELDWORK.md) | A practitioner handling their own work with a specific outcome. Describe the role, live task and stopping point. A blocked attempt or a human takeover counts. A demo in workplace software alone does not qualify. |
+
+The source and outcome are separate. A public result can confirm a job listing exists, while the use of voice commands may rely on the author’s account. A video can show a filled form without establishing submission. State any such limits. Describe the workflow without including private records, credentials or customer details.
+
+Keep the existing one-file submission process. After assigning an ID, maintainers record reviews in [tracks.json](data/tracks.json). Use `sample` for explicit test data or a practice setup, `hold` for evidence gaps, or `field` for a reviewed work task with bilingual `role` and `scope` pairs and a `basis` of `account`, `recording` or `output`. Each ID goes in at most one list. Other cases with known outcomes enter public demos. Unavailable sources and unknown outcomes stay in the archive automatically. Changing a review preserves the case ID. The work picks collection is a mix of both libraries.
+
 ## Choose a category
 
 Describe the user's goal in one sentence. Choose a `category` and a matching `topic` from the [task guide](data/TOPICS.md). Two tasks in the same app can belong in different sections.

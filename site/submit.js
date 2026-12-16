@@ -17,7 +17,6 @@ function mountProposal({$, data, idx, t, label, repo, file, state, option, txt})
     time: ["Use seconds, m:ss or h:mm:ss. Duration must be positive.", "时间请填秒数、分:秒或时:分:秒。时长需大于零。"],
     start: ["The start time must be before the end of the recording.", "起点须早于原片结束时间。"],
     attachment: ["Use a positive whole number for the clip.", "片段序号须为正整数。"],
-    embedded: ["This embedded clip is already listed. Link the existing case in a lead for review.", "文内的这段视频已收录。可用线索入口附上已有案例编号，由维护者核对。"],
     duplicate: ["This source already has that title. Check the existing case before submitting.", "同一来源已有同名任务，请先核对已有案例。"],
     distinct: ["Pick a related case and describe the different goal.", "请选择已有案例并说明这次的目标有何不同。"],
     plain: ["Fill in each field using plain text. Avoid HTML, table separators and Markdown links.", "请用纯文本填全各项。不要使用 HTML、表格分隔符或 Markdown 链接。"]
@@ -55,7 +54,7 @@ function mountProposal({$, data, idx, t, label, repo, file, state, option, txt})
     show("clip", active);
     show("clip-number", active && !timed);
     show("clip-length", active && !parent);
-    show("clip-start", active && (timed || platform === "X"));
+    show("clip-start", active);
     show("observed", active && platform === "YouTube" && !parent);
     field("duration").required = active && !parent;
     $("clip-hint").textContent = parent

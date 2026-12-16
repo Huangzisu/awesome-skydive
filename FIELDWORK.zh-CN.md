@@ -1,0 +1,277 @@
+# 真实业务实测
+
+[← 案例库](README.zh-CN.md) · [English](FIELDWORK.md) · [筛选实测 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=field)
+
+25 条任务。逐条核对经办者、实际工作和可描述的结果，包括遇阻或人工接手。画面只支持可见步骤，公开产物只能证明产物存在。未独立核实的环节以当事人自述为准。
+
+## 听写与翻译 · 1
+
+<a name="sd-251"></a>
+
+**[口述专栏时，分清正文、指令和身边的闲聊](https://www.axios.com/2026/12/15/openai-skydive-review-future-computing)** · 自述完成
+
+科技记者 · *Axios · Ina Fried* · 2026-12-15 · [`SD-251`](data/CASES-0251-0500.zh-CN.md#sd-251)
+
+Ina Fried 说她口述部分正文，让 AI 起草其余内容，期间还能跟旁人说话。编辑几次把产品名说成 Skydance，稿件里都写成了 Skydive。
+
+**公开产物**　Axios 专栏已刊出。Fried 自述口述了部分文稿，逐句分工无法核实。
+
+## 差旅出行 · 1
+
+<a name="sd-428"></a>
+
+**[给一次出差订交通、住宿和租车，验证码由本人填](https://x.com/yusukeohtaki/status/2132853398462681137)** · 自述完成
+
+企业负责人 · *X · yusukeohtaki* · 2026-12-15 · [`SD-428`](data/CASES-0251-0500.zh-CN.md#sd-428) · [公司负责人介绍](https://ohtaki.co.jp/about/)
+
+作者自述已为出差订好交通、住宿和租车，验证码由自己输入。他还说，助手下载收据并经 Slack 转交行政。照片可见日航预约详情，未见行政签收或报销凭据。
+
+**本人自述**　作者自述将出差收据转交行政。照片支持订票环节，未见行政签收或报销凭据。
+
+## 沟通与日程 · 3
+
+<a name="sd-883"></a>
+
+**[口述指令批量发邮件，在 Slack 同步活动团队进度](https://www.linkedin.com/posts/rachel-dye_meet-skydive-in-chatgpt-activity-7538454586223800321-LkBu)** · 自述完成
+
+活动总监 · *LinkedIn · Rachel Dye* · 2026-12-15 · [`SD-883`](data/CASES-0751-1000.zh-CN.md#sd-883) · [Authority Magazine 采访 Rachel Dye，介绍其活动运营职责](https://medium.com/authority-magazine/rachel-dye-of-martell-media-5-things-you-need-to-run-a-highly-successful-live-event-conference-or-1430d527c04a)
+
+活动总监 Rachel Dye 说，她口头指挥 Skydive 发出一批邮件，并在 Slack 给团队发了进展更新。她还提到当天改过一份损益表。原帖只列出做过的事，没有展示消息内容或送达回执。
+
+**本人自述**　总监称已发邮件和团队更新，原帖未展示消息内容或送达回执。
+
+<a name="sd-709"></a>
+
+**[给贴图共创活动发邀请，回车由本人按](https://note.com/mana2518/n/n8589554efe5d)** · 部分完成
+
+软件经营者兼活动主持人 · *note · マナミ｜LINEスタンプ×AIで月100万* · 2026-12-16 · [`SD-709`](data/CASES-0501-0750.zh-CN.md#sd-709) · [同场活动预告](https://note.com/mana2518/n/nf7e6636a58af)
+
+Manami 为 12 月 16 日上午十点的 LINE 贴图共创活动准备 Zoom 链接。助手把链接放进 Discord 的贴图软件购买者专属频道，最后由她本人按下回车。
+
+**本人自述**　会前公告明确了购买者专场。主持人称由自己按回车发送链接，到场情况未知。
+
+<a name="sd-700"></a>
+
+**[邮箱开错了，直接说换到工作 Gmail](https://www.techradar.com/ai-platforms-assistants/chatgpt/i-gave-chatgpt-skydive-control-of-my-mac-and-used-photoshop-without-touching-my-keyboard-it-was-as-wild-as-it-sounds)** · 部分完成
+
+采访 CES 的记者 · *TechRadar · Lance Ulanoff* · 2026-12-15 · [`SD-700`](data/CASES-0501-0750.zh-CN.md#sd-700)
+
+要筛 CES 2027 会议邀请并在备忘录记下重要项。助手先开了 iCloud，作者没按暂停直接纠正，助手从 Apple Mail 切到 Chrome 里的工作 Gmail。作者认为筛出的清单很短。
+
+**本人自述**　记者筛选自己收到的工作邀约，认为清单偏短。未核实覆盖率或会议预约。
+
+## 文档与表单 · 3
+
+<a name="sd-885"></a>
+
+**[汇总两台 Mac 的工作记录，按客户和项目分摊工时](https://www.linkedin.com/posts/tatumbisley_ok-so-this-is-really-amazing-first-openai-activity-7538646673963765760-U4ll)** · 自述完成
+
+工时软件创始人 · *LinkedIn · Tatum Bisley* · 2026-12-15 · [`SD-885`](data/CASES-0751-1000.zh-CN.md#sd-885) · [Hoursly 介绍创始人及人工工时和智能体用时的记账方式](https://www.hoursly.app/about)
+
+Hoursly 创始人 Tatum Bisley 自述，下班时让 Skydive 更新当天的工时记录。借助 Hoursly 插件和 Skysight，系统汇总日历、邮件、已有工时和两台 Mac 的活动，把人工工时、智能体运行时间及 token 用量分到各客户和项目。作者说全程约五分钟，亲手调整了一处。原帖未展示开票或客户确认。
+
+**本人自述**　产品方自述为实际客户项目归集当天工时，手动修改一次。未核实开票或发薪。
+
+<a name="sd-879"></a>
+
+**[▶ 把深圳站活动从 Luma 搬到观猹，转换海报格式后送审](https://x.com/cgnot996/status/2132777887438868788)** · 自述完成
+
+活动联合发起人 · *X · cgnot996* · 2026-12-15 · [`SD-879`](data/CASES-0751-1000.zh-CN.md#sd-879) · [WayToBot 联合发起人介绍创始团队](https://x.com/KinGao476942/status/2122349760921370695)
+
+WayToBot 联合发起人请 Skydive 在观猹创建同一场活动。0:41 在 Mac「预览」中选择导出 PNG，0:55 海报已出现在新表单上。1:48 城市填了深圳，具体地点写着「待公布」。1:57 管理页显示审核中，片中未见审核通过。
+
+**操作画面**　深圳活动的提交记录在 1:57 显示待审核，场地与审核结果均未确定。
+
+<a name="sd-104"></a>
+
+**[口述两周工时，复用旧模板交表](https://www.reddit.com/r/OpenAI/comments/1yl2aei/comment/19u4wa92r5n43/)** · 自述完成
+
+项目顾问 · *Reddit · britjumper* · 2026-12-15 · [`SD-104`](data/CASES-0001-0250.zh-CN.md#sd-104) · [顾问补充说明节省了多长时间](https://www.reddit.com/r/OpenAI/comments/1yl6idp/comment/19u5mn5o59on5/)
+
+一名顾问说，Skydive 复制上期 Excel，沿用文件命名规则，按口述填写跨两周的工时，签名并拟好邮件。顾问按 Tab 确认发送，另在回复中估计省了约 30 分钟。
+
+**本人自述**　客户要求补交工时表，顾问按 Tab 确认发送。节省的时间是本人估计。
+
+## 财务与行情 · 3
+
+<a name="sd-546"></a>
+
+**[从公司内部系统找出待核对的费用并填好信息](https://finance.yahoo.com/technology/article/openai-goes-big-on-voice-controlled-ai-with-skydive-app-195018085.html)** · 部分完成
+
+公司报销申请人 · *Yahoo Finance · Daniel Howley* · 2026-12-15 · [`SD-546`](data/CASES-0501-0750.zh-CN.md#sd-546)
+
+Howley 想报销几笔未处理的费用。助手进入公司内部系统，找出需要他核对的项目并录入信息。文章没有说明报销单是否提交或款项是否到账。
+
+**本人自述**　Howley 在自己公司的系统里补录积压费用，未确认提交或打款。
+
+<a name="sd-496"></a>
+
+**[▶ 远程操作 Windows 上的 TKC，导出整套申报表](https://x.com/sabaaji0113/status/2132777120263016641)** · 自述完成
+
+税理士 · *X · sabaaji0113* · 2026-12-15 · [`SD-496`](data/CASES-0251-0500.zh-CN.md#sd-496) · [作者长版原片 · 5:38 起为 PDF 导出章节](https://www.youtube.com/watch?v=hkY0mu94E_c&t=338s)
+
+税理士说，他在 MacBook 上口述要求，让 Skydive 通过远程 Windows 桌面从 TKC 导出整套法人税申报表 PDF，部分授权由本人点击确认。长版视频说明写明用的是自家公司数据。未证实交付客户或向税务机关申报。
+
+**本人自述**　税理士用自己公司的账套，报告已将 PDF 导到 Google Drive。未证实客户交付或向税务机关申报。
+
+<a name="sd-270"></a>
+
+**[▶ 找发票和付款截图，照旧单填报销](https://www.bilibili.com/video/BV1cVUuzKEjZ)** · 自述完成
+
+部门报销经办人 · *Bilibili · 问问黑哥* · 2026-12-15 · [`SD-270`](data/CASES-0251-0500.zh-CN.md#sd-270) · [作者在抖音的说明及同一任务的自动转写](https://aipick.news/items/m46txfan2ufwpttqexiw6oypp)
+
+作者说 Skydive 从飞书找出发票和付款凭证。约 2:06，他提醒把金额写入文件名。核对后，他在 3:48 口头要求提交。4:18 新报销单仍在审批中，已通过的是旧采购申请。作者注明正片为 1.1 倍速。
+
+**操作画面**　4:18 报销单仍在审批，已通过的是先前的采购申请。没有到账凭据。
+
+## 销售、广告与招聘 · 4
+
+<a name="sd-884"></a>
+
+**[▶ 客户临时转介绍，电话还没挂就备好下一通话术](https://www.linkedin.com/posts/alexandernewiger_openais-skydive-is-insane-i-asked-it-to-activity-7538408420136214528-yYhf)** · 自述完成
+
+销售通话经办人 · *LinkedIn · Alex Newiger* · 2026-12-15 · [`SD-884`](data/CASES-0751-1000.zh-CN.md#sd-884) · [原片 · 0:01 项目列表，0:11 示例话术](https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7538408390880894976)
+
+Alex Newiger 说，通话时对方推荐了另一位联系人。挂断前，Skydive 已找到对方的 LinkedIn 资料，并备好新话术。他称自己用这份话术约成了一次会议，Skydive 发了跟进邮件。15 秒原片中，0:01 能看到美国项目列表，0:11 出现示例话术。转介绍和预约会议的过程未入镜。
+
+**操作画面**　0:11 能看到话术。通话转介绍、后续邮件和约成会议来自本人自述，未确认使用哪个 CRM。
+
+<a name="sd-748"></a>
+
+**[用语音在领英发布 OpenAI 韩国团队的招聘帖](https://kr.linkedin.com/posts/yongwoo-kevin-kim-3875836a_manager-applied-ai-architects-activity-7538579728664870912-K2bj)** · 自述完成
+
+用人团队成员 · *LinkedIn · Yongwoo (Kevin) Kim* · 2026-12-15 · [`SD-748`](data/CASES-0501-0750.zh-CN.md#sd-748) · [首尔岗位](https://openai.com/careers/manager-applied-ai-architects-seoul-south-korea/)
+
+Kim 说自己全程用语音让 Skydive 发布了这条领英动态。帖子列出应用 AI 架构师团队经理一职，并附有申请链接。Kim 只明确提到了发帖这一步。
+
+**公开产物**　领英招聘帖及首尔岗位可查，发帖方式由本人自述。未涉及处理应聘申请。
+
+<a name="sd-575"></a>
+
+**[口述委托报价，删掉多余的末句再发信](https://ktlog.net/posts/chatgpt-skydive-guide)** · [▶ 视频](https://www.youtube.com/watch?v=Hw-r6TkfZ0g&t=649s) · 自述完成
+
+商务邀约接洽人 · *Blog · KEITO（三浦圭人）* · 2026-12-15 · [`SD-575`](data/CASES-0501-0750.zh-CN.md#sd-575)
+
+KEITO 边说档期、费用、二次使用条件和不排他要求，助手边在 Gmail 起草回复，并提示核对费用。KEITO 让它删掉末尾多余的一行，明确要求发送后，称邮件已发出。
+
+**本人自述**　本人称已就实际邀约回复合作条件。未见对方接受或签约的证据。
+
+<a name="sd-179"></a>
+
+**[给多位客户发短信，实际没发出](https://www.reddit.com/r/ChatGPT/comments/1yl6mb1/questions_about_skydive/)** · 遇阻
+
+客户联络经办人 · *Reddit · Bubbly\_Sort849* · 2026-12-15 · [`SD-179`](data/CASES-0001-0250.zh-CN.md#sd-179)
+
+用户让它给一批客户发短信。它快速切换标签和对话，看似逐条写好，但一条都没真正发出，内容也写得仓促。
+
+**本人自述**　本人负责联系这批客户，自述一条也没发出去。行业和失败原因不详。
+
+## 编辑与发布 · 5
+
+<a name="sd-886"></a>
+
+**[▶ 准备圣诞营业时间公告，穿插测试节日邮件](https://www.linkedin.com/posts/danielwje_openai-skydive-salesforce-activity-7538637081728827410-Dboo)** · 自述完成
+
+公司联合创始人 · *LinkedIn · Dan Williams* · 2026-12-15 · [`SD-886`](data/CASES-0751-1000.zh-CN.md#sd-886) · [Comnexa 官网公布的 2026 年圣诞营业时间和电话值班安排](https://comnexa.co.uk/christmas-opening-hours)
+
+Comnexa 联合创始人 Dan Williams 让 Skydive 把圣诞营业时间的要求转给 Lovable（1:04），切去准备邮件，3:24 回来看网页预览。官网能查到公告，谁最终发布不详。Salesforce 在 1:12 显示演示联系人，3:51 模板标明仅供演示，4:12 提示测试邮件已发出。作者说自己用响指触发了测试，未见向客户群发。
+
+**公开产物**　只计公司营业时间公告，官网可核实。Salesforce 联系人和试发属于演示，不能据此认定触达客户。
+
+<a name="sd-687"></a>
+
+**[在编辑器里替记者填写配图元数据](https://es.wired.com/articulos/probamos-skydive-asi-puedes-usar-la-herramienta-de-chatgpt-que-te-permite-trabajar-en-tu-computadora-con-tu-voz)** · 自述完成
+
+媒体记者 · *WIRED en Español · Jorge Garay* · 2026-12-15 · [`SD-687`](data/CASES-0501-0750.zh-CN.md#sd-687)
+
+记者说，给待上传的配图填元数据是他每天都要重复的工作。这次由他在旁监督，助手把字段填完。文中没列字段名称，也没说图片是否上传。
+
+**本人自述**　记者自述在旁监督助手填完日常工作中的配图元数据，图片是否上传不详。
+
+<a name="sd-379"></a>
+
+**[同事刚发出合写的报道，就取回链接拟几条推广帖](https://www.axios.com/2026/12/15/openai-skydive-review-future-computing)** · 自述完成
+
+科技记者 · *Axios · Ina Fried* · 2026-12-15 · [`SD-379`](data/CASES-0251-0500.zh-CN.md#sd-379)
+
+同事发出共同撰写的苹果报道后，Ina Fried 让助手去取文章链接，并一起拟了几条推广帖。文中没有说这些帖子已经发出。
+
+**本人自述**　Fried 为自己参与撰写的报道准备推广帖，只确认到草稿。
+
+<a name="sd-363"></a>
+
+**[校对外稿时先对照连载风格，再录入后台发布](https://x.com/mazzo/status/2132640484355096682)** · 自述完成
+
+编辑部高级编辑 · *X · mazzo* · 2026-12-15 · [`SD-363`](data/CASES-0251-0500.zh-CN.md#sd-363) · [编辑的署名与职责](https://www.techno-edge.net/article/2026/12/15/6014.html)
+
+同一位编辑另发帖说，助手参与了外部作者稿件的校对、编辑、连载风格核对、录入和发布。未指出具体篇目，也没有修订记录。
+
+**本人自述**　TechnoEdge 编辑自述完成一篇外部来稿的编辑和发布。未给出具体篇目或改稿记录。
+
+<a name="sd-362"></a>
+
+**[从播客选题本一路写进编辑部后台](https://www.techno-edge.net/article/2026/12/15/6014.html)** · 自述完成
+
+编辑部高级编辑 · *Blog · 松尾公也 · TechnoEdge* · 2026-12-15 · [`SD-362`](data/CASES-0251-0500.zh-CN.md#sd-362)
+
+作者说他先在播客社群里口述反馈，把链接放进选题本，又在 TechnoEdge 后台新建并写下这篇文章。文章已经公开，作者没有说最后的发布动作由谁完成。
+
+**公开产物**　署名文章已公开。作者说明了在编辑部后台新建和撰稿的过程，最终由谁发布不详。
+
+## 教育学习 · 1
+
+<a name="sd-121"></a>
+
+**[核对教材压缩包，校订姓名后发送](https://note.com/samurai_worker/n/n3826b1752ac3)** · 自述完成
+
+企业培训讲师 · *note · 森本 洋平* · 2026-12-15 · [`SD-121`](data/CASES-0001-0250.zh-CN.md#sd-121) · [作者的企业培训工作](https://note.com/samurai_worker/n/n441e742cfa9c)
+
+助手在 Discord 查找待回复的请求，保存并检查教材 ZIP，再将它附到回复中。作者亲自修改了姓名，明确同意后才让助手发送。
+
+**本人自述**　讲师自述亲手改正姓名后让助手发出课程资料。插图用样例数据重制，未核收件。
+
+## 检索与核实 · 1
+
+<a name="sd-880"></a>
+
+**[为新功能准备广告时，Skydive 没找到 Notion 里的策略文档](https://kr.linkedin.com/posts/localh_openai%EC%9D%98-skydive%EC%B6%9C%EC%8B%9C-%ED%95%98%EB%A3%A8-%EB%A7%8C%EC%97%90-claude-%EB%B0%A4%EC%83%88-%EC%95%BC%EA%B7%BC%EC%8B%9C%ED%82%A8-%ED%9B%84%EA%B8%B0-activity-7538808958266855425-kahX)** · 遇阻
+
+产品联合创始人 · *LinkedIn · Hyeonji Hwang* · 2026-12-16 · [`SD-880`](data/CASES-0751-1000.zh-CN.md#sd-880) · [Smoretalk 官网列出公司代表及产品 Latent Studio](https://smoretalk.io/en)
+
+Hyeonji Hwang 说，在为 Latent Studio 新功能准备 Meta 广告时，Skydive 用 Notion 自带的搜索功能查找现成的策略文档，没能找到。最后由她本人找出文档交给助手。原帖未披露投放效果。
+
+**本人自述**　联合创始人最后亲自找出策略文档。失败发生在检索环节，投放结果未知。
+
+## 工程设计与印前 · 2
+
+<a name="sd-711"></a>
+
+**[把旧汽车插画排成错位印花，改底色时保留车身](https://www.clien.net/service/board/park/19308953)** · 自述完成
+
+周边商品设计师 · *Clien · Lenzing* · 2026-12-16 · [`SD-711`](data/CASES-0501-0750.zh-CN.md#sd-711) · [设计师后续说明](https://m.clien.net/service/board/park/19309302)
+
+作者用旧 Illustrator 文件做周边印花。第一版车距太近，随后要求拉开间距，把奇偶编号的车分两行错开，调整底色，并指定 15 英寸印刷尺寸。未展示实物印刷或成交。
+
+**本人自述**　设计师自述为周边商品调整旧稿，未见打样、成交或客户订单。
+
+<a name="sd-421"></a>
+
+**[▶ 把顾客的方图做成圆形水晶挂饰的印刷文件](https://x.com/cybrgalaxy/status/2132882874785251557)** · 部分完成
+
+定制礼品店主 · *X · cybrgalaxy* · 2026-12-15 · [`SD-421`](data/CASES-0251-0500.zh-CN.md#sd-421) · [店铺的印制服务](https://www.inkwelldesigners.com/photo-sublimation/)
+
+0:03 是一张顶端有金色蝴蝶结的方图。0:33 蝴蝶结已移除，圆形主体四周变成透明棋盘格。0:47 搜索 Topaz Gigapixel，随后进入导出设置。没有展示印出的实物。
+
+**操作画面**　底图由顾客提供。能看到透明背景和导出设置，无法核实印制和交付。
+
+## 桌面与运维 · 1
+
+<a name="sd-286"></a>
+
+**[从 IT 工单进入远程桌面处理问题](https://www.reddit.com/r/OpenAI/comments/1yl6idp/comment/19u5udirucjya/)** · 自述完成
+
+技术支持经办人 · *Reddit · Protorox08* · 2026-12-15 · [`SD-286`](data/CASES-0251-0500.zh-CN.md#sd-286)
+
+用户称助手检查了未结工单，远程连接到用户电脑并处理了问题。原帖没有列出具体软件、工单内容或独立验收结果。
+
+**本人自述**　经办人自述通过远程连接处理未结工单，未见工单系统名、关闭日志或用户验收。

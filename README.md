@@ -6,6 +6,10 @@ Community examples of [OpenAI Skydive](https://openai.com/index/meet-skydive/). 
 
 **[886 cases](#topics)** · **[344 videos](VIDEOS.md)** · **[38 reads](READING.md)** · [37 failures](#blocked) · [Latest](data/CASES-0751-1000.md) · [🤖 Robotics](#robotics) · [🔎 Visual review](#find-and-check)
 
+**[Public demos · 754](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=demo)** · **[Fieldwork · 25](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=field)** · [Evidence notes](FIELDWORK.md) · [Archive · 107](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=archive)
+
+Demos describe operations you can try, including tests with sample data. Fieldwork requires a practitioner doing real work with a concrete outcome. Each task counts once. Incomplete evidence stays in the archive.
+
 <table>
 <tr>
 <td width="33%" valign="top">
@@ -68,6 +72,8 @@ Counts show cases by main goal. Open a title for the source or a case ID for the
 <a name="work"></a>
 
 ## Skydive at work
+
+These picks include both demos and fieldwork. [See practitioner accounts only](FIELDWORK.md)
 
 [Filter work examples ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&collection=work)
 
@@ -852,7 +858,7 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 
 - **[▶ Find the top Meta campaign by attributed purchase value](https://www.youtube.com/watch?v=Y3P_zFj69wY&t=221s)** · 🟢 Reported done<br>At 3:41 the campaigns table is open. At 4:40 Skydive ranks a paused campaign first by attributed purchase value, with 9,166 purchases and 3.66× reported return on ad spend. At 5:48 the figures appear in a draft email. Neither the metrics nor a send were verified.<br>Meta Ads Manager + Email · *YouTube · Manuel Suarez Marketing* · [`SD-777`](data/CASES-0751-1000.md#sd-777)
 - **[▶ Find potential clients exploring AI in Tulsa](https://www.youtube.com/watch?v=s-Gtj6s0Tb4&t=468s)** · 🟢 Reported done<br>Fleagle asked for ten prospects. At 8:59 the Google Doc lists companies, links to sources and suggests roles to approach, with a separate list of names to verify. The clip does not confirm ten qualified leads or any outreach.<br>Google Drive + Google Docs · *YouTube · Jason Fleagle · AI Tutorials · AI News* · [`SD-742`](data/CASES-0501-0750.md#sd-742)
-- **[Publish a LinkedIn hiring post for OpenAI Korea by voice](https://kr.linkedin.com/posts/yongwoo-kevin-kim-3875836a_manager-applied-ai-architects-activity-7538579728664870912-K2bj)** · 🟢 Reported done<br>Kim says he used only his voice and Skydive to publish this LinkedIn post. It names the Manager, Applied AI Architects role and links to the job application. Kim only credits Skydive with publishing the post.<br>LinkedIn · *LinkedIn · Yongwoo (Kevin) Kim* · [`SD-748`](data/CASES-0501-0750.md#sd-748)
+- **[Publish a LinkedIn hiring post for OpenAI Korea by voice](https://kr.linkedin.com/posts/yongwoo-kevin-kim-3875836a_manager-applied-ai-architects-activity-7538579728664870912-K2bj)** · 🟢 Reported done<br>Kim says he used only his voice and Skydive to publish this LinkedIn post. It names the Manager, Applied AI Architects role and links to the job application. Kim only credits Skydive with publishing the post.<br>LinkedIn · *LinkedIn · Yongwoo (Kevin) Kim* · [`SD-748`](data/CASES-0501-0750.md#sd-748) · [Position in Seoul](https://openai.com/careers/manager-applied-ai-architects-seoul-south-korea/)
 
 <details>
 <summary><strong>Leads and quotes · 4 more</strong></summary>
@@ -1614,7 +1620,7 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 [▶ Watch 12 videos](VIDEOS.md#watch-engineering) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=engineering) · [All categories](#topics)
 
 - **[▶ Review a PCB and share the findings](https://www.bilibili.com/video/BV1pzUczLEYN)** · 🟡 Partial<br>The agent read the earlier DRC results, examined the schematic and searched for a display part's datasheet, but found none. It marked three items to check on the board and noted that passing DRC doesn't prove the board works. It then sent a screenshot to a WeChat group.<br>JLC EDA + Chrome + WeChat · *Bilibili · CY-CHENYUE* · [`SD-194`](data/CASES-0001-0250.md#sd-194)
-- **[▶ Prepare a customer’s image for a round crystal ornament](https://x.com/cybrgalaxy/status/2132882874785251557)** · 🟡 Partial<br>At 0:03 the customer artwork is square with a gold bow. By 0:33 the bow is gone and a transparency grid surrounds the circle. At 0:47 the shop owner opens Gigapixel, followed by export settings. No physical print is shown.<br>Photoshop + Topaz Gigapixel · *X · cybrgalaxy* · [`SD-421`](data/CASES-0251-0500.md#sd-421)
+- **[▶ Prepare a customer’s image for a round crystal ornament](https://x.com/cybrgalaxy/status/2132882874785251557)** · 🟡 Partial<br>At 0:03 the customer artwork is square with a gold bow. By 0:33 the bow is gone and a transparency grid surrounds the circle. At 0:47 the shop owner opens Gigapixel, followed by export settings. No physical print is shown.<br>Photoshop + Topaz Gigapixel · *X · cybrgalaxy* · [`SD-421`](data/CASES-0251-0500.md#sd-421) · [Shop’s printing service](https://www.inkwelldesigners.com/photo-sublimation/)
 - **[▶ Model a six-stud part by voice](https://www.youtube.com/watch?v=L64Ecj1BIdM)** · 🟢 Reported done<br>Loyal Moses describes building the part by voice. At 3:12 the CAD view shows a red slab with six orange cylinders in two rows. The recording does not verify dimensions or a print.<br>CAD · *YouTube · Loyal Moses* · [`SD-493`](data/CASES-0251-0500.md#sd-493)
 
 <details>

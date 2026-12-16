@@ -784,7 +784,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 - [▶ 6:10　第一次用 Affinity，让助手标出抠图该点哪里](https://www.youtube.com/watch?v=BQhqmQjxQ48&t=370s) · Affinity · 🟢 自述完成 · [`SD-669`](data/CASES-0501-0750.zh-CN.md#sd-669)
 
-### [Paul J Lipsky](https://www.youtube.com/watch?v=LWGo6K3vrM0) · 17:12
+### [Paul J Lipsky](https://www.youtube.com/watch?v=LWGo6K3vrM0) · 17:12 · 约略时间来自[带时码的文字稿](https://moderncreator.app/2026-12-15-paul-j-lipsky-chatgpt-skydive-is-truly-insane-how-i-m-using-it)
 
 - [▶ 11:30　借助 iPhone 镜像试飞无人机](https://www.youtube.com/watch?v=LWGo6K3vrM0&t=690s) · iPhone Mirroring + Drone app · 🟡 部分完成 · [`SD-569`](data/CASES-0501-0750.zh-CN.md#sd-569)
 

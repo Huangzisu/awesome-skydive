@@ -6,6 +6,10 @@
 
 **[案例 886](#topics)** · **[视频 344](VIDEOS.zh-CN.md)** · **[文章 38](READING.zh-CN.md)** · [遇阻 37](#blocked) · [最新收录](data/CASES-0751-1000.zh-CN.md) · [🤖 具身](#robotics) · [🔎 查图与审查](#find-and-check)
 
+**[公开 Demo · 754](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=demo)** · **[真实业务实测 · 25](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=field)** · [实测证据说明](FIELDWORK.zh-CN.md) · [待核记录 · 107](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=archive)
+
+公开 Demo 收录可照着尝试的操作，允许测试数据。业务实测要求本人经办、任务真实、结果明确。每项任务只计一次，证据不足的记录保留在待核区。
+
 <table>
 <tr>
 <td width="33%" valign="top">
@@ -68,6 +72,8 @@ X · <code>0:37</code>
 <a name="work"></a>
 
 ## 工作场景速览
+
+这份精选包含演示和实际业务。[只看从业者实测](FIELDWORK.zh-CN.md)
 
 [筛选工作实例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&collection=work)
 
@@ -852,7 +858,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 - **[▶ 按归因购买金额找出排名第一的 Meta 广告活动](https://www.youtube.com/watch?v=Y3P_zFj69wY&t=221s)** · 🟢 自述完成<br>3:41，屏幕显示广告活动表。4:40，助手按归因购买金额排出第一名，列出 9,166 笔购买、3.66 倍广告支出回报率，并提示该活动已停投。5:48，数字出现在邮件草稿中。未核实指标或邮件是否发出。<br>Meta Ads Manager + Email · *YouTube · Manuel Suarez Marketing* · [`SD-777`](data/CASES-0751-1000.zh-CN.md#sd-777)
 - **[▶ 在塔尔萨寻找有意尝试 AI 的潜在客户](https://www.youtube.com/watch?v=s-Gtj6s0Tb4&t=468s)** · 🟢 自述完成<br>Fleagle 想找十家潜在客户。8:59 的 Google 文档列出多家企业、参考链接和建议联系的岗位，另列一组待核实的联系人。片段无法确认是否有十家符合条件，也没展示实际联络。<br>Google Drive + Google Docs · *YouTube · Jason Fleagle · AI Tutorials · AI News* · [`SD-742`](data/CASES-0501-0750.zh-CN.md#sd-742)
-- **[用语音在领英发布 OpenAI 韩国团队的招聘帖](https://kr.linkedin.com/posts/yongwoo-kevin-kim-3875836a_manager-applied-ai-architects-activity-7538579728664870912-K2bj)** · 🟢 自述完成<br>Kim 说自己全程用语音让 Skydive 发布了这条领英动态。帖子列出应用 AI 架构师团队经理一职，并附有申请链接。Kim 只明确提到了发帖这一步。<br>LinkedIn · *LinkedIn · Yongwoo (Kevin) Kim* · [`SD-748`](data/CASES-0501-0750.zh-CN.md#sd-748)
+- **[用语音在领英发布 OpenAI 韩国团队的招聘帖](https://kr.linkedin.com/posts/yongwoo-kevin-kim-3875836a_manager-applied-ai-architects-activity-7538579728664870912-K2bj)** · 🟢 自述完成<br>Kim 说自己全程用语音让 Skydive 发布了这条领英动态。帖子列出应用 AI 架构师团队经理一职，并附有申请链接。Kim 只明确提到了发帖这一步。<br>LinkedIn · *LinkedIn · Yongwoo (Kevin) Kim* · [`SD-748`](data/CASES-0501-0750.zh-CN.md#sd-748) · [首尔岗位](https://openai.com/careers/manager-applied-ai-architects-seoul-south-korea/)
 
 <details>
 <summary><strong>客户开发与报价 · 另 4 条</strong></summary>
@@ -1614,7 +1620,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 [▶ 看本类的 12 条原片](VIDEOS.zh-CN.md#watch-engineering) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=engineering) · [返回分类](#topics)
 
 - **[▶ 审阅 PCB 并把结论发到群里](https://www.bilibili.com/video/BV1pzUczLEYN)** · 🟡 部分完成<br>它在嘉立创 EDA 里读取已有 DRC 结果，查看原理图，又开浏览器搜索屏幕料号的手册，但没有找到。随后它在 PCB 上圈出天线净空、Type-C 模型和屏幕引脚三处待查项，并注明 DRC 通过不等于功能验证，最后截图发到微信群。<br>JLC EDA + Chrome + WeChat · *Bilibili · CY-CHENYUE* · [`SD-194`](data/CASES-0001-0250.zh-CN.md#sd-194)
-- **[▶ 把顾客的方图做成圆形水晶挂饰的印刷文件](https://x.com/cybrgalaxy/status/2132882874785251557)** · 🟡 部分完成<br>0:03 是一张顶端有金色蝴蝶结的方图。0:33 蝴蝶结已移除，圆形主体四周变成透明棋盘格。0:47 搜索 Topaz Gigapixel，随后进入导出设置。没有展示印出的实物。<br>Photoshop + Topaz Gigapixel · *X · cybrgalaxy* · [`SD-421`](data/CASES-0251-0500.zh-CN.md#sd-421)
+- **[▶ 把顾客的方图做成圆形水晶挂饰的印刷文件](https://x.com/cybrgalaxy/status/2132882874785251557)** · 🟡 部分完成<br>0:03 是一张顶端有金色蝴蝶结的方图。0:33 蝴蝶结已移除，圆形主体四周变成透明棋盘格。0:47 搜索 Topaz Gigapixel，随后进入导出设置。没有展示印出的实物。<br>Photoshop + Topaz Gigapixel · *X · cybrgalaxy* · [`SD-421`](data/CASES-0251-0500.zh-CN.md#sd-421) · [店铺的印制服务](https://www.inkwelldesigners.com/photo-sublimation/)
 - **[▶ 用语音给底板加两排共六个凸点](https://www.youtube.com/watch?v=L64Ecj1BIdM)** · 🟢 自述完成<br>Loyal Moses 自述用语音从零搭出零件。3:12，建模窗口中有一块红色底板，上面是两排橙色圆柱，共六个。未核实尺寸或实物打印。<br>CAD · *YouTube · Loyal Moses* · [`SD-493`](data/CASES-0251-0500.zh-CN.md#sd-493)
 
 <details>

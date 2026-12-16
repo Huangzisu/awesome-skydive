@@ -141,10 +141,9 @@ const Proposal = (() => {
       const attachment = Number(fields.attachment || 1);
       require(Number.isSafeInteger(attachment) && attachment > 0, "attachment");
       const parent = info.recordings.find(id => timed || (data.videos[id].attachment || 1) === attachment);
-      const start = timed || platform === "X" ? seconds(fields.start) : 0;
+      const start = seconds(fields.start);
       if (parent) {
         const recording = data.videos[parent];
-        require(recording.platform !== "Blog", "embedded");
         require(start < recording.seconds, "start");
         row.source.url = recording.url;
         row.video = {of:parent, start};

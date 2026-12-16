@@ -43,6 +43,10 @@
     <section id="featured" aria-label="Spotlight" hidden></section>
     <!--PROPOSAL-->
     <section id="library" tabindex="-1">
+      <div class="libraries">
+        <div id="tracks" role="group" aria-describedby="track-note"></div>
+        <div id="track-note"></div>
+      </div>
       <div class="toolbar">
         <div class="tabs" id="views"></div>
         <div class="searchbox">
@@ -54,6 +58,7 @@
       </div>
       <div id="groups" class="chips"></div>
       <div class="controls">
+        <label class="select" hidden><select id="basis"></select></label>
         <label class="select"><span id="cat-icon"></span><select id="category"></select></label>
         <label class="select" hidden><select id="topic"></select></label>
         <label class="select" hidden><select id="env"></select></label>

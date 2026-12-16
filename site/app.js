@@ -3,6 +3,8 @@
   const $ = id => document.getElementById(id);
   const data = JSON.parse($("dataset").textContent);
   const idx = Library.index(data);
+  const trackCounts = { "": data.cases.length, demo: 0, field: 0, archive: 0 };
+  for (const row of data.cases) trackCounts[row.track]++;
   const proposing = new URLSearchParams(location.search).get("submit") === "pr";
   let translateProposal;
   const toast = $("toast");
@@ -188,7 +190,50 @@
     input.value = state[key];
   }
 
+  function libraries() {
+    const group = $("tracks");
+    group.setAttribute("aria-label", t("Case library", "选择案例库"));
+    const names = [
+      ["", t("All", "全部")], ["demo", t("Public demos", "公开 Demo")],
+      ["field", t("Real-world work", "真实业务实测")]
+    ];
+    if (state.track === "archive") names.push(["archive", t("Archive", "待核")]);
+    group.innerHTML = names.map(([key, name]) =>
+      `<button data-track="${key}" aria-pressed="${state.track === key}">${name} <span>${trackCounts[key]}</span></button>`
+    ).join("");
+    const note = $("track-note");
+    if (state.track === "field") note.textContent = t(
+      "Practitioners doing their own work. Each entry identifies their role, the result and what the source confirms.",
+      "从业者处理自己的真实工作。逐条说明岗位、实际结果和证据能确认到哪一步。");
+    else if (state.track === "demo") note.textContent = t(
+      "Demo includes footage. Reported covers written accounts, screenshots and audio. Sample data is welcome.",
+      "可照着尝试的操作，允许测试数据。区分有录屏的演示和以文字、截图或音频记录的实测。");
+    else if (state.track === "archive") note.textContent = t(
+      "Kept for reference. The source, steps or outcome need more evidence.",
+      "保留原编号供查阅，来源、操作或结果仍需补证。");
+    else note.innerHTML = t("Library totals count tasks. Includes ", "两库按任务计数，全部记录还包括 ") +
+      `<button class="text" data-track="archive">${t(moreThanOne(trackCounts.archive, "archived case"),
+        trackCounts.archive + " 条待核记录")}</button>`;
+    select("basis", state.track === "demo" ? t("All demos", "全部演示") : t("Any evidence", "全部证据"),
+      state.track === "demo" ? option("recorded", t("Demo · video", "Demo · 有录屏")) +
+        option("reported", t("Reported · no video", "Reported · 图文或音频")) +
+        option("sample", t("Sample data", "测试数据")) :
+        Object.entries(data.evidence).map(([k, names]) => option(k, label(names))).join(""),
+      state.track === "field" || state.track === "demo");
+  }
+
+  function evidence(row, detail = false) {
+    const mark = row.field ? t("Real-world", "真实业务") + " · " + label(row.field.role) :
+      row.track === "archive" ? t("Archive · Needs evidence", "待补证") :
+      (row.kind === "reported" ? t("Reported", "图文或音频记录") : t("Demo", "操作演示")) +
+        (row.sample ? t(" · Sample data", " · 测试数据") : "");
+    const scope = detail && row.field ?
+      `<div class="scope"><strong>${txt(label(data.evidence[row.field.basis]))}</strong> ${txt(label(row.field.scope))}</div>` : "";
+    return `<div class="track-mark ${row.track}">${txt(mark)}</div>${scope}`;
+  }
+
   function controls() {
+    libraries();
     $("search").value = state.q;
     const groupList = [{id:"", en:"All", zh:"全部"}, ...data.groups];
     $("groups").innerHTML = groupList.map(group =>
@@ -214,7 +259,7 @@
       originals.map(([name]) => option(name, name)).join(""), state.view === "cases" || Boolean(state.source));
     select("collection", t("All collections", "全部专题"),
       option("live", t("Live interaction", "实时互动精选")) + option("review", t("Visual review", "查图与审查精选")) +
-      option("work", t("At work", "工作实例精选")));
+      option("work", t("Work picks · mixed", "工作精选 · 含演示")));
     select("order", t("Sort", "排序"), option("featured", t("Curated first", "精选优先")) +
       option("recent", t("Recently added", "最近收录")) + option("short", t("Shortest videos", "短片优先")));
     const appName = state.app || data.appGroups.find(g => g.id === state.appGroup)?.[state.lang] || t("All apps", "全部应用");
@@ -239,6 +284,7 @@
       ${cover}
       <div class="card-body">
         <div class="meta"><span>${badge}</span>${status(row)}</div>
+        ${evidence(row)}
         <h3><button class="card-title" data-case="${row.id}">${title(row)}</button></h3>
         ${note}
         ${links ? `<div class="cue">${txt(links)}</div>` : ""}
@@ -358,6 +404,7 @@
         ${video ? `<div class="timing">${t("Length", "片长")} ${txt(timing)}${posterLink}</div>` : ""}
         ${videoBy}
         <p class="summary">${txt(row[state.lang].summary)}</p>
+        ${evidence(row, true)}
         <div class="tags">${row.tags.map(tag => `<button data-use-app="${txt(tag)}">${txt(tag)} ${icon("arrow")}</button>`).join("")}</div>
         <div class="case-actions">${action}${source}${ref}</div>
         ${chapters}
@@ -400,6 +447,12 @@
   function update(changes, {typing = false} = {}) {
     const next = {...state, ...changes};
     if (next.view === "videos" && next.platform === "post") next.platform = "";
+    if (changes.basis === "reported") {
+      next.platform = "";
+      next.view = "cases";
+    } else if (changes.view === "videos" && next.basis === "reported") next.basis = "";
+    if (changes.basis === "recorded" && next.platform === "post") next.platform = "";
+    if (changes.platform && (next.basis === "reported" || next.basis === "recorded")) next.basis = "";
     state = Library.read(new URLSearchParams(next), idx);
     updateUrl();
     if (!typing) controls();
@@ -438,6 +491,10 @@
       $("library").focus({preventScroll: true});
     }
     if (keys.case) openCase(keys.case, target);
+    if ("track" in keys) {
+      update({track: keys.track, basis: "", view: "cases"});
+      $("tracks").querySelector("[aria-pressed=true]").focus({preventScroll: true});
+    }
     if (keys.view) {
       update({view: keys.view});
       document.querySelector(`[data-view="${keys.view}"]`).focus({preventScroll:true});
@@ -496,7 +553,7 @@
     translateProposal = mountProposal({$, data, idx, t, label, repo, file, state, option, txt});
     return;
   }
-  for (const key of ["category", "topic", "env", "outcome", "platform", "source", "order", "collection"]) {
+  for (const key of ["basis", "category", "topic", "env", "outcome", "platform", "source", "order", "collection"]) {
     $(key).addEventListener("change", event => {
       const change = {[key]: event.target.value};
       if (key === "category") Object.assign(change, {group: "", topic: "", env: ""});

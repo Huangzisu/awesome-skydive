@@ -55,9 +55,14 @@ def data():
     for name, codes in apps.items():
         for code in codes:
             tags[code].append(name)
+    tracks = catalog.tracks(records)
     cards = []
     for code, record in records.items():
-        item = dict(record, tags=tags[code], **chapters.get(code, {}))
+        item = dict(record, tags=tags[code], **tracks[code], **chapters.get(code, {}))
+        if item["track"] == "demo":
+            item["kind"] = "recorded" if code in chapters else "reported"
+        if item.get("field", {}).get("basis") == "recording":
+            catalog.require(code in chapters, f"Field review needs footage for {code}")
         if code in render.FOLLOWUPS:
             item["reference"] = render.FOLLOWUPS[code]
         if code == "SD-113":
@@ -103,7 +108,7 @@ def data():
                       for key, (en, zh, labels) in render.app_sections(apps).items()],
         "picks": list(dict.fromkeys(picks)), "spotlights": spotlights, "guides": guides,
         "collections": {"live": list(render.REALTIME), "review": list(render.REVIEW), "work": list(render.WORK_PICKS)},
-        "cues": cues, "issue": catalog.ISSUE, "site": render.SITE,
+        "evidence": catalog.EVIDENCE, "cues": cues, "issue": catalog.ISSUE, "site": render.SITE,
     }
 
 

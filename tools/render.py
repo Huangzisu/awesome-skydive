@@ -476,7 +476,7 @@ def validate_videos(records, videos):
             if media["timing"] == "transcript":
                 require(code in FOLLOWUPS, f"Link the transcript for {code}")
         if "embedded" in media:
-            require(set(media) <= {"seconds", "embedded", "attachment"} and media["embedded"] is True, code)
+            require(set(media) <= {"seconds", "embedded", "attachment", "chapters"} and media["embedded"] is True, code)
             source = records[code]["source"]
             require(video_platform(url) == "Blog" and source["platform"] not in {"X", "YouTube", "Bilibili"}, code)
         elif yt or bili:
@@ -500,6 +500,8 @@ def validate_videos(records, videos):
             require(child in records and child not in covered, child)
             require(source_group(records[code]) == source_group(records[child]), child)
             child_source = records[child]["source"]
+            if media.get("embedded"):
+                require(child_source["url"] == url, f"Wrong host post for embedded clip {child}")
             require("unavailable" not in child_source, f"Unavailable source in video index: {child}")
             if child_source["platform"] in {"X", "YouTube", "Bilibili"}:
                 require(child == code or child_source["url"] == url, f"Unrelated recording for {child}")
@@ -600,6 +602,8 @@ def browser_url(cn, **selection):
 def work_demos(records, videos, cn):
     out = ['<a name="work"></a>', "",
            "## 工作场景速览" if cn else "## Skydive at work", "",
+           ("这份精选包含演示和实际业务。[只看从业者实测](FIELDWORK.zh-CN.md)" if cn else
+            "These picks include both demos and fieldwork. [See practitioner accounts only](FIELDWORK.md)"), "",
            f"[{'筛选工作实例' if cn else 'Filter work examples'} ↗]({browser_url(cn, view='cases', collection='work')})", "",
            "| 场景 | 现场记录 |" if cn else "| Workflow | What happened |", "|---|---|"]
     header = out[-2:]
@@ -767,6 +771,7 @@ def case_notes(records, videos, cn):
     lang = "zh" if cn else "en"
     ext = ".zh-CN.md" if cn else ".md"
     batches = {}
+    tracks = catalog.tracks(records)
     for code in sorted(records, key=lambda x: int(x[3:]), reverse=True):
         batches.setdefault(note_file(code, cn), []).append(code)
 
@@ -793,6 +798,13 @@ def case_notes(records, videos, cn):
             env = ENVIRONMENTS[r["environment"]][n] + " · " if "environment" in r else ""
             links = [f"[{TOPICS[cat][n]}](../README{ext}#{cat})",
                      CATEGORIES[cat]["topics"][r["topic"]][n]]
+            track = tracks[code]
+            if "field" in track:
+                links.append(f"[{p('Fieldwork', '真实业务实测')}](../FIELDWORK{ext}#{code.lower()})")
+            elif track.get("sample"):
+                links.append(p("Demo with sample data", "公开 Demo · 测试数据"))
+            elif track["track"] == "archive":
+                links.append(p("Archived · Needs more evidence", "待核记录"))
             out += [f'<a name="{code.lower()}"></a>', "",
                     f"`{code}`　{original(r, records, videos, cn)} · {MEDIUM[status]} {OUTCOMES[status][n]}", "",
                     r[lang]["summary"], "",
@@ -924,6 +936,43 @@ def task_directory(records, cn, recordings=None):
     return out
 
 
+def fieldwork_index(records, videos, cn):
+    """Keep the evidence review usable on GitHub without the interactive browser."""
+    tracks = catalog.tracks(records)
+    field = [code for code, track in tracks.items() if track["track"] == "field"]
+    n = int(cn)
+    lang = "zh" if cn else "en"
+    suffix = ".zh-CN.md" if cn else ".md"
+    out = [
+        "# 真实业务实测" if cn else "# Skydive in real work",
+        "",
+        ("[← 案例库](README.zh-CN.md) · [English](FIELDWORK.md)" if cn
+         else "[← All cases](README.md) · [简体中文](FIELDWORK.zh-CN.md)")
+        + f" · [{'筛选实测' if cn else 'Filter fieldwork'} ↗]({browser_url(cn, track='field')})",
+        "",
+        (f"{len(field)} 条任务。逐条核对经办者、实际工作和可描述的结果，包括遇阻或人工接手。"
+         "画面只支持可见步骤，公开产物只能证明产物存在。未独立核实的环节以当事人自述为准。" if cn else
+         f"{len(field)} tasks with an identified practitioner, a real work assignment and a documented result. "
+         "This includes failures and human handoffs. Footage supports visible steps only. "
+         "A public output confirms its existence. Other claims are attributed to the practitioner."),
+        "",
+    ]
+    for cat, names in TOPICS.items():
+        codes = [key for key in reversed(field) if records[key]["category"] == cat]
+        if not codes:
+            continue
+        out += [f"## {names[n]} · {len(codes)}", ""]
+        for code in codes:
+            row, detail = records[code], tracks[code]["field"]
+            basis = catalog.EVIDENCE[detail["basis"]][n]
+            out += [f'<a name="{code.lower()}"></a>', "",
+                    f"{original(row, records, videos, cn)} · {OUTCOMES[row['status']][n]}", "",
+                    f"{detail['role'][n]} · *{byline(row)}* · {row['source']['date']} · "
+                    f"{note_link(code, cn)}{related_link(code, cn)}", "",
+                    row[lang]["summary"], "", f"**{basis}**　{detail['scope'][n]}", ""]
+    return "\n".join(out)
+
+
 def render(records, videos, cn, reading):
     rows = list(records.values())
     n = int(cn)
@@ -953,6 +1002,7 @@ def render(records, videos, cn, reading):
 
     newest = max(records, key=lambda x: int(x[3:]))
     blocked = [r for r in rows if r["status"] == "blocked"]
+    counts = Counter(row["track"] for row in catalog.tracks(records).values())
     out = [
         f"# [![Awesome Skydive](assets/awesome-skydive.svg)]({browser_url(cn)})",
         "",
@@ -977,6 +1027,20 @@ def render(records, videos, cn, reading):
         ) + f" · [{p('Latest', '最新收录')}](data/{note_file(newest, cn)})"
         + p(" · [🤖 Robotics](#robotics) · [🔎 Visual review](#find-and-check)",
             " · [🤖 具身](#robotics) · [🔎 查图与审查](#find-and-check)"),
+        "",
+        p(
+            f"**[Public demos · {counts['demo']}]({browser_url(cn, track='demo')})** · "
+            f"**[Fieldwork · {counts['field']}]({browser_url(cn, track='field')})** · "
+            f"[Evidence notes](FIELDWORK.md) · [Archive · {counts['archive']}]({browser_url(cn, track='archive')})",
+            f"**[公开 Demo · {counts['demo']}]({browser_url(cn, track='demo')})** · "
+            f"**[真实业务实测 · {counts['field']}]({browser_url(cn, track='field')})** · "
+            f"[实测证据说明](FIELDWORK.zh-CN.md) · [待核记录 · {counts['archive']}]({browser_url(cn, track='archive')})",
+        ),
+        "",
+        p(
+            "Demos describe operations you can try, including tests with sample data. Fieldwork requires a practitioner doing real work with a concrete outcome. Each task counts once. Incomplete evidence stays in the archive.",
+            "公开 Demo 收录可照着尝试的操作，允许测试数据。业务实测要求本人经办、任务真实、结果明确。每项任务只计一次，证据不足的记录保留在待核区。",
+        ),
         "",
         *gallery(records, videos, n),
         "",
@@ -1408,6 +1472,7 @@ def topic_guide(records):
 def pages(records, videos, reading):
     output = {"data/TOPICS.md": topic_guide(records)}
     for suffix, cn in [(".md", False), (".zh-CN.md", True)]:
+        output["FIELDWORK" + suffix] = fieldwork_index(records, videos, cn)
         output.update(case_notes(records, videos, cn))
         for prefix, renderer in [("README", render), ("VIDEOS", video_index),
                                  ("READING", reading_index), ("APPS", app_index)]:

@@ -117,7 +117,6 @@ def attach(videos, records, code, video):
         if "session" in anchor or anchor["url"] != source["url"]:
             source.setdefault("session", render.source_group(records[parent]))
         media = videos[parent]
-        catalog.require("embedded" not in media, "Use a maintainer review for shared embedded clips")
         chapters = media.setdefault("chapters", {parent: 0})
         chapters[code] = start
         media["chapters"] = dict(sorted(chapters.items(), key=lambda p: p[1]))

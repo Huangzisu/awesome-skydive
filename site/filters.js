@@ -1,7 +1,7 @@
 /* Pure URL and catalog operations, shared with the offline tests. */
 const Library = (() => {
   const normalize = value => String(value).normalize("NFKC").toLowerCase().trim();
-  const fields = ["group", "category", "topic", "appGroup", "app", "outcome", "platform", "source", "env", "collection", "q"];
+  const fields = ["track", "basis", "group", "category", "topic", "appGroup", "app", "outcome", "platform", "source", "env", "collection", "q"];
   const own = (obj, key) => Object.prototype.hasOwnProperty.call(obj, key);
   const defaults = { view: "videos", order: "featured", lang: "en" };
 
@@ -36,6 +36,8 @@ const Library = (() => {
         row.category, row.topic, ...row.tags, ...row.tags.flatMap(t => aliases.get(t) || []),
         group.en, group.zh, category.en, category.zh, ...category.topics[row.topic],
         row.en.title, row.zh.title, row.en.summary, row.zh.summary,
+        ...(row.field ? [...row.field.role, ...row.field.scope, ...data.evidence[row.field.basis]] : []),
+        ...(row.sample ? ["sample data", "测试数据", "样例"] : []),
         ...(row.environment ? data.environments[row.environment] : []), video?.credit, video?.url];
       text.set(row.id, normalize(search.join(" ")));
     }
@@ -51,11 +53,15 @@ const Library = (() => {
     const topic = category && own(data.categories[category].topics, get("topic")) ? get("topic") : "";
     const group = idx.groups.get(category) || oneOf("group", data.groups.map(g => g.id));
     const env = category === "robotics" ? oneOf("env", Object.keys(data.environments)) : "";
-    const view = get("platform") === "post" ? "cases" : oneOf("view", ["cases", "videos"], defaults.view);
+    const track = oneOf("track", ["demo", "field", "archive"]);
+    const basis = oneOf("basis", track === "field" ? Object.keys(data.evidence) :
+      track === "demo" ? ["sample", "recorded", "reported"] : []);
+    const view = get("platform") === "post" || basis === "reported" ? "cases" :
+      oneOf("view", ["cases", "videos"], track ? "cases" : defaults.view);
     const app = idx.apps.has(get("app")) ? get("app") : "";
     const appGroup = app ? "" : oneOf("appGroup", data.appGroups.map(g => g.id));
     return {
-      lang: oneOf("lang", ["en", "zh"], language), view, group, category, topic, appGroup, app, env,
+      lang: oneOf("lang", ["en", "zh"], language), view, track, basis, group, category, topic, appGroup, app, env,
       source: idx.sources.has(get("source")) ? get("source") : "",
       platform: oneOf("platform", ["X", "YouTube", "Bilibili", "Blog", "post"]),
       q: get("q").slice(0, 180), outcome: oneOf("outcome", Object.keys(data.status)),
@@ -69,7 +75,7 @@ const Library = (() => {
     const result = new URLSearchParams();
     for (const key of ["lang", "view", ...fields, "order", "id"]) {
       if (key === "group" && state.category) continue;
-      if (state[key] && (key === "lang" || state[key] !== defaults[key])) result.set(key, state[key]);
+      if (state[key] && (key === "lang" || (key === "view" && state.track) || state[key] !== defaults[key])) result.set(key, state[key]);
     }
     return result;
   }
@@ -78,6 +84,8 @@ const Library = (() => {
     const {data} = idx;
     const words = normalize(state.q).split(/\s+/).filter(Boolean);
     const rows = data.cases.filter(row =>
+      (!state.track || row.track === state.track) &&
+      (!state.basis || (state.basis === "sample" ? row.sample : row.kind === state.basis || row.field?.basis === state.basis)) &&
       (!state.group || idx.groups.get(row.category) === state.group) &&
       (!state.category || row.category === state.category) &&
       (!state.topic || row.topic === state.topic) &&

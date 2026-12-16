@@ -494,5 +494,85 @@
     "cases": [
       "SD-886"
     ]
+  },
+  {
+    "url": "https://note.com/samurai_worker/n/n441e742cfa9c",
+    "en": "The trainer’s teaching practice",
+    "zh": "作者的企业培训工作",
+    "cases": [
+      "SD-121"
+    ]
+  },
+  {
+    "url": "https://www.inkwelldesigners.com/photo-sublimation/",
+    "en": "Shop’s printing service",
+    "zh": "店铺的印制服务",
+    "cases": [
+      "SD-421"
+    ]
+  },
+  {
+    "url": "https://ohtaki.co.jp/about/",
+    "en": "Company directory",
+    "zh": "公司负责人介绍",
+    "cases": [
+      "SD-428"
+    ]
+  },
+  {
+    "url": "https://m.clien.net/service/board/park/19309302",
+    "en": "Designer’s follow-up",
+    "zh": "设计师后续说明",
+    "cases": [
+      "SD-711"
+    ]
+  },
+  {
+    "url": "https://openai.com/careers/manager-applied-ai-architects-seoul-south-korea/",
+    "en": "Position in Seoul",
+    "zh": "首尔岗位",
+    "cases": [
+      "SD-748"
+    ]
+  },
+  {
+    "url": "https://codelynx.dev/posts/skydive-test-mac",
+    "en": "Author’s account",
+    "zh": "作者复盘",
+    "cases": [
+      "SD-570"
+    ]
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=MMtI7_v3aaA&t=1971s",
+    "en": "Fried’s interview segment",
+    "zh": "Fried 访谈章节",
+    "cases": [
+      "SD-516"
+    ]
+  },
+  {
+    "url": "https://book.oiloil.org/blog/openai-skydive-review",
+    "en": "Author’s write-up",
+    "zh": "作者复盘",
+    "cases": [
+      "SD-457"
+    ]
+  },
+  {
+    "url": "https://www.techno-edge.net/article/2026/12/15/6014.html",
+    "en": "Editor’s byline and role",
+    "zh": "编辑的署名与职责",
+    "cases": [
+      "SD-363"
+    ]
+  },
+  {
+    "url": "https://moderncreator.app/2026-12-15-paul-j-lipsky-chatgpt-skydive-is-truly-insane-how-i-m-using-it",
+    "en": "Time-coded transcript",
+    "zh": "带时码的文字稿",
+    "cases": [
+      "SD-569"
+    ]
   }
 ]

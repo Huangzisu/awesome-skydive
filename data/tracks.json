@@ -1,0 +1,363 @@
+{
+  "field": {
+    "SD-104": {
+      "role": [
+        "Consultant",
+        "项目顾问"
+      ],
+      "basis": "account",
+      "scope": [
+        "The client requested the timesheet. The consultant confirmed the send with Tab. The time saved is an estimate.",
+        "客户要求补交工时表，顾问按 Tab 确认发送。节省的时间是本人估计。"
+      ]
+    },
+    "SD-121": {
+      "role": [
+        "Corporate trainer",
+        "企业培训讲师"
+      ],
+      "basis": "account",
+      "scope": [
+        "The trainer says he sent the course archive after fixing the name himself. Screenshots use substitute data. Receipt is unconfirmed.",
+        "讲师自述亲手改正姓名后让助手发出课程资料。插图用样例数据重制，未核收件。"
+      ]
+    },
+    "SD-179": {
+      "role": [
+        "Client contact",
+        "客户联络经办人"
+      ],
+      "basis": "account",
+      "scope": [
+        "The person responsible for contacting the clients reports zero sends. The industry and cause of failure are unknown.",
+        "本人负责联系这批客户，自述一条也没发出去。行业和失败原因不详。"
+      ]
+    },
+    "SD-251": {
+      "role": [
+        "Technology reporter",
+        "科技记者"
+      ],
+      "basis": "output",
+      "scope": [
+        "The Axios column is public. Fried describes dictating some passages and having the assistant draft others. Individual sentences cannot be attributed independently.",
+        "Axios 专栏已刊出。Fried 自述口述了部分文稿，逐句分工无法核实。"
+      ]
+    },
+    "SD-270": {
+      "role": [
+        "Expense claimant",
+        "部门报销经办人"
+      ],
+      "basis": "recording",
+      "scope": [
+        "At 4:18 the new claim is pending. The approval shown belongs to an earlier purchase request. No payment is confirmed.",
+        "4:18 报销单仍在审批，已通过的是先前的采购申请。没有到账凭据。"
+      ]
+    },
+    "SD-286": {
+      "role": [
+        "IT support operator",
+        "技术支持经办人"
+      ],
+      "basis": "account",
+      "scope": [
+        "The operator describes working through open tickets by remote access. No closure log, platform or user sign-off is shown.",
+        "经办人自述通过远程连接处理未结工单，未见工单系统名、关闭日志或用户验收。"
+      ]
+    },
+    "SD-362": {
+      "role": [
+        "Newsroom editor",
+        "编辑部高级编辑"
+      ],
+      "basis": "output",
+      "scope": [
+        "The article is public. Its author describes creating and drafting it in the newsroom system. Who pressed Publish is unclear.",
+        "署名文章已公开。作者说明了在编辑部后台新建和撰稿的过程，最终由谁发布不详。"
+      ]
+    },
+    "SD-363": {
+      "role": [
+        "Newsroom editor",
+        "编辑部高级编辑"
+      ],
+      "basis": "account",
+      "scope": [
+        "The same TechnoEdge editor reports publishing a contributor’s installment. The text and change history are unidentified.",
+        "TechnoEdge 编辑自述完成一篇外部来稿的编辑和发布。未给出具体篇目或改稿记录。"
+      ]
+    },
+    "SD-379": {
+      "role": [
+        "Technology reporter",
+        "科技记者"
+      ],
+      "basis": "account",
+      "scope": [
+        "Fried describes preparing a post about a story she co-wrote. Only the draft is supported.",
+        "Fried 为自己参与撰写的报道准备推广帖，只确认到草稿。"
+      ]
+    },
+    "SD-421": {
+      "role": [
+        "Custom gift shop owner",
+        "定制礼品店主"
+      ],
+      "basis": "recording",
+      "scope": [
+        "The customer supplied the image. The clip shows a transparent background and export setup. Printing and delivery are unconfirmed.",
+        "底图由顾客提供。能看到透明背景和导出设置，无法核实印制和交付。"
+      ]
+    },
+    "SD-428": {
+      "role": [
+        "Company director",
+        "企业负责人"
+      ],
+      "basis": "account",
+      "scope": [
+        "The author reports forwarding work travel receipts to administration. A booking photo supports the trip, with no confirmation of receipt or reimbursement.",
+        "作者自述将出差收据转交行政。照片支持订票环节，未见行政签收或报销凭据。"
+      ]
+    },
+    "SD-496": {
+      "role": [
+        "Tax accountant",
+        "税理士"
+      ],
+      "basis": "account",
+      "scope": [
+        "The accountant used his own firm’s records and reports a PDF export to Google Drive. No client delivery or tax filing is established.",
+        "税理士用自己公司的账套，报告已将 PDF 导到 Google Drive。未证实客户交付或向税务机关申报。"
+      ]
+    },
+    "SD-546": {
+      "role": [
+        "Employee filing expenses",
+        "公司报销申请人"
+      ],
+      "basis": "account",
+      "scope": [
+        "Howley describes entering outstanding expenses in his employer’s system. Submission and payment remain open.",
+        "Howley 在自己公司的系统里补录积压费用，未确认提交或打款。"
+      ]
+    },
+    "SD-575": {
+      "role": [
+        "Commission recipient",
+        "商务邀约接洽人"
+      ],
+      "basis": "account",
+      "scope": [
+        "The speaker reports sending terms in response to a real inquiry. No acceptance or agreement is shown.",
+        "本人称已就实际邀约回复合作条件。未见对方接受或签约的证据。"
+      ]
+    },
+    "SD-687": {
+      "role": [
+        "Newsroom reporter",
+        "媒体记者"
+      ],
+      "basis": "account",
+      "scope": [
+        "The journalist supervised a routine image metadata task. The fields were filled according to his account. Upload is unconfirmed.",
+        "记者自述在旁监督助手填完日常工作中的配图元数据，图片是否上传不详。"
+      ]
+    },
+    "SD-700": {
+      "role": [
+        "Journalist covering CES",
+        "采访 CES 的记者"
+      ],
+      "basis": "account",
+      "scope": [
+        "The reporter describes screening his own work invitations. He questioned the short list and did not confirm coverage or bookings.",
+        "记者筛选自己收到的工作邀约，认为清单偏短。未核实覆盖率或会议预约。"
+      ]
+    },
+    "SD-709": {
+      "role": [
+        "Software vendor and event host",
+        "软件经营者兼活动主持人"
+      ],
+      "basis": "account",
+      "scope": [
+        "A prior notice identifies the buyers’ workshop. The host says she sent the link by pressing Enter herself. Attendance is unknown.",
+        "会前公告明确了购买者专场。主持人称由自己按回车发送链接，到场情况未知。"
+      ]
+    },
+    "SD-711": {
+      "role": [
+        "Merchandise designer",
+        "周边商品设计师"
+      ],
+      "basis": "account",
+      "scope": [
+        "The designer describes preparing an existing illustration for print. No physical sample, sale or order is established.",
+        "设计师自述为周边商品调整旧稿，未见打样、成交或客户订单。"
+      ]
+    },
+    "SD-748": {
+      "role": [
+        "Hiring team member",
+        "用人团队成员"
+      ],
+      "basis": "output",
+      "scope": [
+        "The recruiting post and the Seoul vacancy are public. The author reports posting by voice. Applicant handling is outside the record.",
+        "领英招聘帖及首尔岗位可查，发帖方式由本人自述。未涉及处理应聘申请。"
+      ]
+    },
+    "SD-879": {
+      "role": [
+        "Event organizer",
+        "活动联合发起人"
+      ],
+      "basis": "recording",
+      "scope": [
+        "The Shenzhen event form reaches pending review at 1:57. Venue and approval are unconfirmed.",
+        "深圳活动的提交记录在 1:57 显示待审核，场地与审核结果均未确定。"
+      ]
+    },
+    "SD-880": {
+      "role": [
+        "Product co-founder",
+        "产品联合创始人"
+      ],
+      "basis": "account",
+      "scope": [
+        "The founder had to locate the campaign strategy herself. The outcome concerns document retrieval alone.",
+        "联合创始人最后亲自找出策略文档。失败发生在检索环节，投放结果未知。"
+      ]
+    },
+    "SD-883": {
+      "role": [
+        "Events director",
+        "活动总监"
+      ],
+      "basis": "account",
+      "scope": [
+        "The director reports sending email and a team update. The post contains no messages or delivery receipts.",
+        "总监称已发邮件和团队更新，原帖未展示消息内容或送达回执。"
+      ]
+    },
+    "SD-884": {
+      "role": [
+        "Sales caller",
+        "销售通话经办人"
+      ],
+      "basis": "recording",
+      "scope": [
+        "The clip shows a call script at 0:11. The live referral, follow-up email and booking are the salesperson’s account. The CRM is unidentified.",
+        "0:11 能看到话术。通话转介绍、后续邮件和约成会议来自本人自述，未确认使用哪个 CRM。"
+      ]
+    },
+    "SD-885": {
+      "role": [
+        "Time-tracking software founder",
+        "工时软件创始人"
+      ],
+      "basis": "account",
+      "scope": [
+        "The founder describes allocating his own workday across client projects with one manual edit. Billing and payroll are unverified.",
+        "产品方自述为实际客户项目归集当天工时，手动修改一次。未核实开票或发薪。"
+      ]
+    },
+    "SD-886": {
+      "role": [
+        "Company co-founder",
+        "公司联合创始人"
+      ],
+      "basis": "output",
+      "scope": [
+        "Only the company holiday notice qualifies. The notice is public. The Salesforce contacts and send were tests and carry no evidence of customer delivery.",
+        "只计公司营业时间公告，官网可核实。Salesforce 联系人和试发属于演示，不能据此认定触达客户。"
+      ]
+    }
+  },
+  "sample": [
+    "SD-049",
+    "SD-050",
+    "SD-081",
+    "SD-082",
+    "SD-084",
+    "SD-165",
+    "SD-191",
+    "SD-192",
+    "SD-199",
+    "SD-238",
+    "SD-250",
+    "SD-267",
+    "SD-294",
+    "SD-302",
+    "SD-343",
+    "SD-346",
+    "SD-359",
+    "SD-360",
+    "SD-374",
+    "SD-396",
+    "SD-415",
+    "SD-416",
+    "SD-481",
+    "SD-482",
+    "SD-507",
+    "SD-576",
+    "SD-614",
+    "SD-632",
+    "SD-681",
+    "SD-713",
+    "SD-744",
+    "SD-755",
+    "SD-756",
+    "SD-785",
+    "SD-854",
+    "SD-865",
+    "SD-866"
+  ],
+  "hold": [
+    "SD-004",
+    "SD-011",
+    "SD-024",
+    "SD-025",
+    "SD-026",
+    "SD-047",
+    "SD-055",
+    "SD-067",
+    "SD-086",
+    "SD-107",
+    "SD-131",
+    "SD-140",
+    "SD-166",
+    "SD-180",
+    "SD-182",
+    "SD-187",
+    "SD-354",
+    "SD-451",
+    "SD-491",
+    "SD-494",
+    "SD-495",
+    "SD-497",
+    "SD-512",
+    "SD-517",
+    "SD-601",
+    "SD-610",
+    "SD-636",
+    "SD-690",
+    "SD-717",
+    "SD-721",
+    "SD-772",
+    "SD-781",
+    "SD-784",
+    "SD-787",
+    "SD-788",
+    "SD-805",
+    "SD-810",
+    "SD-822",
+    "SD-826",
+    "SD-834",
+    "SD-849",
+    "SD-851",
+    "SD-881"
+  ]
+}

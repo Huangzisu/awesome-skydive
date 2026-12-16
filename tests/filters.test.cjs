@@ -51,6 +51,31 @@ test("combining chapters never substitutes another task or seek point", () => {
   assert.ok(manual.start > 0);
 });
 
+test("tracks separate practitioner work, demos and the evidence backlog", () => {
+  const demo = search({track: "demo"}), field = search({track: "field"}), archive = search({track: "archive"});
+  assert.deepEqual(ids([...demo.rows, ...field.rows, ...archive.rows]), ids(data.cases));
+  assert.equal(field.rows.length, field.cards.length);
+  assert.ok(field.rows.some(r => !r.parent));
+  assert.ok(field.rows.some(r => r.status === "blocked"));
+  assert.ok(archive.rows.every(r => r.track === "archive"));
+  assert.ok(!demo.rows.some(r => r.status === "unknown" || r.source.unavailable));
+  assert.deepEqual(ids(search({track: "demo", basis: "sample"}).cards), ids(demo.rows.filter(r => r.sample)));
+  assert.deepEqual(ids(search({track: "demo", basis: "reported"}).cards), ids(demo.rows.filter(r => !r.parent)));
+  assert.deepEqual(ids(search({track: "demo", basis: "recorded"}).cards), ids(demo.rows.filter(r => r.parent)));
+  assert.deepEqual(ids(search({track: "field", basis: "recording"}).rows),
+    ids(field.rows.filter(r => r.field.basis === "recording")));
+  assert.ok(search({track: "field", q: "项目顾问"}).cards.some(r => r.id === "SD-104"));
+  assert.equal(read({track:"field", basis:"sample"}).basis, "");
+  assert.equal(read({track:"toString", basis:"recording"}).track, "");
+  for (const track of ["demo", "field", "archive"]) {
+    for (const view of ["videos", "cases"]) {
+      const state = read({track, view, lang: "zh"});
+      assert.deepEqual(Library.read(Library.params(state), idx), state);
+      assert.equal(Library.appCounts(idx, state).counts.get(""), search({track, view}).cards.length);
+    }
+  }
+});
+
 test("app and group counts cover all chapters, even when several use the same app", () => {
   for (const fields of [{}, {view: "cases"}, {category:"travel"}, {outcome: "partial", view:"cases"}]) {
     const {counts, groups} = Library.appCounts(idx, read({...fields, app: "Excel"}));
@@ -221,6 +246,12 @@ test("PR drafts pass the same validation used for a real submission, without wri
     [{enTitle:idx.byID.get("SD-611").en.title}, /duplicate/]
   ]) assert.throws(() => create(change), reason);
   const chapter = create({});
+  const post = byPost("SD-884");
+  function byPost(id) {
+    const source = idx.byID.get(id).source;
+    return create({...source, closest:id, start:"0:03", video:true});
+  }
+  assert.deepEqual(post.video, {of:"SD-884", start:3});
   const fresh = create({url:"https://example.org/demo", platform:"Blog", start:"", video:true, duration:"1:15"});
   assert.deepEqual(chapter.video, {of:"SD-248", start:361});
   assert.deepEqual(fresh.video, {seconds:75, embedded:true});
@@ -231,5 +262,5 @@ import json, sys
 from tools import render, submit
 records = render.load()
 submit.stage(records, render.load_videos(records), json.load(sys.stdin))
-`], {cwd:join(__dirname, ".."), input:JSON.stringify({chapter, fresh})});
+`], {cwd:join(__dirname, ".."), input:JSON.stringify({chapter, fresh, post})});
 });

@@ -8,7 +8,7 @@ import re
 import unittest
 from urllib.parse import urlsplit
 
-from tools import build_site, render
+from tools import build_site, catalog, render
 
 
 class BrowserTests(unittest.TestCase):
@@ -20,6 +20,41 @@ class BrowserTests(unittest.TestCase):
         cls.rows = render.load()
         cls.media = render.load_videos(cls.rows)
         cls.cards = {case["id"]: case for case in cls.data["cases"]}
+
+    def test_evidence_is_explicit_and_disjoint(self):
+        code = "SD-104"
+        self.assertEqual(self.cards[code]["track"], "field")
+        self.assertEqual(self.cards["SD-481"]["track"], "demo")
+        self.assertTrue(self.cards["SD-481"]["sample"])
+        self.assertEqual(self.cards["SD-368"]["track"], "archive")
+        for item in self.cards.values():
+            if item["track"] == "field":
+                self.assertFalse(item.get("sample"))
+                self.assertIn(item["field"]["basis"], catalog.EVIDENCE)
+                if item["field"]["basis"] == "recording":
+                    self.assertIn("parent", item)
+            if item["track"] == "demo":
+                self.assertEqual(item["kind"], "recorded" if item.get("parent") else "reported")
+        note = self.cards[code]["field"]
+        for review in [
+            dict(field={code: note}, sample=[code], hold=[]),
+            dict(field={code: dict(note, scope=["Untranslated"])}, sample=[], hold=[]),
+            dict(field={code: dict(note, basis="assumed")}, sample=[], hold=[]),
+            dict(field={}, sample=[code, code], hold=[]),
+            dict(field={}, sample=[], hold=["SD-368"]),
+            dict(field={"SD-000": note}, sample=[], hold=[]),
+        ]:
+            with self.assertRaises(ValueError):
+                catalog.tracks(self.rows, review)
+
+    def test_fieldwork_pages_link_to_the_same_evidence(self):
+        work = {code for code, item in self.cards.items() if item["track"] == "field"}
+        for cn in (False, True):
+            body = render.fieldwork_index(self.rows, self.media, cn)
+            self.assertEqual(set(re.findall(r"`(SD-\d+)`", body)), work)
+            for code in work:
+                self.assertIn(self.cards[code]["field"]["scope"][int(cn)], body)
+                self.assertIn(render.note_link(code, cn), body)
 
     def test_exact_catalog_and_credits(self):
         self.assertEqual(Counter(row["id"] for row in self.data["cases"]), Counter(self.rows.keys()))

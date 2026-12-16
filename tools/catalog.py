@@ -34,6 +34,43 @@ def plain(value):
     return isinstance(value, str) and value.strip() and not re.search(r"[<>\r\n|]", value)
 
 
+EVIDENCE = {
+    "account": ("Firsthand report", "本人自述"),
+    "recording": ("Recorded steps", "操作画面"),
+    "output": ("Public result", "公开产物"),
+}
+
+
+def tracks(records, review=None):
+    """Classify tasks before grouping recordings. Only a human review can add fieldwork."""
+    if review is None:
+        review = read_json(BASE / "tracks.json")
+    require(isinstance(review, dict) and set(review) == {"field", "sample", "hold"}, "Check track lists")
+    eligible = {key for key, row in records.items()
+                if row["status"] != "unknown" and "unavailable" not in row["source"]}
+    selected = set()
+    for name, rows in review.items():
+        require(isinstance(rows, dict if name == "field" else list), f"Invalid {name} list")
+        for code in rows:
+            require(isinstance(code, str) and code in eligible and code not in selected,
+                    f"Repeated or ineligible {name} entry {code}")
+            selected.add(code)
+    for code, note in review["field"].items():
+        require(isinstance(note, dict) and set(note) == {"role", "basis", "scope"}
+                and isinstance(note["basis"], str) and note["basis"] in EVIDENCE, f"Check field review for {code}")
+        for key in ("role", "scope"):
+            pair = note[key]
+            require(isinstance(pair, list) and len(pair) == 2 and all(plain(s) for s in pair),
+                    f"Provide a bilingual {key} for {code}")
+    eligible.difference_update(review["hold"])
+    result = {key: {"track": "demo" if key in eligible else "archive"} for key in records}
+    for code in review["sample"]:
+        result[code]["sample"] = True
+    for code, note in review["field"].items():
+        result[code] = {"track": "field", "field": note}
+    return result
+
+
 def load_topics(path=BASE / "topics.json"):
     topics = read_json(path)
     for key, group in topics.items():
