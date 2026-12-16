@@ -1,0 +1,21 @@
+{
+  "category": "documents",
+  "topic": "forms",
+  "apps": "Luma + Preview + 观猹",
+  "status": "reported",
+  "en": {
+    "title": "Move a Shenzhen event from Luma to 观猹 and submit it for review",
+    "summary": "A WayToBot organizer asked Skydive to list the same event on a second platform. At 0:41 Preview shows a PNG export. At 0:55 the poster is on the new form. At 1:48 the city is Shenzhen and the venue is still to be announced. The event appears in the organizer dashboard at 1:57, pending review. The clip ends before approval."
+  },
+  "zh": {
+    "title": "把深圳站活动从 Luma 搬到观猹，转换海报格式后送审",
+    "summary": "WayToBot 联合发起人请 Skydive 在观猹创建同一场活动。0:41 在 Mac「预览」中选择导出 PNG，0:55 海报已出现在新表单上。1:48 城市填了深圳，具体地点写着「待公布」。1:57 管理页显示审核中，片中未见审核通过。"
+  },
+  "source": {
+    "platform": "X",
+    "credit": "@cgnot996",
+    "date": "2026-12-15",
+    "url": "https://x.com/cgnot996/status/2132777887438868788"
+  },
+  "video": {"seconds": 132}
+}
