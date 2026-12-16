@@ -2,7 +2,7 @@
 
 [Occupations](OCCUPATIONS.md) · [Industries](INDUSTRIES.md) · [← All cases](README.md) · [Browse by app](APPS.md) · [Videos](VIDEOS.md) · [简体中文](READING.zh-CN.md)
 
-**24 English sources.** Each link describes what to look for. Several writers attended the same briefing. Analysis and untested tutorials are excluded from the case count.
+**26 English sources.** Each link describes what to look for. Several writers attended the same briefing. Analysis and untested tutorials are excluded from the case count.
 
 [Firsthand accounts and press demos](#field) / [How the interaction changes](#analysis) / [Build notes and walkthroughs](#practice)
 
@@ -65,6 +65,10 @@
 **[First show the menu, then resize the image](https://flaviocopes.com/skydive/)** · Flavio Copes<br>A proposed Preview exercise. Copes explicitly says he had not tried it at publication. Useful for separating guidance from execution.
 
 **[Which tool should handle the task?](https://felloai.com/chatgpt-skydive/)** · Fello AI · Lenka Vojtechova<br>A desk guide comparing foreground control, background windows and cloud tasks. The author discloses that her team lacked access at publication.
+
+**[Preview the text target before dictation](https://github.com/ethangoble/wispr-flow-for-skydive)** · ethangoble · GitHub<br>This Wispr Flow integration shows a preview of the target field. Check the focus before switching apps or recording a request.
+
+**[Inspect a simulated door movement](https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/README.en.md)** · MuQY1818 · GitHub<br>The MuJoCo guide explains how to read a microwave door angle from a run log. The example image shows a scripted test. It leaves autonomous completion open.
 
 Also watch [interaction designer](https://x.com/Gavmn/status/2132557245913395223) Cameron Burgess’s [design reel](https://x.com/supercgeek/status/2132564401391869975). At 0:14 an arrow points to Quick Selection beside instructions for masking a cherry branch. The reel does not show the finished mask.
 

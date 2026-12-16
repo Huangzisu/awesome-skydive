@@ -2,7 +2,7 @@
 
 [按职业](OCCUPATIONS.zh-CN.md) · [按行业](INDUSTRIES.zh-CN.md) · [← 案例库](README.zh-CN.md) · [按应用查找](APPS.zh-CN.md) · [视频](VIDEOS.zh-CN.md) · [English](READING.md)
 
-**24 篇英文原文**。下方标题概括各篇看点。多家媒体可能报道了同一场演示，分析文章和未实测的教程不计入案例数。
+**26 篇英文原文**。下方标题概括各篇看点。多家媒体可能报道了同一场演示，分析文章和未实测的教程不计入案例数。
 
 [亲历记录与媒体演示](#field) / [交互方式与技术分析](#analysis) / [开发记录与使用指南](#practice)
 
@@ -65,6 +65,10 @@
 **[先指给我看，再帮我改尺寸](https://flaviocopes.com/skydive/)** · Flavio Copes<br>作者建议用 macOS 预览做练习，把指路和代操作分开。作者明确说发文时还未亲测。
 
 **[哪种任务该用哪种工具](https://felloai.com/chatgpt-skydive/)** · Fello AI · Lenka Vojtechova<br>按前台控制、后台窗口、云端委托分类的使用指南。作者说明发文时团队还没有使用权限。
+
+**[听写前先看焦点在哪个输入框](https://github.com/ethangoble/wispr-flow-for-skydive)** · ethangoble · GitHub<br>这个 Wispr Flow 集成可以预览接收文字的输入框。切换应用后可先检查焦点，再开始听写。
+
+**[从日志看仿真柜门打开的角度](https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/README.en.md)** · MuQY1818 · GitHub<br>这份 MuJoCo 指南介绍如何在日志里读取微波炉门的角度。示例图来自脚本测试，尚无证据说明 Skydive 能独立完成。
 
 另看[交互设计师](https://x.com/Gavmn/status/2132557245913395223) Cameron Burgess 的[设计展示](https://x.com/supercgeek/status/2132564401391869975)。0:14，箭头指着快速选择工具，旁边写着如何给樱花枝条加蒙版。片中没有展示抠图结果。
 

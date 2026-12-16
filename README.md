@@ -4,7 +4,7 @@
 
 Community examples of [OpenAI Skydive](https://openai.com/index/meet-skydive/). Follow the original demos and firsthand accounts to see what people tried, where they stepped in and how it ended.
 
-**[463 cases](#topics)** · **[211 videos](VIDEOS.md)** · **[24 reads](READING.md)** · [18 failures](#blocked) · [🤖 Robotics](#robotics) · [🔎 Search & review](#find-and-check)
+**[464 cases](#topics)** · **[211 videos](VIDEOS.md)** · **[26 reads](READING.md)** · [18 failures](#blocked) · [🤖 Robotics](#robotics) · [🔎 Search & review](#find-and-check)
 
 <table>
 <tr>
@@ -105,7 +105,7 @@ OpenAI’s [original computer-using agent](https://openai.com/index/computer-usi
 - [When does dictated text first appear?](https://www.aydesign.ai/blog/ai-agent-user-interface-skydive) · AY Designs Team
 - [I gave Skydive a 3D body](https://skydive.h4nk.com/) · Hank Berger
 
-[Browse all 24 articles and guides →](READING.md)
+[Browse all 26 articles and guides →](READING.md)
 
 <a name="topics"></a>
 
@@ -115,7 +115,7 @@ Every case has one primary task. Browse 13 groups and 58 subtopics, or [find a j
 
 | Interaction and daily work | Design, engineering and controls |
 |---|---|
-| [Live interaction](#live) · 37 | [Design and illustration](#design) · 63 |
+| [Live interaction](#live) · 38 | [Design and illustration](#design) · 63 |
 | [Robotics & Embodied AI](#robotics) · 13 | [Engineering and fabrication](#engineering) · 12 |
 | [On-screen guidance](#guidance) · 19 | [Audio and video](#media) · 53 |
 | [Search and verification](#research) · 47 | [Development and testing](#development) · 28 |
@@ -176,7 +176,7 @@ Outcomes come from the original authors. Open a title for the source. Expand a s
 
 <a name="live"></a>
 
-## Live interaction · 37
+## Live interaction · 38
 
 - **[▶ Knock over a tower Skydive just built in the living room](https://x.com/h4nkdog/status/2132846356817485995)** · 🟢 Reported done<br>At 0:08 virtual blocks stand on a table. By 0:12 they are flying apart. Berger says he knocked them over with his hand. His Mac and Quest share one simulation. He marks furniture by hand, so moving a real table does not move the virtual surface.<br>Meta Quest + WebXR + Custom Mac app · *X · h4nkdog* · `SD-417` · [Try the depth control](https://skydive.h4nk.com/)
 - **[Say which app first or risk a draft in the wrong window](https://substack.com/@danielsemperepico/note/c-413506002)** · 🟡 Partial<br>With Gmail in front, the writer says a draft could open there before he finished naming Typefully. He changed the order of his request to name the app first, then ask for a draft. He says the behavior varied by task and connection.<br>Gmail + Typefully · *Substack · Daniel Sempere Pico* · `SD-450`
@@ -213,8 +213,9 @@ Outcomes come from the original authors. Open a title for the source. Expand a s
 </details>
 
 <details>
-<summary><strong>Dictation and corrections · 4</strong></summary>
+<summary><strong>Dictation and corrections · 5</strong></summary>
 
+- **[When does speech first appear as text?](https://www.aydesign.ai/blog/ai-agent-user-interface-skydive)** · 🟢 Reported done<br>AY Designs sampled a Mac session at roughly 0.9-second intervals. At 3.71 s the label says Working. At 4.66 s the field contains 92 characters. By 6.52 s the captures show both a deletion and an insertion. The captures establish when the interface changed. Individual token timestamps remain unknown.<br>Skydive + text field · *AYDesign · AY Designs Team* · `SD-464`
 - **[▶ Revise just the second sentence and wait for the cue to post](https://x.com/KCG3D/status/2132619506459787302)** · 🟢 Reported done<br>At 3:02 the second sentence says the author got access. At 3:04 it says he got to use it. The first sentence stays in place. The instruction to post comes at 3:06 and the sent notification appears at 3:10.<br>X · *X · KCG3D* · `SD-409`
 - **[Dictate a column while talking to someone else](https://www.axios.com/2026/12/15/openai-skydive-review-future-computing)** · 🟢 Reported done<br>Ina Fried says Skydive distinguished text for her column from commands and nearby conversation. She dictated some passages and had AI draft others. Her editor kept saying “Skydance,” yet the draft said “Skydive.”<br>Voice dictation · *Axios · Ina Fried* · `SD-251`
 - **[Diagram a spoken explanation as it unfolds](https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/)** · 🟢 Reported done<br>TechCrunch’s Tim Fernholz describes the OpenAI presenters explaining the product while Skydive drew a diagram of their explanation. No independent lag measurement was given.<br>Flowchart · *TechCrunch · Tim Fernholz* · `SD-170`

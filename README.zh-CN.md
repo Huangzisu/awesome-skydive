@@ -4,7 +4,7 @@
 
 [OpenAI Skydive](https://openai.com/index/meet-skydive/) 社区案例库。跟着原始演示和一手记录，看大家尝试了什么、何时接手、最后发生了什么。
 
-**[案例 463](#topics)** · **[视频 211](VIDEOS.zh-CN.md)** · **[文章 24](READING.zh-CN.md)** · [遇阻 18](#blocked) · [🤖 机器人与具身智能](#robotics) · [🔎 查找与审查](#find-and-check)
+**[案例 464](#topics)** · **[视频 211](VIDEOS.zh-CN.md)** · **[文章 26](READING.zh-CN.md)** · [遇阻 18](#blocked) · [🤖 机器人与具身智能](#robotics) · [🔎 查找与审查](#find-and-check)
 
 <table>
 <tr>
@@ -105,7 +105,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 - [说话时，文字什么时候出现在输入框里？](https://www.aydesign.ai/blog/ai-agent-user-interface-skydive) · AY Designs Team
 - [Skydive 怎么走进客厅](https://skydive.h4nk.com/) · Hank Berger
 
-[查看全部 24 篇博客、报道与指南 →](READING.zh-CN.md)
+[查看全部 26 篇博客、报道与指南 →](READING.zh-CN.md)
 
 <a name="topics"></a>
 
@@ -115,7 +115,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 | 互动与日常任务 | 创作、工程与操作 |
 |---|---|
-| [实时互动](#live) · 37 | [设计与制图](#design) · 63 |
+| [实时互动](#live) · 38 | [设计与制图](#design) · 63 |
 | [机器人与具身智能](#robotics) · 13 | [工程与制造](#engineering) · 12 |
 | [指点与教学](#guidance) · 19 | [音视频制作](#media) · 53 |
 | [检索与核对](#research) · 47 | [开发与测试](#development) · 28 |
@@ -176,7 +176,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 <a name="live"></a>
 
-## 实时互动 · 37
+## 实时互动 · 38
 
 - **[▶ 助手在客厅搭积木，人伸手把塔推倒](https://x.com/h4nkdog/status/2132846356817485995)** · 🟢 自述完成<br>0:08 蓝色虚拟积木在桌上叠成塔，0:12 已经散开。作者说是自己伸手推倒的。Mac 和 Quest 共享同一个仿真场景，桌面位置由人预先标定。真的挪动桌子，虚拟桌面不会跟着走。<br>Meta Quest + WebXR + Custom Mac app · *X · h4nkdog* · `SD-417` · [试试作者的深度滑杆](https://skydive.h4nk.com/)
 - **[应用名还没说完，草稿可能已经开在 Gmail](https://substack.com/@danielsemperepico/note/c-413506002)** · 🟡 部分完成<br>作者说，Gmail 在前台时，话还没说到 Typefully，助手就可能先开了 Gmail 草稿。他改成先说打开 Typefully，再说新建草稿。他也提到这个现象并非每次都会出现。<br>Gmail + Typefully · *Substack · Daniel Sempere Pico* · `SD-450`
@@ -213,8 +213,9 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 </details>
 
 <details>
-<summary><strong>口述与即时改口 · 4</strong></summary>
+<summary><strong>口述与即时改口 · 5</strong></summary>
 
+- **[听写切换到 Working 后，文字什么时候出现？](https://www.aydesign.ai/blog/ai-agent-user-interface-skydive)** · 🟢 自述完成<br>AY Designs 约每 0.9 秒取一次屏幕画面。3.71 秒时状态显示 Working，4.66 秒时输入框里已有 92 个字符。6.52 秒的画面可见一处删除和新增。这些采样只能确定界面变化，无法确定模型逐个生成词元的时间。<br>Skydive + text field · *AYDesign · AY Designs Team* · `SD-464`
 - **[▶ 只改第二句，听到发布口令后再发出去](https://x.com/KCG3D/status/2132619506459787302)** · 🟢 自述完成<br>3:02 第二句说终于拿到了，3:04 改成终于用上了，第一句一直保留。3:06 才有发布口令，3:10 页面出现已发送提示。<br>X · *X · KCG3D* · `SD-409`
 - **[口述专栏时，分清正文、指令和身边的闲聊](https://www.axios.com/2026/12/15/openai-skydive-review-future-computing)** · 🟢 自述完成<br>Ina Fried 说她口述部分正文，让 AI 起草其余内容，期间还能跟旁人说话。编辑几次把产品名说成 Skydance，稿件里都写成了 Skydive。<br>Voice dictation · *Axios · Ina Fried* · `SD-251`
 - **[一边介绍产品，一边把讲解变成图](https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/)** · 🟢 自述完成<br>TechCrunch 记者 Tim Fernholz 记录了 OpenAI 主持人讲解产品的同时，Skydive 将内容画成图。报道未独立测量延迟。<br>Flowchart · *TechCrunch · Tim Fernholz* · `SD-170`

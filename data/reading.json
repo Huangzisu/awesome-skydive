@@ -310,5 +310,31 @@
       "title": "一张桌子，两台电脑，两个语音助手",
       "summary": "40 秒实拍里，镜头在两台电脑间切换。留意助手什么时候开口要链接，原片没有拍到最终找到文件。"
     }
+  },
+  {
+    "section": "practice",
+    "url": "https://github.com/ethangoble/wispr-flow-for-skydive",
+    "credit": "ethangoble · GitHub",
+    "en": {
+      "title": "Preview the text target before dictation",
+      "summary": "This Wispr Flow integration shows a preview of the target field. Check the focus before switching apps or recording a request."
+    },
+    "zh": {
+      "title": "听写前先看焦点在哪个输入框",
+      "summary": "这个 Wispr Flow 集成可以预览接收文字的输入框。切换应用后可先检查焦点，再开始听写。"
+    }
+  },
+  {
+    "section": "practice",
+    "url": "https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/README.en.md",
+    "credit": "MuQY1818 · GitHub",
+    "en": {
+      "title": "Inspect a simulated door movement",
+      "summary": "The MuJoCo guide explains how to read a microwave door angle from a run log. The example image shows a scripted test. It leaves autonomous completion open."
+    },
+    "zh": {
+      "title": "从日志看仿真柜门打开的角度",
+      "summary": "这份 MuJoCo 指南介绍如何在日志里读取微波炉门的角度。示例图来自脚本测试，尚无证据说明 Skydive 能独立完成。"
+    }
   }
 ]
