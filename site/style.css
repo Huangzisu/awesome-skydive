@@ -49,7 +49,6 @@ button:disabled { color: var(--dim); cursor: default; }
 :focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
 input::placeholder { color: var(--muted); opacity: .85; }
 button, a, select { -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
-a, button { transition: color .15s ease, background-color .15s ease, border-color .15s ease; }
 .wrap { width: min(1256px, 100% - 2 * var(--space)); margin: auto; }
 .sr, .skip:not(:focus) {
   position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap;

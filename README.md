@@ -9,41 +9,41 @@ Community examples of [OpenAI Skydive](https://openai.com/index/meet-skydive/). 
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/DaichiBeatboxer/status/2132806569326936331" title="@DaichiBeatboxer"><img src="https://pbs.twimg.com/amplify_video_thumb/2132806519083429888/img/1Hw1mnWlk8lsoXOY.jpg" alt="Draw a boombox to the beat · @DaichiBeatboxer" width="300"></a><br>
-<a href="https://x.com/DaichiBeatboxer/status/2132806569326936331" title="@DaichiBeatboxer"><strong>▶ Draw a boombox to the beat</strong></a><br>
-X · Length <code>0:30</code>
+<a href="https://x.com/DaichiBeatboxer/status/2132806569326936331" title="@DaichiBeatboxer"><img src="https://pbs.twimg.com/amplify_video_thumb/2132806519083429888/img/1Hw1mnWlk8lsoXOY.jpg" alt="Draw to the beat · @DaichiBeatboxer" width="300"></a><br>
+<a href="https://x.com/DaichiBeatboxer/status/2132806569326936331" title="@DaichiBeatboxer"><strong>▶ Draw to the beat</strong></a><br>
+X · <code>0:30</code>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/_julianschiavo/status/2132605618137727013" title="@_julianschiavo"><img src="https://pbs.twimg.com/amplify_video_thumb/2132605426957250560/img/d4ZSqeWYwNh5VgUa.jpg" alt="Share the DJ decks · @_julianschiavo" width="300"></a><br>
-<a href="https://x.com/_julianschiavo/status/2132605618137727013" title="@_julianschiavo"><strong>▶ Share the DJ decks</strong></a><br>
-X · Length <code>2:50</code>
+<a href="https://x.com/_julianschiavo/status/2132605618137727013" title="@_julianschiavo"><img src="https://pbs.twimg.com/amplify_video_thumb/2132605426957250560/img/d4ZSqeWYwNh5VgUa.jpg" alt="DJ together · @_julianschiavo" width="300"></a><br>
+<a href="https://x.com/_julianschiavo/status/2132605618137727013" title="@_julianschiavo"><strong>▶ DJ together</strong></a><br>
+X · <code>2:50</code>
 </td>
 <td width="33%" valign="top">
 <a href="https://www.youtube.com/watch?v=2lDQHLyMngI&amp;t=40s" title="Peter Yang"><img src="https://i.ytimg.com/vi/2lDQHLyMngI/mqdefault.jpg" alt="Play StarCraft II · Peter Yang" width="300"></a><br>
 <a href="https://www.youtube.com/watch?v=2lDQHLyMngI&amp;t=40s" title="Peter Yang"><strong>↗ Play StarCraft II</strong></a><br>
-YouTube · Length <code>11:36</code><br>From <code>0:40</code>
+YouTube<br>Full 11:36<br>Start 0:40
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/xiang_rou67389/status/2132892583198347608" title="@xiang_rou67389"><img src="https://pbs.twimg.com/amplify_video_thumb/2132892406282661888/img/4IqfF_MSiRu4Qwou.jpg" alt="Retry a missed grab · @xiang_rou67389" width="300"></a><br>
-<a href="https://x.com/xiang_rou67389/status/2132892583198347608" title="@xiang_rou67389"><strong>▶ Retry a missed grab</strong></a><br>
-X · Length <code>0:36</code> · Real robots
+<a href="https://x.com/xiang_rou67389/status/2132892583198347608" title="@xiang_rou67389"><img src="https://pbs.twimg.com/amplify_video_thumb/2132892406282661888/img/4IqfF_MSiRu4Qwou.jpg" alt="Retry a grab · @xiang_rou67389" width="300"></a><br>
+<a href="https://x.com/xiang_rou67389/status/2132892583198347608" title="@xiang_rou67389"><strong>▶ Retry a grab</strong></a><br>
+X · <code>0:36</code><br>Real robots
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/hm0429/status/2132888993708818762" title="@hm0429"><img src="https://pbs.twimg.com/amplify_video_thumb/2132888345407803392/img/spYO1MVEZDPcvpEm.jpg" alt="Find the bookshelf · @hm0429" width="300"></a><br>
-<a href="https://x.com/hm0429/status/2132888993708818762" title="@hm0429"><strong>▶ Find the bookshelf</strong></a><br>
-X · Length <code>1:40</code> · Simulation
+<a href="https://x.com/hm0429/status/2132888993708818762" title="@hm0429"><img src="https://pbs.twimg.com/amplify_video_thumb/2132888345407803392/img/spYO1MVEZDPcvpEm.jpg" alt="Find a shelf · @hm0429" width="300"></a><br>
+<a href="https://x.com/hm0429/status/2132888993708818762" title="@hm0429"><strong>▶ Find a shelf</strong></a><br>
+X · <code>1:40</code><br>Simulation
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/oasisdevices/status/2132872044274389009" title="@oasisdevices"><img src="https://pbs.twimg.com/amplify_video_thumb/2132871517906100224/img/H2uvN45EDVZDqkk-.jpg" alt="Talk into a ring · @oasisdevices" width="300"></a><br>
-<a href="https://x.com/oasisdevices/status/2132872044274389009" title="@oasisdevices"><strong>▶ Talk into a ring</strong></a><br>
-X · Length <code>0:37</code>
+<a href="https://x.com/oasisdevices/status/2132872044274389009" title="@oasisdevices"><img src="https://pbs.twimg.com/amplify_video_thumb/2132871517906100224/img/H2uvN45EDVZDqkk-.jpg" alt="Talk to a ring · @oasisdevices" width="300"></a><br>
+<a href="https://x.com/oasisdevices/status/2132872044274389009" title="@oasisdevices"><strong>▶ Talk to a ring</strong></a><br>
+X · <code>0:37</code>
 </td>
 </tr>
 </table>
 
-[Live interaction](#realtime) · [What changed?](#cua) · [Three short clips](VIDEOS.md#moments) · [All videos](VIDEOS.md)　↗ YouTube chapter
+[Live interaction](#realtime) · [What changed?](#cua) · [Three short clips](VIDEOS.md#moments) · [All videos](VIDEOS.md)　X · full length　↗ YouTube chapter
 
 <a name="topics"></a>
 
@@ -1743,17 +1743,17 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 <td width="33%" valign="top">
 <a href="https://x.com/zhoudaquan21/status/2133024259069083917" title="@zhoudaquan21"><img src="https://pbs.twimg.com/amplify_video_thumb/2133023260287848448/img/7lpK5GF5PWBOaWig.jpg" alt="Put away a pen · @zhoudaquan21" width="300"></a><br>
 <a href="https://x.com/zhoudaquan21/status/2133024259069083917" title="@zhoudaquan21"><strong>▶ Put away a pen</strong></a><br>
-X · Length <code>1:11</code> · Real robots
+X · <code>1:11</code><br>Real robots
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/aravindr93/status/2132662449820336511" title="@aravindr93"><img src="https://pbs.twimg.com/amplify_video_thumb/2132662273659539456/img/kMQVcTLRrQF3yRQo.jpg" alt="Switch from red to yellow · @aravindr93" width="300"></a><br>
-<a href="https://x.com/aravindr93/status/2132662449820336511" title="@aravindr93"><strong>▶ Switch from red to yellow</strong></a><br>
-X · Length <code>1:56</code> · Simulation<br>Opening shot · Seek to <code>1:18</code>
+<a href="https://x.com/aravindr93/status/2132662449820336511" title="@aravindr93"><img src="https://pbs.twimg.com/amplify_video_thumb/2132662273659539456/img/kMQVcTLRrQF3yRQo.jpg" alt="Switch to yellow · @aravindr93" width="300"></a><br>
+<a href="https://x.com/aravindr93/status/2132662449820336511" title="@aravindr93"><strong>▶ Switch to yellow</strong></a><br>
+X · <code>1:56</code><br>Simulation<br>Seek 1:18
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/YusenTheBot/status/2132692381476753865" title="@YusenTheBot"><img src="https://pbs.twimg.com/amplify_video_thumb/2132691009842941952/img/klsT4dNJxVJTxLGY.jpg" alt="Retry a failed boot · @YusenTheBot" width="300"></a><br>
 <a href="https://x.com/YusenTheBot/status/2132692381476753865" title="@YusenTheBot"><strong>▶ Retry a failed boot</strong></a><br>
-X · Length <code>1:00</code> · Simulation
+X · <code>1:00</code><br>Simulation
 </td>
 </tr>
 </table>

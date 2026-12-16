@@ -119,16 +119,16 @@ def validate_records(items):
 
 # Keep featured titles short enough for a three-column GitHub gallery.
 PICKS = {
-    "SD-424": ("Draw a boombox to the beat", "听口技画音响"),
-    "SD-127": ("Share the DJ decks", "共用 DJ 台混音"),
-    "SD-074": ("Play StarCraft II", "打星际争霸 II"),
-    "SD-559": ("Retry a missed grab", "夹空两次再抓"),
-    "SD-803": ("Find the bookshelf", "小车找书架"),
-    "SD-806": ("Talk into a ring", "对着戒指切应用"),
+    "SD-424": ("Draw to the beat", "听口技画音响"),
+    "SD-127": ("DJ together", "人机打碟"),
+    "SD-074": ("Play StarCraft II", "星际争霸 II"),
+    "SD-559": ("Retry a grab", "重抓纸团"),
+    "SD-803": ("Find a shelf", "小车找书架"),
+    "SD-806": ("Talk to a ring", "用戒指切应用"),
 }
 ROBOT_PICKS = {
     "SD-558": ("Put away a pen", "把笔放回笔筒"),
-    "SD-228": ("Switch from red to yellow", "夹住红块后改口要黄色"),
+    "SD-228": ("Switch to yellow", "改口要黄块"),
     "SD-229": ("Retry a failed boot", "自检失败再重试"),
 }
 MOMENTS = {
@@ -515,25 +515,25 @@ def gallery(records, videos, n, picks=PICKS):
             href = escape(watch(url, start))
             credit = escape(video.get("credit", records[code]["source"]["credit"]))
             poster = escape(video["poster"])
-            seek = start and video_platform(url) == "YouTube"
+            platform = video_platform(url)
+            seek = start and platform in {"YouTube", "Bilibili"}
             runtime = length(video["seconds"])
             icon = "↗" if seek else "▶"
-            label = video_platform(url) + (" · 全长 " if n else " · Length ") + f"<code>{runtime}</code>"
+            # Keep each line short enough for the mobile three-column gallery.
+            lines = [platform, ("全长 " if n else "Full ") + runtime] if seek else [f"{platform} · <code>{runtime}</code>"]
             if records[code]["category"] == "robotics":
-                label += " · " + ENVIRONMENTS[records[code]["environment"]][n]
+                lines.append(ENVIRONMENTS[records[code]["environment"]][n])
             if seek:
-                label += f"<br>从 <code>{length(start)}</code> 开始" if n else f"<br>From <code>{length(start)}</code>"
-            elif code in GUIDES:
-                focus = length(GUIDES[code]["steps"][0][0])
-                label += ("<br>封面为开场，手动定位 " if n else "<br>Opening shot · Seek to ") + f"<code>{focus}</code>"
-            elif start:
-                label += ("<br>手动定位 " if n else "<br>Seek to ") + f"<code>{length(start)}</code>"
+                lines.append(("起点 " if n else "Start ") + length(start))
+            elif code in GUIDES or start:
+                focus = GUIDES[code]["steps"][0][0] if code in GUIDES else start
+                lines.append(("定位 " if n else "Seek ") + length(focus))
             result.extend(
                 [
                     '<td width="33%" valign="top">',
                     f'<a href="{href}" title="{credit}"><img src="{poster}" alt="{title} · {credit}" width="300"></a><br>',
                     f'<a href="{href}" title="{credit}"><strong>{icon} {title}</strong></a><br>',
-                    label,
+                    "<br>".join(lines),
                     "</td>",
                 ]
             )
@@ -919,8 +919,8 @@ def render(records, videos, cn, reading):
         *gallery(records, videos, n),
         "",
         p(
-            f"[Live interaction](#realtime) · [What changed?](#cua) · [Three short clips]({index}#moments) · [All videos]({index})　↗ YouTube chapter",
-            f"[实时互动](#realtime) · [和早期 CUA 有什么不同](#cua) · [三个瞬间]({index}#moments) · [视频索引]({index})　↗ 直达 YouTube 章节",
+            f"[Live interaction](#realtime) · [What changed?](#cua) · [Three short clips]({index}#moments) · [All videos]({index})　X · full length　↗ YouTube chapter",
+            f"[实时互动](#realtime) · [和早期 CUA 有什么不同](#cua) · [三个瞬间]({index}#moments) · [视频索引]({index})　X 后的时间为全长，↗ 直达 YouTube 章节",
         ),
         "",
         *task_directory(records, cn),

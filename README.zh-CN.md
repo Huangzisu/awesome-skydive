@@ -11,39 +11,39 @@
 <td width="33%" valign="top">
 <a href="https://x.com/DaichiBeatboxer/status/2132806569326936331" title="@DaichiBeatboxer"><img src="https://pbs.twimg.com/amplify_video_thumb/2132806519083429888/img/1Hw1mnWlk8lsoXOY.jpg" alt="听口技画音响 · @DaichiBeatboxer" width="300"></a><br>
 <a href="https://x.com/DaichiBeatboxer/status/2132806569326936331" title="@DaichiBeatboxer"><strong>▶ 听口技画音响</strong></a><br>
-X · 全长 <code>0:30</code>
+X · <code>0:30</code>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/_julianschiavo/status/2132605618137727013" title="@_julianschiavo"><img src="https://pbs.twimg.com/amplify_video_thumb/2132605426957250560/img/d4ZSqeWYwNh5VgUa.jpg" alt="共用 DJ 台混音 · @_julianschiavo" width="300"></a><br>
-<a href="https://x.com/_julianschiavo/status/2132605618137727013" title="@_julianschiavo"><strong>▶ 共用 DJ 台混音</strong></a><br>
-X · 全长 <code>2:50</code>
+<a href="https://x.com/_julianschiavo/status/2132605618137727013" title="@_julianschiavo"><img src="https://pbs.twimg.com/amplify_video_thumb/2132605426957250560/img/d4ZSqeWYwNh5VgUa.jpg" alt="人机打碟 · @_julianschiavo" width="300"></a><br>
+<a href="https://x.com/_julianschiavo/status/2132605618137727013" title="@_julianschiavo"><strong>▶ 人机打碟</strong></a><br>
+X · <code>2:50</code>
 </td>
 <td width="33%" valign="top">
-<a href="https://www.youtube.com/watch?v=2lDQHLyMngI&amp;t=40s" title="Peter Yang"><img src="https://i.ytimg.com/vi/2lDQHLyMngI/mqdefault.jpg" alt="打星际争霸 II · Peter Yang" width="300"></a><br>
-<a href="https://www.youtube.com/watch?v=2lDQHLyMngI&amp;t=40s" title="Peter Yang"><strong>↗ 打星际争霸 II</strong></a><br>
-YouTube · 全长 <code>11:36</code><br>从 <code>0:40</code> 开始
+<a href="https://www.youtube.com/watch?v=2lDQHLyMngI&amp;t=40s" title="Peter Yang"><img src="https://i.ytimg.com/vi/2lDQHLyMngI/mqdefault.jpg" alt="星际争霸 II · Peter Yang" width="300"></a><br>
+<a href="https://www.youtube.com/watch?v=2lDQHLyMngI&amp;t=40s" title="Peter Yang"><strong>↗ 星际争霸 II</strong></a><br>
+YouTube<br>全长 11:36<br>起点 0:40
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/xiang_rou67389/status/2132892583198347608" title="@xiang_rou67389"><img src="https://pbs.twimg.com/amplify_video_thumb/2132892406282661888/img/4IqfF_MSiRu4Qwou.jpg" alt="夹空两次再抓 · @xiang_rou67389" width="300"></a><br>
-<a href="https://x.com/xiang_rou67389/status/2132892583198347608" title="@xiang_rou67389"><strong>▶ 夹空两次再抓</strong></a><br>
-X · 全长 <code>0:36</code> · 真机
+<a href="https://x.com/xiang_rou67389/status/2132892583198347608" title="@xiang_rou67389"><img src="https://pbs.twimg.com/amplify_video_thumb/2132892406282661888/img/4IqfF_MSiRu4Qwou.jpg" alt="重抓纸团 · @xiang_rou67389" width="300"></a><br>
+<a href="https://x.com/xiang_rou67389/status/2132892583198347608" title="@xiang_rou67389"><strong>▶ 重抓纸团</strong></a><br>
+X · <code>0:36</code><br>真机
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/hm0429/status/2132888993708818762" title="@hm0429"><img src="https://pbs.twimg.com/amplify_video_thumb/2132888345407803392/img/spYO1MVEZDPcvpEm.jpg" alt="小车找书架 · @hm0429" width="300"></a><br>
 <a href="https://x.com/hm0429/status/2132888993708818762" title="@hm0429"><strong>▶ 小车找书架</strong></a><br>
-X · 全长 <code>1:40</code> · 仿真
+X · <code>1:40</code><br>仿真
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/oasisdevices/status/2132872044274389009" title="@oasisdevices"><img src="https://pbs.twimg.com/amplify_video_thumb/2132871517906100224/img/H2uvN45EDVZDqkk-.jpg" alt="对着戒指切应用 · @oasisdevices" width="300"></a><br>
-<a href="https://x.com/oasisdevices/status/2132872044274389009" title="@oasisdevices"><strong>▶ 对着戒指切应用</strong></a><br>
-X · 全长 <code>0:37</code>
+<a href="https://x.com/oasisdevices/status/2132872044274389009" title="@oasisdevices"><img src="https://pbs.twimg.com/amplify_video_thumb/2132871517906100224/img/H2uvN45EDVZDqkk-.jpg" alt="用戒指切应用 · @oasisdevices" width="300"></a><br>
+<a href="https://x.com/oasisdevices/status/2132872044274389009" title="@oasisdevices"><strong>▶ 用戒指切应用</strong></a><br>
+X · <code>0:37</code>
 </td>
 </tr>
 </table>
 
-[实时互动](#realtime) · [和早期 CUA 有什么不同](#cua) · [三个瞬间](VIDEOS.zh-CN.md#moments) · [视频索引](VIDEOS.zh-CN.md)　↗ 直达 YouTube 章节
+[实时互动](#realtime) · [和早期 CUA 有什么不同](#cua) · [三个瞬间](VIDEOS.zh-CN.md#moments) · [视频索引](VIDEOS.zh-CN.md)　X 后的时间为全长，↗ 直达 YouTube 章节
 
 <a name="topics"></a>
 
@@ -1743,17 +1743,17 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 <td width="33%" valign="top">
 <a href="https://x.com/zhoudaquan21/status/2133024259069083917" title="@zhoudaquan21"><img src="https://pbs.twimg.com/amplify_video_thumb/2133023260287848448/img/7lpK5GF5PWBOaWig.jpg" alt="把笔放回笔筒 · @zhoudaquan21" width="300"></a><br>
 <a href="https://x.com/zhoudaquan21/status/2133024259069083917" title="@zhoudaquan21"><strong>▶ 把笔放回笔筒</strong></a><br>
-X · 全长 <code>1:11</code> · 真机
+X · <code>1:11</code><br>真机
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/aravindr93/status/2132662449820336511" title="@aravindr93"><img src="https://pbs.twimg.com/amplify_video_thumb/2132662273659539456/img/kMQVcTLRrQF3yRQo.jpg" alt="夹住红块后改口要黄色 · @aravindr93" width="300"></a><br>
-<a href="https://x.com/aravindr93/status/2132662449820336511" title="@aravindr93"><strong>▶ 夹住红块后改口要黄色</strong></a><br>
-X · 全长 <code>1:56</code> · 仿真<br>封面为开场，手动定位 <code>1:18</code>
+<a href="https://x.com/aravindr93/status/2132662449820336511" title="@aravindr93"><img src="https://pbs.twimg.com/amplify_video_thumb/2132662273659539456/img/kMQVcTLRrQF3yRQo.jpg" alt="改口要黄块 · @aravindr93" width="300"></a><br>
+<a href="https://x.com/aravindr93/status/2132662449820336511" title="@aravindr93"><strong>▶ 改口要黄块</strong></a><br>
+X · <code>1:56</code><br>仿真<br>定位 1:18
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/YusenTheBot/status/2132692381476753865" title="@YusenTheBot"><img src="https://pbs.twimg.com/amplify_video_thumb/2132691009842941952/img/klsT4dNJxVJTxLGY.jpg" alt="自检失败再重试 · @YusenTheBot" width="300"></a><br>
 <a href="https://x.com/YusenTheBot/status/2132692381476753865" title="@YusenTheBot"><strong>▶ 自检失败再重试</strong></a><br>
-X · 全长 <code>1:00</code> · 仿真
+X · <code>1:00</code><br>仿真
 </td>
 </tr>
 </table>
