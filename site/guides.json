@@ -106,5 +106,20 @@
       [55, "Poster on the new form", "新表单出现海报"],
       [117, "Listing pending review", "活动已送审"]
     ]
+  },
+  "SD-884": {
+    "title": ["Preparing the next call", "准备下一通电话"],
+    "steps": [
+      [1, "US project listings", "美国项目列表"],
+      [11, "Sample call script", "示例电话话术"]
+    ]
+  },
+  "SD-886": {
+    "title": ["Holiday hours at Comnexa", "Comnexa 假期营业公告"],
+    "steps": [
+      [64, "Brief Lovable on holiday hours", "向 Lovable 交代营业时间"],
+      [204, "Page ready to preview", "网页可预览"],
+      [252, "Test email sent", "测试邮件已发出"]
+    ]
   }
 }

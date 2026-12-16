@@ -77,14 +77,19 @@ X · <code>0:37</code>
 | [照护](#care) | **[note](https://note.com/rs_philuna/n/nbf90c60d1c34)**　照护专员把数字念给助手，由它逐栏填写日常工作表单，自己仍想核实数字。 |
 | [印前](#engineering) | **[▶ X · 0:33](https://x.com/cybrgalaxy/status/2132882874785251557)**　店主把方图改成圆形水晶挂饰的印刷文件。未展示实物。 |
 | [施工](#property) | **[▶ YouTube · 4:24](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=264s)**　在 Procore 练习项目中，施工日志里的工时卡列出 8 小时常规工时和 1 小时加班。 |
-| [报价](#business) | **[▶ YouTube · 4:44](https://www.youtube.com/watch?v=wO_1vvuKN6U&t=284s)**　Google 表格演示中，报价单已有数量、单价和税额栏。商品行还是空的。 |
+| [销售电话](#business) | **[▶ LinkedIn · 0:11](https://www.linkedin.com/posts/alexandernewiger_openais-skydive-is-insane-i-asked-it-to-activity-7538408420136214528-yYhf)**　0:11 显示示例话术。Alex 说挂断前就备好了下一通电话的话术，通话本身未入镜。 |
 | [房产](#property) | **[▶ YouTube · 6:36](https://www.youtube.com/watch?v=y3-hv8zXMJg&t=396s)**　博多区房源筛选出 139 条结果，打开第一套房的资料后，进入 PDF 导出窗口。 |
 
 <details>
-<summary><strong>再看 11 个工作实例</strong></summary>
+<summary><strong>再看 19 个工作实例</strong></summary>
 
 | 场景 | 现场记录 |
 |---|---|
+| [营业公告](#publishing) | **[▶ LinkedIn · 1:04](https://www.linkedin.com/posts/danielwje_openai-skydive-salesforce-activity-7538637081728827410-Dboo)**　Comnexa 官网可查到圣诞营业公告。Salesforce 部分用的是演示联系人，片尾显示测试邮件已发出。 |
+| [活动送审](#documents) | **[▶ X · 1:57](https://x.com/cgnot996/status/2132777887438868788)**　深圳站活动从 Luma 转到观猹，1:57 新活动仍在审核中。 |
+| [工时分摊](#documents) | **[LinkedIn](https://www.linkedin.com/posts/tatumbisley_ok-so-this-is-really-amazing-first-openai-activity-7538646673963765760-U4ll)**　Hoursly 创始人说，系统把人工工时和智能体用时分到各客户项目，自己手动调整了一处。 |
+| [公司档案](#desktop) | **[X](https://x.com/Maticated/status/2133032063653875719)**　用户口头指定哪些文件一起看、哪些可以删。整理 4 TB 硬盘时，Skydive 自报进度约六成。 |
+| [报价](#business) | **[▶ YouTube · 4:44](https://www.youtube.com/watch?v=wO_1vvuKN6U&t=284s)**　Google 表格演示中，报价单已有数量、单价和税额栏。商品行还是空的。 |
 | [月报](#finance) | **[▶ YouTube · 2:40](https://www.youtube.com/watch?v=TWp85G6pMGM&t=160s)**　税理士荒井悠辅亲自登录后，让助手根据 freee 月度损益表写分析。演示未接入客户资料。 |
 | [建筑](#property) | **[▶ X · 0:43](https://x.com/akionionio/status/2133023877047767311)**　FreeCAD 里先改窗宽，再给住宅模型的入口加雨棚。 |
 | [工商登记](#civic) | **[▶ YouTube · 3:12](https://www.youtube.com/watch?v=wO_1vvuKN6U&t=192s)**　韩国 Hometax 列出个人经营者登记入口。演示未展示提交申请。 |
@@ -93,6 +98,9 @@ X · <code>0:37</code>
 | [地理](#data) | **[▶ X · 2:26](https://x.com/kyle_e_walker/status/2132592022380745062)**　用 R 按县绘制住房价值地图。2:40 调整筛选范围，大片县被筛掉。 |
 | [销售](#business) | **[▶ YouTube · 8:59](https://www.youtube.com/watch?v=s-Gtj6s0Tb4&t=539s)**　Google 文档列出潜在客户，单列待核实的联系人。未展示实际联络。 |
 | [招聘](#business) | **[LinkedIn](https://kr.linkedin.com/posts/yongwoo-kevin-kim-3875836a_manager-applied-ai-architects-activity-7538579728664870912-K2bj)**　Kim 称自己全程用语音发布了这条带申请入口的领英招聘帖。 |
+| [计费核查](#finance) | **[Reddit](https://www.reddit.com/r/OpenAI/comments/1ykvcc8/comment/19u50s6tu0fwj/)**　一名 SaaS 经营者说，核查计费时自己看了约十分钟。全程用时不详。 |
+| [活动运营](#office) | **[LinkedIn](https://www.linkedin.com/posts/rachel-dye_meet-skydive-in-chatgpt-activity-7538454586223800321-LkBu)**　活动总监说自己口述发了一批邮件，也在 Slack 更新了团队进度。未见送达回执。 |
+| [投放准备](#research) | **[LinkedIn](https://kr.linkedin.com/posts/localh_openai%EC%9D%98-skydive%EC%B6%9C%EC%8B%9C-%ED%95%98%EB%A3%A8-%EB%A7%8C%EC%97%90-claude-%EB%B0%A4%EC%83%88-%EC%95%BC%EA%B7%BC%EC%8B%9C%ED%82%A8-%ED%9B%84%EA%B8%B0-activity-7538808958266855425-kahX)**　准备新功能广告时，Skydive 在 Notion 里没找到策略文档，最后由使用者找到并交给助手。 |
 | [录单](#finance) | **[Naver Blog](https://m.blog.naver.com/namjoop2/224516903043)**　三张收据填进测试表的 15 栏，合计 57,200 韩元。 |
 | [导游](#travel) | **[▶ YouTube · 7:23](https://www.youtube.com/watch?v=Yq6-ars5k9U&t=443s)**　地图移动时，助手给镰仓一日游的四站编号。建议的车程未核实。 |
 | [维修](#desktop) | **[X](https://x.com/watakushi_ame/status/2132630721961578642)**　排查打印机连接时，助手关掉 Wi-Fi，自己也断线了。用户动手重连。 |

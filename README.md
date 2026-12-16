@@ -77,14 +77,19 @@ Counts show cases by main goal. Open a title for the source or a case ID for the
 | [Care](#care) | **[note](https://note.com/rs_philuna/n/nbf90c60d1c34)**　A care manager reads numbers aloud to fill a form at work and still wants to check each value. |
 | [Printing](#engineering) | **[▶ X · 0:33](https://x.com/cybrgalaxy/status/2132882874785251557)**　A shop owner turns square artwork into a circular ornament file. No physical print is shown. |
 | [Construction](#property) | **[▶ YouTube · 4:24](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=264s)**　A Procore training project shows eight regular hours and one hour of overtime on a daily log. |
-| [Quotes](#business) | **[▶ YouTube · 4:44](https://www.youtube.com/watch?v=wO_1vvuKN6U&t=284s)**　A Google Sheets demo lays out quantity, unit price and tax. The quote still has no line items. |
+| [Sales calls](#business) | **[▶ LinkedIn · 0:11](https://www.linkedin.com/posts/alexandernewiger_openais-skydive-is-insane-i-asked-it-to-activity-7538408420136214528-yYhf)**　A sample script appears at 0:11. Alex says it was ready before he hung up. The call itself is off camera. |
 | [Real estate](#property) | **[▶ YouTube · 6:36](https://www.youtube.com/watch?v=y3-hv8zXMJg&t=396s)**　A property search in Hakata returns 139 listings. The first listing reaches a PDF export dialog. |
 
 <details>
-<summary><strong>Explore 11 more work examples</strong></summary>
+<summary><strong>Explore 19 more work examples</strong></summary>
 
 | Workflow | What happened |
 |---|---|
+| [Holiday hours](#publishing) | **[▶ LinkedIn · 1:04](https://www.linkedin.com/posts/danielwje_openai-skydive-salesforce-activity-7538637081728827410-Dboo)**　Comnexa’s holiday notice is live. The Salesforce segment uses demo contacts and shows a test email. |
+| [Event listing](#documents) | **[▶ X · 1:57](https://x.com/cgnot996/status/2132777887438868788)**　A Shenzhen event moves from Luma to 观猹. The new listing is still awaiting review at 1:57. |
+| [Time tracking](#documents) | **[LinkedIn](https://www.linkedin.com/posts/tatumbisley_ok-so-this-is-really-amazing-first-openai-activity-7538646673963765760-U4ll)**　Hoursly’s founder says the system split human and agent time across client projects with one manual adjustment. |
+| [Company files](#desktop) | **[X](https://x.com/Maticated/status/2133032063653875719)**　Mat tells Skydive which files to review or delete. Skydive reports about 60% progress on a 4 TB drive. |
+| [Quotes](#business) | **[▶ YouTube · 4:44](https://www.youtube.com/watch?v=wO_1vvuKN6U&t=284s)**　A Google Sheets demo lays out quantity, unit price and tax. The quote still has no line items. |
 | [Monthly reporting](#finance) | **[▶ YouTube · 2:40](https://www.youtube.com/watch?v=TWp85G6pMGM&t=160s)**　Tax accountant Yusuke Arai handles sign-in and asks for a memo on monthly profit and loss in freee. He uses no client records. |
 | [Drafting](#property) | **[▶ X · 0:43](https://x.com/akionionio/status/2133023877047767311)**　A canopy appears in a FreeCAD house model after the window is widened. |
 | [Registration](#civic) | **[▶ YouTube · 3:12](https://www.youtube.com/watch?v=wO_1vvuKN6U&t=192s)**　Korea’s Hometax portal lists the link for sole proprietors. The demo shows no completed filing. |
@@ -93,6 +98,9 @@ Counts show cases by main goal. Open a title for the source or a case ID for the
 | [Geography](#data) | **[▶ X · 2:26](https://x.com/kyle_e_walker/status/2132592022380745062)**　County housing values appear on an R map. Watch the filter change at 2:40. |
 | [Sales](#business) | **[▶ YouTube · 8:59](https://www.youtube.com/watch?v=s-Gtj6s0Tb4&t=539s)**　A Google Doc lists prospects and flags contacts to check. No outreach is shown. |
 | [Recruiting](#business) | **[LinkedIn](https://kr.linkedin.com/posts/yongwoo-kevin-kim-3875836a_manager-applied-ai-architects-activity-7538579728664870912-K2bj)**　Kim says he posted this job opening on LinkedIn entirely by voice. |
+| [Billing checks](#finance) | **[Reddit](https://www.reddit.com/r/OpenAI/comments/1ykvcc8/comment/19u50s6tu0fwj/)**　A SaaS owner reports watching the billing checks for about ten minutes. Total runtime is unknown. |
+| [Event operations](#office) | **[LinkedIn](https://www.linkedin.com/posts/rachel-dye_meet-skydive-in-chatgpt-activity-7538454586223800321-LkBu)**　An events director reports sending a batch of emails and a Slack update by voice. No receipts are shown. |
+| [Campaign research](#research) | **[LinkedIn](https://kr.linkedin.com/posts/localh_openai%EC%9D%98-skydive%EC%B6%9C%EC%8B%9C-%ED%95%98%EB%A3%A8-%EB%A7%8C%EC%97%90-claude-%EB%B0%A4%EC%83%88-%EC%95%BC%EA%B7%BC%EC%8B%9C%ED%82%A8-%ED%9B%84%EA%B8%B0-activity-7538808958266855425-kahX)**　Skydive misses a strategy document in Notion. Hyeonji finds it and hands it over. |
 | [Data entry](#finance) | **[Naver Blog](https://m.blog.naver.com/namjoop2/224516903043)**　Three receipts become 15 fields and a ₩57,200 total on a test form. |
 | [Tours](#travel) | **[▶ YouTube · 7:23](https://www.youtube.com/watch?v=Yq6-ars5k9U&t=443s)**　Four stops on a Kamakura itinerary are numbered as the map moves. Travel times are unverified. |
 | [Repair](#desktop) | **[X](https://x.com/watakushi_ame/status/2132630721961578642)**　While diagnosing a printer connection, Skydive takes itself offline. The user turns Wi-Fi back on. |

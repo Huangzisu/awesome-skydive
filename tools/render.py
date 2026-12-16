@@ -328,12 +328,27 @@ WORK_PICKS = {
     "SD-481": (264, "Construction", "施工",
                "A Procore training project shows eight regular hours and one hour of overtime on a daily log.",
                "在 Procore 练习项目中，施工日志里的工时卡列出 8 小时常规工时和 1 小时加班。"),
-    "SD-854": (284, "Quotes", "报价",
-               "A Google Sheets demo lays out quantity, unit price and tax. The quote still has no line items.",
-               "Google 表格演示中，报价单已有数量、单价和税额栏。商品行还是空的。"),
+    "SD-884": (11, "Sales calls", "销售电话",
+               "A sample script appears at 0:11. Alex says it was ready before he hung up. The call itself is off camera.",
+               "0:11 显示示例话术。Alex 说挂断前就备好了下一通电话的话术，通话本身未入镜。"),
     "SD-241": (396, "Real estate", "房产",
                "A property search in Hakata returns 139 listings. The first listing reaches a PDF export dialog.",
                "博多区房源筛选出 139 条结果，打开第一套房的资料后，进入 PDF 导出窗口。"),
+    "SD-886": (64, "Holiday hours", "营业公告",
+               "Comnexa’s holiday notice is live. The Salesforce segment uses demo contacts and shows a test email.",
+               "Comnexa 官网可查到圣诞营业公告。Salesforce 部分用的是演示联系人，片尾显示测试邮件已发出。"),
+    "SD-879": (117, "Event listing", "活动送审",
+               "A Shenzhen event moves from Luma to 观猹. The new listing is still awaiting review at 1:57.",
+               "深圳站活动从 Luma 转到观猹，1:57 新活动仍在审核中。"),
+    "SD-885": (None, "Time tracking", "工时分摊",
+               "Hoursly’s founder says the system split human and agent time across client projects with one manual adjustment.",
+               "Hoursly 创始人说，系统把人工工时和智能体用时分到各客户项目，自己手动调整了一处。"),
+    "SD-882": (None, "Company files", "公司档案",
+               "Mat tells Skydive which files to review or delete. Skydive reports about 60% progress on a 4 TB drive.",
+               "用户口头指定哪些文件一起看、哪些可以删。整理 4 TB 硬盘时，Skydive 自报进度约六成。"),
+    "SD-854": (284, "Quotes", "报价",
+               "A Google Sheets demo lays out quantity, unit price and tax. The quote still has no line items.",
+               "Google 表格演示中，报价单已有数量、单价和税额栏。商品行还是空的。"),
     "SD-863": (160, "Monthly reporting", "月报",
                "Tax accountant Yusuke Arai handles sign-in and asks for a memo on monthly profit and loss in freee. He uses no client records.",
                "税理士荒井悠辅亲自登录后，让助手根据 freee 月度损益表写分析。演示未接入客户资料。"),
@@ -358,6 +373,15 @@ WORK_PICKS = {
     "SD-748": (None, "Recruiting", "招聘",
                "Kim says he posted this job opening on LinkedIn entirely by voice.",
                "Kim 称自己全程用语音发布了这条带申请入口的领英招聘帖。"),
+    "SD-881": (None, "Billing checks", "计费核查",
+               "A SaaS owner reports watching the billing checks for about ten minutes. Total runtime is unknown.",
+               "一名 SaaS 经营者说，核查计费时自己看了约十分钟。全程用时不详。"),
+    "SD-883": (None, "Event operations", "活动运营",
+               "An events director reports sending a batch of emails and a Slack update by voice. No receipts are shown.",
+               "活动总监说自己口述发了一批邮件，也在 Slack 更新了团队进度。未见送达回执。"),
+    "SD-880": (None, "Campaign research", "投放准备",
+               "Skydive misses a strategy document in Notion. Hyeonji finds it and hands it over.",
+               "准备新功能广告时，Skydive 在 Notion 里没找到策略文档，最后由使用者找到并交给助手。"),
     "SD-755": (None, "Data entry", "录单",
                "Three receipts become 15 fields and a ₩57,200 total on a test form.",
                "三张收据填进测试表的 15 栏，合计 57,200 韩元。"),
@@ -592,7 +616,9 @@ def work_demos(records, videos, cn):
             key, _ = clip_for(code, videos)
             require(0 <= cue < videos[key]["seconds"], f"Check work timestamp for {code}")
             url = video_url(key, records, videos)
-            source = f"▶ {video_platform(url)} · {length(cue)}"
+            # Embedded recordings keep the byline platform of the original post.
+            host = source if videos[key].get("embedded") else video_platform(url)
+            source = f"▶ {host} · {length(cue)}"
             link = watch(url, cue)
         out.append(f"| [{zh if cn else en}](#{r['category']}) | "
                    f"**[{source}]({link})**　{result if cn else outcome} |")

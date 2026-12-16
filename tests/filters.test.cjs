@@ -122,6 +122,27 @@ test("curated views seek to the demonstrated moment without changing the full ca
   assert.match(briefing.replay[2], /[?&]t=787s$/);
 });
 
+test("work examples keep written reports and label embedded clips by their publisher", () => {
+  const work = {collection: "work", view: "cases"};
+  const written = ids(search({...work, platform: "post"}).cards);
+  for (const id of ["SD-880", "SD-881", "SD-882", "SD-883", "SD-885"]) {
+    assert.ok(written.includes(id), id);
+  }
+  const clips = search({...work, view: "videos", source: "LinkedIn"}).cards;
+  for (const [id, second, time] of [["SD-884", 11, "0:11"], ["SD-886", 64, "1:04"]]) {
+    const row = clips.find(item => item.id === id);
+    assert.ok(row, id);
+    const cue = Library.moment(data, "work", row);
+    assert.equal(cue.start, second);
+    assert.equal(cue.watch, row.source.url);
+    assert.ok(data.guides[id].steps.some(step => step[0] === second));
+    for (const name of ["README.md", "README.zh-CN.md"]) {
+      const markdown = readFileSync(join(__dirname, "..", name), "utf8");
+      assert.ok(markdown.includes(`[▶ LinkedIn · ${time}](${row.source.url})`), name);
+    }
+  }
+});
+
 test("two work tasks in one recording retain their own app, chapter and result link", () => {
   const selection = {collection: "work", q: "wO_1vvuKN6U"};
   const video = search(selection);
