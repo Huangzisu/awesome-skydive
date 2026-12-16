@@ -142,7 +142,7 @@ leebase65 自述，在准备客户征求建议书（RFP）的答复时，用 Mac
 
 产品与技术负责人 · *X · joaovitor2763* · 2026-12-16 · [`SD-890`](data/CASES-0751-1000.zh-CN.md#sd-890) · [G4 团队履历](https://g4business.com/biografias/joao-vitor)
 
-G4 合伙人 Joao Vitor 说，自己口述需要的标签和转化漏斗，助手完成了 GTM、GA4、Google Ads 和 CAPI 的配置。原帖视频封面可见 G4 的 Analytics 媒体资源，正在编辑漏斗第一步的条件。
+G4 合伙人 João Vitor 自述，口述需要的标签和转化漏斗后，助手配置了 GTM、GA4、Google Ads 和 CAPI。0:01 能看到 G4 的名称，0:27 可见条件编辑界面。无法凭这段录屏确认四个系统的所有配置或事件是否回传。
 
 **本人自述**　预览只显示 Analytics 编辑界面。四个系统全部配好是本人自述，未核实发布或转化事件回传。
 

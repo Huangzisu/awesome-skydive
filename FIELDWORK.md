@@ -142,7 +142,7 @@ While finishing an RFP response, leebase65 says they used Skydive on a Mac to di
 
 Product and technology lead · *X · joaovitor2763* · 2026-12-16 · [`SD-890`](data/CASES-0751-1000.md#sd-890) · [G4 team biography](https://g4business.com/biografias/joao-vitor)
 
-G4 partner Joao Vitor says he described the tags and conversion funnels he needed and Skydive configured them across Tag Manager, Analytics, Google Ads and the Conversions API. The public preview shows the first step of a funnel open for editing in the G4 Analytics property.
+G4 partner João Vitor reports dictating the tags and funnels he needed across Tag Manager, Analytics, Google Ads and the Conversions API. The clip shows G4 at 0:01 and a condition being edited at 0:27. The recording does not independently verify configuration or event delivery in all four systems.
 
 **Firsthand report**　Only the Analytics editor is visible in the preview. Completion across four systems is self-reported. Publication and incoming conversion events are unverified.
 

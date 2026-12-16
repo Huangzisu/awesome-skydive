@@ -121,6 +121,49 @@
       [204, "Page ready to preview", "网页可预览"]
     ]
   },
+  "SD-890": {
+    "title": ["G4 analytics setup", "G4 数据分析设置"],
+    "steps": [
+      [1, "G4 workspace", "G4 工作区"],
+      [27, "Edit a condition", "编辑条件"]
+    ]
+  },
+  "SD-935": {
+    "title": ["Shopping for a sweater", "挑选毛衣"],
+    "steps": [
+      [16, "Sweater search", "搜索毛衣"],
+      [30, "Size and price filters", "尺码和价格筛选"],
+      [88, "Color and delivery options", "颜色和配送选项"]
+    ]
+  },
+  "SD-995": {
+    "title": ["SharePoint rehearsal", "SharePoint 演练"],
+    "steps": [
+      [23, "Documents list", "文档列表"],
+      [34, "Delete control", "删除控件"]
+    ]
+  },
+  "SD-1005": {
+    "title": ["DaVinci Resolve export", "达芬奇导出视频"],
+    "steps": [
+      [53, "Editing timeline", "剪辑时间线"],
+      [66, "MP4 and render queue", "MP4 格式和渲染队列"]
+    ]
+  },
+  "SD-1010": {
+    "title": ["Bilibili upload", "B 站投稿"],
+    "steps": [
+      [21, "Title and cover fields", "标题和封面选项"],
+      [134, "Submit button", "立即投稿按钮"]
+    ]
+  },
+  "SD-1012": {
+    "title": ["PokerArena recap", "免费牌局回放"],
+    "steps": [
+      [3, "Game screen", "游戏界面"],
+      [44, "Victory screen", "胜利页面"]
+    ]
+  },
   "SD-1015": {
     "title": ["Weather research in Notes", "把天气预报存进备忘录"],
     "steps": [
@@ -135,6 +178,14 @@
       [62, "Paddle search", "搜索球拍"],
       [76, "Sim reports changing his budget", "作者说此时改了预算"],
       [123, "Gift research note", "送礼调研笔记"]
+    ]
+  },
+  "SD-1017": {
+    "title": ["Hat ad setup", "设置帽子广告"],
+    "steps": [
+      [8, "Ads Manager", "广告管理工具"],
+      [23, "Ad creative controls", "素材设置"],
+      [27, "Headline field", "广告标题栏"]
     ]
   },
   "SD-1022": {

@@ -4,9 +4,9 @@
 
 [OpenAI Skydive](https://openai.com/index/meet-skydive/) 社区案例库。按应用、场景和结果筛选原片与一手记录，看大家尝试了什么、何时接手、最后做到了哪一步。
 
-**[案例 1038](#topics)** · **[视频 391](VIDEOS.zh-CN.md)** · **[文章 38](READING.zh-CN.md)** · [遇阻 43](#blocked) · [最新收录](data/CASES-1001-1250.zh-CN.md) · [🤖 具身](#robotics) · [🔎 查图与审查](#find-and-check)
+**[案例 1039](#topics)** · **[视频 391](VIDEOS.zh-CN.md)** · **[文章 38](READING.zh-CN.md)** · [遇阻 43](#blocked) · [最新收录](data/CASES-1001-1250.zh-CN.md) · [🤖 具身](#robotics) · [🔎 查图与审查](#find-and-check)
 
-**[公开 Demo · 898](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=demo)** · **[真实业务实测 · 33](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=field)** · [实测证据说明](FIELDWORK.zh-CN.md) · [待核记录 · 107](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=archive)
+**[公开 Demo · 899](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=demo)** · **[真实业务实测 · 33](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=field)** · [实测证据说明](FIELDWORK.zh-CN.md) · [待核记录 · 107](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=archive)
 
 公开 Demo 收录可照着尝试的操作，允许测试数据。业务实测要求本人经办、任务真实、结果明确。每项任务只计一次，证据不足的记录保留在待核区。
 
@@ -61,7 +61,7 @@ X · <code>0:37</code>
 
 **办公与经营**<br>[沟通与日程 47](#office) · [文档与表单 25](#documents) · [财务与行情 34](#finance) · [销售、广告与招聘 16](#business) · [编辑与发布 38](#publishing) · [房产与建筑 10](#property)
 
-**学习与研究**<br>[教育学习 11](#education) · [检索与核实 43](#research) · [查图与审片 15](#visual) · [数据分析 31](#data)
+**学习与研究**<br>[教育学习 11](#education) · [检索与核实 44](#research) · [查图与审片 15](#visual) · [数据分析 31](#data)
 
 **内容创作**<br>[绘图与设计 77](#design) · [照片处理 18](#photo) · [三维与动画 22](#modeling) · [视频制作 72](#media) · [音乐与音频 23](#music) · [直播与播客 11](#streaming)
 
@@ -1065,7 +1065,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 <a name="research"></a>
 
-## 检索与核实 · 43
+## 检索与核实 · 44
 
 [▶ 看本类的 22 条原片](VIDEOS.zh-CN.md#watch-research) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=research) · [返回分类](#topics)
 
@@ -1108,8 +1108,9 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 </details>
 
 <details>
-<summary><strong>网络检索与比较 · 另 18 条</strong></summary>
+<summary><strong>网络检索与比较 · 另 19 条</strong></summary>
 
+- **[助手推荐 X 文章，边读边说哪些值得试](https://x.com/eichiyorozu/status/2132904736454254625)** · 🟡 部分完成 · *X · eichiyorozu* · [`SD-1039`](data/CASES-1001-1250.zh-CN.md#sd-1039)
 - **[▶ 口述六座城市，把五天天气整理进备忘录](https://www.linkedin.com/posts/lionelshen_i-gave-chatgpt-control-of-my-macbook-for-activity-7538438479849050112-18Z9)** · 🟢 自述完成 · *LinkedIn · Lionel Sim* · [`SD-1015`](data/CASES-1001-1250.zh-CN.md#sd-1015)
 - **[▶ 筛选社群岗位，中途补充偏好 IT 的条件](https://vc.ru/id6049545/3324941-kak-ispolzovat-skydive-dlya-poiska-rabotyi-golosom)** · 🟢 自述完成 · *vc.ru · Кристина Гегеглия* · [`SD-989`](data/CASES-0751-1000.zh-CN.md#sd-989)
 - **[口述调研活动场地](https://note.com/ryota_ai_builder/n/nc8b7f5985f3d)** · ⚪ 结果未明 · *note · リョータ* · [`SD-864`](data/CASES-0751-1000.zh-CN.md#sd-864)

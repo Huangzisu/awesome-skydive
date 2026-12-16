@@ -4,9 +4,9 @@
 
 Community examples of [OpenAI Skydive](https://openai.com/index/meet-skydive/). Browse original demos and firsthand accounts by app, task and outcome. See where people stepped in and what happened next.
 
-**[1038 cases](#topics)** · **[391 videos](VIDEOS.md)** · **[38 reads](READING.md)** · [43 failures](#blocked) · [Latest](data/CASES-1001-1250.md) · [🤖 Robotics](#robotics) · [🔎 Visual review](#find-and-check)
+**[1039 cases](#topics)** · **[391 videos](VIDEOS.md)** · **[38 reads](READING.md)** · [43 failures](#blocked) · [Latest](data/CASES-1001-1250.md) · [🤖 Robotics](#robotics) · [🔎 Visual review](#find-and-check)
 
-**[Public demos · 898](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=demo)** · **[Fieldwork · 33](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=field)** · [Evidence notes](FIELDWORK.md) · [Archive · 107](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=archive)
+**[Public demos · 899](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=demo)** · **[Fieldwork · 33](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=field)** · [Evidence notes](FIELDWORK.md) · [Archive · 107](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=archive)
 
 Demos describe operations you can try, including tests with sample data. Fieldwork requires a practitioner doing real work with a concrete outcome. Each task counts once. Incomplete evidence stays in the archive.
 
@@ -61,7 +61,7 @@ Counts show cases by main goal. Open a title for the source or a case ID for the
 
 **Work**<br>[Mail and meetings 47](#office) · [Documents and forms 25](#documents) · [Finance 34](#finance) · [Sales, ads and hiring 16](#business) · [Writing and publishing 38](#publishing) · [Property and construction 10](#property)
 
-**Learning and research**<br>[Education 11](#education) · [Research 43](#research) · [Visual search and review 15](#visual) · [Data analysis 31](#data)
+**Learning and research**<br>[Education 11](#education) · [Research 44](#research) · [Visual search and review 15](#visual) · [Data analysis 31](#data)
 
 **Creative work**<br>[Drawing and design 77](#design) · [Photo editing 18](#photo) · [3D and animation 22](#modeling) · [Video production 72](#media) · [Music and audio 23](#music) · [Streaming and podcasts 11](#streaming)
 
@@ -1065,7 +1065,7 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 
 <a name="research"></a>
 
-## Research · 43
+## Research · 44
 
 [▶ Watch 22 videos](VIDEOS.md#watch-research) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=research) · [All categories](#topics)
 
@@ -1108,8 +1108,9 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 </details>
 
 <details>
-<summary><strong>Web research and comparisons · 18 more</strong></summary>
+<summary><strong>Web research and comparisons · 19 more</strong></summary>
 
+- **[Read suggested posts together and explain which ideas to skip](https://x.com/eichiyorozu/status/2132904736454254625)** · 🟡 Partial · *X · eichiyorozu* · [`SD-1039`](data/CASES-1001-1250.md#sd-1039)
 - **[▶ Turn a spoken request for six city forecasts into a note](https://www.linkedin.com/posts/lionelshen_i-gave-chatgpt-control-of-my-macbook-for-activity-7538438479849050112-18Z9)** · 🟢 Reported done · *LinkedIn · Lionel Sim* · [`SD-1015`](data/CASES-1001-1250.md#sd-1015)
 - **[▶ Narrow a HireSeeker search to three community roles](https://vc.ru/id6049545/3324941-kak-ispolzovat-skydive-dlya-poiska-rabotyi-golosom)** · 🟢 Reported done · *vc.ru · Кристина Гегеглия* · [`SD-989`](data/CASES-0751-1000.md#sd-989)
 - **[Research event venues by voice](https://note.com/ryota_ai_builder/n/nc8b7f5985f3d)** · ⚪ Unclear · *note · リョータ* · [`SD-864`](data/CASES-0751-1000.md#sd-864)
