@@ -14,7 +14,7 @@
 
 **[记者现场出题](https://www.macstories.net/stories/openais-skydive-redefines-computer-use-again/)** · MacStories · Federico Viticci<br>记者刚说到想获取最新文章，快捷指令编辑器就打开了。后面还有一步 Apple 授权。<br>[软件开发 · SD-112](data/CASES-0001-0250.zh-CN.md#sd-112) / [实时响应 · SD-113](data/CASES-0001-0250.zh-CN.md#sd-113) / [查图与审片 · SD-114](data/CASES-0001-0250.zh-CN.md#sd-114) / [购物与退换 · SD-115](data/CASES-0001-0250.zh-CN.md#sd-115) / [听写与翻译 · SD-116](data/CASES-0001-0250.zh-CN.md#sd-116) / [棋牌与解谜 · SD-167](data/CASES-0001-0250.zh-CN.md#sd-167) / [软件开发 · SD-168](data/CASES-0001-0250.zh-CN.md#sd-168)
 
-**[用 Skydive 写成的这篇专栏](https://www.axios.com/2026/12/15/openai-skydive-review-future-computing)** · Axios · Ina Fried<br>Fried 交代了哪些内容靠口述、哪些由 AI 起草，还写了当天什么情况下仍需键盘。Axios 披露了与 OpenAI 的授权和技术合作。<br>[听写与翻译 · SD-251](data/CASES-0251-0500.zh-CN.md#sd-251) / [体育赛事 · SD-252](data/CASES-0251-0500.zh-CN.md#sd-252) / [家庭与照护 · SD-378](data/CASES-0251-0500.zh-CN.md#sd-378) / [编辑与发布 · SD-379](data/CASES-0251-0500.zh-CN.md#sd-379) / [沟通与日程 · SD-516](data/CASES-0501-0750.zh-CN.md#sd-516)
+**[用 Skydive 写成的这篇专栏](https://www.axios.com/2026/12/15/openai-skydive-review-future-computing)** · Axios · Ina Fried<br>Fried 交代了哪些内容靠口述、哪些由 AI 起草，还写了当天什么情况下仍需键盘。Axios 披露了与 OpenAI 的授权和技术合作。<br>[听写与翻译 · SD-251](data/CASES-0251-0500.zh-CN.md#sd-251) / [体育赛事 · SD-252](data/CASES-0251-0500.zh-CN.md#sd-252) / [家庭与照护 · SD-378](data/CASES-0251-0500.zh-CN.md#sd-378) / [编辑与发布 · SD-379](data/CASES-0251-0500.zh-CN.md#sd-379) / [沟通与日程 · SD-516](data/CASES-0501-0750.zh-CN.md#sd-516) / [家庭与照护 · SD-860](data/CASES-0751-1000.zh-CN.md#sd-860)
 
 **[什么时候才能喊停](https://every.to/vibe-check/vibe-check-open-ai-skydive)** · Every · Katie Parrott<br>挪一点，再挪一点，停。Every 团队试用过预览版，开头这个例子是用来说明时机的假想情境。
 

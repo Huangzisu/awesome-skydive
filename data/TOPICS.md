@@ -115,15 +115,15 @@ Include itineraries, neighborhood checks, maps and travel reservations. Use Prop
 
 `category` → `shopping`　[↑ Index · 目录](#top)
 
-Follow the purchase of a product from comparison to cart, checkout or return. For a meal, recipe or grocery list use Food.
+Follow a purchase from product comparisons through checkout, delivery tracking or returns. For meals, recipes or grocery lists use Food.
 
-选商品、比价、结账或办理售后。点餐、按食谱备菜和列食材清单归餐饮。
+选商品、比价、结账、查物流或办理售后。点餐、按食谱备菜和列食材清单归餐饮。
 
 | `topic` | Task and example · 任务与示例 |
 |---|---|
 | `compare` | Products and prices · 选品与比价<br>[SD-779](CASES-0751-1000.md#sd-779) · [中文](CASES-0751-1000.zh-CN.md#sd-779) |
 | `checkout` | Cart and checkout · 加购与结账<br>[SD-381](CASES-0251-0500.md#sd-381) · [中文](CASES-0251-0500.zh-CN.md#sd-381) |
-| `returns` | Returns and refunds · 退换货与退款<br>[SD-343](CASES-0251-0500.md#sd-343) · [中文](CASES-0251-0500.zh-CN.md#sd-343) |
+| `returns` | Tracking, returns and refunds · 查件、退换与退款<br>[SD-343](CASES-0251-0500.md#sd-343) · [中文](CASES-0251-0500.zh-CN.md#sd-343) |
 
 <a name="food"></a>
 

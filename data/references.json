@@ -40,6 +40,14 @@
     ]
   },
   {
+    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47662&year=2025&month=8&day=&view=",
+    "en": "Tokyo daily observations, August 2025 · JMA",
+    "zh": "日本气象厅东京逐日观测表（2025 年 8 月）",
+    "cases": [
+      "SD-244"
+    ]
+  },
+  {
     "url": "https://x.com/xiaohuiyuan/status/2132799766807355847",
     "en": "Presenter’s cross-post, itinerary at 5:45",
     "zh": "作者同步版，5:45 看行程看板",
@@ -61,6 +69,14 @@
     "zh": "地图短片",
     "cases": [
       "SD-303"
+    ]
+  },
+  {
+    "url": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
+    "en": "NASA APOD · Wings of the Seagull Nebula by Yaguang Wan",
+    "zh": "NASA 每日天文一图《海鸥星云的双翼》，摄影 Yaguang Wan",
+    "cases": [
+      "SD-330"
     ]
   },
   {
@@ -136,6 +152,14 @@
     ]
   },
   {
+    "url": "https://www.axios.com/newsletters/axios-am-9d5b63e3-ef22-4a15-ae2c-0cc046d597d4",
+    "en": "Fried confirms the booking in Axios AM",
+    "zh": "作者在 Axios 早报中确认预约成功",
+    "cases": [
+      "SD-378"
+    ]
+  },
+  {
     "url": "https://skydive.h4nk.com/",
     "en": "Try the depth control",
     "zh": "试试作者的深度滑杆",
@@ -174,7 +198,8 @@
     "cases": [
       "SD-434",
       "SD-435",
-      "SD-436"
+      "SD-436",
+      "SD-859"
     ]
   },
   {
@@ -335,6 +360,14 @@
     "zh": "同场活动预告",
     "cases": [
       "SD-709"
+    ]
+  },
+  {
+    "url": "https://listen.style/p/mama-freelance/nzmaptze",
+    "en": "Manami describes adding groceries from the fridge at 4:50",
+    "zh": "Manami 在播客 4:50 讲述走到冰箱前追加食材",
+    "cases": [
+      "SD-710"
     ]
   },
   {

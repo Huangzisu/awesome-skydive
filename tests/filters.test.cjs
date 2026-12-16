@@ -122,6 +122,26 @@ test("curated views seek to the demonstrated moment without changing the full ca
   assert.match(briefing.replay[2], /[?&]t=787s$/);
 });
 
+test("two work tasks in one recording retain their own app, chapter and result link", () => {
+  const selection = {collection: "work", q: "wO_1vvuKN6U"};
+  const video = search(selection);
+  const cases = search({...selection, view: "cases"});
+  assert.equal(video.cards.length, 1);
+  assert.deepEqual(ids(video.videos.get(video.cards[0].parent)), ids(cases.cards));
+  for (const [app, id, chapter, result] of [
+    ["Hometax", "SD-853", 139, 192],
+    ["Google Sheets", "SD-854", 200, 284],
+  ]) {
+    const [row] = search({...selection, app}).cards;
+    assert.equal(row.id, id);
+    assert.equal(row.parent, video.cards[0].parent);
+    const cue = Library.moment(data, "work", row);
+    assert.equal(cue.start, result);
+    assert.equal(new URL(cue.watch).searchParams.get("t"), result + "s");
+    assert.equal(new URL(row.watch).searchParams.get("t"), chapter + "s");
+  }
+});
+
 test("all website links in both languages open existing selections", () => {
   for (const lang of ["en", "zh"]) {
     const suffix = lang === "zh" ? ".zh-CN.md" : ".md";

@@ -7,6 +7,14 @@
       [103, "Yellow is on the tower", "黄块已叠上塔"]
     ]
   },
+  "SD-247": {
+    "title": ["QuickBooks · ADP bill", "QuickBooks · 费用录入"],
+    "steps": [
+      [122, "Search for the bill number", "按单号查审计日志"],
+      [217, "Four charges and a PDF", "四笔费用和一份 PDF"],
+      [281, "Total of $782", "合计 782 美元"]
+    ]
+  },
   "SD-381": {
     "title": ["Blinkit · iPhone Mirroring", "Blinkit · iPhone 镜像"],
     "steps": [
@@ -52,6 +60,43 @@
     "steps": [
       [69, "Mini golf beside the pad", "迷你高尔夫和音效板并排"],
       [83, "Cue “Womp womp”", "指针移到 Womp womp"]
+    ]
+  },
+  "SD-853": {
+    "title": ["Hometax · South Korea", "韩国国税厅 · Hometax"],
+    "steps": [
+      [167, "Search business registration", "搜索营业登记"],
+      [192, "Sole proprietor link", "找到个人经营者入口"]
+    ]
+  },
+  "SD-854": {
+    "title": ["Google Sheets · Quote", "Google 表格 · 报价单"],
+    "steps": [
+      [220, "Title on an empty sheet", "空表有了标题"],
+      [284, "Enter an amount formula", "开始填金额公式"],
+      [288, "Item rows still blank", "商品行还是空的"]
+    ]
+  },
+  "SD-855": {
+    "title": ["Google Sheets · Sales", "Google 表格 · 销售分析"],
+    "steps": [
+      [790, "Start the spreadsheet task", "开始处理销售表格"],
+      [1079, "Sales by rep and category", "按销售员和品类看销售额"]
+    ]
+  },
+  "SD-856": {
+    "title": ["Photo Booth · Turkish lira", "Photo Booth · 数纸币"],
+    "steps": [
+      [385, "₺50 and ₺10 on screen", "屏幕列出 50 和 10 里拉"],
+      [393, "Three entries total ₺80", "三笔合计 80 里拉"]
+    ]
+  },
+  "SD-859": {
+    "title": ["Amazon Japan + Coupang", "日本亚马逊 + Coupang"],
+    "steps": [
+      [353, "Search for a phone case", "搜手机壳"],
+      [365, "JM mentions a human check", "JM 提到人机验证"],
+      [392, "Ask for two liters of water", "改搜两升装矿泉水"]
     ]
   }
 }

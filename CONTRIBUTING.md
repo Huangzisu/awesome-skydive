@@ -16,6 +16,7 @@ Before submitting, [search all cases](https://wanli-lee.github.io/awesome-skydiv
 
 - Start with an attributable, public first-person account, a recording or a report of an observed demo. Give the original URL and credit. Identify official events, promotional ties, sped-up footage, simulations and human help.
 - Summarize in your own words. Distinguish the author's claim from what a viewer can verify. Give a timestamp or paragraph where possible. A shopping cart does not establish payment.
+- For workplace tasks, say who used the software and whether the source shows a live job, a demo or a training project. A buyer [tracking a parcel](data/CASES-0751-1000.md#sd-857) tells us about the buyer’s experience. A [blank quotation template](data/CASES-0751-1000.md#sd-854) still needs prices and a recipient.
 - Search by source ID **and** task. A repost, translation or highlight of the same action belongs with its original. Distinct goals within one recording can share a source. A follow-up can clarify the result without adding a case.
 - Leave out hypothetical uses, unsourced claims, personal data, private screenshots, credentials and copies of third-party media. For removal requests, provide just the case ID.
 

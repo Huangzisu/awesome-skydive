@@ -161,6 +161,12 @@ REALTIME = {
         "At 0:16 a viewer doubts the demo works. Skydive reads the comment and answers aloud through ElevenLabs.",
         "0:16 观众发弹幕质疑它能不能用。Skydive 读到这条评论，借助 ElevenLabs 语音回应。",
     ),
+    "SD-856": (
+        "💵 Count banknotes",
+        "💵 对着镜头数钱",
+        "Watch the list beside Photo Booth. At 6:33 three notes total ₺80. Twenty seconds later the six entries add up to ₺350, the budget for the next grocery task.",
+        "看 Photo Booth 旁边的清单。6:33 三笔合计 80 里拉。20 秒后六笔加起来是 350 里拉，正好是接下来买早餐的预算。",
+    ),
     "SD-789": (
         "💬 Two speakers, two languages",
         "💬 两个人，两种字幕",
@@ -247,7 +253,7 @@ REALTIME = {
     ),
 }
 # Seek to the exchange inside longer chapters. X posts only support manual seeking.
-LIVE_CUES = {"SD-381": 18 * 60 + 30, "SD-350": 23 * 60 + 39}
+LIVE_CUES = {"SD-856": 6 * 60 + 25, "SD-381": 18 * 60 + 30, "SD-350": 23 * 60 + 39}
 # These are points of interest inside recordings, independent of the creator's chapters.
 REVIEW = {
     "SD-420": (23, "Test the timer", "验收倒计时",
@@ -310,15 +316,36 @@ READING_SECTIONS = {
 
 # The time points to the visible result. The chapter can start earlier.
 WORK_PICKS = {
-    "SD-777": (280, "Ads", "广告",
-               "A paused campaign tops the Meta Ads ranking by purchase value. The figures reach an email draft.",
-               "Meta 广告按购买金额排名，第一名已停投。数字随后进入邮件草稿。"),
-    "SD-751": (43, "Drafting", "建筑",
-               "A canopy appears in a FreeCAD house model after the window is widened.",
-               "FreeCAD 里先改窗宽，再给住宅模型的入口加雨棚。"),
+    "SD-247": (217, "Accounting", "会计",
+               "CPA Hector Garcia shows four charges and an attached PDF in QuickBooks. The total is $782.",
+               "会计师 Hector Garcia 演示录单。QuickBooks 里有四笔费用和一份 PDF 附件，合计 782 美元。"),
+    "SD-841": (None, "Care", "照护",
+               "A care manager reads numbers aloud to fill a form at work and still wants to check each value.",
+               "照护专员把数字念给助手，由它逐栏填写日常工作表单，自己仍想核实数字。"),
     "SD-421": (33, "Printing", "印前",
                "A shop owner turns square artwork into a circular ornament file. No physical print is shown.",
                "店主把方图改成圆形水晶挂饰的印刷文件。未展示实物。"),
+    "SD-481": (264, "Construction", "施工",
+               "A Procore training project shows eight regular hours and one hour of overtime on a daily log.",
+               "在 Procore 练习项目中，施工日志里的工时卡列出 8 小时常规工时和 1 小时加班。"),
+    "SD-854": (284, "Quotes", "报价",
+               "A Google Sheets demo lays out quantity, unit price and tax. The quote still has no line items.",
+               "Google 表格演示中，报价单已有数量、单价和税额栏。商品行还是空的。"),
+    "SD-241": (396, "Real estate", "房产",
+               "A property search in Hakata returns 139 listings. The first listing reaches a PDF export dialog.",
+               "博多区房源筛选出 139 条结果，打开第一套房的资料后，进入 PDF 导出窗口。"),
+    "SD-751": (43, "Drafting", "建筑",
+               "A canopy appears in a FreeCAD house model after the window is widened.",
+               "FreeCAD 里先改窗宽，再给住宅模型的入口加雨棚。"),
+    "SD-853": (192, "Registration", "工商登记",
+               "Korea’s Hometax portal lists the link for sole proprietors. The demo shows no completed filing.",
+               "韩国 Hometax 列出个人经营者登记入口。演示未展示提交申请。"),
+    "SD-855": (1079, "Retail", "零售",
+               "A cosmetics sales demo shows two charts in Google Sheets, one by salesperson and one by category.",
+               "美妆销售演示里，Google 表格用两张图分别比较销售员和商品类别的销售额。"),
+    "SD-777": (280, "Ads", "广告",
+               "A paused campaign tops the Meta Ads ranking by purchase value. The figures reach an email draft.",
+               "Meta 广告按购买金额排名，第一名已停投。数字随后进入邮件草稿。"),
     "SD-410": (146, "Geography", "地理",
                "County housing values appear on an R map. Watch the filter change at 2:40.",
                "用 R 按县绘制住房价值地图。2:40 调整筛选范围，大片县被筛掉。"),
@@ -334,9 +361,6 @@ WORK_PICKS = {
     "SD-303": (443, "Tours", "导游",
                "Four stops on a Kamakura itinerary are numbered as the map moves. Travel times are unverified.",
                "地图移动时，助手给镰仓一日游的四站编号。建议的车程未核实。"),
-    "SD-841": (None, "Care", "照护",
-               "A care manager reads numbers aloud to fill a form and still wants to check each value.",
-               "照护专员把数字念给助手，由它逐栏填写工作表单，自己仍想核实数字。"),
     "SD-400": (None, "Repair", "维修",
                "While diagnosing a printer connection, Skydive takes itself offline. The user turns Wi-Fi back on.",
                "排查打印机连接时，助手关掉 Wi-Fi，自己也断线了。用户动手重连。"),
@@ -551,7 +575,13 @@ def work_demos(records, videos, cn):
            "## 工作场景速览" if cn else "## Skydive at work", "",
            f"[{'筛选工作实例' if cn else 'Filter work examples'} ↗]({browser_url(cn, view='cases', collection='work')})", "",
            "| 场景 | 现场记录 |" if cn else "| Workflow | What happened |", "|---|---|"]
-    for code, (cue, en, zh, outcome, result) in WORK_PICKS.items():
+    header = out[-2:]
+    visible = 6
+    for i, (code, (cue, en, zh, outcome, result)) in enumerate(WORK_PICKS.items()):
+        if i == visible:
+            count = len(WORK_PICKS) - visible
+            label = f"再看 {count} 个工作实例" if cn else f"Explore {count} more work examples"
+            out += ["", "<details>", f"<summary><strong>{label}</strong></summary>", "", *header]
         r = records[code]
         link = r["source"]["url"]
         source = r["source"]["platform"]
@@ -563,6 +593,8 @@ def work_demos(records, videos, cn):
             link = watch(url, cue)
         out.append(f"| [{zh if cn else en}](#{r['category']}) | "
                    f"**[{source}]({link})**　{result if cn else outcome} |")
+    if len(WORK_PICKS) > visible:
+        out += ["", "</details>"]
     return out + [""]
 
 

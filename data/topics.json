@@ -123,8 +123,8 @@
     "en": "Shopping",
     "zh": "购物与退换",
     "guide": {
-      "en": "Follow the purchase of a product from comparison to cart, checkout or return. For a meal, recipe or grocery list use Food.",
-      "zh": "选商品、比价、结账或办理售后。点餐、按食谱备菜和列食材清单归餐饮。"
+      "en": "Follow a purchase from product comparisons through checkout, delivery tracking or returns. For meals, recipes or grocery lists use Food.",
+      "zh": "选商品、比价、结账、查物流或办理售后。点餐、按食谱备菜和列食材清单归餐饮。"
     },
     "topics": {
       "compare": [
@@ -136,8 +136,8 @@
         "加购与结账"
       ],
       "returns": [
-        "Returns and refunds",
-        "退换货与退款"
+        "Tracking, returns and refunds",
+        "查件、退换与退款"
       ]
     }
   },
