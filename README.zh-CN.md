@@ -4,7 +4,7 @@
 
 [OpenAI Skydive](https://openai.com/index/meet-skydive/) 社区案例库。按应用、场景和结果筛选原片与一手记录，看大家尝试了什么、何时接手、最后做到了哪一步。
 
-**[案例 880](#topics)** · **[视频 342](VIDEOS.zh-CN.md)** · **[文章 38](READING.zh-CN.md)** · [遇阻 37](#blocked) · [最新收录](data/CASES-0751-1000.zh-CN.md) · [🤖 具身](#robotics) · [🔎 查图与审查](#find-and-check)
+**[案例 881](#topics)** · **[视频 342](VIDEOS.zh-CN.md)** · **[文章 38](READING.zh-CN.md)** · [遇阻 37](#blocked) · [最新收录](data/CASES-0751-1000.zh-CN.md) · [🤖 具身](#robotics) · [🔎 查图与审查](#find-and-check)
 
 <table>
 <tr>
@@ -55,7 +55,7 @@ X · <code>0:37</code>
 
 **生活服务**<br>[差旅出行 22](#travel) · [购物与退换 18](#shopping) · [餐饮与食谱 11](#food) · [票务与客服 10](#services) · [家庭与照护 5](#care) · [政务与公共服务 5](#civic)
 
-**办公与经营**<br>[沟通与日程 39](#office) · [文档与表单 21](#documents) · [财务与行情 27](#finance) · [销售、广告与招聘 10](#business) · [编辑与发布 29](#publishing) · [房产与建筑 10](#property)
+**办公与经营**<br>[沟通与日程 39](#office) · [文档与表单 21](#documents) · [财务与行情 28](#finance) · [销售、广告与招聘 10](#business) · [编辑与发布 29](#publishing) · [房产与建筑 10](#property)
 
 **学习与研究**<br>[教育学习 10](#education) · [检索与核实 38](#research) · [查图与审片 12](#visual) · [数据分析 25](#data)
 
@@ -775,7 +775,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 <a name="finance"></a>
 
-## 财务与行情 · 27
+## 财务与行情 · 28
 
 [▶ 看本类的 17 条原片](VIDEOS.zh-CN.md#watch-finance) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=finance) · [返回分类](#topics)
 
@@ -797,8 +797,9 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 </details>
 
 <details>
-<summary><strong>记账与审计 · 另 6 条</strong></summary>
+<summary><strong>记账与审计 · 另 7 条</strong></summary>
 
+- **[定期核查自营 SaaS 产品的计费](https://www.reddit.com/r/OpenAI/comments/1ykvcc8/comment/19u50s6tu0fwj/)** · 🟢 自述完成 · *Reddit · robsantos* · [`SD-881`](data/CASES-0751-1000.zh-CN.md#sd-881)
 - **[▶ 口述切换 freee 报表期间，再让助手写损益分析](https://www.youtube.com/watch?v=TWp85G6pMGM&t=160s)** · 🟢 自述完成 · *YouTube · 荒井悠輔* · [`SD-863`](data/CASES-0751-1000.zh-CN.md#sd-863)
 - **[▶ 远程操作 Windows 上的 TKC，导出整套申报表](https://x.com/sabaaji0113/status/2132777120263016641)** · 🟢 自述完成 · *X · sabaaji0113* · [`SD-496`](data/CASES-0251-0500.zh-CN.md#sd-496)
 - **[▶ 查销售合计差错，按分店汇总未收款项](https://x.com/shota7180/status/2133034442231042303)** · 🟢 自述完成 · *X · shota7180* · [`SD-473`](data/CASES-0251-0500.zh-CN.md#sd-473)

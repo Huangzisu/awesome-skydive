@@ -1,11 +1,10 @@
-<a name="other"></a>
 <a name="directory"></a>
 
 # Skydive by app
 
 **[Choose an app ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&pick=apps)** · [← All cases](README.md) · [By task](README.md#topics) · [Videos](VIDEOS.md) · [简体中文](APPS.zh-CN.md)
 
-**647 app and interface labels · 880 distinct tasks**
+**648 app and interface labels · 881 distinct tasks**
 
 Use ⌘F or Ctrl+F. The same task can appear under several tools. Follow ▶ to watch or the case ID to read the outcome. Generic labels such as “Browser” identify interfaces when the specific app is unknown.
 
@@ -29,6 +28,7 @@ Use ⌘F or Ctrl+F. The same task can appear under several tools. Follow ▶ to 
 - **[Devices and remote desktops](#devices)** · 32　iPhone Mirroring / Meta Quest / Multiple displays
 - **[Boards, cards and puzzles](#tabletop)** · 33　Chess / 2048 / Chess.com
 - **[Action games, strategy and sports](#play)** · 65　Minecraft / Blue Archive / Clash Royale
+- **[Other interfaces and tools](#other)** · 1　SaaS billing
 
 X times are manual cues. Outcomes apply to the whole task. [How to read the labels](README.md#method)
 
@@ -896,5 +896,17 @@ X times are manual cues. Outcomes apply to the whole task. [How to read the labe
 | **World of Warcraft** | [Teach auto-run during a journey](https://x.com/mattkelly1983/status/2132718836684349545)<br>🟢 Reported done · [Action and strategy](README.md#games) · X · mattkelly1983 · [`SD-077`](data/CASES-0001-0250.md#sd-077) |
 | **Wuthering Waves** | [▶ Clear a Wuthering Waves event and edit the clip](https://www.bilibili.com/video/BV1LFUKz7EHk)<br>🟢 Reported done · [Action and strategy](README.md#games) · Bilibili · 飞行雪绒回来了 · [`SD-198`](data/CASES-0001-0250.md#sd-198) |
 | **Zenless Zone Zero** | [▶ Run daily chores in Zenless Zone Zero by voice](https://www.bilibili.com/video/BV12dUPzcEdm)<br>🟢 Reported done · [Action and strategy](README.md#games) · Bilibili · 蕾哈娜 · [`SD-196`](data/CASES-0001-0250.md#sd-196) |
+
+[↑ Directory](#directory)
+
+<a name="other"></a>
+
+## Other interfaces and tools
+
+[Filter these cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&appGroup=other)
+
+| App or interface | Original demos and reports |
+|---|---|
+| **SaaS billing** | [Run recurring billing checks for a SaaS product](https://www.reddit.com/r/OpenAI/comments/1ykvcc8/comment/19u50s6tu0fwj/)<br>🟢 Reported done · [Finance](README.md#finance) · Reddit · robsantos · [`SD-881`](data/CASES-0751-1000.md#sd-881) |
 
 [↑ Directory](#directory)

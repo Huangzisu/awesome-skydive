@@ -4,7 +4,7 @@
 
 Community examples of [OpenAI Skydive](https://openai.com/index/meet-skydive/). Browse original demos and firsthand accounts by app, task and outcome. See where people stepped in and what happened next.
 
-**[880 cases](#topics)** · **[342 videos](VIDEOS.md)** · **[38 reads](READING.md)** · [37 failures](#blocked) · [Latest](data/CASES-0751-1000.md) · [🤖 Robotics](#robotics) · [🔎 Visual review](#find-and-check)
+**[881 cases](#topics)** · **[342 videos](VIDEOS.md)** · **[38 reads](READING.md)** · [37 failures](#blocked) · [Latest](data/CASES-0751-1000.md) · [🤖 Robotics](#robotics) · [🔎 Visual review](#find-and-check)
 
 <table>
 <tr>
@@ -55,7 +55,7 @@ Counts show cases by main goal. Open a title for the source or a case ID for the
 
 **Daily life**<br>[Travel 22](#travel) · [Shopping 18](#shopping) · [Food and dining 11](#food) · [Tickets and support 10](#services) · [Family and care 5](#care) · [Public services 5](#civic)
 
-**Work**<br>[Mail and meetings 39](#office) · [Documents and forms 21](#documents) · [Finance 27](#finance) · [Sales, ads and hiring 10](#business) · [Writing and publishing 29](#publishing) · [Property and construction 10](#property)
+**Work**<br>[Mail and meetings 39](#office) · [Documents and forms 21](#documents) · [Finance 28](#finance) · [Sales, ads and hiring 10](#business) · [Writing and publishing 29](#publishing) · [Property and construction 10](#property)
 
 **Learning and research**<br>[Education 10](#education) · [Research 38](#research) · [Visual search and review 12](#visual) · [Data analysis 25](#data)
 
@@ -775,7 +775,7 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 
 <a name="finance"></a>
 
-## Finance · 27
+## Finance · 28
 
 [▶ Watch 17 videos](VIDEOS.md#watch-finance) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=finance) · [All categories](#topics)
 
@@ -797,8 +797,9 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 </details>
 
 <details>
-<summary><strong>Accounting and audits · 6 more</strong></summary>
+<summary><strong>Accounting and audits · 7 more</strong></summary>
 
+- **[Run recurring billing checks for a SaaS product](https://www.reddit.com/r/OpenAI/comments/1ykvcc8/comment/19u50s6tu0fwj/)** · 🟢 Reported done · *Reddit · robsantos* · [`SD-881`](data/CASES-0751-1000.md#sd-881)
 - **[▶ Turn a monthly profit and loss table into an analysis memo](https://www.youtube.com/watch?v=TWp85G6pMGM&t=160s)** · 🟢 Reported done · *YouTube · 荒井悠輔* · [`SD-863`](data/CASES-0751-1000.md#sd-863)
 - **[▶ Export a tax return packet from a remote Windows PC](https://x.com/sabaaji0113/status/2132777120263016641)** · 🟢 Reported done · *X · sabaaji0113* · [`SD-496`](data/CASES-0251-0500.md#sd-496)
 - **[▶ Fix a sales total and summarize unpaid items by branch](https://x.com/shota7180/status/2133034442231042303)** · 🟢 Reported done · *X · shota7180* · [`SD-473`](data/CASES-0251-0500.md#sd-473)

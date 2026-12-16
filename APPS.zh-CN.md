@@ -1,11 +1,10 @@
-<a name="other"></a>
 <a name="directory"></a>
 
 # 按应用找 Skydive 案例
 
 **[打开应用选择器 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&pick=apps)** · [← 全部案例](README.zh-CN.md) · [按场景](README.zh-CN.md#topics) · [视频](VIDEOS.zh-CN.md) · [English](APPS.md)
 
-**647 个应用与界面标签 · 880 项不同任务**
+**648 个应用与界面标签 · 881 项不同任务**
 
 用 ⌘F 或 Ctrl+F 搜索。跨应用任务沿用同一编号。▶ 打开原片或带录屏的原文，点编号看结果。软件名未公开时保留 Browser 等通用界面名。
 
@@ -29,6 +28,7 @@
 - **[跨设备与远程桌面](#devices)** · 32　iPhone Mirroring / Meta Quest / Multiple displays
 - **[棋牌与解谜](#tabletop)** · 33　Chess / 2048 / Chess.com
 - **[动作、策略与运动](#play)** · 65　Minecraft / Blue Archive / Clash Royale
+- **[其他界面与工具](#other)** · 1　SaaS billing
 
 X 需手动定位。状态对应整项任务。[如何理解结果](README.zh-CN.md#method)
 
@@ -896,5 +896,17 @@ X 需手动定位。状态对应整项任务。[如何理解结果](README.zh-CN
 | **World of Warcraft** | [途中学习自动跑并沿路停靠](https://x.com/mattkelly1983/status/2132718836684349545)<br>🟢 自述完成 · [动作与策略游戏](README.zh-CN.md#games) · X · mattkelly1983 · [`SD-077`](data/CASES-0001-0250.zh-CN.md#sd-077) |
 | **Wuthering Waves** | [▶ 自动打完鸣潮活动并剪出视频](https://www.bilibili.com/video/BV1LFUKz7EHk)<br>🟢 自述完成 · [动作与策略游戏](README.zh-CN.md#games) · Bilibili · 飞行雪绒回来了 · [`SD-198`](data/CASES-0001-0250.zh-CN.md#sd-198) |
 | **Zenless Zone Zero** | [▶ 语音指挥刷绝区零日常](https://www.bilibili.com/video/BV12dUPzcEdm)<br>🟢 自述完成 · [动作与策略游戏](README.zh-CN.md#games) · Bilibili · 蕾哈娜 · [`SD-196`](data/CASES-0001-0250.zh-CN.md#sd-196) |
+
+[↑ 返回应用目录](#directory)
+
+<a name="other"></a>
+
+## 其他界面与工具
+
+[筛选这组案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&appGroup=other)
+
+| 应用或界面 | 原始演示与实测 |
+|---|---|
+| **SaaS billing** | [定期核查自营 SaaS 产品的计费](https://www.reddit.com/r/OpenAI/comments/1ykvcc8/comment/19u50s6tu0fwj/)<br>🟢 自述完成 · [财务与行情](README.zh-CN.md#finance) · Reddit · robsantos · [`SD-881`](data/CASES-0751-1000.zh-CN.md#sd-881) |
 
 [↑ 返回应用目录](#directory)
