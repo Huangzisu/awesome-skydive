@@ -118,7 +118,14 @@
     "title": ["Holiday hours at Comnexa", "Comnexa 假期营业公告"],
     "steps": [
       [64, "Brief Lovable on holiday hours", "向 Lovable 交代营业时间"],
-      [204, "Page ready to preview", "网页可预览"],
+      [204, "Page ready to preview", "网页可预览"]
+    ]
+  },
+  "SD-1022": {
+    "title": ["Salesforce test email", "Salesforce 测试邮件"],
+    "steps": [
+      [231, "Demo template", "模板标明仅供演示"],
+      [236, "Send a test", "试发邮件"],
       [252, "Test email sent", "测试邮件已发出"]
     ]
   }

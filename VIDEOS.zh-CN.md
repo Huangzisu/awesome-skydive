@@ -2,7 +2,7 @@
 
 **[▶ 打开视频筛选器 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh)** · [← 返回案例库](README.zh-CN.md) · **[按场景](#topics)** · [按应用](APPS.zh-CN.md) · [延伸阅读](READING.zh-CN.md) · [English](VIDEOS.md)
 
-**389 条原片** · [YouTube · 142](#youtube) · [B 站 · 50](#bilibili) · [X 短片 · 77](#short) · [X 长视频 · 92](#long) · [文内录屏 · 28](#embedded)
+**390 条原片** · [YouTube · 143](#youtube) · [B 站 · 50](#bilibili) · [X 短片 · 77](#short) · [X 长视频 · 92](#long) · [文内录屏 · 28](#embedded)
 
 [🤖 跨平台机器人演示 · 36](#robotics) · [实时互动](#realtime) · [查图与审查](#find-and-check)
 
@@ -14,7 +14,7 @@ YouTube 和 B 站链接有章节时可直达对应操作。X 链接打开原帖�
 
 数字为原片数。同一原片可以跨场景，每个场景只列相关片段，总数按原片去重。
 
-**人机互动**<br>[实时响应 23](#watch-live) · [听写与翻译 8](#watch-voice) · [多任务与接管 18](#watch-multitasking) · [指点与教学 17](#watch-guidance) · [辅助功能 5](#watch-accessibility)
+**人机互动**<br>[实时响应 24](#watch-live) · [听写与翻译 8](#watch-voice) · [多任务与接管 18](#watch-multitasking) · [指点与教学 17](#watch-guidance) · [辅助功能 5](#watch-accessibility)
 
 **生活服务**<br>[差旅出行 16](#watch-travel) · [购物与退换 12](#watch-shopping) · [餐饮与食谱 6](#watch-food) · [票务与客服 2](#watch-services) · [家庭与照护 1](#watch-care) · [政务与公共服务 4](#watch-civic)
 
@@ -22,7 +22,7 @@ YouTube 和 B 站链接有章节时可直达对应操作。X 链接打开原帖�
 
 **学习与研究**<br>[教育学习 6](#watch-education) · [检索与核实 22](#watch-research) · [查图与审片 10](#watch-visual) · [数据分析 21](#watch-data)
 
-**内容创作**<br>[绘图与设计 52](#watch-design) · [照片处理 9](#watch-photo) · [三维与动画 13](#watch-modeling) · [视频制作 50](#watch-media) · [音乐与音频 16](#watch-music) · [直播与播客 9](#watch-streaming)
+**内容创作**<br>[绘图与设计 52](#watch-design) · [照片处理 9](#watch-photo) · [三维与动画 13](#watch-modeling) · [视频制作 51](#watch-media) · [音乐与音频 16](#watch-music) · [直播与播客 9](#watch-streaming)
 
 **技术与设备**<br>[软件开发 9](#watch-development) · [测试与排错 11](#watch-testing) · [多助手协作 16](#watch-agents) · [工程设计与印前 13](#watch-engineering) · [桌面与运维 13](#watch-desktop) · [跨设备与智能家居 10](#watch-devices) · [机器人与具身智能 36](#robotics)
 
@@ -584,6 +584,11 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 - [▶ 1:56　两位主持人还在商量，助手已经开始找照片](https://www.youtube.com/watch?v=j7pXJoDDG88&t=116s) · Skydive + macOS · 🟢 自述完成 · [`SD-844`](data/CASES-0751-1000.zh-CN.md#sd-844)
 - [▶ 2:30　把照片背景换成草地，客厅却没去干净](https://www.youtube.com/watch?v=j7pXJoDDG88&t=150s) · Pixelmator Pro · 🟡 部分完成 · [`SD-845`](data/CASES-0751-1000.zh-CN.md#sd-845)
 
+### [凍番薯](https://www.youtube.com/watch?v=YE8aZ78_hPM) · 8:15
+
+- [▶ 3:43　只下达一次开局目标，看游戏单位自行分组和移动](https://www.youtube.com/watch?v=YE8aZ78_hPM&t=223s) · [原文](https://rznotes.com/blog/openai-skydive-aoe4/) · Age of Empires IV · 🟡 部分完成 · [`SD-1024`](data/CASES-1001-1250.zh-CN.md#sd-1024)
+- [▶ 4:57　26 人都去伐木，24 秒后终于有 6 人去采食物](https://www.youtube.com/watch?v=YE8aZ78_hPM&t=297s) · [原文](https://rznotes.com/blog/openai-skydive-aoe4/) · Age of Empires IV · 🟡 部分完成 · [`SD-718`](data/CASES-0501-0750.zh-CN.md#sd-718)
+
 ### [Brock Mesarich](https://www.youtube.com/watch?v=XiEGjUuuzh8) · 9:14
 
 - [▶ 3:59　口述调整剪映国际版时间线](https://www.youtube.com/watch?v=XiEGjUuuzh8&t=239s) · CapCut · ⚪ 结果未明 · [`SD-157`](data/CASES-0001-0250.zh-CN.md#sd-157)
@@ -809,10 +814,6 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 - [▶ 1:15　打一声响指打开 Safari](https://www.youtube.com/watch?v=LZv5SloeBag&t=75s) · Safari + macOS · 🟢 自述完成 · [`SD-992`](data/CASES-0751-1000.zh-CN.md#sd-992)
 
-### [凍番薯](https://www.youtube.com/watch?v=YE8aZ78_hPM) · 8:15
-
-- [▶ 4:57　26 人都去伐木，24 秒后终于有 6 人去采食物](https://www.youtube.com/watch?v=YE8aZ78_hPM&t=297s) · [原文](https://rznotes.com/blog/openai-skydive-aoe4/) · Age of Empires IV · 🟡 部分完成 · [`SD-718`](data/CASES-0501-0750.zh-CN.md#sd-718)
-
 ### [Marc De Fanti](https://www.youtube.com/watch?v=J9_6NLCjITQ) · 8:16
 
 - [▶ 1:18　整理文件时突然要改照片，最后画面只留帆船](https://www.youtube.com/watch?v=J9_6NLCjITQ&t=78s) · Finder + Photo editor · 🟡 部分完成 · [`SD-391`](data/CASES-0251-0500.zh-CN.md#sd-391)
@@ -840,6 +841,10 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 ### [Christian Beatty](https://www.youtube.com/watch?v=UbEeSJLnXuw) · 9:19
 
 - [▶ 3:50　复制发票，导出 PDF 附到 Gmail 草稿](https://www.youtube.com/watch?v=UbEeSJLnXuw&t=230s) · Google Docs + Gmail + PDF · 🟢 自述完成 · [`SD-943`](data/CASES-0751-1000.zh-CN.md#sd-943)
+
+### [Mert Durmazer](https://www.youtube.com/watch?v=YdElYkDa9ug) · 9:19
+
+- [▶ 0:40　CapCut 第一刀切掉词尾，再把前段延长半秒](https://www.youtube.com/watch?v=YdElYkDa9ug&t=40s) · CapCut · 🟢 自述完成 · [`SD-1023`](data/CASES-1001-1250.zh-CN.md#sd-1023)
 
 ### [ZELDOgiq](https://www.youtube.com/watch?v=4nPTr3YXRB8) · 9:26
 
@@ -1017,7 +1022,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 | 2:48 | [▶ 随机摆放的物品要全部朝左装箱](https://by-luckk.github.io/skydive-robot-harness/#pack_objects_into_box_random)<br>*by-luckk* · [`SD-877`](data/CASES-0751-1000.zh-CN.md#sd-877) · [机器人与具身智能](README.zh-CN.md#robotics) |
 | 1:40 | [▶ 尝试用三角尺把三块积木推齐](https://by-luckk.github.io/skydive-robot-harness/#align_blocks)<br>*by-luckk* · [`SD-878`](data/CASES-0751-1000.zh-CN.md#sd-878) · [机器人与具身智能](README.zh-CN.md#robotics) |
 | 0:15 | [▶ 客户临时转介绍，电话还没挂就备好下一通话术](https://www.linkedin.com/posts/alexandernewiger_openais-skydive-is-insane-i-asked-it-to-activity-7538408420136214528-yYhf)<br>*Alex Newiger* · [`SD-884`](data/CASES-0751-1000.zh-CN.md#sd-884) · [销售、广告与招聘](README.zh-CN.md#business) |
-| 4:14 | [▶ 准备圣诞营业时间公告，穿插测试节日邮件](https://www.linkedin.com/posts/danielwje_openai-skydive-salesforce-activity-7538637081728827410-Dboo)<br>*Dan Williams* · [`SD-886`](data/CASES-0751-1000.zh-CN.md#sd-886) · [编辑与发布](README.zh-CN.md#publishing) |
+| 4:14 | [▶ 交代圣诞营业安排，切走后回来查网页预览](https://www.linkedin.com/posts/danielwje_openai-skydive-salesforce-activity-7538637081728827410-Dboo) · [`SD-886`](data/CASES-0751-1000.zh-CN.md#sd-886)<br>[▶ 3:51 打响指触发 Salesforce 测试邮件](https://www.linkedin.com/posts/danielwje_openai-skydive-salesforce-activity-7538637081728827410-Dboo) · [`SD-1022`](data/CASES-1001-1250.zh-CN.md#sd-1022)<br>*Dan Williams* · [编辑与发布](README.zh-CN.md#publishing) · [实时响应](README.zh-CN.md#live) |
 | 0:28 | [▶ 浏览网页时开口，让助手切到 ChatGPT 问天气](https://book.oiloil.org/blog/openai-skydive-review)<br>*Oil 欧呦* · 第 2 段 · [`SD-905`](data/CASES-0751-1000.zh-CN.md#sd-905) · [多助手协作](README.zh-CN.md#agents) |
 | 1:04 | [▶ 筛选社群岗位，中途补充偏好 IT 的条件](https://vc.ru/id6049545/3324941-kak-ispolzovat-skydive-dlya-poiska-rabotyi-golosom)<br>*Кристина Гегеглия* · [`SD-989`](data/CASES-0751-1000.zh-CN.md#sd-989) · [检索与核实](README.zh-CN.md#research) |
 | 3:56 | [▶ 先等口头确认，再运行 Salesforce 测试工单](https://www.linkedin.com/posts/krrish-joshi-b145b1197_salesforce-salesforceflow-openai-activity-7538808411371503616-wxT0)<br>*Krrish Joshi* · [`SD-993`](data/CASES-0751-1000.zh-CN.md#sd-993) · [测试与排错](README.zh-CN.md#testing) |
@@ -1355,13 +1360,14 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 <a name="watch-live"></a>
 
-## 实时响应 · 23
+## 实时响应 · 24
 
 [筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=live) · [本类全部案例和结果](README.zh-CN.md#live) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
 | 7:59 | [▶ 1:15 打一声响指打开 Safari](https://www.youtube.com/watch?v=LZv5SloeBag&t=75s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-992)<br>YouTube · *AI akademija* |
+| 4:14 | [▶ 3:51 打响指触发 Salesforce 测试邮件](https://www.linkedin.com/posts/danielwje_openai-skydive-salesforce-activity-7538637081728827410-Dboo) · 🟢 [自述完成](data/CASES-1001-1250.zh-CN.md#sd-1022)<br>LinkedIn · *Dan Williams* |
 | 8:14 | [▶ 1:56 两位主持人还在商量，助手已经开始找照片](https://www.youtube.com/watch?v=j7pXJoDDG88&t=116s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-844)<br>YouTube · *Nil Arkan & Tarık Gandur* |
 | 25:09 | [▶ 11:32 一个响指退出全屏，随后改成来回切换](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=692s) · ⚪ [结果未明](data/CASES-0751-1000.zh-CN.md#sd-821)<br>YouTube · *Theo - t3․gg* |
 | 34:31 | [▶ 8:54 录节目时复述刚才的指令，助手没有再做一遍](https://www.youtube.com/watch?v=hi9qzouwN4s&t=534s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-815)<br>YouTube · *Tom Merritt · Daily Tech News Show* |
@@ -1670,7 +1676,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 | 时长 | 视频与作者 |
 |---:|---|
-| 4:14 | [▶ 准备圣诞营业时间公告，穿插测试节日邮件](https://www.linkedin.com/posts/danielwje_openai-skydive-salesforce-activity-7538637081728827410-Dboo) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-886)<br>LinkedIn · *Dan Williams* |
+| 4:14 | [▶ 交代圣诞营业安排，切走后回来查网页预览](https://www.linkedin.com/posts/danielwje_openai-skydive-salesforce-activity-7538637081728827410-Dboo) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-886)<br>LinkedIn · *Dan Williams* |
 | 12:56 | [▶ 3:34 给 Netsync 的 AI 服务网站起草新页面提纲](https://www.youtube.com/watch?v=s-Gtj6s0Tb4&t=214s) · 🟢 [自述完成](data/CASES-0501-0750.zh-CN.md#sd-741)<br>YouTube · *Jason Fleagle · AI Tutorials · AI News* |
 | 10:32 | [▶ 0:43 给小红书改半句话，后来又遇到断线](https://www.bilibili.com/video/BV1HDUTzwE9q?t=43) · 🟡 [部分完成](data/CASES-0501-0750.zh-CN.md#sd-651)<br>Bilibili · *一个话剧爱好者* |
 | 5:29 | [▶ 在博客后台把一篇文章发出去](https://www.bilibili.com/video/BV1hhUNzTEK9) · 🟢 [自述完成](data/CASES-0501-0750.zh-CN.md#sd-643)<br>Bilibili · *benphant聊AI* |
@@ -1894,12 +1900,13 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 <a name="watch-media"></a>
 
-## 视频制作 · 50
+## 视频制作 · 51
 
 [筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=media) · [本类全部案例和结果](README.zh-CN.md#media) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
+| 9:19 | [▶ 0:40 CapCut 第一刀切掉词尾，再把前段延长半秒](https://www.youtube.com/watch?v=YdElYkDa9ug&t=40s) · 🟢 [自述完成](data/CASES-1001-1250.zh-CN.md#sd-1023)<br>YouTube · *Mert Durmazer* |
 | 3:35 | [▶ 让助手看参考片，再对照多轨剪辑画面](https://www.xiaohongshu.com/explore/6b20cefb0000000013007998) · 🟡 [部分完成](data/CASES-1001-1250.zh-CN.md#sd-1021)<br>Xiaohongshu · *白羊武士弗拉明戈* |
 | 2:48 | [▶ 刚录完就上传 B 站，点发布时交给人按 Tab](https://x.com/vista8/status/2132856658384859359) · 🟡 [部分完成](data/CASES-1001-1250.zh-CN.md#sd-1010)<br>X · *vista8* |
 | 1:49 | [▶ 四段录屏打码后再压到约 40 秒，第二次导出时喊停](https://x.com/servasyy_ai/status/2132843359056392444) · 🟡 [部分完成](data/CASES-1001-1250.zh-CN.md#sd-1005)<br>X · *servasyy\_ai* |
@@ -2168,7 +2175,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 | 25:09 | [▶ 6:16 跑步游戏失手后继续重试，能跑赢主播的 27 秒吗？](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=376s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-819)<br>[▶ 23:02 搭房子时提醒别进信息窗口，再教数字键选物品](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=1382s) · 🟡 [部分完成](data/CASES-0751-1000.zh-CN.md#sd-825)<br>YouTube · *Theo - t3․gg* |
 | 3:34 | [▶ 试玩开发者自己的 P0NIC，遇到攻击就回溯时间](https://www.bilibili.com/video/BV1cYUMzYE2Q) · 🟢 [自述完成](data/CASES-0501-0750.zh-CN.md#sd-735)<br>Bilibili · *BenignX* |
 | 2:52 | [▶ 快丢城时议和，读档后走向分数胜利](https://www.bilibili.com/video/BV1fFmmzeEvL) · 🟢 [自述完成](data/CASES-0501-0750.zh-CN.md#sd-724)<br>Bilibili · *Nuseikci* |
-| 8:15 | [▶ 4:57 26 人都去伐木，24 秒后终于有 6 人去采食物](https://www.youtube.com/watch?v=YE8aZ78_hPM&t=297s) · [原文](https://rznotes.com/blog/openai-skydive-aoe4/) · 🟡 [部分完成](data/CASES-0501-0750.zh-CN.md#sd-718)<br>YouTube · *凍番薯* |
+| 8:15 | [▶ 3:43 只下达一次开局目标，看游戏单位自行分组和移动](https://www.youtube.com/watch?v=YE8aZ78_hPM&t=223s) · [原文](https://rznotes.com/blog/openai-skydive-aoe4/) · 🟡 [部分完成](data/CASES-1001-1250.zh-CN.md#sd-1024)<br>[▶ 4:57 26 人都去伐木，24 秒后终于有 6 人去采食物](https://www.youtube.com/watch?v=YE8aZ78_hPM&t=297s) · [原文](https://rznotes.com/blog/openai-skydive-aoe4/) · 🟡 [部分完成](data/CASES-0501-0750.zh-CN.md#sd-718)<br>YouTube · *凍番薯* |
 | 9:53 | [▶ 1:58 在 Roblox 里躲过龙卷风和酸雨](https://www.youtube.com/watch?v=aJzVxkvcfiM&t=118s) · 🟢 [自述完成](data/CASES-0501-0750.zh-CN.md#sd-670)<br>YouTube · *2noobs* |
 | 4:33 | [▶ 在《皇室战争》天梯对上电脑，作者称全程没接手](https://www.bilibili.com/video/BV1quUAzCETT) · 🟢 [自述完成](data/CASES-0501-0750.zh-CN.md#sd-658)<br>Bilibili · *木星的忍者* |
 | 4:27 | [▶ 打《泰拉瑞亚》的月球领主，助手还打开了攻略页](https://www.bilibili.com/video/BV1DUUKzCEbD) · 🟢 [自述完成](data/CASES-0501-0750.zh-CN.md#sd-657)<br>Bilibili · *真是的呼哈* |

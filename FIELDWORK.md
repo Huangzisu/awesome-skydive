@@ -200,11 +200,11 @@ Aposto editor-in-chief Deniz Kaynak had Skydive list pieces awaiting review and 
 
 <a name="sd-886"></a>
 
-**[▶ Prepare a holiday notice while the Christmas email is in progress](https://www.linkedin.com/posts/danielwje_openai-skydive-salesforce-activity-7538637081728827410-Dboo)** · Reported done
+**[▶ Prepare a holiday notice and return to the website preview](https://www.linkedin.com/posts/danielwje_openai-skydive-salesforce-activity-7538637081728827410-Dboo)** · Reported done
 
 Company co-founder · *LinkedIn · Dan Williams* · 2026-12-15 · [`SD-886`](data/CASES-0751-1000.md#sd-886) · [Comnexa’s published holiday hours and phone coverage for Christmas 2026](https://comnexa.co.uk/christmas-opening-hours)
 
-Comnexa co-founder Dan Williams directs Skydive to brief Lovable on holiday hours at 1:04. After working on an email he returns to a page preview at 3:24. The notice is live, though the clip does not show who published it. Salesforce shows demo contacts at 1:12, a demo template at 3:51 and a test send at 4:12. Williams says he triggered the test with a finger snap. No customer mailing is shown.
+Comnexa co-founder Dan Williams directs Skydive to brief Lovable on holiday hours at 1:04. He switches to a test email draft and returns to the page preview at 3:24. The holiday notice is public. The clip does not show who published it.
 
 **Public result**　Only the company holiday notice qualifies. The notice is public. The Salesforce contacts and send were tests and carry no evidence of customer delivery.
 

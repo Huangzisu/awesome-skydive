@@ -200,11 +200,11 @@ Aposto 总编 Deniz Kaynak 让助手列出待审稿件，把其中一篇录入�
 
 <a name="sd-886"></a>
 
-**[▶ 准备圣诞营业时间公告，穿插测试节日邮件](https://www.linkedin.com/posts/danielwje_openai-skydive-salesforce-activity-7538637081728827410-Dboo)** · 自述完成
+**[▶ 交代圣诞营业安排，切走后回来查网页预览](https://www.linkedin.com/posts/danielwje_openai-skydive-salesforce-activity-7538637081728827410-Dboo)** · 自述完成
 
 公司联合创始人 · *LinkedIn · Dan Williams* · 2026-12-15 · [`SD-886`](data/CASES-0751-1000.zh-CN.md#sd-886) · [Comnexa 官网公布的 2026 年圣诞营业时间和电话值班安排](https://comnexa.co.uk/christmas-opening-hours)
 
-Comnexa 联合创始人 Dan Williams 让 Skydive 把圣诞营业时间的要求转给 Lovable（1:04），切去准备邮件，3:24 回来看网页预览。官网能查到公告，谁最终发布不详。Salesforce 在 1:12 显示演示联系人，3:51 模板标明仅供演示，4:12 提示测试邮件已发出。作者说自己用响指触发了测试，未见向客户群发。
+Comnexa 联合创始人 Dan Williams 在 1:04 让 Skydive 把圣诞营业安排交给 Lovable。中间切去准备测试邮件，3:24 回来看网页预览。官网能查到公告，未见最终由谁发布。
 
 **公开产物**　只计公司营业时间公告，官网可核实。Salesforce 联系人和试发属于演示，不能据此认定触达客户。
 

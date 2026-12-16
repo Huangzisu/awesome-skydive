@@ -188,6 +188,25 @@ test("two work tasks in one recording retain their own app, chapter and result l
   }
 });
 
+test("one LinkedIn recording can show real work and a sample task without merging their evidence", () => {
+  const query = {view: "videos", q: "7538637081728827410"};
+  const all = search(query);
+  assert.equal(all.cards.length, 1);
+  assert.deepEqual(ids(all.rows), ["SD-1022", "SD-886"]);
+  const [work] = search({...query, track: "field"}).rows;
+  const [demo] = search({...query, track: "demo", basis: "sample"}).rows;
+  assert.equal(work.id, "SD-886");
+  assert.equal(demo.id, "SD-1022");
+  assert.equal(work.parent, demo.parent);
+  assert.equal(work.field.basis, "output");
+  assert.equal(demo.field, undefined);
+  assert.equal(demo.reference, undefined);
+  assert.equal(demo.start, 231);
+  assert.equal(demo.watch, work.source.url);
+  assert.ok(data.guides[work.id].steps.every(([t]) => t < demo.start));
+  assert.ok(data.guides[demo.id].steps.every(([t]) => t >= demo.start));
+});
+
 test("all website links in both languages open existing selections", () => {
   for (const lang of ["en", "zh"]) {
     const suffix = lang === "zh" ? ".zh-CN.md" : ".md";

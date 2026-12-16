@@ -2,7 +2,7 @@
 
 **[▶ Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en)** · [← All cases](README.md) · **[By task](#topics)** · [By app](APPS.md) · [Reading list](READING.md) · [简体中文](VIDEOS.zh-CN.md)
 
-**389 original videos** · [YouTube · 142](#youtube) · [Bilibili · 50](#bilibili) · [X shorts · 77](#short) · [Longer X clips · 92](#long) · [In posts · 28](#embedded)
+**390 original videos** · [YouTube · 143](#youtube) · [Bilibili · 50](#bilibili) · [X shorts · 77](#short) · [Longer X clips · 92](#long) · [In posts · 28](#embedded)
 
 [🤖 Robotics across platforms · 36](#robotics) · [Timing](#realtime) · [Visual review](#find-and-check)
 
@@ -14,7 +14,7 @@ YouTube and Bilibili links include chapter times where available. X links open t
 
 Counts show original videos. A video can span several tasks. Each section shows only relevant chapters.
 
-**Interaction**<br>[Live reactions 23](#watch-live) · [Dictation and translation 8](#watch-voice) · [Task switching 18](#watch-multitasking) · [On-screen help 17](#watch-guidance) · [Accessibility 5](#watch-accessibility)
+**Interaction**<br>[Live reactions 24](#watch-live) · [Dictation and translation 8](#watch-voice) · [Task switching 18](#watch-multitasking) · [On-screen help 17](#watch-guidance) · [Accessibility 5](#watch-accessibility)
 
 **Daily life**<br>[Travel 16](#watch-travel) · [Shopping 12](#watch-shopping) · [Food and dining 6](#watch-food) · [Tickets and support 2](#watch-services) · [Family and care 1](#watch-care) · [Public services 4](#watch-civic)
 
@@ -22,7 +22,7 @@ Counts show original videos. A video can span several tasks. Each section shows 
 
 **Learning and research**<br>[Education 6](#watch-education) · [Research 22](#watch-research) · [Visual search and review 10](#watch-visual) · [Data analysis 21](#watch-data)
 
-**Creative work**<br>[Drawing and design 52](#watch-design) · [Photo editing 9](#watch-photo) · [3D and animation 13](#watch-modeling) · [Video production 50](#watch-media) · [Music and audio 16](#watch-music) · [Streaming and podcasts 9](#watch-streaming)
+**Creative work**<br>[Drawing and design 52](#watch-design) · [Photo editing 9](#watch-photo) · [3D and animation 13](#watch-modeling) · [Video production 51](#watch-media) · [Music and audio 16](#watch-music) · [Streaming and podcasts 9](#watch-streaming)
 
 **Tech**<br>[Development 9](#watch-development) · [Testing and debugging 11](#watch-testing) · [AI collaboration 16](#watch-agents) · [Engineering and print 13](#watch-engineering) · [Desktop and IT 13](#watch-desktop) · [Connected devices 10](#watch-devices) · [Robotics & Embodied AI 36](#robotics)
 
@@ -584,6 +584,11 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 - [▶ 1:56　A conversation between two presenters starts a photo search](https://www.youtube.com/watch?v=j7pXJoDDG88&t=116s) · Skydive + macOS · 🟢 Reported done · [`SD-844`](data/CASES-0751-1000.md#sd-844)
 - [▶ 2:30　Replace a living room with grass and spot what stayed behind](https://www.youtube.com/watch?v=j7pXJoDDG88&t=150s) · Pixelmator Pro · 🟡 Partial · [`SD-845`](data/CASES-0751-1000.md#sd-845)
 
+### [凍番薯](https://www.youtube.com/watch?v=YE8aZ78_hPM) · 8:15
+
+- [▶ 3:43　Give a single opening instruction and watch the game units regroup](https://www.youtube.com/watch?v=YE8aZ78_hPM&t=223s) · [Account](https://rznotes.com/blog/openai-skydive-aoe4/) · Age of Empires IV · 🟡 Partial · [`SD-1024`](data/CASES-1001-1250.md#sd-1024)
+- [▶ 4:57　Wait for workers to switch from wood to food](https://www.youtube.com/watch?v=YE8aZ78_hPM&t=297s) · [Account](https://rznotes.com/blog/openai-skydive-aoe4/) · Age of Empires IV · 🟡 Partial · [`SD-718`](data/CASES-0501-0750.md#sd-718)
+
 ### [Brock Mesarich](https://www.youtube.com/watch?v=XiEGjUuuzh8) · 9:14
 
 - [▶ 3:59　Reorder clips in a live edit](https://www.youtube.com/watch?v=XiEGjUuuzh8&t=239s) · CapCut · ⚪ Unclear · [`SD-157`](data/CASES-0001-0250.md#sd-157)
@@ -809,10 +814,6 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 - [▶ 1:15　Open Safari with a finger snap](https://www.youtube.com/watch?v=LZv5SloeBag&t=75s) · Safari + macOS · 🟢 Reported done · [`SD-992`](data/CASES-0751-1000.md#sd-992)
 
-### [凍番薯](https://www.youtube.com/watch?v=YE8aZ78_hPM) · 8:15
-
-- [▶ 4:57　Wait for workers to switch from wood to food](https://www.youtube.com/watch?v=YE8aZ78_hPM&t=297s) · [Account](https://rznotes.com/blog/openai-skydive-aoe4/) · Age of Empires IV · 🟡 Partial · [`SD-718`](data/CASES-0501-0750.md#sd-718)
-
 ### [Marc De Fanti](https://www.youtube.com/watch?v=J9_6NLCjITQ) · 8:16
 
 - [▶ 1:18　Break into a file sort to crop a sailboat](https://www.youtube.com/watch?v=J9_6NLCjITQ&t=78s) · Finder + Photo editor · 🟡 Partial · [`SD-391`](data/CASES-0251-0500.md#sd-391)
@@ -840,6 +841,10 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 ### [Christian Beatty](https://www.youtube.com/watch?v=UbEeSJLnXuw) · 9:19
 
 - [▶ 3:50　Attach an invoice PDF to a Gmail draft](https://www.youtube.com/watch?v=UbEeSJLnXuw&t=230s) · Google Docs + Gmail + PDF · 🟢 Reported done · [`SD-943`](data/CASES-0751-1000.md#sd-943)
+
+### [Mert Durmazer](https://www.youtube.com/watch?v=YdElYkDa9ug) · 9:19
+
+- [▶ 0:40　Extend a CapCut clip by half a second after a word gets cut off](https://www.youtube.com/watch?v=YdElYkDa9ug&t=40s) · CapCut · 🟢 Reported done · [`SD-1023`](data/CASES-1001-1250.md#sd-1023)
 
 ### [ZELDOgiq](https://www.youtube.com/watch?v=4nPTr3YXRB8) · 9:26
 
@@ -1017,7 +1022,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 | 2:48 | [▶ Pack a random layout with every item facing left](https://by-luckk.github.io/skydive-robot-harness/#pack_objects_into_box_random)<br>*by-luckk* · [`SD-877`](data/CASES-0751-1000.md#sd-877) · [Robotics & Embodied AI](README.md#robotics) |
 | 1:40 | [▶ Use a set square to line up three blocks](https://by-luckk.github.io/skydive-robot-harness/#align_blocks)<br>*by-luckk* · [`SD-878`](data/CASES-0751-1000.md#sd-878) · [Robotics & Embodied AI](README.md#robotics) |
 | 0:15 | [▶ Prepare for a new contact before the first sales call ends](https://www.linkedin.com/posts/alexandernewiger_openais-skydive-is-insane-i-asked-it-to-activity-7538408420136214528-yYhf)<br>*Alex Newiger* · [`SD-884`](data/CASES-0751-1000.md#sd-884) · [Sales, ads and hiring](README.md#business) |
-| 4:14 | [▶ Prepare a holiday notice while the Christmas email is in progress](https://www.linkedin.com/posts/danielwje_openai-skydive-salesforce-activity-7538637081728827410-Dboo)<br>*Dan Williams* · [`SD-886`](data/CASES-0751-1000.md#sd-886) · [Writing and publishing](README.md#publishing) |
+| 4:14 | [▶ Prepare a holiday notice and return to the website preview](https://www.linkedin.com/posts/danielwje_openai-skydive-salesforce-activity-7538637081728827410-Dboo) · [`SD-886`](data/CASES-0751-1000.md#sd-886)<br>[▶ 3:51 Use a finger snap to trigger a Salesforce test email](https://www.linkedin.com/posts/danielwje_openai-skydive-salesforce-activity-7538637081728827410-Dboo) · [`SD-1022`](data/CASES-1001-1250.md#sd-1022)<br>*Dan Williams* · [Writing and publishing](README.md#publishing) · [Live reactions](README.md#live) |
 | 0:28 | [▶ Send a weather question to ChatGPT from the browser](https://book.oiloil.org/blog/openai-skydive-review)<br>*Oil 欧呦* · Clip 2 · [`SD-905`](data/CASES-0751-1000.md#sd-905) · [AI collaboration](README.md#agents) |
 | 1:04 | [▶ Narrow a HireSeeker search to three community roles](https://vc.ru/id6049545/3324941-kak-ispolzovat-skydive-dlya-poiska-rabotyi-golosom)<br>*Кристина Гегеглия* · [`SD-989`](data/CASES-0751-1000.md#sd-989) · [Research](README.md#research) |
 | 3:56 | [▶ Pause a Salesforce flow and run a test case on approval](https://www.linkedin.com/posts/krrish-joshi-b145b1197_salesforce-salesforceflow-openai-activity-7538808411371503616-wxT0)<br>*Krrish Joshi* · [`SD-993`](data/CASES-0751-1000.md#sd-993) · [Testing and debugging](README.md#testing) |
@@ -1355,13 +1360,14 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 <a name="watch-live"></a>
 
-## Live reactions · 23
+## Live reactions · 24
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=live) · [All cases and outcomes](README.md#live) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
 | 7:59 | [▶ 1:15 Open Safari with a finger snap](https://www.youtube.com/watch?v=LZv5SloeBag&t=75s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-992)<br>YouTube · *AI akademija* |
+| 4:14 | [▶ 3:51 Use a finger snap to trigger a Salesforce test email](https://www.linkedin.com/posts/danielwje_openai-skydive-salesforce-activity-7538637081728827410-Dboo) · 🟢 [Reported done](data/CASES-1001-1250.md#sd-1022)<br>LinkedIn · *Dan Williams* |
 | 8:14 | [▶ 1:56 A conversation between two presenters starts a photo search](https://www.youtube.com/watch?v=j7pXJoDDG88&t=116s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-844)<br>YouTube · *Nil Arkan & Tarık Gandur* |
 | 25:09 | [▶ 11:32 Turn a one-off finger snap into a full-screen toggle](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=692s) · ⚪ [Unclear](data/CASES-0751-1000.md#sd-821)<br>YouTube · *Theo - t3․gg* |
 | 34:31 | [▶ 8:54 Repeat commands on air without running them again](https://www.youtube.com/watch?v=hi9qzouwN4s&t=534s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-815)<br>YouTube · *Tom Merritt · Daily Tech News Show* |
@@ -1670,7 +1676,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 | Length | Video and creator |
 |---:|---|
-| 4:14 | [▶ Prepare a holiday notice while the Christmas email is in progress](https://www.linkedin.com/posts/danielwje_openai-skydive-salesforce-activity-7538637081728827410-Dboo) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-886)<br>LinkedIn · *Dan Williams* |
+| 4:14 | [▶ Prepare a holiday notice and return to the website preview](https://www.linkedin.com/posts/danielwje_openai-skydive-salesforce-activity-7538637081728827410-Dboo) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-886)<br>LinkedIn · *Dan Williams* |
 | 12:56 | [▶ 3:34 Draft new pages for Netsync’s AI services website](https://www.youtube.com/watch?v=s-Gtj6s0Tb4&t=214s) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-741)<br>YouTube · *Jason Fleagle · AI Tutorials · AI News* |
 | 10:32 | [▶ 0:43 Revise a Xiaohongshu caption and encounter a disconnect](https://www.bilibili.com/video/BV1HDUTzwE9q?t=43) · 🟡 [Partial](data/CASES-0501-0750.md#sd-651)<br>Bilibili · *一个话剧爱好者* |
 | 5:29 | [▶ Publish an article through a blog dashboard](https://www.bilibili.com/video/BV1hhUNzTEK9) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-643)<br>Bilibili · *benphant聊AI* |
@@ -1894,12 +1900,13 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 <a name="watch-media"></a>
 
-## Video production · 50
+## Video production · 51
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=media) · [All cases and outcomes](README.md#media) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
+| 9:19 | [▶ 0:40 Extend a CapCut clip by half a second after a word gets cut off](https://www.youtube.com/watch?v=YdElYkDa9ug&t=40s) · 🟢 [Reported done](data/CASES-1001-1250.md#sd-1023)<br>YouTube · *Mert Durmazer* |
 | 3:35 | [▶ Compare a reference clip with a multitrack edit](https://www.xiaohongshu.com/explore/6b20cefb0000000013007998) · 🟡 [Partial](data/CASES-1001-1250.md#sd-1021)<br>Xiaohongshu · *白羊武士弗拉明戈* |
 | 2:48 | [▶ Upload a recording and hand the Publish step back to the user](https://x.com/vista8/status/2132856658384859359) · 🟡 [Partial](data/CASES-1001-1250.md#sd-1010)<br>X · *vista8* |
 | 1:49 | [▶ Shorten four redacted recordings, then cancel the second export](https://x.com/servasyy_ai/status/2132843359056392444) · 🟡 [Partial](data/CASES-1001-1250.md#sd-1005)<br>X · *servasyy\_ai* |
@@ -2168,7 +2175,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 | 25:09 | [▶ 6:16 Retry a running game until it beats the streamer’s time](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=376s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-819)<br>[▶ 23:02 Steer away from Messages during a Minecraft house build](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=1382s) · 🟡 [Partial](data/CASES-0751-1000.md#sd-825)<br>YouTube · *Theo - t3․gg* |
 | 3:34 | [▶ Play a developer’s own game and trigger its rewind ability](https://www.bilibili.com/video/BV1cYUMzYE2Q) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-735)<br>Bilibili · *BenignX* |
 | 2:52 | [▶ Negotiate peace and reload a Civilization VII save](https://www.bilibili.com/video/BV1fFmmzeEvL) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-724)<br>Bilibili · *Nuseikci* |
-| 8:15 | [▶ 4:57 Wait for workers to switch from wood to food](https://www.youtube.com/watch?v=YE8aZ78_hPM&t=297s) · [Account](https://rznotes.com/blog/openai-skydive-aoe4/) · 🟡 [Partial](data/CASES-0501-0750.md#sd-718)<br>YouTube · *凍番薯* |
+| 8:15 | [▶ 3:43 Give a single opening instruction and watch the game units regroup](https://www.youtube.com/watch?v=YE8aZ78_hPM&t=223s) · [Account](https://rznotes.com/blog/openai-skydive-aoe4/) · 🟡 [Partial](data/CASES-1001-1250.md#sd-1024)<br>[▶ 4:57 Wait for workers to switch from wood to food](https://www.youtube.com/watch?v=YE8aZ78_hPM&t=297s) · [Account](https://rznotes.com/blog/openai-skydive-aoe4/) · 🟡 [Partial](data/CASES-0501-0750.md#sd-718)<br>YouTube · *凍番薯* |
 | 9:53 | [▶ 1:58 Survive a tornado and acid rain in Roblox](https://www.youtube.com/watch?v=aJzVxkvcfiM&t=118s) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-670)<br>YouTube · *2noobs* |
 | 4:33 | [▶ Win a ladder match against a bot without a takeover](https://www.bilibili.com/video/BV1quUAzCETT) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-658)<br>Bilibili · *木星的忍者* |
 | 4:27 | [▶ Beat the Moon Lord and open the Terraria wiki](https://www.bilibili.com/video/BV1DUUKzCEbD) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-657)<br>Bilibili · *真是的呼哈* |
