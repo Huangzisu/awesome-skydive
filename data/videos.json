@@ -31,7 +31,8 @@
     "url": "https://www.youtube.com/watch?v=yBtDKj2aCD0",
     "credit": "まさおAIじっくり解説ch",
     "chapters": {
-      "SD-015": 87
+      "SD-015": 87,
+      "SD-490": 526
     }
   },
   "SD-017": {
@@ -191,6 +192,7 @@
     "chapters": {
       "SD-093": 289,
       "SD-094": 613,
+      "SD-487": 1025,
       "SD-095": 1074
     },
     "poster": "https://i.ytimg.com/vi/TJ3qG4S9fY0/mqdefault.jpg"
@@ -420,6 +422,9 @@
     "seconds": 1108,
     "chapters": {
       "SD-199": 130,
+      "SD-481": 264,
+      "SD-482": 493,
+      "SD-483": 693,
       "SD-200": 880
     },
     "poster": "https://i.ytimg.com/vi/fOp5dhU0GQg/mqdefault.jpg",
@@ -546,6 +551,7 @@
   "SD-241": {
     "seconds": 787,
     "chapters": {
+      "SD-484": 155,
       "SD-241": 331,
       "SD-242": 491,
       "SD-243": 676
@@ -743,8 +749,10 @@
     "seconds": 1572,
     "chapters": {
       "SD-312": 28,
+      "SD-501": 391,
       "SD-313": 1187,
       "SD-314": 1251,
+      "SD-467": 1396,
       "SD-354": 1421
     }
   },
@@ -956,7 +964,8 @@
     "chapters": {
       "SD-417": 6,
       "SD-418": 22,
-      "SD-419": 39
+      "SD-419": 39,
+      "SD-485": 44
     },
     "poster": "https://pbs.twimg.com/amplify_video_thumb/2132845880151535616/img/j02Occ2MLiBr9pum.jpg"
   },
@@ -1068,5 +1077,63 @@
   },
   "SD-462": {
     "seconds": 356
+  },
+  "SD-468": {
+    "seconds": 234,
+    "chapters": {
+      "SD-468": 60
+    }
+  },
+  "SD-469": {
+    "seconds": 175,
+    "chapters": {
+      "SD-469": 0
+    }
+  },
+  "SD-470": {
+    "seconds": 37
+  },
+  "SD-473": {
+    "seconds": 213
+  },
+  "SD-477": {
+    "seconds": 61,
+    "chapters": {
+      "SD-477": 0
+    }
+  },
+  "SD-491": {
+    "seconds": 20
+  },
+  "SD-492": {
+    "seconds": 130,
+    "url": "https://x.com/xeno_twit/status/2132812754436419889",
+    "credit": "@xeno_twit"
+  },
+  "SD-493": {
+    "seconds": 282,
+    "chapters": {
+      "SD-493": 0
+    }
+  },
+  "SD-496": {
+    "seconds": 66
+  },
+  "SD-507": {
+    "seconds": 1358,
+    "chapters": {
+      "SD-507": 214,
+      "SD-508": 249,
+      "SD-509": 406,
+      "SD-510": 607,
+      "SD-511": 983,
+      "SD-512": 1092
+    }
+  },
+  "SD-513": {
+    "seconds": 386,
+    "chapters": {
+      "SD-513": 37
+    }
   }
 }

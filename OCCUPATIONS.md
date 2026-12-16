@@ -4,7 +4,7 @@
 
 [← All cases](README.md) · [Industries](INDUSTRIES.md) · [Apps](APPS.md) · [Open calls](#gaps) · [简体中文](OCCUPATIONS.zh-CN.md)
 
-**9 of 22 families** with task descriptions have direct matches. **196 distinct cases** match 65 tasks in 44 occupations.
+**9 of 22 families** with task descriptions have direct matches. **224 distinct cases** match 83 tasks in 49 occupations.
 
 [O*NET® 31.1](data/onet/README.md) covers 923 occupations with 18,838 task descriptions. The [official directory](https://www.onetonline.org/find/family) also includes family 55, which has no task descriptions in this release.
 
@@ -13,24 +13,24 @@
 | Job family | Direct | Related only |
 |---|---:|---:|
 | [11 · Management](#soc-11)<br>0 of 56 roles matched | **0** | 3 |
-| [13 · Business and Financial Operations](#soc-13)<br>7 of 48 roles matched | **10** | 6 |
-| [15 · Computer and Mathematical](#soc-15)<br>7 of 36 roles matched | **29** | 9 |
-| [17 · Architecture and Engineering](#soc-17)<br>3 of 56 roles matched | **11** | 12 |
+| [13 · Business and Financial Operations](#soc-13)<br>7 of 48 roles matched | **14** | 8 |
+| [15 · Computer and Mathematical](#soc-15)<br>7 of 36 roles matched | **31** | 9 |
+| [17 · Architecture and Engineering](#soc-17)<br>3 of 56 roles matched | **12** | 12 |
 | [19 · Life, Physical, and Social Science](#soc-19)<br>2 of 60 roles matched | **2** | 2 |
 | [21 · Community and Social Service](#soc-21)<br>0 of 14 roles matched | **0** | 0 |
 | [23 · Legal](#soc-23)<br>0 of 7 roles matched | **0** | 0 |
 | [25 · Educational Instruction and Library](#soc-25)<br>2 of 62 roles matched | **4** | 6 |
-| [27 · Arts, Design, Entertainment, Sports, and Media](#soc-27)<br>15 of 40 roles matched | **103** | 16 |
+| [27 · Arts, Design, Entertainment, Sports, and Media](#soc-27)<br>16 of 40 roles matched | **111** | 18 |
 | [29 · Healthcare Practitioners and Technical](#soc-29)<br>0 of 89 roles matched | **0** | 0 |
 | [31 · Healthcare Support](#soc-31)<br>0 of 19 roles matched | **0** | 0 |
 | [33 · Protective Service](#soc-33)<br>0 of 26 roles matched | **0** | 0 |
 | [35 · Food Preparation and Serving Related](#soc-35)<br>0 of 16 roles matched | **0** | 0 |
 | [37 · Building and Grounds Cleaning and Maintenance](#soc-37)<br>0 of 8 roles matched | **0** | 0 |
 | [39 · Personal Care and Service](#soc-39)<br>0 of 31 roles matched | **0** | 6 |
-| [41 · Sales and Related](#soc-41)<br>1 of 22 roles matched | **2** | 4 |
-| [43 · Office and Administrative Support](#soc-43)<br>6 of 51 roles matched | **42** | 7 |
+| [41 · Sales and Related](#soc-41)<br>2 of 22 roles matched | **3** | 4 |
+| [43 · Office and Administrative Support](#soc-43)<br>9 of 51 roles matched | **54** | 12 |
 | [45 · Farming, Fishing, and Forestry](#soc-45)<br>0 of 12 roles matched | **0** | 0 |
-| [47 · Construction and Extraction](#soc-47)<br>1 of 61 roles matched | **1** | 1 |
+| [47 · Construction and Extraction](#soc-47)<br>1 of 61 roles matched | **3** | 2 |
 | [49 · Installation, Maintenance, and Repair](#soc-49)<br>0 of 50 roles matched | **0** | 2 |
 | [51 · Production](#soc-51)<br>0 of 107 roles matched | **0** | 5 |
 | [53 · Transportation and Material Moving](#soc-53)<br>0 of 52 roles matched | **0** | 3 |
@@ -88,6 +88,7 @@ Wanted · [Construction Managers](https://www.onetonline.org/link/summary/11-902
 **Estimate costs from plans and measurements** · Task 80
 
 - [▶ Measure a room and start a bid proposal](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=880s) · Reported done · YouTube · Rahul Vaishnav · `SD-200`
+- Related · [▶ Count door symbols on a floor plan](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=693s) · Partial · YouTube · Rahul Vaishnav · `SD-483`
 
 ### [Project Management Specialists](https://www.onetonline.org/link/summary/13-1082.00) · `13-1082.00`
 
@@ -115,8 +116,13 @@ Wanted · [Construction Managers](https://www.onetonline.org/link/summary/11-902
 
 ### [Search Marketing Strategists](https://www.onetonline.org/link/summary/13-1161.01) · `13-1161.01`
 
+**Set up an online advertising campaign** · Task 16191
+
+- [Set up a Google Ads campaign in under a minute](https://x.com/nasdaily/status/2132874530548826196) · Reported done · X · nasdaily · `SD-475`
+
 **Collect and interpret web traffic metrics** · Task 16192
 
+- [▶ Compare five videos before choosing the next thumbnail test](https://www.youtube.com/watch?v=eDxivJuAP6k&t=249s) · Reported done · YouTube · Nate Herk · `SD-508`
 - [▶ Find a rakugo channel and inspect the age breakdown](https://x.com/aiclass_g2/status/2132649927335665822) · Reported done · X · aiclass\_g2 · `SD-347`
 - [▶ Point to the drop in a viewer retention curve](https://x.com/fumanpnp/status/2132620358641713202) · Reported done · X · fumanpnp · `SD-326`
 - [▶ Sort two weeks of post analytics](https://www.youtube.com/watch?v=2lDQHLyMngI&t=444s) · Reported done · YouTube · Peter Yang · `SD-125`
@@ -136,6 +142,12 @@ Wanted · [Construction Managers](https://www.onetonline.org/link/summary/11-902
 **Model the financial impact of a transaction** · Task 21590
 
 - [▶ Prepare a mock acquisition analysis](https://x.com/murphy_rj/status/2132701306456285299) · Reported done · X · murphy\_rj · `SD-050`
+
+**Interpret market prices and economic signals** · Task 21594
+
+- [▶ Ask for key levels on two TradingView charts](https://www.youtube.com/watch?v=IgT3b2vZ-0U) · Reported done · YouTube · Third Cup · `SD-469`
+- [▶ Mark Fed decisions on a Bitcoin chart](https://www.youtube.com/watch?v=JPbP1Cq4r1A&t=60s) · Reported done · YouTube · Crypto Hustle · `SD-468`
+- Related · [Add lines and comments to a currency chart by voice](https://x.com/yyosshu/status/2132972552654073949) · Reported done · X · yyosshu · `SD-474`
 
 Wanted · [Claims Adjusters, Examiners, and Investigators](https://www.onetonline.org/link/summary/13-1031.00) · `13-1031.00` · [Enter a new insurance claim or payment](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=O%2ANET-SOC+13-1031.00+%C2%B7+Task+21429+%C2%B7+Enter+a+new+insurance+claim+or+payment) · Task 21429
 
@@ -173,6 +185,10 @@ Wanted · [Claims Adjusters, Examiners, and Investigators](https://www.onetonlin
 - [Lose the connection while troubleshooting a printer](https://x.com/watakushi_ame/status/2132630721961578642) · Partial · X · watakushi\_ame · `SD-400`
 - [Work through open IT support tickets](https://www.reddit.com/r/OpenAI/comments/1yl6idp/comment/19u5udirucjya/) · Reported done · Reddit · Protorox08 · `SD-286`
 - [Investigate a connection warning mid-session](https://github.com/openai/codex/issues/68075) · Unclear · GitHub · iamhectorlopez · `SD-102`
+
+**Guide a user through software** · Task 1290
+
+- [Get a guided tour of a newly built app](https://x.com/aurelcorp/status/2132885825163780182) · Reported done · X · aurelcorp · `SD-489`
 
 ### [Software Developers](https://www.onetonline.org/link/summary/15-1252.00) · `15-1252.00`
 
@@ -232,6 +248,7 @@ Wanted · [Claims Adjusters, Examiners, and Investigators](https://www.onetonlin
 
 **Visualize the results of an analysis** · Task 21828
 
+- [▶ Fix a sales total and summarize unpaid items by branch](https://x.com/shota7180/status/2133034442231042303) · Reported done · X · shota7180 · `SD-473`
 - [▶ Ask for a price range and watch counties drop off a map](https://x.com/kyle_e_walker/status/2132592022380745062) · Reported done · X · kyle\_e\_walker · `SD-410`
 - [▶ Turn a week of weather into an annotated PDF](https://www.bilibili.com/video/BV1HDUTzwE7p?t=257) · Reported done · Bilibili · Rico的AI搞钱指南 · `SD-272`
 - [▶ Check the gross profit on a construction dashboard](https://x.com/shotaro_hara/status/2132676220924154015) · Reported done · X · shotaro\_hara · `SD-049`
@@ -294,6 +311,7 @@ Wanted · [Video Game Designers](https://www.onetonline.org/link/summary/15-1255
 
 **Build a 3D CAD model** · Task 20964
 
+- [▶ Model a six-stud part by voice](https://www.youtube.com/watch?v=L64Ecj1BIdM) · Reported done · YouTube · Loyal Moses · `SD-493`
 - [Take a voice-directed model into Bambu Studio and start a print](https://x.com/GOROman/status/2132682968225460295) · Reported done · X · GOROman · `SD-397`
 - [▶ Watch a toothbrush being measured and model its shape in CAD](https://www.youtube.com/watch?v=-YaX5E6_iJQ&t=346s) · Partial · YouTube · JC BuenaVentura · `SD-395`
 - [▶ Co-design a biped on a call](https://x.com/kevinjosethomas/status/2132670350932545668) · Partial · X · kevinjosethomas · `SD-255`
@@ -401,6 +419,7 @@ Wanted · [Librarians and Media Collections Specialists](https://www.onetonline.
 
 **Create a digital drawing** · Task 10989
 
+- [▶ Draw a portrait in Canva for a Tiny City billboard](https://www.youtube.com/watch?v=eDxivJuAP6k&t=607s) · Reported done · YouTube · Nate Herk · `SD-510`
 - [▶ Did it draw the portrait or just copy it?](https://x.com/maddiedreese/status/2132590953244627331) · Partial · X · maddiedreese · `SD-454`
 - [▶ Draw the Mona Lisa on a blank canvas using only the cursor](https://www.youtube.com/watch?v=-YaX5E6_iJQ&t=255s) · Reported done · YouTube · JC BuenaVentura · `SD-393`
 - [▶ Redraw the Mona Lisa after switching tools](https://www.youtube.com/watch?v=ufDPeZyYPAo&t=1492s) · Reported done · YouTube · Ishan Sharma · `SD-383`
@@ -421,6 +440,7 @@ Wanted · [Librarians and Media Collections Specialists](https://www.onetonline.
 
 **Create computer graphics or animation** · Task 6882
 
+- [Describe a repair while navigating a Blender mesh](https://x.com/emmanuel_2m/status/2132853217385955786) · Reported done · X · emmanuel\_2m · `SD-486`
 - [▶ Build a cabin in Blender from one picture](https://www.youtube.com/watch?v=B0ORCHd6VBM&t=430s) · Reported done · YouTube · Vaibhav Sisinty · `SD-439`
 - [Point out a motion problem and stop before the sleeve tears](https://x.com/tokiwa_app_jp/status/2132772316195201065) · Partial · X · tokiwa\_app\_jp · `SD-403`
 - [▶ Use reference clips to animate five pre-rigged animals](https://www.youtube.com/watch?v=-YaX5E6_iJQ&t=36s) · Reported done · YouTube · JC BuenaVentura · `SD-392`
@@ -434,6 +454,10 @@ Wanted · [Librarians and Media Collections Specialists](https://www.onetonline.
 - Related · [No Blender on the demo machine, so draw a face in spreadsheet cells](https://x.com/takakka_mk3/status/2132823733408784389) · Reported done · X · takakka\_mk3 · `SD-404`
 
 ### [Graphic Designers](https://www.onetonline.org/link/summary/27-1024.00) · `27-1024.00`
+
+**Choose typography and layout** · Task 300
+
+- [▶ Change a comparison slide’s colors and typeface by voice](https://www.youtube.com/watch?v=y3-hv8zXMJg&t=155s) · Reported done · YouTube · 不動産会社のためのAI活用TV · `SD-484`
 
 **Draw a chart or illustration** · Task 303
 
@@ -469,6 +493,12 @@ Wanted · [Librarians and Media Collections Specialists](https://www.onetonline.
 - [▶ Ask Claude Code for a live thumbnail](https://www.youtube.com/watch?v=NrH3L3r-aTo&t=12565s) · Unclear · YouTube · Ray Fernando · `SD-161`
 - [▶ Change the brief before approving a design](https://www.youtube.com/watch?v=1vI-rvDVx7o&t=2996s) · Partial · YouTube · DLO Brands · `SD-147`
 - [Revise slides while they are being built](https://x.com/nicekate8888/status/2132674477700071797) · Reported done · X · nicekate8888 · `SD-012`
+
+### [Producers and Directors](https://www.onetonline.org/link/summary/27-2012.00) · `27-2012.00`
+
+**Research material for a production** · Task 22522
+
+- [▶ Coordinate four agents to make a one-minute video](https://www.youtube.com/watch?v=LG134x00LiI) · Reported done · YouTube · AgentMsgr · `SD-477`
 
 ### [Music Directors and Composers](https://www.onetonline.org/link/summary/27-2041.00) · `27-2041.00`
 
@@ -521,6 +551,10 @@ Wanted · [Librarians and Media Collections Specialists](https://www.onetonline.
 
 ### [Technical Writers](https://www.onetonline.org/link/summary/27-3042.00) · `27-3042.00`
 
+**Keep a work and revision log** · Task 3967
+
+- [▶ Keep a work log for the next tutorial](https://www.youtube.com/watch?v=TJ3qG4S9fY0&t=1025s) · Reported done · YouTube · AI共創イノベーション · `SD-487`
+
 **Develop online help material** · Task 20243
 
 - [Make an Apple Log tutorial and choose its narrator](https://x.com/toecheese/status/2132756788164669925) · Reported done · X · toecheese · `SD-405`
@@ -530,8 +564,14 @@ Wanted · [Librarians and Media Collections Specialists](https://www.onetonline.
 
 ### [Writers and Authors](https://www.onetonline.org/link/summary/27-3043.00) · `27-3043.00`
 
+**Prepare an article or announcement** · Task 22657
+
+- [▶ Turn a launch announcement into material for three social networks](https://www.youtube.com/watch?v=MBM7soMfkBs&t=391s) · Partial · YouTube · AI with Amit · `SD-501`
+- Related · [Find news and send a digest by Discord DM](https://x.com/yuzunose/status/2132757076397195678) · Reported done · X · yuzunose · `SD-506`
+
 **Write a piece of prose** · Task 22671
 
+- [Dictate an article brief for a second Mac](https://note.com/samurai_worker/n/n3826b1752ac3) · Reported done · note · 森本 洋平 · `SD-488`
 - [Move from a podcast idea to the article you are reading](https://www.techno-edge.net/article/2026/12/15/6014.html) · Reported done · Blog · 松尾公也 · TechnoEdge · `SD-362`
 - [Dictate a column while talking to someone else](https://www.axios.com/2026/12/15/openai-skydive-review-future-computing) · Reported done · Axios · Ina Fried · `SD-251`
 
@@ -539,6 +579,7 @@ Wanted · [Librarians and Media Collections Specialists](https://www.onetonline.
 
 **Translate written material** · Task 9331
 
+- Related · [Dictate a LINE reply in Japanese and get English text](https://x.com/MizumotoAtsushi/status/2133013978502889939) · Reported done · X · MizumotoAtsushi · `SD-479`
 - Related · [▶ Translate a website and mark key points on screen](https://www.youtube.com/watch?v=w_qSAdzX8Xw&t=845s) · Reported done · YouTube · NiceKate AI · `SD-214`
 
 ### [Audio and Video Technicians](https://www.onetonline.org/link/summary/27-4011.00) · `27-4011.00`
@@ -572,6 +613,7 @@ Wanted · [Librarians and Media Collections Specialists](https://www.onetonline.
 
 **Edit a digital photograph** · Task 9352
 
+- [Prepare photos for an article from an iPhone Duo](https://mobilelaby.com/blog-entry-iphone-duo-remote-desktop-impact-with-chatgpt-skydive.html) · Reported done · 携帯総合研究所 · Yusuke Sakakura · `SD-492`
 - [▶ Prepare a customer’s image for a round crystal ornament](https://x.com/cybrgalaxy/status/2132882874785251557) · Partial · X · cybrgalaxy · `SD-421`
 - [▶ Bring a moose out of the background and export at full size](https://www.youtube.com/watch?v=pBHuXs3txJE&t=470s) · Reported done · YouTube · Tim Hildesheim · `SD-390`
 - [Start at a clear desktop and finish with a published desk photo](https://x.com/fatherlog/status/2132636925966323763) · Reported done · X · fatherlog · `SD-371`
@@ -709,6 +751,10 @@ Wanted · [Concierges](https://www.onetonline.org/link/summary/39-6012.00) · `3
 
 ### [Travel Agents](https://www.onetonline.org/link/summary/41-3041.00) · `41-3041.00`
 
+**Estimate the cost of a trip** · Task 739
+
+- [▶ Estimate a family trip for four, including meals](https://www.youtube.com/watch?v=MBM7soMfkBs&t=1396s) · Reported done · YouTube · AI with Amit · `SD-467`
+
 **Book transport and lodging for a traveler** · Task 740
 
 - Related · [▶ Compare two airlines on the same one-way route](https://www.youtube.com/watch?v=h9cjkIrU-CA) · Reported done · YouTube · JM · `SD-434`
@@ -735,6 +781,10 @@ Wanted · [Retail Salespersons](https://www.onetonline.org/link/summary/41-2031.
 
 ### [Billing and Posting Clerks](https://www.onetonline.org/link/summary/43-3021.00) · `43-3021.00`
 
+**Issue an itemized bill or invoice** · Task 23240
+
+- [Prepare a first PayPal invoice for an overseas client](https://listen.style/p/shupeiman/d7teprir) · Unclear · LISTEN · しゅうへい · `SD-465`
+
 **Keep invoices and supporting documents** · Task 23246
 
 - Related · [Collect and forward receipts](https://www.reddit.com/r/OpenAI/comments/1ykvcc8/comment/19u4r5niddojk/) · Reported done · Reddit · frandromedo · `SD-032`
@@ -753,10 +803,29 @@ Wanted · [Retail Salespersons](https://www.onetonline.org/link/summary/41-2031.
 
 - [▶ Find an ADP bill and check the four entries against $782](https://www.youtube.com/watch?v=mbeRalPfjo8) · Reported done · YouTube · Hector Garcia CPA · `SD-247`
 
+**Classify and record financial data** · Task 2490
+
+- [Pause receipt processing for a question, then resume](https://x.com/hisatonbo/status/2132670106333540718) · Partial · X · hisatonbo · `SD-472`
+
+**Prepare an accounting report** · Task 2492
+
+- [▶ Fix a sales total and summarize unpaid items by branch](https://x.com/shota7180/status/2133034442231042303) · Reported done · X · shota7180 · `SD-473`
+- Related · [▶ Export a tax return packet from a remote Windows PC](https://x.com/sabaaji0113/status/2132777120263016641) · Reported done · X · sabaaji0113 · `SD-496`
+
+**Retrieve account information** · Task 2494
+
+- [▶ Try to open the ledger in freee](https://x.com/araiyusuke_vb/status/2133012861161234537) · Blocked · X · araiyusuke\_vb · `SD-470`
+
+**Reconcile records and flag discrepancies** · Task 2496
+
+- [▶ Fix a sales total and summarize unpaid items by branch](https://x.com/shota7180/status/2133034442231042303) · Reported done · X · shota7180 · `SD-473`
+- [Match downloaded receipts to accounting records](https://x.com/mkbunkai/status/2133008139582874078) · Reported done · X · mkbunkai · `SD-471`
+
 ### [Payroll and Timekeeping Clerks](https://www.onetonline.org/link/summary/43-3051.00) · `43-3051.00`
 
 **Check and post hours worked** · Task 2519
 
+- Related · [▶ Check regular and overtime hours in a Procore daily log](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=264s) · Reported done · YouTube · Rahul Vaishnav · `SD-481`
 - Related · [Turn spoken hours into signed timesheets](https://www.reddit.com/r/OpenAI/comments/1yl2aei/comment/19u4wa92r5n43/) · Reported done · Reddit · britjumper · `SD-104`
 
 ### [File Clerks](https://www.onetonline.org/link/summary/43-4071.00) · `43-4071.00`
@@ -775,6 +844,13 @@ Wanted · [Retail Salespersons](https://www.onetonline.org/link/summary/41-2031.
 - [Find a file in email when Excel fails](https://www.reddit.com/r/OpenAI/comments/1ykvcc8/comment/19u4rygjj24jm/) · Reported done · Reddit · Mental-Attempt-3020 · `SD-174`
 - [Hand a document to a second reviewer](https://x.com/jkubicki/status/2132604862269378727) · Reported done · X · jkubicki · `SD-043`
 - [▶ Find four files in a trick task](https://x.com/xixi122098/status/2132656397666103351) · Unclear · X · xixi122098 · `SD-042`
+- Related · [Scroll back to a finance lead’s posts in Discord](https://listen.style/p/shupeiman/d7teprir) · Reported done · LISTEN · しゅうへい · `SD-466`
+
+### [Executive Secretaries and Executive Administrative Assistants](https://www.onetonline.org/link/summary/43-6011.00) · `43-6011.00`
+
+**Prepare business documents and presentations** · Task 2771
+
+- [▶ Change the color while dictating a five-slide deck](https://www.youtube.com/watch?v=wbpD0UOTMvE&t=37s) · Reported done · YouTube · グローバルYSインテリジェンス(合同会社) · `SD-513`
 
 ### [Secretaries and Administrative Assistants, Except Legal, Medical, and Executive](https://www.onetonline.org/link/summary/43-6014.00) · `43-6014.00`
 
@@ -789,12 +865,15 @@ Wanted · [Retail Salespersons](https://www.onetonline.org/link/summary/41-2031.
 - [▶ Draft an RFI about an unmarked utility in a Procore sandbox](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=130s) · Reported done · YouTube · Rahul Vaishnav · `SD-199`
 - [Turn spoken hours into signed timesheets](https://www.reddit.com/r/OpenAI/comments/1yl2aei/comment/19u4wa92r5n43/) · Reported done · Reddit · britjumper · `SD-104`
 - [▶ Enter expenses](https://x.com/posi_posi8/status/2132684845482655897) · Unclear · X · posi\_posi8 · `SD-035`
+- Related · [Try to obtain an arrival QR code while Muse runs on a phone](https://x.com/GOROman/status/2133050927569584615) · Partial · X · GOROman · `SD-499`
+- Related · [Find a filing page and organize the applicant’s copy](https://x.com/GPT_EJ/status/2133032255870451942) · Unclear · X · GPT\_EJ · `SD-498`
 - Related · [▶ Switch between mock sites and finish a viewing inquiry](https://x.com/usutaku_channel/status/2132627904240755132) · Reported done · X · usutaku\_channel · `SD-346`
 - Related · [▶ Read an order card and fill a mock return form](https://www.youtube.com/watch?v=PMIqurhGkOI&t=96s) · Partial · YouTube · Nimrod · `SD-343`
 - Related · [▶ Stop at the applicant’s confirmation step](https://www.youtube.com/watch?v=MBM7soMfkBs&t=28s) · Partial · YouTube · AI with Amit · `SD-312`
 
 **Maintain a calendar** · Task 2800
 
+- [Check the company calendar and draft a reply for a 30-minute meeting](https://x.com/yoshienagatomo/status/2132621891974410490) · Reported done · X · yoshienagatomo · `SD-480`
 - [Hold tentative dates from an email subject](https://shift-ai.co.jp/blog/77918/) · Reported done · Blog · Chie Suzuki · SHIFT AI TIMES · `SD-297`
 - [Put a basketball season on the calendar](https://www.axios.com/2026/12/15/openai-skydive-review-future-computing) · Reported done · Axios · Ina Fried · `SD-252`
 - [▶ Schedule an hour on the slopes](https://www.youtube.com/watch?v=dR-TKhsj-Cw) · Reported done · YouTube · 學習玩家😊樂尼老師 · `SD-091`
@@ -812,6 +891,7 @@ Wanted · [Retail Salespersons](https://www.onetonline.org/link/summary/41-2031.
 
 **Draft minutes or correspondence** · Task 20284
 
+- [Dictate a LINE reply in Japanese and get English text](https://x.com/MizumotoAtsushi/status/2133013978502889939) · Reported done · X · MizumotoAtsushi · `SD-479`
 - [Ask for a reply while Claude is still checking two PDFs](https://www.learnwithmeai.com/p/skydive-and-claude-i-worked-on-a) · Reported done · Substack · Gencay · LearnAIWithMe · `SD-445`
 - [▶ Get a sent notice while still dictating the email](https://www.youtube.com/watch?v=Sp0hJxc1OcQ&t=118s) · Partial · YouTube · Elber Domingos · IMPACTUS Academy · `SD-442`
 - [▶ Ask a vendor about Korean support, then add a request](https://www.youtube.com/watch?v=ZqoYKtcrWRM&t=935s) · Reported done · YouTube · 개발동생 · `SD-280`
@@ -822,6 +902,8 @@ Wanted · [Retail Salespersons](https://www.onetonline.org/link/summary/41-2031.
 
 **Coordinate a meeting or conference** · Task 20287
 
+- [▶ Schedule a test meeting with a handoff for sign-in](https://www.youtube.com/watch?v=eDxivJuAP6k&t=214s) · Partial · YouTube · Nate Herk · `SD-507`
+- [Check the company calendar and draft a reply for a 30-minute meeting](https://x.com/yoshienagatomo/status/2132621891974410490) · Reported done · X · yoshienagatomo · `SD-480`
 - [▶ Carry one Zoom link into an email thread and a calendar invite](https://www.youtube.com/watch?v=ufDPeZyYPAo&t=102s) · Partial · YouTube · Ishan Sharma · `SD-380`
 - [Hold tentative dates from an email subject](https://shift-ai.co.jp/blog/77918/) · Reported done · Blog · Chie Suzuki · SHIFT AI TIMES · `SD-297`
 
@@ -846,6 +928,17 @@ Wanted · [Retail Salespersons](https://www.onetonline.org/link/summary/41-2031.
 
 - [Transfer an image-heavy manuscript into note](https://x.com/mnishi41/status/2132711533448958138) · Reported done · X · mnishi41 · `SD-376`
 - [▶ Check whether two logos actually line up](https://www.youtube.com/watch?v=GFub9hY_0Uo&t=112s) · Partial · YouTube · Cesar Zayas · Under the Hood · `SD-316`
+
+**Convert files for publication** · Task 2827
+
+- [Export a Canva design to PDF and share it with Muse](https://x.com/yuzunose/status/2132757076397195678) · Reported done · X · yuzunose · `SD-505`
+- [Prepare photos for an article from an iPhone Duo](https://mobilelaby.com/blog-entry-iphone-duo-remote-desktop-impact-with-chatgpt-skydive.html) · Reported done · 携帯総合研究所 · Yusuke Sakakura · `SD-492`
+
+### [Office Clerks, General](https://www.onetonline.org/link/summary/43-9061.00) · `43-9061.00`
+
+**Handle correspondence** · Task 833
+
+- [Check terminal output in Codex while replying to email](https://x.com/TJ_Yasbee/status/2133038740859961722) · Reported done · X · TJ\_Yasbee · `SD-478`
 
 ### [Proofreaders and Copy Markers](https://www.onetonline.org/link/summary/43-9081.00) · `43-9081.00`
 
@@ -877,11 +970,18 @@ Wanted · [Farmworkers and Laborers, Crop, Nursery, and Greenhouse](https://www.
 
 **Read plans to establish construction requirements** · Task 11424
 
+- [▶ Count door symbols on a floor plan](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=693s) · Partial · YouTube · Rahul Vaishnav · `SD-483`
+- Related · [▶ Link a request for information to a panel schedule row](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=493s) · Reported done · YouTube · Rahul Vaishnav · `SD-482`
 - Related · [▶ Measure a room and start a bid proposal](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=880s) · Reported done · YouTube · Rahul Vaishnav · `SD-200`
 
 **Coordinate with project staff on a construction issue** · Task 11427
 
 - [▶ Draft an RFI about an unmarked utility in a Procore sandbox](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=130s) · Reported done · YouTube · Rahul Vaishnav · `SD-199`
+- Related · [▶ Link a request for information to a panel schedule row](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=493s) · Reported done · YouTube · Rahul Vaishnav · `SD-482`
+
+**Record site activity and staffing** · Task 11431
+
+- [▶ Check regular and overtime hours in a Procore daily log](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=264s) · Reported done · YouTube · Rahul Vaishnav · `SD-481`
 
 Wanted · [First-Line Supervisors of Construction Trades and Extraction Workers](https://www.onetonline.org/link/summary/47-1011.00) · `47-1011.00` · [Read plans to establish construction requirements](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=O%2ANET-SOC+47-1011.00+%C2%B7+Task+11424+%C2%B7+Read+plans+to+establish+construction+requirements) · Task 11424
 

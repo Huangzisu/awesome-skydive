@@ -13,14 +13,14 @@
 | [11 · 农林渔猎](#industry-11) | **0** | 0 / 0 |
 | [21 · 采矿、采石与油气开采](#industry-21) | **0** | 0 / 0 |
 | [22 · 公用事业](#industry-22) | **0** | 0 / 0 |
-| [23 · 建筑施工](#industry-23) | **0** | 0 / 2 |
-| [31 · 制造业](#industry-31) | **1** | 0 / 4 |
+| [23 · 建筑施工](#industry-23) | **0** | 0 / 5 |
+| [31 · 制造业](#industry-31) | **1** | 0 / 6 |
 | [42 · 批发](#industry-42) | **0** | 0 / 0 |
 | [44 · 零售](#industry-44) | **1** | 6 / 0 |
 | [48 · 运输与仓储](#industry-48) | **0** | 6 / 0 |
-| [51 · 信息与传媒](#industry-51) | **15** | 1 / 0 |
-| [52 · 金融与保险](#industry-52) | **0** | 0 / 3 |
-| [53 · 房地产与租赁](#industry-53) | **3** | 1 / 1 |
+| [51 · 信息与传媒](#industry-51) | **18** | 2 / 1 |
+| [52 · 金融与保险](#industry-52) | **0** | 0 / 6 |
+| [53 · 房地产与租赁](#industry-53) | **3** | 1 / 2 |
 | [54 · 专业、科学与技术服务](#industry-54) | **1** | 0 / 5 |
 | [55 · 公司与企业管理](#industry-55) | **0** | 0 / 0 |
 | [56 · 行政与支持服务](#industry-56) | **0** | 0 / 1 |
@@ -29,8 +29,8 @@
 | [71 · 艺术、娱乐与休闲](#industry-71) | **1** | 1 / 1 |
 | [72 · 住宿与餐饮](#industry-72) | **0** | 3 / 1 |
 | [81 · 其他服务（公共管理除外）](#industry-81) | **1** | 0 / 0 |
-| [93 · 政府](#industry-93) | **0** | 3 / 0 |
-| **合计** | **25** | 23 / 19 |
+| [93 · 政府](#industry-93) | **0** | 5 / 0 |
+| **合计** | **28** | 26 / 29 |
 
 <a name="gaps"></a>
 
@@ -87,8 +87,11 @@
 
 ## 23 · 建筑施工
 
-**练习与模拟 · 2**
+**练习与模拟 · 5**
 
+- [▶ 根据平面图的开门弧线清点房门](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=693s) · 部分完成 · YouTube · Rahul Vaishnav · `SD-483`
+- [▶ 在配电盘明细表上圈出一行，关联工程询问单](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=493s) · 自述完成 · YouTube · Rahul Vaishnav · `SD-482`
+- [▶ 施工日志里有 8 小时常规工时，另 1 小时怎么算？](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=264s) · 自述完成 · YouTube · Rahul Vaishnav · `SD-481`
 - [▶ 量完房间，转到 Canva 挑投标方案模板](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=880s) · 自述完成 · YouTube · Rahul Vaishnav · `SD-200`
 - [▶ 在 Procore 练习项目里给图纸没标的管线写询问单](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=130s) · 自述完成 · YouTube · Rahul Vaishnav · `SD-199`
 
@@ -104,8 +107,10 @@
 
 - [▶ 把顾客的方图做成圆形水晶挂饰的印刷文件](https://x.com/cybrgalaxy/status/2132882874785251557) · 部分完成 · X · cybrgalaxy · `SD-421`
 
-**练习与模拟 · 4**
+**练习与模拟 · 6**
 
+- [▶ 用语音给底板加两排共六个凸点](https://www.youtube.com/watch?v=L64Ecj1BIdM) · 自述完成 · YouTube · Loyal Moses · `SD-493`
+- [▶ 通过 Dots 试用 3D 打印机](https://x.com/tomiyasu16/status/2133000147122712967) · 部分完成 · X · tomiyasu16 · `SD-491`
 - [从口述建模到打开 Bambu Studio，启动家里的打印机](https://x.com/GOROman/status/2132682968225460295) · 自述完成 · X · GOROman · `SD-397`
 - [▶ 在两页机械图上，用三种颜色圈出不同标注](https://x.com/shin1_0308/status/2132829740931449000) · 自述完成 · X · shin1\_0308 · `SD-396`
 - [▶ 边看真人量牙刷，边在 SolidCraft 里复刻外形](https://www.youtube.com/watch?v=-YaX5E6_iJQ&t=346s) · 部分完成 · YouTube · JC BuenaVentura · `SD-395`
@@ -167,8 +172,11 @@
 
 ## 51 · 信息与传媒
 
-**从业侧 · 15**
+**从业侧 · 18**
 
+- [把初次体验发给 Slack 里的同事](https://www.axios.com/2026/12/15/openai-skydive-review-future-computing) · 自述完成 · Axios · Ina Fried · `SD-516`
+- [▶ 比较五条长视频的表现，决定下一步测哪种封面](https://www.youtube.com/watch?v=eDxivJuAP6k&t=249s) · 自述完成 · YouTube · Nate Herk · `SD-508`
+- [在 iPhone Duo 上远程处理文章配图](https://mobilelaby.com/blog-entry-iphone-duo-remote-desktop-impact-with-chatgpt-skydive.html) · 自述完成 · 携帯総合研究所 · Yusuke Sakakura · `SD-492`
 - [▶ 在 Frame.io 里替剪辑团队看一遍版本](https://www.youtube.com/watch?v=B0ORCHd6VBM&t=715s) · 自述完成 · YouTube · Vaibhav Sisinty · `SD-441`
 - [▶ 41 个单测都过了，倒计时响了却找不到停止键](https://x.com/VaibhavSisinty/status/2132872081692098583) · 自述完成 · X · VaibhavSisinty · `SD-420`
 - [▶ 切换设置分类，怎么还停在上一页的滚动位置？](https://x.com/shinshin86/status/2132667225958158672) · 自述完成 · X · shinshin86 · `SD-402`
@@ -185,9 +193,14 @@
 - [▶ 文件已验证 1 个，导出按钮怎么显示 0？](https://x.com/coopernusbaum/status/2132695508145590569) · 部分完成 · X · coopernusbaum · `SD-054`
 - [▶ 复盘频道播放量推荐选题](https://x.com/Ishansharma7390/status/2132717594612474016) · 结果未明 · X · Ishansharma7390 · `SD-051`
 
-**用户侧 · 1**
+**用户侧 · 2**
 
+- [把在 X 上看到的 Gemini API 优惠领到账户里](https://x.com/shupeiman/status/2133039648956154236) · 自述完成 · X · shupeiman · `SD-500`
 - [迁移节目并终止旧订阅](https://x.com/MSFMorahan/status/2132712850993131785) · 自述完成 · X · MSFMorahan · `SD-070`
+
+**练习与模拟 · 1**
+
+- [▶ 用群聊给四个助手分工，做一条一分钟的短片](https://www.youtube.com/watch?v=LG134x00LiI) · 自述完成 · YouTube · AgentMsgr · `SD-477`
 
 征集 · [在出版后台核验勘误是否生效](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+51+%C2%B7+%E4%BF%A1%E6%81%AF%E4%B8%8E%E4%BC%A0%E5%AA%92)
 
@@ -197,8 +210,11 @@
 
 ## 52 · 金融与保险
 
-**练习与模拟 · 3**
+**练习与模拟 · 6**
 
+- [只用语音让助手在外汇图上画线、写批注](https://x.com/yyosshu/status/2132972552654073949) · 自述完成 · X · yyosshu · `SD-474`
+- [▶ 在 TradingView 上切换两张图，找出关键价位](https://www.youtube.com/watch?v=IgT3b2vZ-0U) · 自述完成 · YouTube · Third Cup · `SD-469`
+- [▶ 把美联储议息结果标到比特币图上](https://www.youtube.com/watch?v=JPbP1Cq4r1A&t=60s) · 自述完成 · YouTube · Crypto Hustle · `SD-468`
 - [▶ 本地行情页跑起来了，中间的图表却没加载](https://www.youtube.com/watch?v=nWUYQGX5QF8&t=287s) · 部分完成 · YouTube · GlobalCobots · `SD-315`
 - [▶ 语音指挥在 TradingView 上画线](https://www.youtube.com/watch?v=0Wa6txiaHvY&t=74s) · 自述完成 · YouTube · 旁白君 AI 实验室 · `SD-210`
 - [▶ 做模拟收购估值并制作演示](https://x.com/murphy_rj/status/2132701306456285299) · 自述完成 · X · murphy\_rj · `SD-050`
@@ -221,8 +237,9 @@
 
 - [▶ 租车比价时查到结算页的含税总价](https://www.youtube.com/watch?v=MBM7soMfkBs&t=1251s) · 自述完成 · YouTube · AI with Amit · `SD-314`
 
-**练习与模拟 · 1**
+**练习与模拟 · 2**
 
+- [▶ 用语音改 Canva 对比页的颜色和字体](https://www.youtube.com/watch?v=y3-hv8zXMJg&t=155s) · 自述完成 · YouTube · 不動産会社のためのAI活用TV · `SD-484`
 - [▶ 在一组测试网站间切换，最后填完看房咨询](https://x.com/usutaku_channel/status/2132627904240755132) · 自述完成 · X · usutaku\_channel · `SD-346`
 
 征集 · [对照租约检查房源信息](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+53+%C2%B7+%E6%88%BF%E5%9C%B0%E4%BA%A7%E4%B8%8E%E7%A7%9F%E8%B5%81)
@@ -355,8 +372,10 @@
 
 ## 93 · 政府
 
-**用户侧 · 3**
+**用户侧 · 5**
 
+- [办理入境二维码时，Skydive 多次停下等确认](https://x.com/GOROman/status/2133050927569584615) · 部分完成 · X · GOROman · `SD-499`
+- [在日本政务网站找申报入口，按日期和事项归档副本](https://x.com/GPT_EJ/status/2133032255870451942) · 结果未明 · X · GPT\_EJ · `SD-498`
 - [▶ 填写印度 PAN 申请，最后一步留给申请人](https://www.youtube.com/watch?v=MBM7soMfkBs&t=28s) · 部分完成 · YouTube · AI with Amit · `SD-312`
 - [▶ 在气象厅日表里用两种颜色圈出最高气温](https://www.youtube.com/watch?v=JoQ96MHe6tA&t=86s) · 自述完成 · YouTube · inforkus · fla · `SD-244`
 - [▶ 查一年 CPI 填进 Excel 并标注](https://www.youtube.com/watch?v=w_qSAdzX8Xw&t=711s) · 自述完成 · YouTube · NiceKate AI · `SD-213`

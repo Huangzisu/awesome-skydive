@@ -105,7 +105,11 @@
         "Positron",
         "R",
         "tidycensus",
-        "WPS Office"
+        "WPS Office",
+        "PayPal",
+        "freee",
+        "Google Ads",
+        "TKC"
       ]
     ],
     "messages": [
@@ -177,7 +181,9 @@
         "Turo",
         "Umai Eats",
         "Wikipedia",
-        "ふれんず BtoB"
+        "ふれんず BtoB",
+        "e-Gov",
+        "USCardForum"
       ]
     ],
     "coding": [
@@ -206,7 +212,11 @@
         "VS Code",
         "Clock Replica",
         "WebXR",
-        "Lolipop! web hosting"
+        "Lolipop! web hosting",
+        "AgentMsgr",
+        "Grok Bot",
+        "Muse",
+        "Duet"
       ]
     ],
     "machines": [
@@ -230,7 +240,10 @@
         "SolidCraft",
         "Sonny · 6-DOF control",
         "sysid.tools",
-        "Unitree G1"
+        "Unitree G1",
+        "Procore Drawings",
+        "Takeoff Desk",
+        "Dots"
       ]
     ],
     "assist": [
@@ -279,7 +292,11 @@
         "Skydive Remote",
         "System Settings",
         "UU Remote",
-        "Windows File Explorer"
+        "Windows File Explorer",
+        "DisplayLink",
+        "Sill",
+        "iPhone Duo",
+        "Automator"
       ]
     ],
     "play": [
@@ -336,7 +353,8 @@
         "Sudoku",
         "TypeRacer",
         "Wuthering Waves",
-        "Zenless Zone Zero"
+        "Zenless Zone Zero",
+        "Tiny City"
       ]
     ]
   },
@@ -351,6 +369,7 @@
     "Remote desktop": "Remote Desktop",
     "macOS settings": "System Settings",
     "macOS Accessibility settings": "System Settings",
-    "Zenless Zone Zero (cloud gaming in a browser)": "Zenless Zone Zero"
+    "Zenless Zone Zero (cloud gaming in a browser)": "Zenless Zone Zero",
+    "Microsoft Excel": "Excel"
   }
 }

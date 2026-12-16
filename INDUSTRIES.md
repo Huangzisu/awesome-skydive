@@ -13,14 +13,14 @@ Each case with a clear industry context appears once here. Work means a task on 
 | [11 · Agriculture, Forestry, Fishing, and Hunting](#industry-11) | **0** | 0 / 0 |
 | [21 · Mining, Quarrying, and Oil and Gas Extraction](#industry-21) | **0** | 0 / 0 |
 | [22 · Utilities](#industry-22) | **0** | 0 / 0 |
-| [23 · Construction](#industry-23) | **0** | 0 / 2 |
-| [31 · Manufacturing](#industry-31) | **1** | 0 / 4 |
+| [23 · Construction](#industry-23) | **0** | 0 / 5 |
+| [31 · Manufacturing](#industry-31) | **1** | 0 / 6 |
 | [42 · Wholesale Trade](#industry-42) | **0** | 0 / 0 |
 | [44 · Retail Trade](#industry-44) | **1** | 6 / 0 |
 | [48 · Transportation and Warehousing](#industry-48) | **0** | 6 / 0 |
-| [51 · Information](#industry-51) | **15** | 1 / 0 |
-| [52 · Finance and Insurance](#industry-52) | **0** | 0 / 3 |
-| [53 · Real Estate and Rental and Leasing](#industry-53) | **3** | 1 / 1 |
+| [51 · Information](#industry-51) | **18** | 2 / 1 |
+| [52 · Finance and Insurance](#industry-52) | **0** | 0 / 6 |
+| [53 · Real Estate and Rental and Leasing](#industry-53) | **3** | 1 / 2 |
 | [54 · Professional, Scientific, and Technical Services](#industry-54) | **1** | 0 / 5 |
 | [55 · Management of Companies and Enterprises](#industry-55) | **0** | 0 / 0 |
 | [56 · Administrative and Support Services](#industry-56) | **0** | 0 / 1 |
@@ -29,8 +29,8 @@ Each case with a clear industry context appears once here. Work means a task on 
 | [71 · Arts, Entertainment, and Recreation](#industry-71) | **1** | 1 / 1 |
 | [72 · Accommodation and Food Services](#industry-72) | **0** | 3 / 1 |
 | [81 · Other Services (Except Public Administration)](#industry-81) | **1** | 0 / 0 |
-| [93 · Government](#industry-93) | **0** | 3 / 0 |
-| **Total** | **25** | 23 / 19 |
+| [93 · Government](#industry-93) | **0** | 5 / 0 |
+| **Total** | **28** | 26 / 29 |
 
 <a name="gaps"></a>
 
@@ -87,8 +87,11 @@ Wanted · [Update a meter-reading exception log](https://github.com/Wanli-Lee/aw
 
 ## 23 · Construction
 
-**Practice or simulation · 2**
+**Practice or simulation · 5**
 
+- [▶ Count door symbols on a floor plan](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=693s) · Partial · YouTube · Rahul Vaishnav · `SD-483`
+- [▶ Link a request for information to a panel schedule row](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=493s) · Reported done · YouTube · Rahul Vaishnav · `SD-482`
+- [▶ Check regular and overtime hours in a Procore daily log](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=264s) · Reported done · YouTube · Rahul Vaishnav · `SD-481`
 - [▶ Measure a room and start a bid proposal](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=880s) · Reported done · YouTube · Rahul Vaishnav · `SD-200`
 - [▶ Draft an RFI about an unmarked utility in a Procore sandbox](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=130s) · Reported done · YouTube · Rahul Vaishnav · `SD-199`
 
@@ -104,8 +107,10 @@ Wanted · [Compare a change order with an estimate](https://github.com/Wanli-Lee
 
 - [▶ Prepare a customer’s image for a round crystal ornament](https://x.com/cybrgalaxy/status/2132882874785251557) · Partial · X · cybrgalaxy · `SD-421`
 
-**Practice or simulation · 4**
+**Practice or simulation · 6**
 
+- [▶ Model a six-stud part by voice](https://www.youtube.com/watch?v=L64Ecj1BIdM) · Reported done · YouTube · Loyal Moses · `SD-493`
+- [▶ Try a 3D print through Dots](https://x.com/tomiyasu16/status/2133000147122712967) · Partial · X · tomiyasu16 · `SD-491`
 - [Take a voice-directed model into Bambu Studio and start a print](https://x.com/GOROman/status/2132682968225460295) · Reported done · X · GOROman · `SD-397`
 - [▶ Mark three types of callout on a two-page engineering drawing](https://x.com/shin1_0308/status/2132829740931449000) · Reported done · X · shin1\_0308 · `SD-396`
 - [▶ Watch a toothbrush being measured and model its shape in CAD](https://www.youtube.com/watch?v=-YaX5E6_iJQ&t=346s) · Partial · YouTube · JC BuenaVentura · `SD-395`
@@ -167,8 +172,11 @@ Wanted · [Reschedule a delivery after a route change](https://github.com/Wanli-
 
 ## 51 · Information
 
-**Work or provider side · 15**
+**Work or provider side · 18**
 
+- [Share a first impression with colleagues in Slack](https://www.axios.com/2026/12/15/openai-skydive-review-future-computing) · Reported done · Axios · Ina Fried · `SD-516`
+- [▶ Compare five videos before choosing the next thumbnail test](https://www.youtube.com/watch?v=eDxivJuAP6k&t=249s) · Reported done · YouTube · Nate Herk · `SD-508`
+- [Prepare photos for an article from an iPhone Duo](https://mobilelaby.com/blog-entry-iphone-duo-remote-desktop-impact-with-chatgpt-skydive.html) · Reported done · 携帯総合研究所 · Yusuke Sakakura · `SD-492`
 - [▶ Review a cut for the editing team in Frame.io](https://www.youtube.com/watch?v=B0ORCHd6VBM&t=715s) · Reported done · YouTube · Vaibhav Sisinty · `SD-441`
 - [▶ All 41 unit tests passed. Where is the Stop button?](https://x.com/VaibhavSisinty/status/2132872081692098583) · Reported done · X · VaibhavSisinty · `SD-420`
 - [▶ Notice the old scroll position after switching settings](https://x.com/shinshin86/status/2132667225958158672) · Reported done · X · shinshin86 · `SD-402`
@@ -185,9 +193,14 @@ Wanted · [Reschedule a delivery after a route change](https://github.com/Wanli-
 - [▶ One verified file. Why does Export show zero?](https://x.com/coopernusbaum/status/2132695508145590569) · Partial · X · coopernusbaum · `SD-054`
 - [▶ Use recent views to pick the next topic](https://x.com/Ishansharma7390/status/2132717594612474016) · Unclear · X · Ishansharma7390 · `SD-051`
 
-**Customer or public side · 1**
+**Customer or public side · 2**
 
+- [Claim a Gemini API credit offer spotted on X](https://x.com/shupeiman/status/2133039648956154236) · Reported done · X · shupeiman · `SD-500`
 - [Migrate a show and end the old subscription](https://x.com/MSFMorahan/status/2132712850993131785) · Reported done · X · MSFMorahan · `SD-070`
+
+**Practice or simulation · 1**
+
+- [▶ Coordinate four agents to make a one-minute video](https://www.youtube.com/watch?v=LG134x00LiI) · Reported done · YouTube · AgentMsgr · `SD-477`
 
 Wanted · [Check a correction in a publication’s CMS](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+51+%C2%B7+Information)
 
@@ -197,8 +210,11 @@ Wanted · [Check a correction in a publication’s CMS](https://github.com/Wanli
 
 ## 52 · Finance and Insurance
 
-**Practice or simulation · 3**
+**Practice or simulation · 6**
 
+- [Add lines and comments to a currency chart by voice](https://x.com/yyosshu/status/2132972552654073949) · Reported done · X · yyosshu · `SD-474`
+- [▶ Ask for key levels on two TradingView charts](https://www.youtube.com/watch?v=IgT3b2vZ-0U) · Reported done · YouTube · Third Cup · `SD-469`
+- [▶ Mark Fed decisions on a Bitcoin chart](https://www.youtube.com/watch?v=JPbP1Cq4r1A&t=60s) · Reported done · YouTube · Crypto Hustle · `SD-468`
 - [▶ Check that the chart in a local market page actually loads](https://www.youtube.com/watch?v=nWUYQGX5QF8&t=287s) · Partial · YouTube · GlobalCobots · `SD-315`
 - [▶ Draw lines on a TradingView chart by voice](https://www.youtube.com/watch?v=0Wa6txiaHvY&t=74s) · Reported done · YouTube · 旁白君 AI 实验室 · `SD-210`
 - [▶ Prepare a mock acquisition analysis](https://x.com/murphy_rj/status/2132701306456285299) · Reported done · X · murphy\_rj · `SD-050`
@@ -221,8 +237,9 @@ Wanted · [Register a claim and flag missing documents](https://github.com/Wanli
 
 - [▶ Compare a rental quote with the checkout total](https://www.youtube.com/watch?v=MBM7soMfkBs&t=1251s) · Reported done · YouTube · AI with Amit · `SD-314`
 
-**Practice or simulation · 1**
+**Practice or simulation · 2**
 
+- [▶ Change a comparison slide’s colors and typeface by voice](https://www.youtube.com/watch?v=y3-hv8zXMJg&t=155s) · Reported done · YouTube · 不動産会社のためのAI活用TV · `SD-484`
 - [▶ Switch between mock sites and finish a viewing inquiry](https://x.com/usutaku_channel/status/2132627904240755132) · Reported done · X · usutaku\_channel · `SD-346`
 
 Wanted · [Compare a listing against a lease](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+53+%C2%B7+Real+Estate+and+Rental+and+Leasing)
@@ -355,8 +372,10 @@ Wanted · [Update a repair ticket after service](https://github.com/Wanli-Lee/aw
 
 ## 93 · Government
 
-**Customer or public side · 3**
+**Customer or public side · 5**
 
+- [Try to obtain an arrival QR code while Muse runs on a phone](https://x.com/GOROman/status/2133050927569584615) · Partial · X · GOROman · `SD-499`
+- [Find a filing page and organize the applicant’s copy](https://x.com/GPT_EJ/status/2133032255870451942) · Unclear · X · GPT\_EJ · `SD-498`
 - [▶ Stop at the applicant’s confirmation step](https://www.youtube.com/watch?v=MBM7soMfkBs&t=28s) · Partial · YouTube · AI with Amit · `SD-312`
 - [▶ Circle two daily highs in a dense weather table](https://www.youtube.com/watch?v=JoQ96MHe6tA&t=86s) · Reported done · YouTube · inforkus · fla · `SD-244`
 - [▶ Put a year of CPI figures into Excel](https://www.youtube.com/watch?v=w_qSAdzX8Xw&t=711s) · Reported done · YouTube · NiceKate AI · `SD-213`
