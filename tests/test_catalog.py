@@ -200,6 +200,17 @@ class CatalogTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             render.validate_videos(self.rows, videos)
 
+    def test_youtube_covers_match_the_recording_at_both_resolutions(self):
+        videos = deepcopy(self.media)
+        code = next(k for k, v in videos.items() if "i.ytimg.com/" in v.get("poster", ""))
+        base = videos[code]["poster"].rsplit("/", 1)[0]
+        for name in ("mqdefault.jpg", "maxresdefault.jpg"):
+            videos[code]["poster"] = f"{base}/{name}"
+            render.validate_videos(self.rows, videos)
+            videos[code]["poster"] = f"https://i.ytimg.com/vi/other-video/{name}"
+            with self.assertRaises(ValueError):
+                render.validate_videos(self.rows, videos)
+
     def test_native_source_keys(self):
         key = render.source_key
         self.assertEqual(key("https://youtu.be/YLgachxBf2Q?t=33"),

@@ -9,9 +9,9 @@ Community examples of [OpenAI Skydive](https://openai.com/index/meet-skydive/). 
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/DaichiBeatboxer/status/2132806569326936331" title="@DaichiBeatboxer"><img src="https://pbs.twimg.com/amplify_video_thumb/2132806519083429888/img/1Hw1mnWlk8lsoXOY.jpg" alt="Draw to the beat · @DaichiBeatboxer" width="300"></a><br>
-<a href="https://x.com/DaichiBeatboxer/status/2132806569326936331" title="@DaichiBeatboxer"><strong>▶ Draw to the beat</strong></a><br>
-X · <code>0:30</code>
+<a href="https://www.youtube.com/watch?v=2lDQHLyMngI&amp;t=40s" title="Peter Yang"><img src="https://i.ytimg.com/vi/2lDQHLyMngI/maxresdefault.jpg" alt="Play StarCraft II · Peter Yang" width="300"></a><br>
+<a href="https://www.youtube.com/watch?v=2lDQHLyMngI&amp;t=40s" title="Peter Yang"><strong>↗ Play StarCraft II</strong></a><br>
+YouTube<br>Full 11:36<br>Start 0:40
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/_julianschiavo/status/2132605618137727013" title="@_julianschiavo"><img src="https://pbs.twimg.com/amplify_video_thumb/2132605426957250560/img/d4ZSqeWYwNh5VgUa.jpg" alt="DJ together · @_julianschiavo" width="300"></a><br>
@@ -19,9 +19,9 @@ X · <code>0:30</code>
 X · <code>2:50</code>
 </td>
 <td width="33%" valign="top">
-<a href="https://www.youtube.com/watch?v=2lDQHLyMngI&amp;t=40s" title="Peter Yang"><img src="https://i.ytimg.com/vi/2lDQHLyMngI/mqdefault.jpg" alt="Play StarCraft II · Peter Yang" width="300"></a><br>
-<a href="https://www.youtube.com/watch?v=2lDQHLyMngI&amp;t=40s" title="Peter Yang"><strong>↗ Play StarCraft II</strong></a><br>
-YouTube<br>Full 11:36<br>Start 0:40
+<a href="https://x.com/daniel_mac8/status/2132631545164755007" title="@daniel_mac8"><img src="https://pbs.twimg.com/amplify_video_thumb/2132631508946915328/img/Nk2IKxl8o8u1klLX.jpg" alt="Switch guitar styles · @daniel_mac8" width="300"></a><br>
+<a href="https://x.com/daniel_mac8/status/2132631545164755007" title="@daniel_mac8"><strong>▶ Switch guitar styles</strong></a><br>
+X · <code>0:59</code>
 </td>
 </tr>
 <tr>

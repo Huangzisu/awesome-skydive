@@ -119,9 +119,9 @@ def validate_records(items):
 
 # Keep featured titles short enough for a three-column GitHub gallery.
 PICKS = {
-    "SD-424": ("Draw to the beat", "听口技画音响"),
-    "SD-127": ("DJ together", "人机打碟"),
     "SD-074": ("Play StarCraft II", "星际争霸 II"),
+    "SD-127": ("DJ together", "人机打碟"),
+    "SD-256": ("Switch guitar styles", "吉他换风格"),
     "SD-559": ("Retry a grab", "重抓纸团"),
     "SD-803": ("Find a shelf", "小车找书架"),
     "SD-806": ("Talk to a ring", "用戒指切应用"),
@@ -460,7 +460,8 @@ def validate_videos(records, videos):
         seen.add((url, attachment))
         if "poster" in media:
             if yt:
-                require(media["poster"] == f"https://i.ytimg.com/vi/{yt[1]}/mqdefault.jpg", code)
+                base = f"https://i.ytimg.com/vi/{yt[1]}/"
+                require(media["poster"] in (base + "mqdefault.jpg", base + "maxresdefault.jpg"), code)
             elif bili:
                 require(re.fullmatch(r"https://i[0-2]\.hdslb\.com/bfs/archive/[a-f0-9]+\.(jpg|png|webp)",
                                      media["poster"]), code)

@@ -1,8 +1,8 @@
 [
   {
-    "id": "SD-424",
-    "en": ["A boombox drawn to a beat", "Daichi starts beatboxing. At 0:05 a boombox takes shape beside him. The clip cuts between shots, so it’s hard to tell how closely the drawing follows the beat."],
-    "zh": ["听着节拍，画出一台音响", "0:05，Daichi 正在表演口技，Skydive 在旁边用几笔彩线勾出一台音响。短片经过剪辑，无法据此判断每一拍是否同步。"]
+    "id": "SD-074",
+    "en": ["Can it keep up in StarCraft II?", "Peter Yang gives orders by voice and Skydive wins the match. In later games, Peter says it beat the computer on Easy but lost on Hard, struggling to control individual units."],
+    "zh": ["能打赢《星际争霸 II》吗？", "Peter Yang 只用语音指挥，Skydive 操作键鼠赢下这局。他说后来又打了几场，能赢简单难度，但微操跟不上，打不过困难难度。"]
   },
   {
     "id": "SD-268",
@@ -25,8 +25,8 @@
     "zh": ["用手势控制 B 站播放器", "双指张开进入全屏，捏合退出。留意右下角的小窗，作者张开手掌，夜景画面停住。握拳后，视频继续播放。作者说有一点延迟。"]
   },
   {
-    "id": "SD-074",
-    "en": ["Can it keep up in StarCraft II?", "Peter Yang’s StarCraft II match starts at 0:40. He reports wins on Easy and losses on Hard, where controlling individual units was a struggle."],
-    "zh": ["能打赢《星际争霸 II》吗？", "Peter Yang 从 0:40 开始演示对战。他在原帖里说，Skydive 能赢简单难度的电脑，打不过困难难度，尤其吃亏在单个单位的微操上。"]
+    "id": "SD-256",
+    "en": ["Switch guitar styles mid-song", "At 0:16 the virtual guitar shows “Jingle Bells.” The creator says he asked Skydive to switch to a Jimi Hendrix style as it played. Listen for the change."],
+    "zh": ["《铃儿响叮当》弹到一半换风格", "0:16，虚拟吉他界面显示《铃儿响叮当》。作者说，他在演奏中途让 Skydive 换成 Jimi Hendrix 的风格。听听前后两段有什么变化。"]
   }
 ]
