@@ -2,7 +2,7 @@
 
 [Occupations](OCCUPATIONS.md) · [Industries](INDUSTRIES.md) · [← All cases](README.md) · [Browse by app](APPS.md) · [Videos](VIDEOS.md) · [简体中文](READING.zh-CN.md)
 
-**27 English sources.** Each link describes what to look for. Several writers attended the same briefing. Analysis and untested tutorials are excluded from the case count.
+**29 English sources.** Each link describes what to look for. Several writers attended the same briefing. Analysis and untested tutorials are excluded from the case count.
 
 [Firsthand accounts and press demos](#field) / [How the interaction changes](#analysis) / [Build notes and walkthroughs](#practice)
 
@@ -33,6 +33,10 @@
 **[Two voice assistants on two computers](https://prettycreativecompany.substack.com/p/chatgpt-now-drives-your-computer)** · Shane · Pretty Creative Company<br>A 40-second desk recording. Watch for the request for a link as the camera pans between the computers. It never shows the missing file turning up.
 
 **[What happens when the post scrolls away?](https://finance.yahoo.com/technology/article/openai-goes-big-on-voice-controlled-ai-with-skydive-app-195018085.html)** · Daniel Howley · Yahoo Finance<br>Howley describes finding the missing article, retouching a portrait, replying to a meeting request and filling out expenses in an internal tool.
+
+**[A reporter tries to keep writing while Skydive works](https://es.wired.com/articulos/probamos-skydive-asi-puedes-usar-la-herramienta-de-chatgpt-que-te-permite-trabajar-en-tu-computadora-con-tu-voz)** · Jorge Garay · WIRED en Español<br>Garay tries a second screen and a virtual desktop while Skydive compiles a year of writing statistics. His tests also include a business card and photo metadata.
+
+**[What the first recording missed](https://reader.mx/p/17973504009257)** · 早起、四号 · 差评 X.PIN / ReaderMX<br>The authors distinguish the initial phone workflow from a reenactment. They also test a Blender model, a strategy game and a puzzle that sends Skydive looking for help.
 
 <a name="analysis"></a>
 

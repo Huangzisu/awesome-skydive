@@ -349,5 +349,31 @@
       "title": "话没说完，帖子已经滚出屏幕",
       "summary": "Howley 亲测找回滚出视野的文章、修掉脸颊胡茬、确认会议时间和在内部系统填报费用。"
     }
+  },
+  {
+    "section": "field",
+    "url": "https://es.wired.com/articulos/probamos-skydive-asi-puedes-usar-la-herramienta-de-chatgpt-que-te-permite-trabajar-en-tu-computadora-con-tu-voz",
+    "credit": "Jorge Garay · WIRED en Español",
+    "en": {
+      "title": "A reporter tries to keep writing while Skydive works",
+      "summary": "Garay tries a second screen and a virtual desktop while Skydive compiles a year of writing statistics. His tests also include a business card and photo metadata."
+    },
+    "zh": {
+      "title": "记者能在助手做报表时继续写稿吗？",
+      "summary": "Garay 让助手把年度写稿数据整理成 PDF，自己试着切到第二台显示器和虚拟桌面继续工作。他还试做了名片，填了配图元数据。"
+    }
+  },
+  {
+    "section": "field",
+    "url": "https://reader.mx/p/17973504009257",
+    "credit": "早起、四号 · 差评 X.PIN / ReaderMX",
+    "en": {
+      "title": "What the first recording missed",
+      "summary": "The authors distinguish the initial phone workflow from a reenactment. They also test a Blender model, a strategy game and a puzzle that sends Skydive looking for help."
+    },
+    "zh": {
+      "title": "哪些动作是后来补录的？",
+      "summary": "作者交代了手机镜像操作中哪些步骤经过补录，还用同一张图测试建模，并记录了策略游戏和卡关后查攻略的过程。"
+    }
   }
 ]

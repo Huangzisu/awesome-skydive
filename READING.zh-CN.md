@@ -2,7 +2,7 @@
 
 [按职业](OCCUPATIONS.zh-CN.md) · [按行业](INDUSTRIES.zh-CN.md) · [← 案例库](README.zh-CN.md) · [按应用查找](APPS.zh-CN.md) · [视频](VIDEOS.zh-CN.md) · [English](READING.md)
 
-**27 篇英文原文**。下方标题概括各篇看点。多家媒体可能报道了同一场演示，分析文章和未实测的教程不计入案例数。
+**29 篇英文原文**。下方标题概括各篇看点。多家媒体可能报道了同一场演示，分析文章和未实测的教程不计入案例数。
 
 [亲历记录与媒体演示](#field) / [交互方式与技术分析](#analysis) / [开发记录与使用指南](#practice)
 
@@ -33,6 +33,10 @@
 **[一张桌子，两台电脑，两个语音助手](https://prettycreativecompany.substack.com/p/chatgpt-now-drives-your-computer)** · Shane · Pretty Creative Company<br>40 秒实拍里，镜头在两台电脑间切换。留意助手什么时候开口要链接，原片没有拍到最终找到文件。
 
 **[话没说完，帖子已经滚出屏幕](https://finance.yahoo.com/technology/article/openai-goes-big-on-voice-controlled-ai-with-skydive-app-195018085.html)** · Daniel Howley · Yahoo Finance<br>Howley 亲测找回滚出视野的文章、修掉脸颊胡茬、确认会议时间和在内部系统填报费用。
+
+**[记者能在助手做报表时继续写稿吗？](https://es.wired.com/articulos/probamos-skydive-asi-puedes-usar-la-herramienta-de-chatgpt-que-te-permite-trabajar-en-tu-computadora-con-tu-voz)** · Jorge Garay · WIRED en Español<br>Garay 让助手把年度写稿数据整理成 PDF，自己试着切到第二台显示器和虚拟桌面继续工作。他还试做了名片，填了配图元数据。
+
+**[哪些动作是后来补录的？](https://reader.mx/p/17973504009257)** · 早起、四号 · 差评 X.PIN / ReaderMX<br>作者交代了手机镜像操作中哪些步骤经过补录，还用同一张图测试建模，并记录了策略游戏和卡关后查攻略的过程。
 
 <a name="analysis"></a>
 

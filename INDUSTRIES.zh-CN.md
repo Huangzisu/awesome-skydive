@@ -14,11 +14,11 @@
 | [21 · 采矿、采石与油气开采](#industry-21) | **0** | 0 / 0 |
 | [22 · 公用事业](#industry-22) | **0** | 0 / 0 |
 | [23 · 建筑施工](#industry-23) | **0** | 0 / 5 |
-| [31 · 制造业](#industry-31) | **1** | 0 / 6 |
+| [31 · 制造业](#industry-31) | **1** | 0 / 8 |
 | [42 · 批发](#industry-42) | **0** | 0 / 0 |
-| [44 · 零售](#industry-44) | **1** | 11 / 0 |
+| [44 · 零售](#industry-44) | **1** | 13 / 0 |
 | [48 · 运输与仓储](#industry-48) | **0** | 8 / 2 |
-| [51 · 信息与传媒](#industry-51) | **36** | 3 / 1 |
+| [51 · 信息与传媒](#industry-51) | **46** | 3 / 1 |
 | [52 · 金融与保险](#industry-52) | **0** | 1 / 6 |
 | [53 · 房地产与租赁](#industry-53) | **3** | 2 / 2 |
 | [54 · 专业、科学与技术服务](#industry-54) | **1** | 0 / 5 |
@@ -27,10 +27,10 @@
 | [61 · 教育服务](#industry-61) | **4** | 0 / 2 |
 | [62 · 医疗与社会援助](#industry-62) | **0** | 2 / 0 |
 | [71 · 艺术、娱乐与休闲](#industry-71) | **1** | 2 / 2 |
-| [72 · 住宿与餐饮](#industry-72) | **0** | 5 / 1 |
+| [72 · 住宿与餐饮](#industry-72) | **0** | 6 / 1 |
 | [81 · 其他服务（公共管理除外）](#industry-81) | **1** | 0 / 0 |
 | [93 · 政府](#industry-93) | **0** | 5 / 0 |
-| **合计** | **48** | 39 / 33 |
+| **合计** | **58** | 42 / 35 |
 
 <a name="gaps"></a>
 
@@ -107,8 +107,10 @@
 
 - [▶ 把顾客的方图做成圆形水晶挂饰的印刷文件](https://x.com/cybrgalaxy/status/2132882874785251557) · 部分完成 · X · cybrgalaxy · `SD-421`
 
-**练习与模拟 · 6**
+**练习与模拟 · 8**
 
+- 仿真 · [▶ 用四轮足机器人在仿真里试插工件](https://www.bilibili.com/video/BV1dSUgzbEgo) · 结果未明 · Bilibili · \_拉普拉斯兽\_ · `SD-639`
+- [▶ 飞轮放大一倍，红箭头标出下缘与底座的重叠](https://www.bilibili.com/video/BV1JZUTz4Egn) · 自述完成 · Bilibili · 胖虎遛二狗 · `SD-637`
 - [▶ 用语音给底板加两排共六个凸点](https://www.youtube.com/watch?v=L64Ecj1BIdM) · 自述完成 · YouTube · Loyal Moses · `SD-493`
 - [▶ 通过 Dots 试用 3D 打印机](https://x.com/tomiyasu16/status/2133000147122712967) · 部分完成 · X · tomiyasu16 · `SD-491`
 - [从口述建模到打开 Bambu Studio，启动家里的打印机](https://x.com/GOROman/status/2132682968225460295) · 自述完成 · X · GOROman · `SD-397`
@@ -138,8 +140,10 @@
 
 - [▶ 给视频草稿补上对应带货链接](https://www.youtube.com/watch?v=dRMOgEB-HiA&t=222s) · 自述完成 · YouTube · WhatAboutSaaS · `SD-207`
 
-**用户侧 · 11**
+**用户侧 · 13**
 
+- [▶ 不用鼠标，在速卖通查退货和包裹进度](https://www.youtube.com/watch?v=NA3fpe_JQAU&t=297s) · 结果未明 · YouTube · Maksim Lukashevich · `SD-674`
+- [▶ 把妈妈的米饭食谱对准摄像头，再按清单装购物篮](https://www.youtube.com/watch?v=FOan91D-_eg&t=269s) · 部分完成 · YouTube · Raúl Ordóñez · `SD-665`
 - [▶ 复购木糖醇时改口要两件](https://www.youtube.com/watch?v=5unvoKLTTHA&t=69s) · 结果未明 · YouTube · Vinicius da IA Rodrigues · `SD-624`
 - [▶ 用 Amazon 里已保存的卡订购卫生纸](https://www.youtube.com/watch?v=iwrjSkTQ2-w&t=197s) · 自述完成 · YouTube · Muratcan Safyürek · `SD-621`
 - [▶ 用 350 里拉预算列一份早餐采购单](https://www.youtube.com/watch?v=iwrjSkTQ2-w&t=412s) · 自述完成 · YouTube · Muratcan Safyürek · `SD-616`
@@ -184,8 +188,18 @@
 
 ## 51 · 信息与传媒
 
-**从业侧 · 36**
+**从业侧 · 46**
 
+- [在 Getty Images 换词找图，最后明确报失败](https://www.techradar.com/ai-platforms-assistants/chatgpt/i-gave-chatgpt-skydive-control-of-my-mac-and-used-photoshop-without-touching-my-keyboard-it-was-as-wild-as-it-sounds) · 遇阻 · TechRadar · Lance Ulanoff · `SD-692`
+- [切虚拟桌面、用第二块屏幕，仍不能同时工作](https://es.wired.com/articulos/probamos-skydive-asi-puedes-usar-la-herramienta-de-chatgpt-que-te-permite-trabajar-en-tu-computadora-con-tu-voz) · 遇阻 · WIRED en Español · Jorge Garay · `SD-689`
+- [统计一年的写稿数据，存成 PDF](https://es.wired.com/articulos/probamos-skydive-asi-puedes-usar-la-herramienta-de-chatgpt-que-te-permite-trabajar-en-tu-computadora-con-tu-voz) · 自述完成 · WIRED en Español · Jorge Garay · `SD-688`
+- [在编辑器里替记者填写配图元数据](https://es.wired.com/articulos/probamos-skydive-asi-puedes-usar-la-herramienta-de-chatgpt-que-te-permite-trabajar-en-tu-computadora-con-tu-voz) · 自述完成 · WIRED en Español · Jorge Garay · `SD-687`
+- [▶ 剪辑时能不能改口保留一段？](https://www.youtube.com/watch?v=nWUYQGX5QF8&t=406s) · 结果未明 · YouTube · GlobalCobots · `SD-683`
+- [▶ 用语音把正在录的这期视频交给 HyperFrames 剪辑](https://www.youtube.com/watch?v=NA3fpe_JQAU&t=851s) · 自述完成 · YouTube · Maksim Lukashevich · `SD-676`
+- [▶ 用 Canva 重做这期视频封面](https://www.youtube.com/watch?v=aJzVxkvcfiM&t=510s) · 自述完成 · YouTube · 2noobs · `SD-672`
+- [▶ 在 Premiere 找到调色设置，再去 YouTube 准备上传](https://www.youtube.com/watch?v=IFKAdIEoC4A) · 自述完成 · YouTube · Python Arabic Community · `SD-664`
+- [▶ 把每天从收片到发布的工作画成流程图](https://www.bilibili.com/video/BV1DhUNzTEEy) · 自述完成 · Bilibili · AI刀客寒哥 · `SD-642`
+- [▶ 在 Gemini 录下点香蕉的过程，剪好配音再发到 B 站](https://www.bilibili.com/video/BV1nRUTzbEvG) · 自述完成 · Bilibili · OK鼠仔 · `SD-640`
 - [▶ 口头调度画中画、背景和台标](https://www.youtube.com/watch?v=bdaJIZwkqR8&t=478s) · 部分完成 · YouTube · Shanee Moret · `SD-636`
 - [▶ 录屏剪成初版，导出回看才发现遗漏](https://www.youtube.com/watch?v=NATGVf0tPcI&t=110s) · 自述完成 · YouTube · Orbix · `SD-626`
 - [▶ 先查资料，再写 YouTube 评论回复](https://www.youtube.com/watch?v=iwrjSkTQ2-w&t=72s) · 自述完成 · YouTube · Muratcan Safyürek · `SD-623`
@@ -383,8 +397,9 @@
 
 ## 72 · 住宿与餐饮
 
-**用户侧 · 5**
+**用户侧 · 6**
 
+- [▶ 在西班牙卢戈找能坐四人的意大利餐厅](https://www.youtube.com/watch?v=FOan91D-_eg&t=495s) · 部分完成 · YouTube · Raúl Ordóñez · `SD-668`
 - [▶ 挑旧金山酒店前，先看街区情况](https://www.youtube.com/watch?v=YLgachxBf2Q&t=361s) · 部分完成 · YouTube · 晓辉博士 · `SD-611`
 - [▶ 带孩子去冲绳，把亲子活动排成图文行程](https://www.youtube.com/watch?v=kZaRPOocdck&t=1775s) · 自述完成 · YouTube · neco.🐈‍⬛　焚き火をみながらAIの話 · `SD-588`
 - [比完几家拉面店的评价，再去 DoorDash 下单](https://x.com/timmakalinao/status/2132631295104565295) · 自述完成 · X · timmakalinao · `SD-431`

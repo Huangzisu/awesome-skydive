@@ -14,11 +14,11 @@ Each case with a clear industry context appears once here. Work means a task on 
 | [21 · Mining, Quarrying, and Oil and Gas Extraction](#industry-21) | **0** | 0 / 0 |
 | [22 · Utilities](#industry-22) | **0** | 0 / 0 |
 | [23 · Construction](#industry-23) | **0** | 0 / 5 |
-| [31 · Manufacturing](#industry-31) | **1** | 0 / 6 |
+| [31 · Manufacturing](#industry-31) | **1** | 0 / 8 |
 | [42 · Wholesale Trade](#industry-42) | **0** | 0 / 0 |
-| [44 · Retail Trade](#industry-44) | **1** | 11 / 0 |
+| [44 · Retail Trade](#industry-44) | **1** | 13 / 0 |
 | [48 · Transportation and Warehousing](#industry-48) | **0** | 8 / 2 |
-| [51 · Information](#industry-51) | **36** | 3 / 1 |
+| [51 · Information](#industry-51) | **46** | 3 / 1 |
 | [52 · Finance and Insurance](#industry-52) | **0** | 1 / 6 |
 | [53 · Real Estate and Rental and Leasing](#industry-53) | **3** | 2 / 2 |
 | [54 · Professional, Scientific, and Technical Services](#industry-54) | **1** | 0 / 5 |
@@ -27,10 +27,10 @@ Each case with a clear industry context appears once here. Work means a task on 
 | [61 · Educational Services](#industry-61) | **4** | 0 / 2 |
 | [62 · Health Care and Social Assistance](#industry-62) | **0** | 2 / 0 |
 | [71 · Arts, Entertainment, and Recreation](#industry-71) | **1** | 2 / 2 |
-| [72 · Accommodation and Food Services](#industry-72) | **0** | 5 / 1 |
+| [72 · Accommodation and Food Services](#industry-72) | **0** | 6 / 1 |
 | [81 · Other Services (Except Public Administration)](#industry-81) | **1** | 0 / 0 |
 | [93 · Government](#industry-93) | **0** | 5 / 0 |
-| **Total** | **48** | 39 / 33 |
+| **Total** | **58** | 42 / 35 |
 
 <a name="gaps"></a>
 
@@ -107,8 +107,10 @@ Wanted · [Compare a change order with an estimate](https://github.com/Wanli-Lee
 
 - [▶ Prepare a customer’s image for a round crystal ornament](https://x.com/cybrgalaxy/status/2132882874785251557) · Partial · X · cybrgalaxy · `SD-421`
 
-**Practice or simulation · 6**
+**Practice or simulation · 8**
 
+- Simulation · [▶ Attempt a workpiece insertion with a simulated wheeled quadruped](https://www.bilibili.com/video/BV1dSUgzbEgo) · Unclear · Bilibili · \_拉普拉斯兽\_ · `SD-639`
+- [▶ Double the flywheel and check clearance from another angle](https://www.bilibili.com/video/BV1JZUTz4Egn) · Reported done · Bilibili · 胖虎遛二狗 · `SD-637`
 - [▶ Model a six-stud part by voice](https://www.youtube.com/watch?v=L64Ecj1BIdM) · Reported done · YouTube · Loyal Moses · `SD-493`
 - [▶ Try a 3D print through Dots](https://x.com/tomiyasu16/status/2133000147122712967) · Partial · X · tomiyasu16 · `SD-491`
 - [Take a voice-directed model into Bambu Studio and start a print](https://x.com/GOROman/status/2132682968225460295) · Reported done · X · GOROman · `SD-397`
@@ -138,8 +140,10 @@ Wanted · [Compare a bulk order with the supplier’s packing list](https://gith
 
 - [▶ Add matching affiliate links to video drafts](https://www.youtube.com/watch?v=dRMOgEB-HiA&t=222s) · Reported done · YouTube · WhatAboutSaaS · `SD-207`
 
-**Customer or public side · 11**
+**Customer or public side · 13**
 
+- [▶ Check a return and track a parcel without using the mouse](https://www.youtube.com/watch?v=NA3fpe_JQAU&t=297s) · Unclear · YouTube · Maksim Lukashevich · `SD-674`
+- [▶ Show a family rice recipe to the camera and build a grocery basket](https://www.youtube.com/watch?v=FOan91D-_eg&t=269s) · Partial · YouTube · Raúl Ordóñez · `SD-665`
 - [▶ Change a repeat purchase to two units mid-order](https://www.youtube.com/watch?v=5unvoKLTTHA&t=69s) · Unclear · YouTube · Vinicius da IA Rodrigues · `SD-624`
 - [▶ Order toilet paper with a saved card](https://www.youtube.com/watch?v=iwrjSkTQ2-w&t=197s) · Reported done · YouTube · Muratcan Safyürek · `SD-621`
 - [▶ Plan breakfast around a 350-lira budget](https://www.youtube.com/watch?v=iwrjSkTQ2-w&t=412s) · Reported done · YouTube · Muratcan Safyürek · `SD-616`
@@ -184,8 +188,18 @@ Wanted · [Reschedule a delivery after a route change](https://github.com/Wanli-
 
 ## 51 · Information
 
-**Work or provider side · 36**
+**Work or provider side · 46**
 
+- [Try alternate keywords after a Getty Images search comes up empty](https://www.techradar.com/ai-platforms-assistants/chatgpt/i-gave-chatgpt-skydive-control-of-my-mac-and-used-photoshop-without-touching-my-keyboard-it-was-as-wild-as-it-sounds) · Blocked · TechRadar · Lance Ulanoff · `SD-692`
+- [Try to keep working on a second display while Skydive runs](https://es.wired.com/articulos/probamos-skydive-asi-puedes-usar-la-herramienta-de-chatgpt-que-te-permite-trabajar-en-tu-computadora-con-tu-voz) · Blocked · WIRED en Español · Jorge Garay · `SD-689`
+- [Turn a year of writing statistics into a PDF](https://es.wired.com/articulos/probamos-skydive-asi-puedes-usar-la-herramienta-de-chatgpt-que-te-permite-trabajar-en-tu-computadora-con-tu-voz) · Reported done · WIRED en Español · Jorge Garay · `SD-688`
+- [Fill an image’s metadata fields in an editor](https://es.wired.com/articulos/probamos-skydive-asi-puedes-usar-la-herramienta-de-chatgpt-que-te-permite-trabajar-en-tu-computadora-con-tu-voz) · Reported done · WIRED en Español · Jorge Garay · `SD-687`
+- [▶ Try to keep a section while the cut is underway](https://www.youtube.com/watch?v=nWUYQGX5QF8&t=406s) · Unclear · YouTube · GlobalCobots · `SD-683`
+- [▶ Send the current recording to HyperFrames by voice](https://www.youtube.com/watch?v=NA3fpe_JQAU&t=851s) · Reported done · YouTube · Maksim Lukashevich · `SD-676`
+- [▶ Recreate the video’s thumbnail in Canva](https://www.youtube.com/watch?v=aJzVxkvcfiM&t=510s) · Reported done · YouTube · 2noobs · `SD-672`
+- [▶ From color correction in Premiere to YouTube’s upload screen](https://www.youtube.com/watch?v=IFKAdIEoC4A) · Reported done · YouTube · Python Arabic Community · `SD-664`
+- [▶ Map a video workflow from incoming footage to publication](https://www.bilibili.com/video/BV1DhUNzTEEy) · Reported done · Bilibili · AI刀客寒哥 · `SD-642`
+- [▶ Record clicks in Gemini and publish a narrated clip on Bilibili](https://www.bilibili.com/video/BV1nRUTzbEvG) · Reported done · Bilibili · OK鼠仔 · `SD-640`
 - [▶ Cue a new camera position, background and logo](https://www.youtube.com/watch?v=bdaJIZwkqR8&t=478s) · Partial · YouTube · Shanee Moret · `SD-636`
 - [▶ Inspect a rough cut after exporting it](https://www.youtube.com/watch?v=NATGVf0tPcI&t=110s) · Reported done · YouTube · Orbix · `SD-626`
 - [▶ Look up an answer for a YouTube comment](https://www.youtube.com/watch?v=iwrjSkTQ2-w&t=72s) · Reported done · YouTube · Muratcan Safyürek · `SD-623`
@@ -383,8 +397,9 @@ Wanted · [Reassign seats from the venue’s box office](https://github.com/Wanl
 
 ## 72 · Accommodation and Food Services
 
-**Customer or public side · 5**
+**Customer or public side · 6**
 
+- [▶ Look for an Italian restaurant with a table for four in Lugo](https://www.youtube.com/watch?v=FOan91D-_eg&t=495s) · Partial · YouTube · Raúl Ordóñez · `SD-668`
 - [▶ Check neighborhoods before picking a San Francisco hotel](https://www.youtube.com/watch?v=YLgachxBf2Q&t=361s) · Partial · YouTube · 晓辉博士 · `SD-611`
 - [▶ Build an illustrated family itinerary for Okinawa](https://www.youtube.com/watch?v=kZaRPOocdck&t=1775s) · Reported done · YouTube · neco.🐈‍⬛　焚き火をみながらAIの話 · `SD-588`
 - [Compare reviews and order ramen](https://x.com/timmakalinao/status/2132631295104565295) · Reported done · X · timmakalinao · `SD-431`

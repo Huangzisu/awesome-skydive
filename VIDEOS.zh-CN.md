@@ -2,7 +2,7 @@
 
 [按职业](OCCUPATIONS.zh-CN.md) · [按行业](INDUSTRIES.zh-CN.md) · [← 返回案例库](README.zh-CN.md) · [按应用查找](APPS.zh-CN.md) · [英文阅读](READING.zh-CN.md) · [English](VIDEOS.md)
 
-**259 条原片** / [🤖 机器人 · 18](#robotics) / [YouTube · 91](#youtube) / [B 站 · 25](#bilibili) / [其他 X 短片 · 59](#short) / [X 长视频 · 63](#long) / [文内录屏 · 3](#embedded)
+**287 条原片** / [🤖 机器人 · 18](#robotics) / [YouTube · 102](#youtube) / [B 站 · 41](#bilibili) / [其他 X 短片 · 59](#short) / [X 长视频 · 63](#long) / [文内录屏 · 4](#embedded)
 
 YouTube 和 B 站链接有章节时可直达对应操作。X 链接打开原帖，请按片段序号和时间定位。时长为整段原片或所链接分集的长度。
 
@@ -241,12 +241,26 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 - [▶ 6:09　在视频副本上裁去六秒](https://www.youtube.com/watch?v=91J8-553lLk&t=369s) · QuickTime Player · 🟡 部分完成 · `SD-083`
 - [▶ 7:26　给虚构咖啡店建一个陶杯模型](https://www.youtube.com/watch?v=91J8-553lLk&t=446s) · Blender · 🟢 自述完成 · `SD-084`
 
+### [Raúl Ordóñez](https://www.youtube.com/watch?v=FOan91D-_eg) · 12:54
+
+- [▶ 1:49　导入五段素材，作者在剪完前停下](https://www.youtube.com/watch?v=FOan91D-_eg&t=109s) · CapCut · 🟡 部分完成 · `SD-666`
+- [▶ 2:56　把新的 Gemini 智能体补进 Keynote 幻灯片](https://www.youtube.com/watch?v=FOan91D-_eg&t=176s) · Keynote · 🟢 自述完成 · `SD-667`
+- [▶ 4:29　把妈妈的米饭食谱对准摄像头，再按清单装购物篮](https://www.youtube.com/watch?v=FOan91D-_eg&t=269s) · MacBook camera + Mercadona · 🟡 部分完成 · `SD-665`
+- [▶ 8:15　在西班牙卢戈找能坐四人的意大利餐厅](https://www.youtube.com/watch?v=FOan91D-_eg&t=495s) · Restaurant search · 🟡 部分完成 · `SD-668`
+
 ### [不動産会社のためのAI活用TV](https://www.youtube.com/watch?v=y3-hv8zXMJg) · 13:07
 
 - [▶ 2:35　用语音改 Canva 对比页的颜色和字体](https://www.youtube.com/watch?v=y3-hv8zXMJg&t=155s) · Canva · 🟢 自述完成 · `SD-484`
 - [▶ 5:31　筛出博多区近三天新上的二手公寓](https://www.youtube.com/watch?v=y3-hv8zXMJg&t=331s) · ふれんず BtoB · 🟡 部分完成 · `SD-241`
 - [▶ 8:11　按评论数排出八家中介，再在地图上圈位置](https://www.youtube.com/watch?v=y3-hv8zXMJg&t=491s) · Google Maps · 🟢 自述完成 · `SD-242`
 - [▶ 11:16　地图查完，回头看卖方调查有没有进展](https://www.youtube.com/watch?v=y3-hv8zXMJg&t=676s) · SUUMO + Google Sheets · 🔴 遇阻 · `SD-243`
+
+### [AI超元域](https://www.youtube.com/watch?v=xnoo6TJWm2Q) · 14:32
+
+- [▶ 1:58　猫画到一半喊停，接着改额头、鼻子和面具](https://www.youtube.com/watch?v=xnoo6TJWm2Q&t=118s) · Browser drawing · 🟢 自述完成 · `SD-652`
+- [▶ 5:18　看到 OK 手势就截图](https://www.youtube.com/watch?v=xnoo6TJWm2Q&t=318s) · Camera + screenshot tool · 🟢 自述完成 · `SD-209`
+- [▶ 6:52　用英文和 Claude 聊新闻，再用中文弹窗总结](https://www.youtube.com/watch?v=xnoo6TJWm2Q&t=412s) · Claude · 🟢 自述完成 · `SD-653`
+- [▶ 8:12　在陌生游戏里开飞碟，最后放手让它探索](https://www.youtube.com/watch?v=xnoo6TJWm2Q&t=492s) · Custom 3D game · 🟢 自述完成 · `SD-654`
 
 ### [NiceKate AI](https://www.youtube.com/watch?v=w_qSAdzX8Xw) · 16:39
 
@@ -268,11 +282,23 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 - [▶ 0:55　在对局中要求放慢操作](https://www.youtube.com/watch?v=2YJkQ2wXHXE&t=55s) · Hearthstone · 🟡 部分完成 · `SD-086`
 - [▶ 1:19　对话中临时要求画指数图](https://www.youtube.com/watch?v=2YJkQ2wXHXE&t=79s) · S&P 500 chart · ⚪ 结果未明 · `SD-087`
 
+### [GlobalCobots](https://www.youtube.com/watch?v=nWUYQGX5QF8) · 7:28
+
+- [▶ 4:47　本地行情页跑起来了，中间的图表却没加载](https://www.youtube.com/watch?v=nWUYQGX5QF8&t=287s) · Browser + TradingView · 🟡 部分完成 · `SD-315`
+- [▶ 5:43　让另一个语音助手对着麦克风指挥 Skydive](https://www.youtube.com/watch?v=nWUYQGX5QF8&t=343s) · Dot + microphone · ⚪ 结果未明 · `SD-682`
+- [▶ 6:46　剪辑时能不能改口保留一段？](https://www.youtube.com/watch?v=nWUYQGX5QF8&t=406s) · Final Cut Pro · ⚪ 结果未明 · `SD-683`
+
 ### [Mehmet Eren Dikmen](https://www.youtube.com/watch?v=Kd6LNibZPwg) · 7:40
 
 - [▶ 2:19　在七个项目的混剪里找到巴黎地铁驾驶室](https://www.youtube.com/watch?v=Kd6LNibZPwg&t=139s) · Video player · 🟢 自述完成 · `SD-298`
 - [▶ 4:36　白色还没说完，就改口要红色](https://www.youtube.com/watch?v=Kd6LNibZPwg&t=276s) · Ferrari F40 3D viewer · 🟢 自述完成 · `SD-299`
 - [▶ 6:08　把混剪里的跑车片段单独存成视频](https://www.youtube.com/watch?v=Kd6LNibZPwg&t=368s) · Video player · 🟢 自述完成 · `SD-300`
+
+### [2noobs](https://www.youtube.com/watch?v=aJzVxkvcfiM) · 9:53
+
+- [▶ 1:58　在 Roblox 里躲过龙卷风和酸雨](https://www.youtube.com/watch?v=aJzVxkvcfiM&t=118s) · Roblox · 🟢 自述完成 · `SD-670`
+- [▶ 5:11　在 Roblox Studio 里搭泰式寺庙，再进游戏试玩](https://www.youtube.com/watch?v=aJzVxkvcfiM&t=311s) · Roblox Studio + Roblox · 🟢 自述完成 · `SD-671`
+- [▶ 8:30　用 Canva 重做这期视频封面](https://www.youtube.com/watch?v=aJzVxkvcfiM&t=510s) · Canva · 🟢 自述完成 · `SD-672`
 
 ### [Peter Yang](https://www.youtube.com/watch?v=2lDQHLyMngI) · 11:37
 
@@ -297,6 +323,18 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 - [▶ 4:53　口述修改现有文档格式](https://www.youtube.com/watch?v=8J3sla7ouzI&t=293s) · Pages · ⚪ 结果未明 · `SD-088`
 - [▶ 5:59　边查笔记本报价边补充制表要求](https://www.youtube.com/watch?v=8J3sla7ouzI&t=359s) · Browser + Numbers · ⚪ 结果未明 · `SD-089`
 - [▶ 8:52　永久删除前停下来问人](https://www.youtube.com/watch?v=8J3sla7ouzI&t=532s) · File deletion · 🟢 自述完成 · `SD-090`
+
+### [Stefan 3D AI](https://www.youtube.com/watch?v=OjzyWGZms_0) · 15:10
+
+- [▶ 1:13　用两个球体试雕龙头，后来换上预先做好的模型](https://www.youtube.com/watch?v=OjzyWGZms_0&t=73s) · Blender · 🟡 部分完成 · `SD-655`
+- [▶ 5:23　给三维角色的胸甲上色，再调到合身](https://www.youtube.com/watch?v=OjzyWGZms_0&t=323s) · Blender · 🟡 部分完成 · `SD-677`
+- [▶ 11:38　让 Blender 里的角色走起来](https://www.youtube.com/watch?v=OjzyWGZms_0&t=698s) · Blender · 🟢 自述完成 · `SD-678`
+
+### [Maksim Lukashevich](https://www.youtube.com/watch?v=NA3fpe_JQAU) · 15:31
+
+- [▶ 4:57　不用鼠标，在速卖通查退货和包裹进度](https://www.youtube.com/watch?v=NA3fpe_JQAU&t=297s) · AliExpress · ⚪ 结果未明 · `SD-674`
+- [▶ 6:48　先在屏幕上画对比，再听口述画智能体结构图](https://www.youtube.com/watch?v=NA3fpe_JQAU&t=408s) · macOS screen annotation + Excalidraw · 🟢 自述完成 · `SD-675`
+- [▶ 14:11　用语音把正在录的这期视频交给 HyperFrames 剪辑](https://www.youtube.com/watch?v=NA3fpe_JQAU&t=851s) · HyperFrames · 🟢 自述完成 · `SD-676`
 
 ### [Vaibhav Sisinty](https://www.youtube.com/watch?v=B0ORCHd6VBM) · 17:44
 
@@ -378,6 +416,11 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 - [▶ 5:02　发 KakaoTalk 消息并清空未读](https://www.youtube.com/watch?v=tTJOMX8Z2hs&t=302s) · KakaoTalk · 🟢 自述完成 · `SD-202`
 - [▶ 5:50　一边改幻灯片一边写博客](https://www.youtube.com/watch?v=tTJOMX8Z2hs&t=350s) · PowerPoint + Naver Blog · 🟢 自述完成 · `SD-203`
 
+### [Feras Byte · RealFeras](https://www.youtube.com/watch?v=oNbantrpTJs) · 10:33
+
+- [▶ 1:27　根据 GeoGuessr 的街景猜地点](https://www.youtube.com/watch?v=oNbantrpTJs&t=87s) · GeoGuessr · 🟢 自述完成 · `SD-685`
+- [▶ 8:24　下完井字棋，教完渐变，又回去做联赛表](https://www.youtube.com/watch?v=oNbantrpTJs&t=504s) · Standings table + Adobe Illustrator · 🟡 部分完成 · `SD-461`
+
 ### [旁白君 AI 实验室](https://www.youtube.com/watch?v=0Wa6txiaHvY) · 12:37
 
 - [▶ 1:14　语音指挥在 TradingView 上画线](https://www.youtube.com/watch?v=0Wa6txiaHvY&t=74s) · TradingView · 🟢 自述完成 · `SD-210`
@@ -403,6 +446,11 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 - [▶ 7:44　用响指尝试确认邮件发送](https://www.youtube.com/watch?v=2o0pDll1Z3U&t=464s) · Gmail · 🟢 自述完成 · `SD-119`
 - [▶ 11:56　对着 Mac 说要找 WhatsApp 视频，PC 那边开始动了](https://www.youtube.com/watch?v=2o0pDll1Z3U&t=716s) · ChatGPT + Claude + WhatsApp · 🟡 部分完成 · `SD-358`
 
+### [Tim Hildesheim](https://www.youtube.com/watch?v=pBHuXs3txJE) · 15:06
+
+- [▶ 6:25　口述写信并发送，作者觉得 Gmail 跟不上](https://www.youtube.com/watch?v=pBHuXs3txJE&t=385s) · Gmail · 🟢 自述完成 · `SD-684`
+- [▶ 7:50　让照片里的驼鹿更显眼，按原始分辨率导出](https://www.youtube.com/watch?v=pBHuXs3txJE&t=470s) · Lightroom · 🟢 自述完成 · `SD-390`
+
 ### [개발동생](https://www.youtube.com/watch?v=ZqoYKtcrWRM) · 17:20
 
 - [▶ 2:16　屏幕写着 Blue，倒计时里要选红色](https://www.youtube.com/watch?v=ZqoYKtcrWRM&t=136s) · Focusaur + Excalidraw · 🟢 自述完成 · `SD-279`
@@ -423,6 +471,15 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 - [▶ 12:40　让狗缩小 30%，对照改前改后检查是否达标](https://www.youtube.com/watch?v=BKqxazDdDeo&t=760s) · Google Flow + TextEdit · 🟡 部分完成 · `SD-310`
 - [▶ 21:51　为口播从两首纯音乐里挑一首](https://www.youtube.com/watch?v=BKqxazDdDeo&t=1311s) · ElevenLabs Music + TextEdit · 🟢 自述完成 · `SD-311`
 
+### [AKIN YILMAZ](https://www.youtube.com/watch?v=DE0oYPelM3U) · 1:12:28
+
+- [▶ 10:21　直接在棋盘上标出接下来的走法](https://www.youtube.com/watch?v=DE0oYPelM3U&t=621s) · Lichess + Stockfish · 🟢 自述完成 · `SD-693`
+- [▶ 24:04　临时做一款游戏，打开启动界面](https://www.youtube.com/watch?v=DE0oYPelM3U&t=1444s) · Game prototype · 🟡 部分完成 · `SD-694`
+
+### [AI Tool Drop](https://www.youtube.com/watch?v=OeQrJNZ80RE) · 0:41
+
+- [▶ 图表没被看见，先把窗口切到前台再圈出销量最高的一天](https://www.youtube.com/watch?v=OeQrJNZ80RE) · macOS windows + sales chart · 🟡 部分完成 · `SD-681`
+
 ### [AI Tool Drop](https://www.youtube.com/watch?v=jB8fcxVpEc0) · 0:43
 
 - [▶ 查去曼谷的机票，临时加上下午起飞和伊斯坦布尔短转机](https://www.youtube.com/watch?v=jB8fcxVpEc0) · Skyscanner · 🟢 自述完成 · `SD-631`
@@ -434,6 +491,10 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 ### [Minute Tech](https://www.youtube.com/watch?v=SOpxGGVA0h4) · 1:02
 
 - [▶ 话没说完就开始起草帖子](https://www.youtube.com/watch?v=SOpxGGVA0h4) · Browser + X · 🟢 自述完成 · `SD-096`
+
+### [Python Arabic Community](https://www.youtube.com/watch?v=IFKAdIEoC4A) · 1:42
+
+- [▶ 在 Premiere 找到调色设置，再去 YouTube 准备上传](https://www.youtube.com/watch?v=IFKAdIEoC4A) · Premiere Pro + YouTube Studio · 🟢 自述完成 · `SD-664`
 
 ### [pointer pointer](https://www.youtube.com/watch?v=v3l6L27cjy8) · 2:40
 
@@ -503,10 +564,6 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 - [▶ 1:14　先备好工具和流程，再用一句话启动短片制作](https://www.youtube.com/watch?v=MO4bKTw0JUo&t=74s) · VOICEVOX + ComfyUI + iMovie · 🟢 自述完成 · `SD-582`
 
-### [GlobalCobots](https://www.youtube.com/watch?v=nWUYQGX5QF8) · 7:28 · 按画面定位
-
-- [▶ 4:47　本地行情页跑起来了，中间的图表却没加载](https://www.youtube.com/watch?v=nWUYQGX5QF8&t=287s) · Browser + TradingView · 🟡 部分完成 · `SD-315`
-
 ### [Jeremy Pop Jones](https://www.youtube.com/watch?v=4HxFxhn-Y0g) · 7:33 · 按画面定位
 
 - [▶ 2:52　公寓短片粗剪好，回头试听音频剪点](https://www.youtube.com/watch?v=4HxFxhn-Y0g&t=172s) · Final Cut Pro · 🟡 部分完成 · `SD-437`
@@ -518,6 +575,10 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 ### [Marc De Fanti](https://www.youtube.com/watch?v=J9_6NLCjITQ) · 8:16
 
 - [▶ 1:18　整理文件时突然要改照片，最后画面只留帆船](https://www.youtube.com/watch?v=J9_6NLCjITQ&t=78s) · Finder + Photo editor · 🟡 部分完成 · `SD-391`
+
+### [แมวนูน](https://www.youtube.com/watch?v=sGB_RwM2-mY) · 8:51
+
+- [▶ 给摄像头里的手指画一支指示箭头](https://www.youtube.com/watch?v=sGB_RwM2-mY) · MacBook camera + screen annotation · 🟢 自述完成 · `SD-673`
 
 ### [Joy AI](https://www.youtube.com/watch?v=XX6StAhqFjg) · 9:08
 
@@ -534,10 +595,6 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 ### [Elber Domingos · IMPACTUS Academy](https://www.youtube.com/watch?v=Sp0hJxc1OcQ) · 9:46
 
 - [▶ 1:58　正文还没说完，Gmail 已经弹出发送提示](https://www.youtube.com/watch?v=Sp0hJxc1OcQ&t=118s) · Gmail · 🟡 部分完成 · `SD-442`
-
-### [Feras Byte · RealFeras](https://www.youtube.com/watch?v=oNbantrpTJs) · 10:33
-
-- [▶ 8:24　下完井字棋，教完渐变，又回去做联赛表](https://www.youtube.com/watch?v=oNbantrpTJs&t=504s) · Standings table + Adobe Illustrator · 🟡 部分完成 · `SD-461`
 
 ### [カレーちゃんのAI道場【切り抜き】](https://www.youtube.com/watch?v=N3xrBrjz9Ck) · 11:18
 
@@ -567,13 +624,9 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 - [▶ 10:41　让它做标着“防 AI”的测试](https://www.youtube.com/watch?v=fcrek1lgrFI&t=641s) · Online test · ⚪ 结果未明 · `SD-208`
 
-### [AI超元域](https://www.youtube.com/watch?v=xnoo6TJWm2Q) · 14:32
+### [Rodrigo Rojo](https://www.youtube.com/watch?v=BQhqmQjxQ48) · 13:59
 
-- [▶ 5:18　看到 OK 手势就截图](https://www.youtube.com/watch?v=xnoo6TJWm2Q&t=318s) · Camera + screenshot tool · 🟢 自述完成 · `SD-209`
-
-### [Tim Hildesheim](https://www.youtube.com/watch?v=pBHuXs3txJE) · 15:06
-
-- [▶ 7:50　让照片里的驼鹿更显眼，按原始分辨率导出](https://www.youtube.com/watch?v=pBHuXs3txJE&t=470s) · Lightroom · 🟢 自述完成 · `SD-390`
+- [▶ 6:10　第一次用 Affinity，让助手标出抠图该点哪里](https://www.youtube.com/watch?v=BQhqmQjxQ48&t=370s) · Affinity · 🟢 自述完成 · `SD-669`
 
 ### [Paul J Lipsky](https://www.youtube.com/watch?v=LWGo6K3vrM0) · 17:12
 
@@ -587,6 +640,10 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 - [▶ 8:57　在地图上规划看圣诞灯饰的路线](https://www.youtube.com/watch?v=bz5M6_j4hdk&t=537s) · Interactive map · 🟢 自述完成 · `SD-630`
 
+### [Alex Grankin](https://www.youtube.com/watch?v=yNlvLy2K76o) · 21:15
+
+- [▶ 2:45　比完连续点击速度，再追移动目标](https://www.youtube.com/watch?v=yNlvLy2K76o&t=165s) · Click speed test + moving targets · 🟢 自述完成 · `SD-679`
+
 ### [じゅりん│AIビジネス活用塾](https://www.youtube.com/watch?v=qQ_fy13uMpI) · 42:21
 
 - [▶ 20:56　用书法字和旧照片做明信片](https://www.youtube.com/watch?v=qQ_fy13uMpI&t=1256s) · Google Photos + Affinity · 🟢 自述完成 · `SD-205`
@@ -599,6 +656,10 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 - [▶ 29:35　带孩子去冲绳，把亲子活动排成图文行程](https://www.youtube.com/watch?v=kZaRPOocdck&t=1775s) · Google Calendar + Hotel search · 🟢 自述完成 · `SD-588`
 
+### [Lawl Games](https://www.youtube.com/watch?v=AQF18LX_Nts) · 2:24:36
+
+- [▶ 1:04　靠口述把球体雕成头骨，再加骨骼纹理](https://www.youtube.com/watch?v=AQF18LX_Nts&t=64s) · Blender · 🟢 自述完成 · `SD-680`
+
 <a name="bilibili"></a>
 
 ## B 站 · 工作流与章节
@@ -608,6 +669,22 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 | 7:28 | [▶ 4:36 幻灯片做到一半喊停，改做网页并加上折线图](https://www.bilibili.com/video/BV1JAUGzzEnG?t=276) · `SD-589`<br>[▶ 5:51 给自己的视频改字幕、调速度、放大画面](https://www.bilibili.com/video/BV1JAUGzzEnG?t=351) · `SD-590`<br>*Mike\_AI* · [实时互动](README.zh-CN.md#live) · [音视频制作](README.zh-CN.md#media) |
 | 6:26 | [▶ 0:06 手势没看清，直接在桌面写字请人重比](https://www.bilibili.com/video/BV167UuzaEHN?t=6) · `SD-398`<br>[▶ 0:35 让 AutoCAD 画自行车，画完两只轮子就催它快点](https://www.bilibili.com/video/BV167UuzaEHN?t=35) · `SD-399`<br>*Token杰-自然智群* · [实时互动](README.zh-CN.md#live) · [工程与制造](README.zh-CN.md#engineering) |
 | 7:46 | [▶ 1:32 把网页上的产品截图放进邮件](https://www.bilibili.com/video/BV1HDUTzwE7p?t=92) · `SD-271`<br>[▶ 4:17 查一周天气，做图导出 PDF，再标出指定日期](https://www.bilibili.com/video/BV1HDUTzwE7p?t=257) · `SD-272`<br>*Rico的AI搞钱指南* · [办公与通信](README.zh-CN.md#office) · [数据与分析](README.zh-CN.md#data) |
+| 4:58 | [▶ 玩《三国杀》，再让助手做封面、上传视频](https://www.bilibili.com/video/BV1B5UTzdELZ) · `SD-660`<br>*城猫* · [音视频制作](README.zh-CN.md#media) |
+| 18:48 | [▶ 扫雷不好指挥，录屏到上传却只用了语音](https://www.bilibili.com/video/BV1LBUPzCEMB) · `SD-659`<br>*chaostang* · [音视频制作](README.zh-CN.md#media) |
+| 4:33 | [▶ 在《皇室战争》天梯对上电脑，作者称全程没接手](https://www.bilibili.com/video/BV1quUAzCETT) · `SD-658`<br>*木星的忍者* · [游戏与操控](README.zh-CN.md#games) |
+| 4:27 | [▶ 打《泰拉瑞亚》的月球领主，助手还打开了攻略页](https://www.bilibili.com/video/BV1DUUKzCEbD) · `SD-657`<br>*真是的呼哈* · [游戏与操控](README.zh-CN.md#games) |
+| 3:48 | [▶ 在《空洞骑士》里听得懂指路，对战却不行](https://www.bilibili.com/video/BV1CUUTzYETX) · `SD-656`<br>*wp-bit* · [游戏与操控](README.zh-CN.md#games) |
+| 10:32 | [▶ 0:43 给小红书改半句话，后来又遇到断线](https://www.bilibili.com/video/BV1HDUTzwE9q?t=43) · `SD-651`<br>*一个话剧爱好者* · [办公与通信](README.zh-CN.md#office) |
+| 3:17 | [▶ 0:21 讲解五个常见问题时，桌面上现场生成题卡](https://www.bilibili.com/video/BV1Yhm2zsE4g?t=21) · `SD-650`<br>*Token杰-自然智群* · [指点与教学](README.zh-CN.md#guidance) |
+| 30:46 | [▶ 遇到难题会查攻略，三关仍没走通](https://www.bilibili.com/video/BV1yPUTzYEUX) · `SD-646`<br>*Cajun\_* · [游戏与操控](README.zh-CN.md#games) |
+| 32:51 | [▶ 让 Skydive 玩《星露谷物语》并写文字解说](https://www.bilibili.com/video/BV1qWUuztEHX) · `SD-645`<br>*-季白零七-* · [游戏与操控](README.zh-CN.md#games) |
+| 5:29 | [▶ 在博客后台把一篇文章发出去](https://www.bilibili.com/video/BV1hhUNzTEK9) · `SD-643`<br>*benphant聊AI* · [办公与通信](README.zh-CN.md#office) |
+| 5:34 | [▶ 把每天从收片到发布的工作画成流程图](https://www.bilibili.com/video/BV1DhUNzTEEy) · `SD-642`<br>*AI刀客寒哥* · [设计与制图](README.zh-CN.md#design) |
+| 1:23 | [▶ 指着剪映里的两段素材说要在中间加转场](https://www.bilibili.com/video/BV1wYUMzYEzV) · `SD-641`<br>*iceleelikejay* · [音视频制作](README.zh-CN.md#media) |
+| 0:28 | [▶ 在 Gemini 录下点香蕉的过程，剪好配音再发到 B 站](https://www.bilibili.com/video/BV1nRUTzbEvG) · `SD-640`<br>*OK鼠仔* · [音视频制作](README.zh-CN.md#media) |
+| 0:40 | [▶ 用四轮足机器人在仿真里试插工件](https://www.bilibili.com/video/BV1dSUgzbEgo) · `SD-639`<br>*\_拉普拉斯兽\_* · [机器人与具身智能](README.zh-CN.md#robotics) |
+| 2:02 | [▶ 只说清理桌面，仿真机械臂把色块放进了筐](https://www.bilibili.com/video/BV1B7UTz9EPV) · `SD-638`<br>*\_拉普拉斯兽\_* · [机器人与具身智能](README.zh-CN.md#robotics) |
+| 1:33 | [▶ 飞轮放大一倍，红箭头标出下缘与底座的重叠](https://www.bilibili.com/video/BV1JZUTz4Egn) · `SD-637`<br>*胖虎遛二狗* · [工程与制造](README.zh-CN.md#engineering) |
 | 6:13 | [▶ 可乐罐已经入屉，G1 却又想把它抓起来](https://www.bilibili.com/video/BV1mKU3zmEcN) · `SD-542`<br>*AaaaAbcdefggg* · [机器人与具身智能](README.zh-CN.md#robotics) |
 | 5:25 | [▶ 看多路相机画面，操作 OpenArmX 双臂抓取并堆叠方块](https://www.bilibili.com/video/BV1nRUTzbEYU) · `SD-541`<br>*ORIBOT原初智能* · [机器人与具身智能](README.zh-CN.md#robotics) |
 | 34:08 | [▶ 做网页小游戏，再把录屏导进剪映](https://www.bilibili.com/video/BV1pQUTzaE8E) · `SD-459`<br>*WisdomScience* · [音视频制作](README.zh-CN.md#media) |
@@ -640,6 +717,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 | 0:19 | [▶ 同一张透视表，先让人跟着箭头点，再让助手自己做](https://ai-data-base.com/archives/165339)<br>*AIDB編集部* · `SD-360` · [指点与教学](README.zh-CN.md#guidance) |
 | 0:40 | [▶ Gmail 和网盘都找不到，助手转向人要直链](https://prettycreativecompany.substack.com/p/chatgpt-now-drives-your-computer)<br>*Shane · Pretty Creative Company* · `SD-453` · [检索与核对](README.zh-CN.md#research) |
 | 1:30 | [▶ 最后一处藏在哪？人给提示才找齐](https://gall.dcinside.com/mgallery/board/view/?id=ai_utilize&no=248167)<br>*Beatz* · 第 2 段 · `SD-455` · [游戏与操控](README.zh-CN.md#games) |
+| 0:26 | [▶ 同一段素材加美颜，核对 14 项结果](https://m.weibo.cn/2/detail/5376679832979431)<br>*小王同学\_DrEV* · `SD-648` · [音视频制作](README.zh-CN.md#media) |
 
 <a name="short"></a>
 

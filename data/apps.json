@@ -60,7 +60,8 @@
         "VODForge",
         "剪映",
         "Jianying",
-        "Ecamm Live"
+        "Ecamm Live",
+        "HyperFrames"
       ]
     ],
     "audio": [
@@ -87,7 +88,8 @@
         "Super8",
         "Virtual Piano",
         "YouTube Music",
-        "VOICEVOX"
+        "VOICEVOX",
+        "Qwen3-TTS"
       ]
     ],
     "work": [
@@ -155,7 +157,9 @@
         "LINE",
         "Typefully",
         "Zoom",
-        "Xiaohongshu"
+        "Xiaohongshu",
+        "Weibo",
+        "Xiaohongshu Creator Center"
       ]
     ],
     "lookup": [
@@ -206,7 +210,10 @@
         "Yemeksepeti",
         "Migros",
         "Mercado Livre",
-        "Skyscanner"
+        "Skyscanner",
+        "Getty Images",
+        "AliExpress",
+        "Mercadona"
       ]
     ],
     "coding": [
@@ -242,7 +249,8 @@
         "Duet",
         "freefall",
         "Sparkle",
-        "Grok Build"
+        "Grok Build",
+        "Roblox Studio"
       ]
     ],
     "machines": [
@@ -284,7 +292,9 @@
         "Wheeled quadruped",
         "SkyRUA",
         "Isaac Sim",
-        "Drone app"
+        "Drone app",
+        "MotrixSim",
+        "S0"
       ]
     ],
     "assist": [
@@ -404,7 +414,17 @@
         "Genshin Impact",
         "The Password Game",
         "4399",
-        "Gold Miner"
+        "Gold Miner",
+        "Stardew Valley",
+        "I'm Not a Robot",
+        "Dota 2",
+        "Hollow Knight",
+        "Terraria",
+        "Sanguosha",
+        "Honor of Kings",
+        "Roblox",
+        "Stockfish",
+        "Lichess"
       ]
     ]
   },
