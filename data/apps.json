@@ -138,7 +138,9 @@
         "PDF",
         "Spreadsheet",
         "Expense form",
-        "Earnings call transcripts"
+        "Earnings call transcripts",
+        "Workplace data-entry system",
+        "Text editor"
       ]
     ],
     "messages": [
@@ -246,7 +248,8 @@
         "Google",
         "Browser",
         "Web search",
-        "Flight search"
+        "Flight search",
+        "PCI Concursos"
       ]
     ],
     "coding": [
@@ -504,7 +507,10 @@
         "Tic-tac-toe",
         "Minecraft Classic",
         "Human Benchmark",
-        "2048.io"
+        "2048.io",
+        "Slay the Spire 2",
+        "Stellaris",
+        "Jump Space"
       ]
     ]
   },

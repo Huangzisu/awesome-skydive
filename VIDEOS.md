@@ -2,7 +2,7 @@
 
 [← All cases](README.md) · [Browse by app](APPS.md) · [Reading list](READING.md) · [简体中文](VIDEOS.zh-CN.md)
 
-**324 original videos** · [YouTube · 115](#youtube) · [Bilibili · 46](#bilibili) · [X shorts · 71](#short) · [Longer X clips · 86](#long) · [In posts · 6](#embedded)
+**327 original videos** · [YouTube · 117](#youtube) · [Bilibili · 47](#bilibili) · [X shorts · 71](#short) · [Longer X clips · 86](#long) · [In posts · 6](#embedded)
 
 [🤖 Robotics across platforms · 24](#robotics) · [Timing](#realtime) · [Visual review](#find-and-check)
 
@@ -469,10 +469,20 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 - [▶ 1:25　Label a sender’s mail with a Gmail filter](https://www.youtube.com/watch?v=yHxK3k6es6Y&t=85s) · Gmail · 🟢 Reported done · [`SD-386`](data/CASES-0251-0500.md#sd-386)
 - [▶ 1:53　Keep a link to each video in an Excel research table](https://www.youtube.com/watch?v=yHxK3k6es6Y&t=113s) · YouTube + Excel · 🟢 Reported done · [`SD-387`](data/CASES-0251-0500.md#sd-387)
 
+### [Prof. Andrey Alencar Quadros](https://www.youtube.com/watch?v=MscWea-9eGY) · 6:35
+
+- [▶ Find a Brazilian Ministry of Health recruitment notice](https://www.youtube.com/watch?v=MscWea-9eGY) · Chrome + PCI Concursos · 🟢 Reported done · [`SD-842`](data/CASES-0751-1000.md#sd-842)
+- [▶ Turn a public recruitment notice into an exam study guide](https://www.youtube.com/watch?v=MscWea-9eGY) · Text editor + HTML · 🟢 Reported done · [`SD-843`](data/CASES-0751-1000.md#sd-843)
+
 ### [Orbix](https://www.youtube.com/watch?v=NATGVf0tPcI) · 8:08
 
 - [▶ 1:36　Set up a one-shortcut screenshot](https://www.youtube.com/watch?v=NATGVf0tPcI&t=96s) · macOS · 🟢 Reported done · [`SD-627`](data/CASES-0501-0750.md#sd-627)
 - [▶ 1:50　Inspect a rough cut after exporting it](https://www.youtube.com/watch?v=NATGVf0tPcI&t=110s) · iMovie · 🟢 Reported done · [`SD-626`](data/CASES-0501-0750.md#sd-626)
+
+### [Nil Arkan & Tarık Gandur](https://www.youtube.com/watch?v=j7pXJoDDG88) · 8:14
+
+- [▶ 1:56　A conversation between two presenters starts a photo search](https://www.youtube.com/watch?v=j7pXJoDDG88&t=116s) · Skydive + macOS · 🟢 Reported done · [`SD-844`](data/CASES-0751-1000.md#sd-844)
+- [▶ 2:30　Replace a living room with grass and spot what stayed behind](https://www.youtube.com/watch?v=j7pXJoDDG88&t=150s) · Pixelmator Pro · 🟡 Partial · [`SD-845`](data/CASES-0751-1000.md#sd-845)
 
 ### [Brock Mesarich](https://www.youtube.com/watch?v=XiEGjUuuzh8) · 9:14
 
@@ -771,6 +781,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 | 7:46 | [▶ 1:32 Put a screenshot of a product page into an email](https://www.bilibili.com/video/BV1HDUTzwE7p?t=92) · [`SD-271`](data/CASES-0251-0500.md#sd-271)<br>[▶ 4:17 Turn a week of weather into an annotated PDF](https://www.bilibili.com/video/BV1HDUTzwE7p?t=257) · [`SD-272`](data/CASES-0251-0500.md#sd-272)<br>*Rico的AI搞钱指南* · [Office and communication](README.md#office) · [Data analysis](README.md#data) |
 | 16:30 | [▶ Play a mobile autobattler through iPhone Mirroring](https://www.bilibili.com/video/BV15FUKz7EZs) · [`SD-193`](data/CASES-0001-0250.md#sd-193)<br>[▶ Package and upload the demo to Bilibili](https://www.bilibili.com/video/BV15FUKz7EZs) · [`SD-838`](data/CASES-0751-1000.md#sd-838)<br>*DK弥彦* · [Games and controls](README.md#games) · [Audio and video](README.md#media) |
 | 16:15 | [▶ Run Blue Archive dailies](https://www.bilibili.com/video/BV1xqUNzAEUB) · [`SD-190`](data/CASES-0001-0250.md#sd-190)<br>[▶ Show spoken instructions in a text box during play](https://www.bilibili.com/video/BV1xqUNzAEUB) · [`SD-837`](data/CASES-0751-1000.md#sd-837)<br>*超绝最可爱白蓝酱* · [Games and controls](README.md#games) · [Live interaction](README.md#live) |
+| 7:51 | [▶ Answer live commentary while playing Slay the Spire 2](https://www.bilibili.com/video/BV1xym2z1ETr) · [`SD-848`](data/CASES-0751-1000.md#sd-848)<br>*JyuLab* · [Games and controls](README.md#games) |
 | 3:34 | [▶ Play a developer’s own game and trigger its rewind ability](https://www.bilibili.com/video/BV1cYUMzYE2Q) · [`SD-735`](data/CASES-0501-0750.md#sd-735)<br>*BenignX* · [Games and controls](README.md#games) |
 | 1:01 | [▶ Save the first highlight with its source and timestamp](https://www.bilibili.com/video/BV1qsU3zvE1L) · [`SD-734`](data/CASES-0501-0750.md#sd-734)<br>*cubxxw* · [Live interaction](README.md#live) |
 | 30:28 | [▶ Pick up a saved run on floor 25 and lose on floor 51](https://www.bilibili.com/video/BV17BUKzHEan) · [`SD-725`](data/CASES-0501-0750.md#sd-725)<br>*當然我依然愛你* · [Games and controls](README.md#games) |

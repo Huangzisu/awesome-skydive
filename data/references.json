@@ -336,5 +336,13 @@
     "cases": [
       "SD-709"
     ]
+  },
+  {
+    "url": "https://news.ycombinator.com/item?id=50910472",
+    "en": "Player’s correction",
+    "zh": "玩家更正游戏名",
+    "cases": [
+      "SD-850"
+    ]
   }
 ]

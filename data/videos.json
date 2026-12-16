@@ -1782,5 +1782,25 @@
       "SD-825": 1382
     },
     "timing": "transcript"
+  },
+  "SD-842": {
+    "seconds": 395,
+    "chapters": {
+      "SD-842": 0,
+      "SD-843": 0
+    }
+  },
+  "SD-844": {
+    "seconds": 494,
+    "chapters": {
+      "SD-844": 116,
+      "SD-845": 150
+    }
+  },
+  "SD-848": {
+    "seconds": 471,
+    "chapters": {
+      "SD-848": 0
+    }
   }
 }

@@ -2,7 +2,7 @@
 
 [← 返回案例库](README.zh-CN.md) · [按应用查找](APPS.zh-CN.md) · [延伸阅读](READING.zh-CN.md) · [English](VIDEOS.md)
 
-**324 条原片** · [YouTube · 115](#youtube) · [B 站 · 46](#bilibili) · [X 短片 · 71](#short) · [X 长视频 · 86](#long) · [文内录屏 · 6](#embedded)
+**327 条原片** · [YouTube · 117](#youtube) · [B 站 · 47](#bilibili) · [X 短片 · 71](#short) · [X 长视频 · 86](#long) · [文内录屏 · 6](#embedded)
 
 [🤖 跨平台机器人演示 · 24](#robotics) · [实时互动](#realtime) · [查图与审查](#find-and-check)
 
@@ -469,10 +469,20 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 - [▶ 1:25　为同一个发件人的邮件建过滤规则](https://www.youtube.com/watch?v=yHxK3k6es6Y&t=85s) · Gmail · 🟢 自述完成 · [`SD-386`](data/CASES-0251-0500.zh-CN.md#sd-386)
 - [▶ 1:53　在 YouTube 检索，把链接一起留在 Excel 表里](https://www.youtube.com/watch?v=yHxK3k6es6Y&t=113s) · YouTube + Excel · 🟢 自述完成 · [`SD-387`](data/CASES-0251-0500.zh-CN.md#sd-387)
 
+### [Prof. Andrey Alencar Quadros](https://www.youtube.com/watch?v=MscWea-9eGY) · 6:35
+
+- [▶ 查找巴西卫生部招考公告，再确认报考岗位](https://www.youtube.com/watch?v=MscWea-9eGY) · Chrome + PCI Concursos · 🟢 自述完成 · [`SD-842`](data/CASES-0751-1000.zh-CN.md#sd-842)
+- [▶ 根据招考公告编写备考日程和判断题](https://www.youtube.com/watch?v=MscWea-9eGY) · Text editor + HTML · 🟢 自述完成 · [`SD-843`](data/CASES-0751-1000.zh-CN.md#sd-843)
+
 ### [Orbix](https://www.youtube.com/watch?v=NATGVf0tPcI) · 8:08
 
 - [▶ 1:36　用土耳其语设置截屏快捷键](https://www.youtube.com/watch?v=NATGVf0tPcI&t=96s) · macOS · 🟢 自述完成 · [`SD-627`](data/CASES-0501-0750.zh-CN.md#sd-627)
 - [▶ 1:50　录屏剪成初版，导出回看才发现遗漏](https://www.youtube.com/watch?v=NATGVf0tPcI&t=110s) · iMovie · 🟢 自述完成 · [`SD-626`](data/CASES-0501-0750.zh-CN.md#sd-626)
+
+### [Nil Arkan & Tarık Gandur](https://www.youtube.com/watch?v=j7pXJoDDG88) · 8:14
+
+- [▶ 1:56　两位主持人还在商量，助手已经开始找照片](https://www.youtube.com/watch?v=j7pXJoDDG88&t=116s) · Skydive + macOS · 🟢 自述完成 · [`SD-844`](data/CASES-0751-1000.zh-CN.md#sd-844)
+- [▶ 2:30　把照片背景换成草地，客厅却没去干净](https://www.youtube.com/watch?v=j7pXJoDDG88&t=150s) · Pixelmator Pro · 🟡 部分完成 · [`SD-845`](data/CASES-0751-1000.zh-CN.md#sd-845)
 
 ### [Brock Mesarich](https://www.youtube.com/watch?v=XiEGjUuuzh8) · 9:14
 
@@ -771,6 +781,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 | 7:46 | [▶ 1:32 把网页上的产品截图放进邮件](https://www.bilibili.com/video/BV1HDUTzwE7p?t=92) · [`SD-271`](data/CASES-0251-0500.zh-CN.md#sd-271)<br>[▶ 4:17 查一周天气，做图导出 PDF，再标出指定日期](https://www.bilibili.com/video/BV1HDUTzwE7p?t=257) · [`SD-272`](data/CASES-0251-0500.zh-CN.md#sd-272)<br>*Rico的AI搞钱指南* · [办公与通信](README.zh-CN.md#office) · [数据与分析](README.zh-CN.md#data) |
 | 16:30 | [▶ 通过 iPhone 镜像玩金铲铲](https://www.bilibili.com/video/BV15FUKz7EZs) · [`SD-193`](data/CASES-0001-0250.zh-CN.md#sd-193)<br>[▶ 从制作封面、整理素材到上传视频并填标题与简介](https://www.bilibili.com/video/BV15FUKz7EZs) · [`SD-838`](data/CASES-0751-1000.zh-CN.md#sd-838)<br>*DK弥彦* · [游戏与操控](README.zh-CN.md#games) · [音视频制作](README.zh-CN.md#media) |
 | 16:15 | [▶ 代刷《蔚蓝档案》日常](https://www.bilibili.com/video/BV1xqUNzAEUB) · [`SD-190`](data/CASES-0001-0250.zh-CN.md#sd-190)<br>[▶ 游戏录屏没开声音，改用小框显示口令](https://www.bilibili.com/video/BV1xqUNzAEUB) · [`SD-837`](data/CASES-0751-1000.zh-CN.md#sd-837)<br>*超绝最可爱白蓝酱* · [游戏与操控](README.zh-CN.md#games) · [实时互动](README.zh-CN.md#live) |
+| 7:51 | [▶ 边打《杀戮尖塔 2》边接话回应吐槽](https://www.bilibili.com/video/BV1xym2z1ETr) · [`SD-848`](data/CASES-0751-1000.zh-CN.md#sd-848)<br>*JyuLab* · [游戏与操控](README.zh-CN.md#games) |
 | 3:34 | [▶ 试玩开发者自己的 P0NIC，遇到攻击就回溯时间](https://www.bilibili.com/video/BV1cYUMzYE2Q) · [`SD-735`](data/CASES-0501-0750.zh-CN.md#sd-735)<br>*BenignX* · [游戏与操控](README.zh-CN.md#games) |
 | 1:01 | [▶ 读讲稿读到一半，把第一条重点连同出处记进 Tormie](https://www.bilibili.com/video/BV1qsU3zvE1L) · [`SD-734`](data/CASES-0501-0750.zh-CN.md#sd-734)<br>*cubxxw* · [实时互动](README.zh-CN.md#live) |
 | 30:28 | [▶ 从 25 层已有存档接着打，到 51 层落败](https://www.bilibili.com/video/BV17BUKzHEan) · [`SD-725`](data/CASES-0501-0750.zh-CN.md#sd-725)<br>*當然我依然愛你* · [游戏与操控](README.zh-CN.md#games) |
