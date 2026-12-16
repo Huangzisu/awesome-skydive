@@ -6,7 +6,7 @@ Community examples of [OpenAI Skydive](https://openai.com/index/meet-skydive/). 
 
 **[1040 cases](#topics)** · **[394 videos](VIDEOS.md)** · **[38 reads](READING.md)** · [43 failures](#blocked) · [Latest](data/CASES-1001-1250.md) · [🤖 Robotics](#robotics) · [🔎 Visual review](#find-and-check)
 
-**[Public demos · 898](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=demo)** · **[Fieldwork · 35](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=field)** · [Evidence notes](FIELDWORK.md) · [Archive · 107](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=archive)
+**[Public demos · 897](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=demo)** · **[Fieldwork · 36](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=field)** · [Evidence notes](FIELDWORK.md) · [Archive · 107](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=archive)
 
 Demos describe operations you can try, including tests with sample data. Fieldwork requires a practitioner doing real work with a concrete outcome. Each task counts once. Incomplete evidence stays in the archive.
 
@@ -720,7 +720,7 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 [▶ Watch 18 videos](VIDEOS.md#watch-office) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=office) · [All categories](#topics)
 
 - **[▶ Label a sender’s mail with a Gmail filter](https://www.youtube.com/watch?v=yHxK3k6es6Y&t=85s)** · 🟢 Reported done<br>In his second test Shukla says Skydive built a filter to label a sender’s messages. The chapter description gives no message count or evidence of what happened to later mail.<br>Gmail · *YouTube · Rushi Shukla* · [`SD-386`](data/CASES-0251-0500.md#sd-386)
-- **[Hold tentative dates from an email subject](https://shift-ai.co.jp/blog/77918/)** · 🟢 Reported done<br>Suzuki says Skydive located a message by subject and entered the proposed meeting dates as tentative events. This account does not confirm that invitations were sent.<br>Gmail + Google Calendar · *Blog · Chie Suzuki · SHIFT AI TIMES* · [`SD-297`](data/CASES-0251-0500.md#sd-297)
+- **[Hold tentative dates from an email subject](https://shift-ai.co.jp/blog/77918/)** · 🟢 Reported done<br>Suzuki says Skydive located a message by subject and entered the proposed meeting dates as tentative events. This account does not confirm that invitations were sent.<br>Gmail + Google Calendar · *Blog · Chie Suzuki · SHIFT AI TIMES* · [`SD-297`](data/CASES-0251-0500.md#sd-297) · [SHIFT AI · Tentative calendar dates (linked from the article)](https://www.youtube.com/watch?v=2ptQT8vrZvI)
 
 <details>
 <summary><strong>Email and inbox rules · 17 more</strong></summary>

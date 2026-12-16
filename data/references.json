@@ -832,5 +832,37 @@
     "cases": [
       "SD-586"
     ]
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=0zKw0XRHrlM",
+    "en": "SHIFT AI · Chart change (linked from the article)",
+    "zh": "SHIFT AI · 切换图表类型（原文附片）",
+    "cases": [
+      "SD-295"
+    ]
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=cMHWfl1MdLc",
+    "en": "SHIFT AI · Photo background removal (linked from the article)",
+    "zh": "SHIFT AI · 移除照片背景（原文附片）",
+    "cases": [
+      "SD-296"
+    ]
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=2ptQT8vrZvI",
+    "en": "SHIFT AI · Tentative calendar dates (linked from the article)",
+    "zh": "SHIFT AI · 暂记候选日（原文附片）",
+    "cases": [
+      "SD-297"
+    ]
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=omZmYiBBUwA",
+    "en": "FeelFlow · Author discussion (linked from the article)",
+    "zh": "FeelFlow · 作者讲解写作过程（原文附片）",
+    "cases": [
+      "SD-364"
+    ]
   }
 ]

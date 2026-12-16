@@ -206,8 +206,8 @@
       "Practitioners doing their own work. Each entry identifies their role, the result and what the source confirms.",
       "从业者处理自己的真实工作。逐条说明岗位、实际结果和证据能确认到哪一步。");
     else if (state.track === "demo") note.textContent = t(
-      "Demo includes footage. Reported covers written accounts, screenshots and audio. Sample data is welcome.",
-      "可照着尝试的操作，允许测试数据。区分有录屏的演示和以文字、截图或音频记录的实测。");
+      "Demo entries have indexed videos. For Reported entries, check the author’s text, images or audio. Both can include test data.",
+      "Demo 条目已收录视频。Reported 以图文或音频为依据，原帖可能另附视频。两类都允许测试数据。");
     else if (state.track === "archive") note.textContent = t(
       "Kept for reference. The source, steps or outcome need more evidence.",
       "保留原编号供查阅，来源、操作或结果仍需补证。");
@@ -216,7 +216,7 @@
         trackCounts.archive + " 条待核记录")}</button>`;
     select("basis", state.track === "demo" ? t("All demos", "全部演示") : t("Any evidence", "全部证据"),
       state.track === "demo" ? option("recorded", t("Demo · video", "Demo · 有录屏")) +
-        option("reported", t("Reported · no video", "Reported · 图文或音频")) +
+        option("reported", t("Reported · no indexed video", "Reported · 图文或音频")) +
         option("sample", t("Sample data", "测试数据")) :
         Object.entries(data.evidence).map(([k, names]) => option(k, label(names))).join(""),
       state.track === "field" || state.track === "demo");

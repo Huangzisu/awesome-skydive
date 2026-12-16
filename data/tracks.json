@@ -100,6 +100,18 @@
         "TechnoEdge 编辑自述完成一篇外部来稿的编辑和发布。未给出具体篇目或改稿记录。"
       ]
     },
+    "SD-364": {
+      "role": [
+        "FeelFlow CTO and article author",
+        "FeelFlow 技术负责人兼文章作者"
+      ],
+      "basis": "output",
+      "role_url": "https://feelflow.net/blog/authors/okazaki",
+      "scope": [
+        "The published article includes both requests. Okazaki describes the voice correction. The original draft and the issue history are unavailable.",
+        "公司官网的署名文章在开头列出两道指令。语音补改过程由作者自述，未核对初稿和任务历史。"
+      ]
+    },
     "SD-379": {
       "role": [
         "Technology reporter",

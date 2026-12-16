@@ -2,7 +2,7 @@
 
 [← All cases](README.md) · [简体中文](FIELDWORK.zh-CN.md) · [Filter fieldwork ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=field)
 
-35 tasks with an identified practitioner, a real work assignment and a documented result. This includes failures and human handoffs. Footage supports visible steps only. A public output confirms its existence. Other claims are attributed to the practitioner.
+36 tasks with an identified practitioner, a real work assignment and a documented result. This includes failures and human handoffs. Footage supports visible steps only. A public output confirms its existence. Other claims are attributed to the practitioner.
 
 ## Dictation and translation · 1
 
@@ -198,7 +198,7 @@ Asked to send texts to several clients, the agent moved quickly through tabs and
 
 **Firsthand report**　The person responsible for contacting the clients reports zero sends. The industry and cause of failure are unknown.
 
-## Writing and publishing · 7
+## Writing and publishing · 8
 
 <a name="sd-889"></a>
 
@@ -249,6 +249,16 @@ Garay says Skydive filled in the metadata for an image he needed to upload, with
 When a colleague published their joint Apple story, Fried had Skydive retrieve the link and help draft several posts for X. She does not say they went live.
 
 **Firsthand report**　Fried describes preparing a post about a story she co-wrote. Only the draft is supported.
+
+<a name="sd-364"></a>
+
+**[Catch the missing first step in a draft about this very workflow](https://feelflow.net/blog/2026-12-openai-skydive/)** · Reported done
+
+[FeelFlow CTO and article author](https://feelflow.net/blog/authors/okazaki) · *Blog · 岡崎 太 · FeelFlow* · 2026-12-15 · [`SD-364`](data/CASES-0251-0500.md#sd-364) · [FeelFlow · Author discussion (linked from the article)](https://www.youtube.com/watch?v=omZmYiBBUwA)
+
+The writer asked Codex through Skydive to research a topic and open issue 4097. After review, Codex wrote a draft that skipped the initial request. The writer dictated a correction. Both instructions now appear at the top of the post.
+
+**Public result**　The published article includes both requests. Okazaki describes the voice correction. The original draft and the issue history are unavailable.
 
 <a name="sd-363"></a>
 
