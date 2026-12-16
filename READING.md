@@ -1,6 +1,6 @@
 # Reading about Skydive
 
-[← All cases](README.md) · [Browse by app](APPS.md) · [Videos](VIDEOS.md) · [简体中文](READING.zh-CN.md)
+[Occupations](OCCUPATIONS.md) · [Industries](INDUSTRIES.md) · [← All cases](README.md) · [Browse by app](APPS.md) · [Videos](VIDEOS.md) · [简体中文](READING.zh-CN.md)
 
 **24 English sources.** Each link describes what to look for. Several writers attended the same briefing. Analysis and untested tutorials are excluded from the case count.
 

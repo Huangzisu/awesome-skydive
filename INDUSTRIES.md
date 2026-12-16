@@ -1,0 +1,368 @@
+<a name="directory"></a>
+
+# Skydive by industry
+
+[← All cases](README.md) · [Job families](OCCUPATIONS.md) · [Apps](APPS.md) · [Open calls](#gaps) · [简体中文](INDUSTRIES.zh-CN.md)
+
+**20 industries** in the [O*NET® OnLine directory](https://www.onetonline.org/find/industry). 8 have a provider-side example.
+
+Each case with a clear industry context appears once here. Work means a task on the service or production side. A customer uses that service. Practice covers training projects, mock sites and simulations. The setting does not establish anyone’s employer or a production deployment.
+
+| Industry | Work | User / Demo |
+|---|---:|---:|
+| [11 · Agriculture, Forestry, Fishing, and Hunting](#industry-11) | **0** | 0 / 0 |
+| [21 · Mining, Quarrying, and Oil and Gas Extraction](#industry-21) | **0** | 0 / 0 |
+| [22 · Utilities](#industry-22) | **0** | 0 / 0 |
+| [23 · Construction](#industry-23) | **0** | 0 / 2 |
+| [31 · Manufacturing](#industry-31) | **1** | 0 / 4 |
+| [42 · Wholesale Trade](#industry-42) | **0** | 0 / 0 |
+| [44 · Retail Trade](#industry-44) | **1** | 6 / 0 |
+| [48 · Transportation and Warehousing](#industry-48) | **0** | 6 / 0 |
+| [51 · Information](#industry-51) | **15** | 1 / 0 |
+| [52 · Finance and Insurance](#industry-52) | **0** | 0 / 3 |
+| [53 · Real Estate and Rental and Leasing](#industry-53) | **3** | 1 / 1 |
+| [54 · Professional, Scientific, and Technical Services](#industry-54) | **1** | 0 / 5 |
+| [55 · Management of Companies and Enterprises](#industry-55) | **0** | 0 / 0 |
+| [56 · Administrative and Support Services](#industry-56) | **0** | 0 / 1 |
+| [61 · Educational Services](#industry-61) | **2** | 0 / 1 |
+| [62 · Health Care and Social Assistance](#industry-62) | **0** | 2 / 0 |
+| [71 · Arts, Entertainment, and Recreation](#industry-71) | **1** | 1 / 1 |
+| [72 · Accommodation and Food Services](#industry-72) | **0** | 3 / 1 |
+| [81 · Other Services (Except Public Administration)](#industry-81) | **1** | 0 / 0 |
+| [93 · Government](#industry-93) | **0** | 3 / 0 |
+| **Total** | **25** | 23 / 19 |
+
+<a name="gaps"></a>
+
+## Where examples are missing
+
+These are requests for firsthand reports. Follow a link to share a public source, the steps and the outcome.
+
+- [11 · Agriculture, Forestry, Fishing, and Hunting](#industry-11)　[Log a field observation against a plot number](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+11+%C2%B7+Agriculture%2C+Forestry%2C+Fishing%2C+and+Hunting)
+- [21 · Mining, Quarrying, and Oil and Gas Extraction](#industry-21)　[Reconcile shift production totals](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+21+%C2%B7+Mining%2C+Quarrying%2C+and+Oil+and+Gas+Extraction)
+- [22 · Utilities](#industry-22)　[Update a meter-reading exception log](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+22+%C2%B7+Utilities)
+- [23 · Construction](#industry-23)　[Compare a change order with an estimate](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+23+%C2%B7+Construction)
+- [42 · Wholesale Trade](#industry-42)　[Compare a bulk order with the supplier’s packing list](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+42+%C2%B7+Wholesale+Trade)
+- [48 · Transportation and Warehousing](#industry-48)　[Reschedule a delivery after a route change](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+48+%C2%B7+Transportation+and+Warehousing)
+- [52 · Finance and Insurance](#industry-52)　[Register a claim and flag missing documents](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+52+%C2%B7+Finance+and+Insurance)
+- [55 · Management of Companies and Enterprises](#industry-55)　[Compare reports across subsidiary companies](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+55+%C2%B7+Management+of+Companies+and+Enterprises)
+- [56 · Administrative and Support Services](#industry-56)　[Resolve a support ticket and log the outcome](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+56+%C2%B7+Administrative+and+Support+Services)
+- [62 · Health Care and Social Assistance](#industry-62)　[Reschedule a clinic appointment from the staff side](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+62+%C2%B7+Health+Care+and+Social+Assistance)
+- [72 · Accommodation and Food Services](#industry-72)　[Update a kitchen ticket after a diner changes an order](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+72+%C2%B7+Accommodation+and+Food+Services)
+- [93 · Government](#industry-93)　[Check a public application for missing fields](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+93+%C2%B7+Government)
+
+Titles open the original source. ▶ marks video. Use the case ID to find the full notes in the README.
+
+<a name="industry-11"></a>
+
+## 11 · Agriculture, Forestry, Fishing, and Hunting
+
+No records yet.
+
+Wanted · [Log a field observation against a plot number](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+11+%C2%B7+Agriculture%2C+Forestry%2C+Fishing%2C+and+Hunting)
+
+[↑ Directory](#directory) · [O*NET directory](https://www.onetonline.org/find/industry?i=11)
+
+<a name="industry-21"></a>
+
+## 21 · Mining, Quarrying, and Oil and Gas Extraction
+
+No records yet.
+
+Wanted · [Reconcile shift production totals](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+21+%C2%B7+Mining%2C+Quarrying%2C+and+Oil+and+Gas+Extraction)
+
+[↑ Directory](#directory) · [O*NET directory](https://www.onetonline.org/find/industry?i=21)
+
+<a name="industry-22"></a>
+
+## 22 · Utilities
+
+No records yet.
+
+Wanted · [Update a meter-reading exception log](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+22+%C2%B7+Utilities)
+
+[↑ Directory](#directory) · [O*NET directory](https://www.onetonline.org/find/industry?i=22)
+
+<a name="industry-23"></a>
+
+## 23 · Construction
+
+**Practice or simulation · 2**
+
+- [▶ Measure a room and start a bid proposal](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=880s) · Reported done · YouTube · Rahul Vaishnav · `SD-200`
+- [▶ Draft an RFI about an unmarked utility in a Procore sandbox](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=130s) · Reported done · YouTube · Rahul Vaishnav · `SD-199`
+
+Wanted · [Compare a change order with an estimate](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+23+%C2%B7+Construction)
+
+[↑ Directory](#directory) · [O*NET directory](https://www.onetonline.org/find/industry?i=23)
+
+<a name="industry-31"></a>
+
+## 31 · Manufacturing
+
+**Work or provider side · 1**
+
+- [▶ Prepare a customer’s image for a round crystal ornament](https://x.com/cybrgalaxy/status/2132882874785251557) · Partial · X · cybrgalaxy · `SD-421`
+
+**Practice or simulation · 4**
+
+- [Take a voice-directed model into Bambu Studio and start a print](https://x.com/GOROman/status/2132682968225460295) · Reported done · X · GOROman · `SD-397`
+- [▶ Mark three types of callout on a two-page engineering drawing](https://x.com/shin1_0308/status/2132829740931449000) · Reported done · X · shin1\_0308 · `SD-396`
+- [▶ Watch a toothbrush being measured and model its shape in CAD](https://www.youtube.com/watch?v=-YaX5E6_iJQ&t=346s) · Partial · YouTube · JC BuenaVentura · `SD-395`
+- Simulation · [▶ Recover from a failed server boot](https://x.com/YusenTheBot/status/2132692381476753865) · Reported done · X · YusenTheBot · `SD-229`
+
+Wanted · [Compare a part with its drawing before shipment](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+31+%C2%B7+Manufacturing)
+
+[↑ Directory](#directory) · [O*NET directory](https://www.onetonline.org/find/industry?i=31)
+
+<a name="industry-42"></a>
+
+## 42 · Wholesale Trade
+
+No records yet.
+
+Wanted · [Compare a bulk order with the supplier’s packing list](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+42+%C2%B7+Wholesale+Trade)
+
+[↑ Directory](#directory) · [O*NET directory](https://www.onetonline.org/find/industry?i=42)
+
+<a name="industry-44"></a>
+
+## 44 · Retail Trade
+
+**Work or provider side · 1**
+
+- [▶ Add matching affiliate links to video drafts](https://www.youtube.com/watch?v=dRMOgEB-HiA&t=222s) · Reported done · YouTube · WhatAboutSaaS · `SD-207`
+
+**Customer or public side · 6**
+
+- [▶ Change how to pay and remove both packs of cookies mid-order](https://www.youtube.com/watch?v=ufDPeZyYPAo&t=1049s) · Reported done · YouTube · Ishan Sharma · `SD-381`
+- [Find a replacement filter for a just-purchased purifier](https://x.com/xengt/status/2132853400631181766) · Reported done · X · xengt · `SD-369`
+- [▶ Read an order card and fill a mock return form](https://www.youtube.com/watch?v=PMIqurhGkOI&t=96s) · Partial · YouTube · Nimrod · `SD-343`
+- [Place a few online orders](https://www.reddit.com/r/OpenAI/comments/1ykv9x8/comment/19u4r8qe2v82p/) · Reported done · Reddit · betahost · `SD-182`
+- [Build a cart without checking out](https://www.macstories.net/stories/openais-skydive-redefines-computer-use-again/) · Reported done · MacStories · Federico Viticci · `SD-115`
+- [▶ Compare MacBook Air prices in Numbers](https://www.youtube.com/watch?v=8J3sla7ouzI&t=359s) · Unclear · YouTube · 喵懂 AI · `SD-089`
+
+Wanted · [Reconcile a return with a store’s inventory](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+44+%C2%B7+Retail+Trade)
+
+[↑ Directory](#directory) · [O*NET directory](https://www.onetonline.org/find/industry?i=44)
+
+<a name="industry-48"></a>
+
+## 48 · Transportation and Warehousing
+
+**Customer or public side · 6**
+
+- [▶ Compare two airlines on the same one-way route](https://www.youtube.com/watch?v=h9cjkIrU-CA) · Reported done · YouTube · JM · `SD-434`
+- [Book a work trip with a handoff for verification](https://x.com/yusukeohtaki/status/2132853398462681137) · Reported done · X · yusukeohtaki · `SD-428`
+- [▶ Start with a wallpaper and correct the destination airport](https://www.youtube.com/watch?v=ufDPeZyYPAo&t=1704s) · Partial · YouTube · Ishan Sharma · `SD-384`
+- [▶ Check the departure point for a train to Mysuru](https://x.com/arsh_goyal/status/2132847106742460514) · Partial · X · arsh\_goyal · `SD-320`
+- [▶ Try booking a train from Madrid to Seville](https://x.com/DotCSV/status/2132616647961985437) · Blocked · X · DotCSV · `SD-269`
+- [Find flights for a complicated itinerary](https://www.reddit.com/r/ChatGPT/comments/1yl10bz/im_pretty_blown_away_by_skydive_in_chatgpt/) · Reported done · Reddit · Dacadey · post · `SD-107`
+
+Wanted · [Reschedule a delivery after a route change](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+48+%C2%B7+Transportation+and+Warehousing)
+
+[↑ Directory](#directory) · [O*NET directory](https://www.onetonline.org/find/industry?i=48)
+
+<a name="industry-51"></a>
+
+## 51 · Information
+
+**Work or provider side · 15**
+
+- [▶ Review a cut for the editing team in Frame.io](https://www.youtube.com/watch?v=B0ORCHd6VBM&t=715s) · Reported done · YouTube · Vaibhav Sisinty · `SD-441`
+- [▶ All 41 unit tests passed. Where is the Stop button?](https://x.com/VaibhavSisinty/status/2132872081692098583) · Reported done · X · VaibhavSisinty · `SD-420`
+- [▶ Notice the old scroll position after switching settings](https://x.com/shinshin86/status/2132667225958158672) · Reported done · X · shinshin86 · `SD-402`
+- [Turn a just-published story into a series of social posts](https://www.axios.com/2026/12/15/openai-skydive-review-future-computing) · Reported done · Axios · Ina Fried · `SD-379`
+- [Check a contributor’s draft against a series style before publication](https://x.com/mazzo/status/2132640484355096682) · Reported done · X · mazzo · `SD-363`
+- [Move from a podcast idea to the article you are reading](https://www.techno-edge.net/article/2026/12/15/6014.html) · Reported done · Blog · 松尾公也 · TechnoEdge · `SD-362`
+- [▶ Find a rakugo channel and inspect the age breakdown](https://x.com/aiclass_g2/status/2132649927335665822) · Reported done · X · aiclass\_g2 · `SD-347`
+- [Do extra button labels help Skydive use Amp?](https://x.com/sqs/status/2132768300996165922) · Reported done · X · sqs · `SD-331`
+- [▶ Point to the drop in a viewer retention curve](https://x.com/fumanpnp/status/2132620358641713202) · Reported done · X · fumanpnp · `SD-326`
+- [Dictate a column while talking to someone else](https://www.axios.com/2026/12/15/openai-skydive-review-future-computing) · Reported done · Axios · Ina Fried · `SD-251`
+- [▶ Transfer channel views to a document](https://www.youtube.com/watch?v=XiEGjUuuzh8&t=300s) · Unclear · YouTube · Brock Mesarich · `SD-158`
+- [▶ Sort two weeks of post analytics](https://www.youtube.com/watch?v=2lDQHLyMngI&t=444s) · Reported done · YouTube · Peter Yang · `SD-125`
+- [▶ Move the latest video's metrics into Sheets](https://www.youtube.com/watch?v=2YJkQ2wXHXE) · Unclear · YouTube · Every · `SD-085`
+- [▶ One verified file. Why does Export show zero?](https://x.com/coopernusbaum/status/2132695508145590569) · Partial · X · coopernusbaum · `SD-054`
+- [▶ Use recent views to pick the next topic](https://x.com/Ishansharma7390/status/2132717594612474016) · Unclear · X · Ishansharma7390 · `SD-051`
+
+**Customer or public side · 1**
+
+- [Migrate a show and end the old subscription](https://x.com/MSFMorahan/status/2132712850993131785) · Reported done · X · MSFMorahan · `SD-070`
+
+Wanted · [Check a correction in a publication’s CMS](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+51+%C2%B7+Information)
+
+[↑ Directory](#directory) · [O*NET directory](https://www.onetonline.org/find/industry?i=51)
+
+<a name="industry-52"></a>
+
+## 52 · Finance and Insurance
+
+**Practice or simulation · 3**
+
+- [▶ Check that the chart in a local market page actually loads](https://www.youtube.com/watch?v=TYDvIBzKsSs&t=287s) · Partial · YouTube · Globalcobots AI · `SD-315`
+- [▶ Draw lines on a TradingView chart by voice](https://www.youtube.com/watch?v=0Wa6txiaHvY&t=74s) · Reported done · YouTube · 旁白君 AI 实验室 · `SD-210`
+- [▶ Prepare a mock acquisition analysis](https://x.com/murphy_rj/status/2132701306456285299) · Reported done · X · murphy\_rj · `SD-050`
+
+Wanted · [Register a claim and flag missing documents](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+52+%C2%B7+Finance+and+Insurance)
+
+[↑ Directory](#directory) · [O*NET directory](https://www.onetonline.org/find/industry?i=52)
+
+<a name="industry-53"></a>
+
+## 53 · Real Estate and Rental and Leasing
+
+**Work or provider side · 3**
+
+- [▶ Check whether seller research kept running](https://www.youtube.com/watch?v=y3-hv8zXMJg&t=676s) · Blocked · YouTube · 不動産会社のためのAI活用TV · `SD-243`
+- [▶ Rank nearby agencies and mark the map](https://www.youtube.com/watch?v=y3-hv8zXMJg&t=491s) · Reported done · YouTube · 不動産会社のためのAI活用TV · `SD-242`
+- [▶ Filter three days of new listings in Hakata](https://www.youtube.com/watch?v=y3-hv8zXMJg&t=331s) · Partial · YouTube · 不動産会社のためのAI活用TV · `SD-241`
+
+**Customer or public side · 1**
+
+- [▶ Compare a rental quote with the checkout total](https://www.youtube.com/watch?v=MBM7soMfkBs&t=1251s) · Reported done · YouTube · AI with Amit · `SD-314`
+
+**Practice or simulation · 1**
+
+- [▶ Switch between mock sites and finish a viewing inquiry](https://x.com/usutaku_channel/status/2132627904240755132) · Reported done · X · usutaku\_channel · `SD-346`
+
+Wanted · [Compare a listing against a lease](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+53+%C2%B7+Real+Estate+and+Rental+and+Leasing)
+
+[↑ Directory](#directory) · [O*NET directory](https://www.onetonline.org/find/industry?i=53)
+
+<a name="industry-54"></a>
+
+## 54 · Professional, Scientific, and Technical Services
+
+**Work or provider side · 1**
+
+- [▶ Review a PCB and share the findings](https://www.bilibili.com/video/BV1pzUczLEYN) · Partial · Bilibili · CY-CHENYUE · `SD-194`
+
+**Practice or simulation · 5**
+
+- [▶ Ask for a price range and watch counties drop off a map](https://x.com/kyle_e_walker/status/2132592022380745062) · Reported done · X · kyle\_e\_walker · `SD-410`
+- [▶ Co-design a biped on a call](https://x.com/kevinjosethomas/status/2132670350932545668) · Partial · X · kevinjosethomas · `SD-255`
+- [▶ Find an ADP bill and check the four entries against $782](https://www.youtube.com/watch?v=mbeRalPfjo8) · Reported done · YouTube · Hector Garcia CPA · `SD-247`
+- [▶ Simulate an image sensor pixel array](https://www.bilibili.com/video/BV1eLUAzzEhj) · Reported done · Bilibili · 6霉硬币CUJOH · `SD-191`
+- [▶ Point to a flagged payment in an audit](https://x.com/lindenxma/status/2132727866882466001) · Reported done · X · lindenxma · `SD-130`
+
+Wanted · [Reconcile an invoice with the client’s brief](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+54+%C2%B7+Professional%2C+Scientific%2C+and+Technical+Services)
+
+[↑ Directory](#directory) · [O*NET directory](https://www.onetonline.org/find/industry?i=54)
+
+<a name="industry-55"></a>
+
+## 55 · Management of Companies and Enterprises
+
+No records yet.
+
+Wanted · [Compare reports across subsidiary companies](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+55+%C2%B7+Management+of+Companies+and+Enterprises)
+
+[↑ Directory](#directory) · [O*NET directory](https://www.onetonline.org/find/industry?i=55)
+
+<a name="industry-56"></a>
+
+## 56 · Administrative and Support Services
+
+**Practice or simulation · 1**
+
+- [▶ Compare hotel and flight confirmations on a mock site](https://x.com/usutaku_channel/status/2132627904240755132) · Reported done · X · usutaku\_channel · `SD-415`
+
+Wanted · [Resolve a support ticket and log the outcome](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+56+%C2%B7+Administrative+and+Support+Services)
+
+[↑ Directory](#directory) · [O*NET directory](https://www.onetonline.org/find/industry?i=56)
+
+<a name="industry-61"></a>
+
+## 61 · Educational Services
+
+**Work or provider side · 2**
+
+- [▶ Adapt a school commute lesson for three age groups](https://x.com/lnest_p/status/2132653494448631857) · Reported done · X · lnest\_p · `SD-412`
+- [Check a course archive before sending it](https://note.com/samurai_worker/n/n3826b1752ac3) · Reported done · note · 森本 洋平 · `SD-121`
+
+**Practice or simulation · 1**
+
+- [▶ Build a page where a student can explore a tree](https://x.com/arsh_goyal/status/2132847106742460514) · Reported done · X · arsh\_goyal · `SD-318`
+
+Wanted · [Adapt a lesson and review a student’s revision](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+61+%C2%B7+Educational+Services)
+
+[↑ Directory](#directory) · [O*NET directory](https://www.onetonline.org/find/industry?i=61)
+
+<a name="industry-62"></a>
+
+## 62 · Health Care and Social Assistance
+
+**Customer or public side · 2**
+
+- [Try booking a dental visit through Zocdoc](https://www.axios.com/2026/12/15/openai-skydive-review-future-computing) · Unclear · Axios · Ina Fried · `SD-378`
+- [Shortlist nursery photos with a parent](https://note.com/trknhr/n/n4529e6d250ce) · Partial · note · trknhr · `SD-301`
+
+Wanted · [Reschedule a clinic appointment from the staff side](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+62+%C2%B7+Health+Care+and+Social+Assistance)
+
+[↑ Directory](#directory) · [O*NET directory](https://www.onetonline.org/find/industry?i=62)
+
+<a name="industry-71"></a>
+
+## 71 · Arts, Entertainment, and Recreation
+
+**Work or provider side · 1**
+
+- [▶ Share a DJ set with Skydive](https://x.com/_julianschiavo/status/2132605618137727013) · Reported done · X · \_julianschiavo · `SD-127`
+
+**Customer or public side · 1**
+
+- [Navigate an opera house seating plan](https://x.com/FlorianGallwitz/status/2132606146938913227) · Reported done · X · FlorianGallwitz · `SD-291`
+
+**Practice or simulation · 1**
+
+- [▶ Recover when the middle seat disappears](https://www.youtube.com/watch?v=m5YPCq76aUQ&t=65s) · Reported done · YouTube · AGIラボ · `SD-238`
+
+Wanted · [Reassign seats from the venue’s box office](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+71+%C2%B7+Arts%2C+Entertainment%2C+and+Recreation)
+
+[↑ Directory](#directory) · [O*NET directory](https://www.onetonline.org/find/industry?i=71)
+
+<a name="industry-72"></a>
+
+## 72 · Accommodation and Food Services
+
+**Customer or public side · 3**
+
+- [Compare reviews and order ramen](https://x.com/timmakalinao/status/2132631295104565295) · Reported done · X · timmakalinao · `SD-431`
+- [▶ Find a meal under ₹300 and check the total](https://x.com/arsh_goyal/status/2132847106742460514) · Reported done · X · arsh\_goyal · `SD-323`
+- [Report a wrong food order to a human support agent](https://www.reddit.com/r/OpenAI/comments/1yl6idp/comment/19u5mn5o59on5/) · Reported done · Reddit · britjumper · `SD-287`
+
+**Practice or simulation · 1**
+
+- [▶ Follow a simulated sushi order from basket to delivery map](https://x.com/usutaku_channel/status/2132627904240755132) · Reported done · X · usutaku\_channel · `SD-416`
+
+Wanted · [Update a kitchen ticket after a diner changes an order](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+72+%C2%B7+Accommodation+and+Food+Services)
+
+[↑ Directory](#directory) · [O*NET directory](https://www.onetonline.org/find/industry?i=72)
+
+<a name="industry-81"></a>
+
+## 81 · Other Services (Except Public Administration)
+
+**Work or provider side · 1**
+
+- [Teach a recurring sermon editing routine](https://www.reddit.com/r/OpenAI/comments/1yl6idp/comment/19u5vu8zvj1mo/) · Partial · Reddit · Firebirdflame · `SD-285`
+
+Wanted · [Update a repair ticket after service](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+81+%C2%B7+Other+Services+%28Except+Public+Administration%29)
+
+[↑ Directory](#directory) · [O*NET directory](https://www.onetonline.org/find/industry?i=81)
+
+<a name="industry-93"></a>
+
+## 93 · Government
+
+**Customer or public side · 3**
+
+- [▶ Stop at the applicant’s confirmation step](https://www.youtube.com/watch?v=MBM7soMfkBs&t=28s) · Partial · YouTube · AI with Amit · `SD-312`
+- [▶ Circle two daily highs in a dense weather table](https://www.youtube.com/watch?v=JoQ96MHe6tA&t=86s) · Reported done · YouTube · inforkus · fla · `SD-244`
+- [▶ Put a year of CPI figures into Excel](https://www.youtube.com/watch?v=w_qSAdzX8Xw&t=711s) · Reported done · YouTube · NiceKate AI · `SD-213`
+
+Wanted · [Check a public application for missing fields](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+93+%C2%B7+Government)
+
+[↑ Directory](#directory) · [O*NET directory](https://www.onetonline.org/find/industry?i=93)
+
+Adapted from the [O*NET® 31.1 Database](https://www.onetcenter.org/database.html) by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA), under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). O*NET® is a trademark of USDOL/ETA. We selected, translated and linked tasks to cases. USDOL/ETA has not approved, endorsed or tested these changes. [Sources and version](data/onet/README.md)

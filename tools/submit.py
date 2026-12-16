@@ -1,0 +1,177 @@
+"""Review a new case without reserving an SD number or editing generated pages."""
+
+import argparse
+from copy import deepcopy
+import json
+import re
+import sys
+from pathlib import Path
+
+if __package__:
+    from . import render, work
+else:
+    import render
+    import work
+
+ROOT = Path(__file__).resolve().parents[1]
+INBOX = ROOT / "submissions"
+
+
+def draft():
+    return {
+        "category": "", "topic": "", "apps": "", "status": "unknown",
+        "en": {"title": "", "summary": ""},
+        "zh": {"title": "", "summary": ""},
+        "source": {"platform": "", "credit": "", "date": "", "url": ""},
+    }
+
+
+def path_for(slug):
+    work.require(work.SLUG.fullmatch(slug), "Use lowercase words joined by hyphens")
+    path = INBOX / (slug + ".json")
+    work.require(not INBOX.is_symlink() and not path.is_symlink(), "Use a regular submission file")
+    return path
+
+
+def find_sources(records, url):
+    key = render.source_key(url)
+    return [i for i, item in records.items() if render.source_key(item["source"]["url"]) == key]
+
+
+def attach(videos, records, code, video):
+    if video is None:
+        return
+    work.require(isinstance(video, dict), "video must be an object")
+    start = video.pop("start", 0)
+    work.require(type(start) is int and start >= 0, "Start must be a nonnegative whole second")
+    record = records[code]
+    source = record["source"]
+    if "of" in video:
+        parent = video.pop("of")
+        work.require(not video and parent in videos, "Use only of and start for an existing recording")
+        anchor = records[parent]["source"]
+        work.require(source["url"] == render.video_url(parent, records, videos),
+                     "Use the original recording URL for a chapter")
+        if "session" in anchor:
+            source.setdefault("session", anchor["session"])
+        media = videos[parent]
+        work.require("embedded" not in media, "Use a maintainer review for shared embedded clips")
+        chapters = media.setdefault("chapters", {parent: 0})
+        chapters[code] = start
+        media["chapters"] = dict(sorted(chapters.items(), key=lambda p: p[1]))
+    else:
+        work.require("seconds" in video and set(video) <= {"seconds", "timing", "attachment", "embedded"},
+                     "New videos need seconds. Use of for existing recordings")
+        if source["platform"] in {"YouTube", "Bilibili"} or start:
+            video["chapters"] = {code: start}
+        videos[code] = video
+
+
+def stage(records, videos, proposals):
+    """Validate a batch without modifying the records supplied by the caller."""
+    records = dict(records)
+    videos = deepcopy(videos)
+    serial = max((int(code[3:]) for code in records), default=0)
+    added = {}
+    for slug, raw in proposals.items():
+        item = deepcopy(raw)
+        work.require(isinstance(item, dict) and "id" not in item, f"{slug} must omit id")
+        media = item.pop("video", None)
+        reason = item.pop("distinct", "")
+        matches = find_sources(records, item["source"]["url"])
+        if matches:
+            hint = ", ".join(matches)
+            work.require(work.plain(reason) and any(code in reason for code in matches),
+                         f"{slug} shares a source with {hint}. Explain the different task in distinct "
+                         "and cite the closest existing ID")
+        serial += 1
+        code = f"SD-{serial:03d}"
+        records[code] = {"id": code, **item}
+        attach(videos, records, code, media)
+        added[slug] = code
+    render.validate_records(records.values())
+    render.validate_videos(records, videos)
+    return records, videos, added
+
+
+def commit_files(paths, old, records, videos, added, output):
+    """Write only validated changes. Keep proposals until all outputs are saved."""
+    for name, contents in old.items():
+        path = ROOT / name
+        work.require(path.is_file() and path.read_text(encoding="utf-8") == contents,
+                     f"Regenerate {name} before accepting a submission")
+    cases = ROOT / "data/cases.jsonl"
+    body = cases.read_text(encoding="utf-8")
+    work.require(body.endswith("\n"), "Missing newline in cases.jsonl")
+    for code in added.values():
+        body += json.dumps(records[code], ensure_ascii=False) + "\n"
+    writes = {
+        cases: body,
+        ROOT / "data/videos.json": json.dumps(videos, ensure_ascii=False, indent=2) + "\n",
+        **{ROOT / name: text for name, text in output.items() if old[name] != text},
+    }
+    for path in writes:
+        work.require(not path.is_symlink(), f"Refusing to replace symlink {path}")
+    for path, text in writes.items():
+        if path.read_text(encoding="utf-8") != text:
+            path.write_text(text, encoding="utf-8")
+    for path in paths:
+        path.unlink()
+
+
+def main(argv=None):
+    parser = argparse.ArgumentParser(description=__doc__)
+    sub = parser.add_subparsers(dest="command", required=True)
+    sub.add_parser("new", help="Create a single ID-free submission").add_argument("slug")
+    sub.add_parser("find", help="Find existing tasks by URL or text").add_argument("query")
+    sub.add_parser("check", help="Validate all pending submissions without writing")
+    sub.add_parser("accept", help="Apply reviewed submissions locally").add_argument("slugs", nargs="+")
+    args = parser.parse_args(argv)
+    if args.command == "new":
+        path = path_for(args.slug)
+        INBOX.mkdir(exist_ok=True)
+        with path.open("x", encoding="utf-8") as stream:
+            stream.write(json.dumps(draft(), ensure_ascii=False, indent=2) + "\n")
+        print(path.relative_to(ROOT))
+        return
+    records = render.load()
+    videos = render.load_videos(records)
+    if args.command == "find":
+        query = args.query
+        if query.startswith(("https://", "http://")):
+            ids = find_sources(records, query)
+        else:
+            ids = [code for code, r in records.items()
+                   if query.casefold() in json.dumps(r, ensure_ascii=False).casefold()]
+        for code in ids:
+            item = records[code]
+            print(code, item["en"]["title"], "·", item["zh"]["title"], "·", item["source"]["url"])
+        print(f"{len(ids)} matching cases")
+        return
+    if args.command == "accept":
+        work.require(len(set(args.slugs)) == len(args.slugs), "Repeated submission slug")
+        paths = [path_for(s) for s in args.slugs]
+    else:
+        paths = sorted(INBOX.glob("*.json"))
+    proposals = {}
+    for path in paths:
+        work.require(path == path_for(path.stem), f"Bad submission path {path}")
+        proposals[path.stem] = work.read_json(path)
+    if not proposals:
+        print("No pending submissions")
+        return
+    staged, media, added = stage(records, videos, proposals)
+    reading = render.load_reading()
+    output = render.pages(staged, media, reading)
+    if args.command == "accept":
+        commit_files(paths, render.pages(records, videos, reading), staged, media, added, output)
+    for slug, code in added.items():
+        print(f"{slug} → {code} · {staged[code]['en']['title']}")
+    print("Review git diff before committing" if args.command == "accept" else "Preview only. IDs are provisional")
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except (ValueError, KeyError, TypeError, OSError, AttributeError) as exc:
+        sys.exit(f"Submission error: {exc}")

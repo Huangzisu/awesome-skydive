@@ -1,6 +1,6 @@
 # Skydive on video
 
-[← All cases](README.md) · [Browse by app](APPS.md) · [Reading list](READING.md) · [简体中文](VIDEOS.zh-CN.md)
+[Occupations](OCCUPATIONS.md) · [Industries](INDUSTRIES.md) · [← All cases](README.md) · [Browse by app](APPS.md) · [Reading list](READING.md) · [简体中文](VIDEOS.zh-CN.md)
 
 **210 original videos** / [🤖 Robotics · 10](#robotics) / [YouTube · 65](#youtube) / [Bilibili · 22](#bilibili) / [Other X shorts · 54](#short) / [Longer X clips · 56](#long) / [In articles · 3](#embedded)
 
@@ -52,7 +52,7 @@ YouTube and Bilibili links include chapter times where available. X links open t
 
 <a name="robotics"></a>
 
-## 🤖 Robotics & Embodied AI · 10
+## Robotics & Embodied AI · 10
 
 [All robot cases and outcomes](README.md#robotics)
 
@@ -442,28 +442,28 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 | Length | Video and creator |
 |---:|---|
-| 6:26 | [▶ 0:06 Miss a hand signal and ask for a repeat on the desktop](https://www.bilibili.com/video/BV167UuzaEHN?t=6) · `SD-398`<br>[▶ 0:35 Ask for a bicycle, then hurry the drawing along](https://www.bilibili.com/video/BV167UuzaEHN?t=35) · `SD-399`<br>*Token杰-自然智群* · [Live monitoring](README.md#live) · [Design and diagrams](README.md#design) |
+| 6:26 | [▶ 0:06 Miss a hand signal and ask for a repeat on the desktop](https://www.bilibili.com/video/BV167UuzaEHN?t=6) · `SD-398`<br>[▶ 0:35 Ask for a bicycle, then hurry the drawing along](https://www.bilibili.com/video/BV167UuzaEHN?t=35) · `SD-399`<br>*Token杰-自然智群* · [Live interaction](README.md#live) · [Engineering and fabrication](README.md#engineering) |
 | 7:46 | [▶ 1:32 Put a screenshot of a product page into an email](https://www.bilibili.com/video/BV1HDUTzwE7p?t=92) · `SD-271`<br>[▶ 4:17 Turn a week of weather into an annotated PDF](https://www.bilibili.com/video/BV1HDUTzwE7p?t=257) · `SD-272`<br>*Rico的AI搞钱指南* · [Office and communication](README.md#office) · [Data analysis](README.md#data) |
 | 34:08 | [▶ Move a screen recording into Jianying](https://www.bilibili.com/video/BV1pQUTzaE8E) · `SD-459`<br>*WisdomScience* · [Audio and video](README.md#media) |
-| 2:52 | [▶ Work through a vehicle digital twin’s startup sequence](https://www.bilibili.com/video/BV1MZUMzjE6V) · `SD-294`<br>*搞车的曼巴* · [Development and testing](README.md#development) |
-| 1:40 | [▶ Find a creator’s video and try to reproduce a segment](https://www.bilibili.com/video/BV1etUuzREV4) · `SD-278`<br>*冶承w* · [Research and verification](README.md#research) |
+| 2:52 | [▶ Work through a vehicle digital twin’s startup sequence](https://www.bilibili.com/video/BV1MZUMzjE6V) · `SD-294`<br>*搞车的曼巴* · [Engineering and fabrication](README.md#engineering) |
+| 1:40 | [▶ Find a creator’s video and try to reproduce a segment](https://www.bilibili.com/video/BV1etUuzREV4) · `SD-278`<br>*冶承w* · [Search and verification](README.md#research) |
 | 2:01 | [▶ Score and edit a replay around the mood of the match](https://www.bilibili.com/video/BV1TrUTzuExK) · `SD-277`<br>*AtomsBits* · [Audio and video](README.md#media) |
-| 3:29 | [▶ Finish a placement match despite missed pickups](https://www.bilibili.com/video/BV1AxUKz8E4u) · `SD-276`<br>*重华Soren* · [Games and spatial control](README.md#games) |
+| 3:29 | [▶ Finish a placement match despite missed pickups](https://www.bilibili.com/video/BV1AxUKz8E4u) · `SD-276`<br>*重华Soren* · [Games and controls](README.md#games) |
 | 2:31 | [▶ Hand a usage-tracking feature to Codex](https://www.bilibili.com/video/BV1vWUTzSEdb) · `SD-275`<br>*程序员阿江-Relakkes* · [Development and testing](README.md#development) |
-| 9:47 | [▶ 1:30 Search for a character with live directions](https://www.bilibili.com/video/BV1UiUTzrELX?p=1&t=90) · `SD-274`<br>*xuhao3e8* · [Games and spatial control](README.md#games) |
-| 1:24 | [▶ Compare a recorded snap with a spoken command](https://www.bilibili.com/video/BV1YnUAzKEi6) · `SD-273`<br>*AI拯救打工人-开源版* · [Live monitoring](README.md#live) |
+| 9:47 | [▶ 1:30 Search for a character with live directions](https://www.bilibili.com/video/BV1UiUTzrELX?p=1&t=90) · `SD-274`<br>*xuhao3e8* · [Games and controls](README.md#games) |
+| 1:24 | [▶ Compare a recorded snap with a spoken command](https://www.bilibili.com/video/BV1YnUAzKEi6) · `SD-273`<br>*AI拯救打工人-开源版* · [Live interaction](README.md#live) |
 | 4:38 | [▶ Match a payment screenshot to an invoice](https://www.bilibili.com/video/BV1cVUuzKEjZ) · `SD-270`<br>*问问黑哥* · [Office and communication](README.md#office) |
-| 1:14 | [▶ Clear a Wuthering Waves event and edit the clip](https://www.bilibili.com/video/BV1LFUKz7EHk) · `SD-198`<br>*飞行雪绒回来了* · [Games and spatial control](README.md#games) |
-| 11:19 | [▶ Play a match of Mahjong Soul](https://www.bilibili.com/video/BV1EDUNzWEkC) · `SD-197`<br>*LuckyOrz轩皥* · [Games and spatial control](README.md#games) |
-| 5:23 | [▶ Run daily chores in Zenless Zone Zero by voice](https://www.bilibili.com/video/BV12dUPzcEdm) · `SD-196`<br>*蕾哈娜* · [Games and spatial control](README.md#games) |
-| 3:53 | [▶ Model a pet cat from a photo](https://www.bilibili.com/video/BV1GdUczeEYm) · `SD-195`<br>*酒念你么* · [Design and diagrams](README.md#design) |
-| 2:37 | [▶ Review a PCB and share the findings](https://www.bilibili.com/video/BV1pzUczLEYN) · `SD-194`<br>*CY-CHENYUE* · [Development and testing](README.md#development) |
-| 16:30 | [▶ Play a mobile autobattler through iPhone Mirroring](https://www.bilibili.com/video/BV15FUKz7EZs) · `SD-193`<br>*DK弥彦* · [Games and spatial control](README.md#games) |
-| 10:31 | [▶ Fly an FPV drone around two peaks](https://www.bilibili.com/video/BV1AAUNz4E2s) · `SD-192`<br>*FPVSIM* · [Games and spatial control](README.md#games) |
-| 3:49 | [▶ Simulate an image sensor pixel array](https://www.bilibili.com/video/BV1eLUAzzEhj) · `SD-191`<br>*6霉硬币CUJOH* · [Design and diagrams](README.md#design) |
-| 16:15 | [▶ Run Blue Archive dailies](https://www.bilibili.com/video/BV1xqUNzAEUB) · `SD-190`<br>*超绝最可爱白蓝酱* · [Games and spatial control](README.md#games) |
-| 39:35 | [▶ Clear Slay the Spire on Ascension 2](https://www.bilibili.com/video/BV1s6UNzcECN) · `SD-189`<br>*nnzbw* · [Games and spatial control](README.md#games) |
-| 15:10 | [▶ Play an hour of Civilization VI](https://www.bilibili.com/video/BV1zGUNzJEBG) · `SD-188`<br>*Osc7* · [Games and spatial control](README.md#games) |
+| 1:14 | [▶ Clear a Wuthering Waves event and edit the clip](https://www.bilibili.com/video/BV1LFUKz7EHk) · `SD-198`<br>*飞行雪绒回来了* · [Games and controls](README.md#games) |
+| 11:19 | [▶ Play a match of Mahjong Soul](https://www.bilibili.com/video/BV1EDUNzWEkC) · `SD-197`<br>*LuckyOrz轩皥* · [Games and controls](README.md#games) |
+| 5:23 | [▶ Run daily chores in Zenless Zone Zero by voice](https://www.bilibili.com/video/BV12dUPzcEdm) · `SD-196`<br>*蕾哈娜* · [Games and controls](README.md#games) |
+| 3:53 | [▶ Model a pet cat from a photo](https://www.bilibili.com/video/BV1GdUczeEYm) · `SD-195`<br>*酒念你么* · [Design and illustration](README.md#design) |
+| 2:37 | [▶ Review a PCB and share the findings](https://www.bilibili.com/video/BV1pzUczLEYN) · `SD-194`<br>*CY-CHENYUE* · [Engineering and fabrication](README.md#engineering) |
+| 16:30 | [▶ Play a mobile autobattler through iPhone Mirroring](https://www.bilibili.com/video/BV15FUKz7EZs) · `SD-193`<br>*DK弥彦* · [Games and controls](README.md#games) |
+| 10:31 | [▶ Fly an FPV drone around two peaks](https://www.bilibili.com/video/BV1AAUNz4E2s) · `SD-192`<br>*FPVSIM* · [Games and controls](README.md#games) |
+| 3:49 | [▶ Simulate an image sensor pixel array](https://www.bilibili.com/video/BV1eLUAzzEhj) · `SD-191`<br>*6霉硬币CUJOH* · [Engineering and fabrication](README.md#engineering) |
+| 16:15 | [▶ Run Blue Archive dailies](https://www.bilibili.com/video/BV1xqUNzAEUB) · `SD-190`<br>*超绝最可爱白蓝酱* · [Games and controls](README.md#games) |
+| 39:35 | [▶ Clear Slay the Spire on Ascension 2](https://www.bilibili.com/video/BV1s6UNzcECN) · `SD-189`<br>*nnzbw* · [Games and controls](README.md#games) |
+| 15:10 | [▶ Play an hour of Civilization VI](https://www.bilibili.com/video/BV1zGUNzJEBG) · `SD-188`<br>*Osc7* · [Games and controls](README.md#games) |
 
 <a name="embedded"></a>
 
@@ -472,8 +472,8 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 | Length | Video and creator |
 |---:|---|
 | 0:19 | [▶ Take turns at the controls for the same pivot table](https://ai-data-base.com/archives/165339)<br>*AIDB編集部* · `SD-360` · [On-screen guidance](README.md#guidance) |
-| 0:40 | [▶ Ask for a direct link when the shared file is missing](https://prettycreativecompany.substack.com/p/chatgpt-now-drives-your-computer)<br>*Shane · Pretty Creative Company* · `SD-453` · [Research and verification](README.md#research) |
-| 1:30 | [▶ Find the last difference with help from the player](https://gall.dcinside.com/mgallery/board/view/?id=ai_utilize&no=248167)<br>*Beatz* · Clip 2 · `SD-455` · [Games and spatial control](README.md#games) |
+| 0:40 | [▶ Ask for a direct link when the shared file is missing](https://prettycreativecompany.substack.com/p/chatgpt-now-drives-your-computer)<br>*Shane · Pretty Creative Company* · `SD-453` · [Search and verification](README.md#research) |
+| 1:30 | [▶ Find the last difference with help from the player](https://gall.dcinside.com/mgallery/board/view/?id=ai_utilize&no=248167)<br>*Beatz* · Clip 2 · `SD-455` · [Games and controls](README.md#games) |
 
 <a name="short"></a>
 
@@ -481,57 +481,57 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 | Length | Video and creator |
 |---:|---|
-| 0:07 | [▶ Search for diamonds](https://x.com/EthanClinick/status/2132602105131311249)<br>*EthanClinick* · `SD-076` · [Games and spatial control](README.md#games) |
+| 0:07 | [▶ Search for diamonds](https://x.com/EthanClinick/status/2132602105131311249)<br>*EthanClinick* · `SD-076` · [Games and controls](README.md#games) |
 | 0:11 | [▶ Sketch three paths through a test error](https://x.com/Atsushi07311/status/2132688399241036231)<br>*Atsushi07311* · `SD-374` · [Development and testing](README.md#development) |
-| 0:15 | [▶ Read a launch discussion before writing](https://x.com/dhruvprad/status/2132737772356243653)<br>*dhruvprad* · `SD-044` · [Research and verification](README.md#research) |
-| 0:15 | [▶ Co-design a biped on a call](https://x.com/kevinjosethomas/status/2132670350932545668)<br>*kevinjosethomas* · `SD-255` · [Design and diagrams](README.md#design) |
-| 0:17 | [▶ Sort model icons by feel](https://x.com/Angaisb_/status/2132649080178233367)<br>*Angaisb\_* · `SD-145` · [Design and diagrams](README.md#design) |
+| 0:15 | [▶ Read a launch discussion before writing](https://x.com/dhruvprad/status/2132737772356243653)<br>*dhruvprad* · `SD-044` · [Search and verification](README.md#research) |
+| 0:15 | [▶ Co-design a biped on a call](https://x.com/kevinjosethomas/status/2132670350932545668)<br>*kevinjosethomas* · `SD-255` · [Engineering and fabrication](README.md#engineering) |
+| 0:17 | [▶ Sort model icons by feel](https://x.com/Angaisb_/status/2132649080178233367)<br>*Angaisb\_* · `SD-145` · [Design and illustration](README.md#design) |
 | 0:19 | [▶ One verified file. Why does Export show zero?](https://x.com/coopernusbaum/status/2132695508145590569)<br>*coopernusbaum* · `SD-054` · [Development and testing](README.md#development) |
-| 0:21 | [▶ Guess as a sketch develops](https://x.com/altryne/status/2132623125582164135)<br>*altryne* · `SD-073` · [Games and spatial control](README.md#games) |
+| 0:21 | [▶ Guess as a sketch develops](https://x.com/altryne/status/2132623125582164135)<br>*altryne* · `SD-073` · [Games and controls](README.md#games) |
 | 0:22 | [▶ Inspect a mobile site through iPhone Mirroring](https://x.com/vanveluwen/status/2132731455478563033)<br>*vanveluwen* · `SD-258` · [Development and testing](README.md#development) |
 | 0:24 | [▶ Turn a comparison into a video](https://x.com/ytaro_re/status/2132637634711421017)<br>*ytaro\_re* · `SD-028` · [Audio and video](README.md#media) |
-| 0:26 | [▶ Mark three types of callout on a two-page engineering drawing](https://x.com/shin1_0308/status/2132829740931449000)<br>*shin1\_0308* · `SD-396` · [Design and diagrams](README.md#design) |
-| 0:27 | [▶ Follow a playful request on a call](https://x.com/altryne/status/2132623147262472317)<br>*altryne* · `SD-146` · [Live monitoring](README.md#live) |
-| 0:28 | [▶ See how the agent solves a Sudoku](https://x.com/a_uselis/status/2132728311348330811)<br>*a\_uselis* · `SD-137` · [Games and spatial control](README.md#games) |
-| 0:30 | [▶ Rework the expression in a portrait](https://x.com/pathikghugare/status/2132732674460815730)<br>*pathikghugare* · `SD-019` · [Design and diagrams](README.md#design) |
-| 0:30 | [▶ Find four files in a trick task](https://x.com/xixi122098/status/2132656397666103351)<br>*xixi122098* · `SD-042` · [Research and verification](README.md#research) |
-| 0:30 | [▶ Beatbox into the mic and watch a speaker take shape](https://x.com/DaichiBeatboxer/status/2132806569326936331)<br>*DaichiBeatboxer* · `SD-424` · [Live monitoring](README.md#live) |
+| 0:26 | [▶ Mark three types of callout on a two-page engineering drawing](https://x.com/shin1_0308/status/2132829740931449000)<br>*shin1\_0308* · `SD-396` · [Engineering and fabrication](README.md#engineering) |
+| 0:27 | [▶ Follow a playful request on a call](https://x.com/altryne/status/2132623147262472317)<br>*altryne* · `SD-146` · [Live interaction](README.md#live) |
+| 0:28 | [▶ See how the agent solves a Sudoku](https://x.com/a_uselis/status/2132728311348330811)<br>*a\_uselis* · `SD-137` · [Games and controls](README.md#games) |
+| 0:30 | [▶ Rework the expression in a portrait](https://x.com/pathikghugare/status/2132732674460815730)<br>*pathikghugare* · `SD-019` · [Design and illustration](README.md#design) |
+| 0:30 | [▶ Find four files in a trick task](https://x.com/xixi122098/status/2132656397666103351)<br>*xixi122098* · `SD-042` · [Search and verification](README.md#research) |
+| 0:30 | [▶ Beatbox into the mic and watch a speaker take shape](https://x.com/DaichiBeatboxer/status/2132806569326936331)<br>*DaichiBeatboxer* · `SD-424` · [Live interaction](README.md#live) |
 | 0:30 | [▶ Make a travel montage from iPhone log footage](https://x.com/toecheese/status/2132756397737853277)<br>*toecheese* · `SD-429` · [Audio and video](README.md#media) |
-| 0:30 | [▶ Put out a lava fire with two hearts left](https://x.com/ValsAI/status/2132620448202637597)<br>*ValsAI* · `SD-448` · [Games and spatial control](README.md#games) |
+| 0:30 | [▶ Put out a lava fire with two hearts left](https://x.com/ValsAI/status/2132620448202637597)<br>*ValsAI* · `SD-448` · [Games and controls](README.md#games) |
 | 0:31 | [▶ Use recent views to pick the next topic](https://x.com/Ishansharma7390/status/2132717594612474016)<br>*Ishansharma7390* · `SD-051` · [Data analysis](README.md#data) |
 | 0:31 | [▶ Put five messaging apps in one iPhone folder](https://x.com/heystefan_/status/2132701670610215242)<br>*heystefan\_* · `SD-355` · [Desktop workflows](README.md#desktop) |
 | 0:31 | [▶ Send a reply through the Mac’s Live Speech panel](https://x.com/_simonsmith/status/2132816781387653522)<br>*\_simonsmith* · `SD-356` · [On-screen guidance](README.md#guidance) |
-| 0:33 | [▶ Play chess with silent speech input](https://x.com/ashayathalye/status/2132665799538299304)<br>*ashayathalye* · `SD-257` · [Games and spatial control](README.md#games) |
-| 0:34 | [▶ Find the owl without a filename clue](https://x.com/shunchi_uu/status/2132685267614204087)<br>*shunchi\_uu* · `SD-422` · [Research and verification](README.md#research) |
-| 0:35 | [▶ Answer a viewer aloud](https://x.com/altryne/status/2132623132573958642)<br>*altryne* · `SD-003` · [Live monitoring](README.md#live) |
+| 0:33 | [▶ Play chess with silent speech input](https://x.com/ashayathalye/status/2132665799538299304)<br>*ashayathalye* · `SD-257` · [Games and controls](README.md#games) |
+| 0:34 | [▶ Find the owl without a filename clue](https://x.com/shunchi_uu/status/2132685267614204087)<br>*shunchi\_uu* · `SD-422` · [Search and verification](README.md#research) |
+| 0:35 | [▶ Answer a viewer aloud](https://x.com/altryne/status/2132623132573958642)<br>*altryne* · `SD-003` · [Live interaction](README.md#live) |
 | 0:35 | [▶ Change tempo mid-song](https://x.com/altryne/status/2132623118292443409)<br>*altryne* · `SD-027` · [Audio and video](README.md#media) |
-| 0:35 | [▶ Retry a channel search when the first name matches the wrong results](https://x.com/EeeeMOJapan/status/2132686459346010431)<br>*EeeeMOJapan* · `SD-423` · [Research and verification](README.md#research) |
-| 0:36 | [▶ Play the agent through an endgame](https://x.com/rhonin/status/2132625655229739243)<br>*rhonin* · `SD-143` · [Games and spatial control](README.md#games) |
+| 0:35 | [▶ Retry a channel search when the first name matches the wrong results](https://x.com/EeeeMOJapan/status/2132686459346010431)<br>*EeeeMOJapan* · `SD-423` · [Search and verification](README.md#research) |
+| 0:36 | [▶ Play the agent through an endgame](https://x.com/rhonin/status/2132625655229739243)<br>*rhonin* · `SD-143` · [Games and controls](README.md#games) |
 | 0:36 | [▶ Read a march from sheet music and play part of it](https://x.com/mustafaergisi/status/2132645539233824996)<br>*mustafaergisi* · `SD-324` · [Audio and video](README.md#media) |
 | 0:37 | [▶ Fit a model to sample data in a browser](https://x.com/jonas_eschmann/status/2132588702560117086)<br>*jonas\_eschmann* · `SD-250` · [Data analysis](README.md#data) |
-| 0:38 | [▶ Point along with a narration](https://x.com/altryne/status/2132623139884654826)<br>*altryne* · `SD-002` · [Live monitoring](README.md#live) |
-| 0:40 | [▶ Rig a mechanical scorpion](https://x.com/emmanuel_2m/status/2132738801915105691)<br>*emmanuel\_2m* · `SD-017` · [Design and diagrams](README.md#design) |
+| 0:38 | [▶ Point along with a narration](https://x.com/altryne/status/2132623139884654826)<br>*altryne* · `SD-002` · [Live interaction](README.md#live) |
+| 0:40 | [▶ Rig a mechanical scorpion](https://x.com/emmanuel_2m/status/2132738801915105691)<br>*emmanuel\_2m* · `SD-017` · [Design and illustration](README.md#design) |
 | 0:42 | [▶ Carry suggestions into a GitHub edit](https://x.com/mustafaergisi/status/2132631802858856933)<br>*mustafaergisi* · `SD-134` · [Development and testing](README.md#development) |
-| 0:42 | [▶ Draft a message to someone else’s live Skydive session](https://x.com/argofowl/status/2132587383703117961)<br>*argofowl* · `SD-327` · [Live monitoring](README.md#live) |
-| 0:44 | [▶ Restart a puzzle and mark ruled-out cells](https://x.com/watakushi_ame/status/2132628930507280860)<br>*watakushi\_ame* · `SD-124` · [Games and spatial control](README.md#games) |
-| 0:45 | [▶ Tag a speaker's filler words](https://x.com/altryne/status/2132623111292145728)<br>*altryne* · `SD-001` · [Live monitoring](README.md#live) |
+| 0:42 | [▶ Draft a message to someone else’s live Skydive session](https://x.com/argofowl/status/2132587383703117961)<br>*argofowl* · `SD-327` · [Live interaction](README.md#live) |
+| 0:44 | [▶ Restart a puzzle and mark ruled-out cells](https://x.com/watakushi_ame/status/2132628930507280860)<br>*watakushi\_ame* · `SD-124` · [Games and controls](README.md#games) |
+| 0:45 | [▶ Tag a speaker's filler words](https://x.com/altryne/status/2132623111292145728)<br>*altryne* · `SD-001` · [Live interaction](README.md#live) |
 | 0:46 | [▶ Revise a trip booklet on the fly](https://x.com/Yuka_23_www/status/2132740468375253465)<br>*Yuka\_23\_www* · `SD-036` · [Office and communication](README.md#office) |
 | 0:48 | [▶ Turn minutes into follow-up work](https://x.com/shota7180/status/2132650935478628674)<br>*shota7180* · `SD-029` · [Office and communication](README.md#office) |
-| 0:48 | [▶ Mix a live stream with a microphone](https://x.com/OnlyTerp/status/2132732334587662343)<br>*OnlyTerp* · `SD-131` · [Live monitoring](README.md#live) |
-| 0:48 | [▶ Take turns in a Japanese word game played entirely in pictures](https://x.com/mihilopps/status/2132843167657664845)<br>*mihilopps* · `SD-414` · [Live monitoring](README.md#live) |
+| 0:48 | [▶ Mix a live stream with a microphone](https://x.com/OnlyTerp/status/2132732334587662343)<br>*OnlyTerp* · `SD-131` · [Live interaction](README.md#live) |
+| 0:48 | [▶ Take turns in a Japanese word game played entirely in pictures](https://x.com/mihilopps/status/2132843167657664845)<br>*mihilopps* · `SD-414` · [Live interaction](README.md#live) |
 | 0:49 | [▶ Learn how gradients work](https://x.com/helloitsaustin/status/2132560653336670636)<br>*helloitsaustin* · `SD-008` · [On-screen guidance](README.md#guidance) |
 | 0:50 | [▶ Turn an app walkthrough into a build brief](https://x.com/nicbstme/status/2132679570008760400)<br>*nicbstme* · `SD-133` · [Development and testing](README.md#development) |
 | 0:52 | [▶ Playtest both sides of a strategy game](https://x.com/turtleand_world/status/2132714985482530882)<br>*turtleand\_world* · `SD-057` · [Development and testing](README.md#development) |
 | 0:52 | [▶ Lay down a kick and enter notes in a piano roll](https://x.com/stefan_rem/status/2132625650066641139)<br>*stefan\_rem* · `SD-373` · [Audio and video](README.md#media) |
 | 0:53 | [▶ Cut B-roll into an existing project](https://x.com/Ishansharma7390/status/2132717848091132293)<br>*Ishansharma7390* · `SD-021` · [Audio and video](README.md#media) |
 | 0:53 | [▶ Adapt a school commute lesson for three age groups](https://x.com/lnest_p/status/2132653494448631857)<br>*lnest\_p* · Clip 1 · `SD-412` · [Audio and video](README.md#media) |
-| 0:54 | [▶ 0:06 Knock over a tower Skydive just built in the living room](https://x.com/h4nkdog/status/2132846356817485995) · `SD-417`<br>[▶ 0:22 Play one chessboard with clicks on one side and pinches on the other](https://x.com/h4nkdog/status/2132846356817485995) · `SD-418`<br>[▶ 0:39 Place virtual decorations on a real tree](https://x.com/h4nkdog/status/2132846356817485995) · `SD-419`<br>*h4nkdog* · [Live monitoring](README.md#live) · [Games and spatial control](README.md#games) |
+| 0:54 | [▶ 0:06 Knock over a tower Skydive just built in the living room](https://x.com/h4nkdog/status/2132846356817485995) · `SD-417`<br>[▶ 0:22 Play one chessboard with clicks on one side and pinches on the other](https://x.com/h4nkdog/status/2132846356817485995) · `SD-418`<br>[▶ 0:39 Place virtual decorations on a real tree](https://x.com/h4nkdog/status/2132846356817485995) · `SD-419`<br>*h4nkdog* · [Live interaction](README.md#live) · [Games and controls](README.md#games) |
 | 0:55 | [▶ Enter expenses](https://x.com/posi_posi8/status/2132684845482655897)<br>*posi\_posi8* · `SD-035` · [Office and communication](README.md#office) |
 | 0:58 | [▶ Read on-screen replies aloud](https://x.com/BenjaminBadejo/status/2132640651036512478)<br>*BenjaminBadejo* · `SD-140` · [On-screen guidance](README.md#guidance) |
-| 0:58 | [▶ 0:09 Compare hotel and flight confirmations on a mock site](https://x.com/usutaku_channel/status/2132627904240755132) · `SD-415`<br>[▶ 0:20 Follow a simulated sushi order from basket to delivery map](https://x.com/usutaku_channel/status/2132627904240755132) · `SD-416`<br>[▶ 0:50 Switch between mock sites and finish a viewing inquiry](https://x.com/usutaku_channel/status/2132627904240755132) · `SD-346`<br>*usutaku\_channel* · [Research and verification](README.md#research) · [Office and communication](README.md#office) |
-| 0:58 | [▶ Preserve the return arrow when redrawing a rough flowchart](https://x.com/tonari_ai_memo/status/2132768359217315925)<br>*tonari\_ai\_memo* · `SD-366` · [Design and diagrams](README.md#design) |
-| 0:59 | [▶ Find the third most recent upload](https://x.com/tyfarrago/status/2132698257834803685)<br>*tyfarrago* · `SD-048` · [Research and verification](README.md#research) |
-| 0:59 | [▶ Watch which tools the agent chooses](https://x.com/altryne/status/2132623104543424826)<br>*altryne* · `SD-071` · [Games and spatial control](README.md#games) |
+| 0:58 | [▶ 0:09 Compare hotel and flight confirmations on a mock site](https://x.com/usutaku_channel/status/2132627904240755132) · `SD-415`<br>[▶ 0:20 Follow a simulated sushi order from basket to delivery map](https://x.com/usutaku_channel/status/2132627904240755132) · `SD-416`<br>[▶ 0:50 Switch between mock sites and finish a viewing inquiry](https://x.com/usutaku_channel/status/2132627904240755132) · `SD-346`<br>*usutaku\_channel* · [Search and verification](README.md#research) · [Shopping and booking](README.md#services) |
+| 0:58 | [▶ Preserve the return arrow when redrawing a rough flowchart](https://x.com/tonari_ai_memo/status/2132768359217315925)<br>*tonari\_ai\_memo* · `SD-366` · [Design and illustration](README.md#design) |
+| 0:59 | [▶ Find the third most recent upload](https://x.com/tyfarrago/status/2132698257834803685)<br>*tyfarrago* · `SD-048` · [Search and verification](README.md#research) |
+| 0:59 | [▶ Watch which tools the agent chooses](https://x.com/altryne/status/2132623104543424826)<br>*altryne* · `SD-071` · [Games and controls](README.md#games) |
 | 0:59 | [▶ Change the guitar style mid-song](https://x.com/daniel_mac8/status/2132631545164755007)<br>*daniel\_mac8* · `SD-256` · [Audio and video](README.md#media) |
 | 0:59 | [▶ Find a rakugo channel and inspect the age breakdown](https://x.com/aiclass_g2/status/2132649927335665822)<br>*aiclass\_g2* · `SD-347` · [Data analysis](README.md#data) |
 | 0:59 | [▶ All 41 unit tests passed. Where is the Stop button?](https://x.com/VaibhavSisinty/status/2132872081692098583)<br>*VaibhavSisinty* · `SD-420` · [Development and testing](README.md#development) |
@@ -540,7 +540,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 ## X · longer demos by task
 
-### [Live monitoring](README.md#live)
+### [Live interaction](README.md#live)
 
 | Length | Video and creator |
 |---:|---|
@@ -555,11 +555,44 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 |---:|---|
 | 1:42 | [▶ Mark key price levels by voice](https://x.com/manan_0308/status/2132683311378247786)<br>*manan\_0308* · `SD-010` |
 
-### [Design and diagrams](README.md#design)
+### [Search and verification](README.md#research)
 
 | Length | Video and creator |
 |---:|---|
-| 1:04 | [▶ Prepare a customer’s image for a round crystal ornament](https://x.com/cybrgalaxy/status/2132882874785251557)<br>*cybrgalaxy* · `SD-421` |
+| 1:28 | [▶ Collect design examples while looking after a child](https://x.com/yuzunose/status/2132805228193796438)<br>*yuzunose* · `SD-427` |
+| 1:54 | [▶ Scan four front pages, then follow one story across three outlets](https://x.com/fdaudens/status/2132574771564929112)<br>*fdaudens* · `SD-411` |
+| 2:20 | [▶ Turn a five-day hike into an elevation chart inside a reply](https://x.com/OpenAI/status/2132557293476823050)<br>*OpenAI* · `SD-433` |
+| 2:24 | [▶ Switch research topics on a virtual display](https://x.com/AntoineRSX/status/2132675972021592140)<br>*AntoineRSX* · `SD-260` |
+| 2:45 | [▶ 1:19 Point back to the paragraph behind a news summary](https://x.com/OnlyTerp/status/2132650535106789568) · `SD-329`<br>[▶ 1:48 Trace a feature in a nebula image, then sketch an explanation](https://x.com/OnlyTerp/status/2132650535106789568) · `SD-330`<br>*OnlyTerp* |
+| 2:53 | [▶ Pick one link from two days of Slack messages](https://x.com/danshipper/status/2132552072709206345)<br>*danshipper* · `SD-245` |
+
+### [Shopping and booking](README.md#services)
+
+| Length | Video and creator |
+|---:|---|
+| 1:10 | [▶ Try booking a train from Madrid to Seville](https://x.com/DotCSV/status/2132616647961985437)<br>*DotCSV* · `SD-269` |
+
+### [Office and communication](README.md#office)
+
+| Length | Video and creator |
+|---:|---|
+| 1:00 | [▶ Make a six-page guide to the tool itself](https://x.com/ario/status/2132622350202122562)<br>*ario* · `SD-263` |
+| 5:23 | [▶ Review unfinished tickets in place](https://x.com/theaaron/status/2132700600861417835)<br>*theaaron* · `SD-261` |
+| 5:56 | [▶ Turn an Antigravity guide into a notebook source](https://x.com/omercoskun_tech/status/2132593884941181094)<br>*omercoskun\_tech* · `SD-462` |
+
+### [Data analysis](README.md#data)
+
+| Length | Video and creator |
+|---:|---|
+| 1:00 | [▶ Point to a flagged payment in an audit](https://x.com/lindenxma/status/2132727866882466001)<br>*lindenxma* · `SD-130` |
+| 4:30 | [▶ Ask for a price range and watch counties drop off a map](https://x.com/kyle_e_walker/status/2132592022380745062)<br>*kyle\_e\_walker* · `SD-410` |
+| 4:42 | [▶ Check the gross profit on a construction dashboard](https://x.com/shotaro_hara/status/2132676220924154015)<br>*shotaro\_hara* · `SD-049` |
+| 7:12 | [▶ Prepare a mock acquisition analysis](https://x.com/murphy_rj/status/2132701306456285299)<br>*murphy\_rj* · `SD-050` |
+
+### [Design and illustration](README.md#design)
+
+| Length | Video and creator |
+|---:|---|
 | 1:19 | [▶ Turn short acknowledgments into a set of chat stickers](https://x.com/take_pla/status/2132846611525247461)<br>*take\_pla* · `SD-444` |
 | 1:20 | [▶ Correct the color of a cat mid-edit](https://x.com/CarolMonroe/status/2132719276532412538)<br>*CarolMonroe* · `SD-128` |
 | 1:41 | [▶ Did it draw the portrait or just copy it?](https://x.com/maddiedreese/status/2132590953244627331)<br>*maddiedreese* · `SD-454` |
@@ -570,6 +603,12 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 | 4:15 | [▶ Swap photos and copy in an App Store mockup](https://x.com/helloitsaustin/status/2132560434498834496)<br>*helloitsaustin* · `SD-259` |
 | 4:23 | [▶ Take a photo through a publishing workflow](https://x.com/kajikent/status/2132665504099876877)<br>*kajikent* · `SD-018` |
 | 4:52 | [▶ Catch a clipped letter after enlarging only part of a headline](https://x.com/shinoko0000/status/2132775461696811310)<br>*shinoko0000* · `SD-365` |
+
+### [Engineering and fabrication](README.md#engineering)
+
+| Length | Video and creator |
+|---:|---|
+| 1:04 | [▶ Prepare a customer’s image for a round crystal ornament](https://x.com/cybrgalaxy/status/2132882874785251557)<br>*cybrgalaxy* · `SD-421` |
 
 ### [Audio and video](README.md#media)
 
@@ -585,34 +624,6 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 | 4:08 | [▶ Script and cut a vertical fitness clip](https://x.com/greybtc/status/2132756191449338010)<br>*greybtc* · `SD-292` |
 | 13:59 | [▶ Build a beat without touching the piano roll](https://x.com/jadenarthurgray/status/2132615112842436676)<br>*jadenarthurgray* · `SD-136` |
 
-### [Office and communication](README.md#office)
-
-| Length | Video and creator |
-|---:|---|
-| 1:00 | [▶ Make a six-page guide to the tool itself](https://x.com/ario/status/2132622350202122562)<br>*ario* · `SD-263` |
-| 5:23 | [▶ Review unfinished tickets in place](https://x.com/theaaron/status/2132700600861417835)<br>*theaaron* · `SD-261` |
-| 5:56 | [▶ Turn an Antigravity guide into a notebook source](https://x.com/omercoskun_tech/status/2132593884941181094)<br>*omercoskun\_tech* · `SD-462` |
-
-### [Research and verification](README.md#research)
-
-| Length | Video and creator |
-|---:|---|
-| 1:28 | [▶ Collect design examples while looking after a child](https://x.com/yuzunose/status/2132805228193796438)<br>*yuzunose* · `SD-427` |
-| 1:54 | [▶ Scan four front pages, then follow one story across three outlets](https://x.com/fdaudens/status/2132574771564929112)<br>*fdaudens* · `SD-411` |
-| 2:20 | [▶ Turn a five-day hike into an elevation chart inside a reply](https://x.com/OpenAI/status/2132557293476823050)<br>*OpenAI* · `SD-433` |
-| 2:24 | [▶ Switch research topics on a virtual display](https://x.com/AntoineRSX/status/2132675972021592140)<br>*AntoineRSX* · `SD-260` |
-| 2:45 | [▶ 1:19 Point back to the paragraph behind a news summary](https://x.com/OnlyTerp/status/2132650535106789568) · `SD-329`<br>[▶ 1:48 Trace a feature in a nebula image, then sketch an explanation](https://x.com/OnlyTerp/status/2132650535106789568) · `SD-330`<br>*OnlyTerp* |
-| 2:53 | [▶ Pick one link from two days of Slack messages](https://x.com/danshipper/status/2132552072709206345)<br>*danshipper* · `SD-245` |
-
-### [Data analysis](README.md#data)
-
-| Length | Video and creator |
-|---:|---|
-| 1:00 | [▶ Point to a flagged payment in an audit](https://x.com/lindenxma/status/2132727866882466001)<br>*lindenxma* · `SD-130` |
-| 4:30 | [▶ Ask for a price range and watch counties drop off a map](https://x.com/kyle_e_walker/status/2132592022380745062)<br>*kyle\_e\_walker* · `SD-410` |
-| 4:42 | [▶ Check the gross profit on a construction dashboard](https://x.com/shotaro_hara/status/2132676220924154015)<br>*shotaro\_hara* · `SD-049` |
-| 7:12 | [▶ Prepare a mock acquisition analysis](https://x.com/murphy_rj/status/2132701306456285299)<br>*murphy\_rj* · `SD-050` |
-
 ### [Development and testing](README.md#development)
 
 | Length | Video and creator |
@@ -627,13 +638,12 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 | Length | Video and creator |
 |---:|---|
 | 1:07 | [▶ Organize a folder while the user watches](https://x.com/mustafaergisi/status/2132601841338790333)<br>*mustafaergisi* · `SD-141` |
-| 1:10 | [▶ Try booking a train from Madrid to Seville](https://x.com/DotCSV/status/2132616647961985437)<br>*DotCSV* · `SD-269` |
 | 1:13 | [▶ Arrange Chrome pages in four corners](https://x.com/arsh_goyal/status/2132713996927271325)<br>*arsh\_goyal* · `SD-123` |
 | 1:30 | [▶ Which screen got the file-sorting explanation?](https://x.com/reach_vb/status/2132561200055787682)<br>*reach\_vb* · `SD-348` |
 | 1:32 | [▶ Switch games on a mirrored Android phone after a browser error](https://x.com/riku720720/status/2132655185625563298)<br>*riku720720* · `SD-425` |
 | 2:37 | [▶ Talk to a Mac from an iPhone](https://x.com/rileybrown/status/2132711970751082558)<br>*rileybrown* · `SD-139` |
 
-### [Games and spatial control](README.md#games)
+### [Games and controls](README.md#games)
 
 | Length | Video and creator |
 |---:|---|

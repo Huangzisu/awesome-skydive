@@ -2,28 +2,22 @@
 
 import argparse
 import datetime
-import json
 import re
 from collections import Counter
 from html import escape
 from itertools import zip_longest
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.parse import parse_qs, urlparse
+
+if __package__:
+    from . import work
+else:
+    import work
 
 ROOT = Path(__file__).resolve().parents[1]
-TOPICS = {
-    "live": ("Live monitoring", "实时跟随"),
-    "robotics": ("🤖 Robotics & Embodied AI", "🤖 机器人与具身智能"),
-    "guidance": ("On-screen guidance", "指点与教学"),
-    "design": ("Design and diagrams", "设计与制图"),
-    "media": ("Audio and video", "音视频制作"),
-    "office": ("Office and communication", "办公与通信"),
-    "research": ("Research and verification", "检索与核对"),
-    "data": ("Data analysis", "数据与分析"),
-    "development": ("Development and testing", "开发与测试"),
-    "desktop": ("Desktop workflows", "桌面操作"),
-    "games": ("Games and spatial control", "游戏与操控"),
-}
+CATEGORIES = work.load_topics()
+TOPICS = {key: (v["en"], v["zh"]) for key, v in CATEGORIES.items()}
+CROSSWALK = work.Crosswalk()
 ENVIRONMENTS = {
     "hardware": ("Real robots", "真机"),
     "simulation": ("Simulation", "仿真"),
@@ -36,43 +30,83 @@ OUTCOMES = {
 }
 
 
-def require(condition, message):
-    if not condition:
-        raise ValueError(message)
+require = work.require
+
+
+def normalize_title(title):
+    return re.sub(r"[\W_]+", "", title.casefold())
+
+
+def source_key(url):
+    """Compare native IDs across mirrors, tracking parameters and time links."""
+    u = urlparse(url)
+    host = (u.hostname or "").lower().removeprefix("www.")
+    if host in {"x.com", "twitter.com", "mobile.twitter.com"}:
+        match = re.search(r"/status/(\d+)", u.path)
+        if match:
+            return "x:" + match[1]
+    if host in {"youtube.com", "m.youtube.com", "youtu.be"}:
+        video = parse_qs(u.query).get("v", [u.path.rstrip("/").split("/")[-1]])[0]
+        return "yt:" + video
+    if host == "bilibili.com":
+        return "bili:" + u.path.strip("/") + ":" + parse_qs(u.query).get("p", ["1"])[0]
+    if host in {"reddit.com", "old.reddit.com"}:
+        path = u.path.strip("/").split("/")
+        if "comments" in path:
+            path = path[path.index("comments") + 1:]
+            if len(path) >= 3:
+                return "reddit:" + path[0] + ":" + path[-1]
+    query = [(k, v) for k, v in parse_qs(u.query).items()
+             if not k.startswith("utm_") and k not in {"fbclid", "gclid"}]
+    return host + u.path.rstrip("/") + str(sorted(query))
 
 
 def load():
+    lines = (ROOT / "data/cases.jsonl").read_text(encoding="utf-8").splitlines()
+    return validate_records([work.parse(line) for line in lines])
+
+
+def validate_records(items):
     records = {}
     seen = set()
-    for i, line in enumerate((ROOT / "data/cases.jsonl").read_text(encoding="utf-8").splitlines(), 1):
-        item = json.loads(line)
-        fields = {"id", "category", "apps", "status", "en", "zh", "source"}
+    for i, item in enumerate(items, 1):
+        fields = {"id", "category", "topic", "apps", "status", "en", "zh", "source"}
+        if "work" in item:
+            fields.add("work")
+            CROSSWALK.validate(item["work"], item["id"])
         if item.get("category") == "robotics":
             fields.add("environment")
             require(item.get("environment") in ENVIRONMENTS, f"Robot environment on line {i}")
         require(set(item) == fields, f"Fields on line {i}")
         code = item["id"]
-        require(re.fullmatch(r"SD-[0-9]{3,}", code) and code not in records, f"Invalid or repeated ID {code}")
+        require(re.fullmatch(r"SD-[0-9]{3,}", code) and code not in records
+                and int(code[3:]) > 0 and code == f"SD-{int(code[3:]):03d}",
+                f"Invalid or repeated ID {code}")
         require(item["category"] in TOPICS and item["status"] in OUTCOMES, code)
+        require(item["topic"] in CATEGORIES[item["category"]]["topics"],
+                f"Unknown topic {item['topic']} in {item['category']} for {code}")
         s = item["source"]
         require(set(s) - {"session"} == {"url", "date", "platform", "credit"}, code)
-        datetime.date.fromisoformat(s["date"])
+        require(datetime.date.fromisoformat(s["date"]).isoformat() == s["date"], f"Use YYYY-MM-DD for {code}")
         u = urlparse(s["url"])
         require(u.scheme == "https" and u.hostname and not u.username and not u.password, code)
         require(
             u.hostname not in {"localhost", "127.0.0.1", "::1"} and not re.search(r"[\s<>\\()]", s["url"]),
             code,
         )
+        require(video_platform(s["url"]) in ("Blog", s["platform"]), f"Check source platform for {code}")
         if s["platform"] == "X":
-            require(u.hostname == "x.com" and re.fullmatch(r"/[A-Za-z0-9_]+/status/[0-9]+", u.path), code)
+            require(u.hostname == "x.com" and not u.query and not u.fragment
+                    and re.fullmatch(r"/[A-Za-z0-9_]+/status/[0-9]+", u.path), code)
             require(s["credit"].lower() == "@" + u.path.split("/")[1].lower(), code)
         for lang in ["zh", "en"]:
             require(set(item[lang]) == {"title", "summary"}, code)
         for v in [item["apps"], *item["en"].values(), *item["zh"].values(), *s.values()]:
-            require(isinstance(v, str) and v.strip() and not re.search(r"[\r\n<>|]", v), code)
-        key = (s["url"], item["en"]["title"].casefold())
-        require(key not in seen, f"Duplicate {code}")
-        seen.add(key)
+            require(work.plain(v) and "](" not in v and "![" not in v, f"Use plain text for {code}")
+        for lang in ("en", "zh"):
+            key = (source_key(s["url"]), lang, normalize_title(item[lang]["title"]))
+            require(key not in seen, f"Duplicate source and {lang} title for {code}")
+            seen.add(key)
         records[code] = item
     return records
 
@@ -242,7 +276,9 @@ LEADS = {
     "live": ("SD-417", "SD-450", "SD-414", "SD-334"),
     "robotics": ("SD-226", "SD-228", "SD-229", "SD-078"),
     "guidance": ("SD-330", "SD-356"),
-    "design": ("SD-454", "SD-421", "SD-128"),
+    "design": ("SD-454", "SD-128"),
+    "services": ("SD-381", "SD-238"),
+    "engineering": ("SD-194", "SD-199", "SD-421"),
     "media": ("SD-127", "SD-344"),
     "office": ("SD-104", "SD-029"),
     "research": ("SD-422", "SD-411", "SD-248"),
@@ -335,7 +371,10 @@ def source_group(r):
 
 
 def load_videos(records):
-    videos = json.loads((ROOT / "data/videos.json").read_text(encoding="utf-8"))
+    return validate_videos(records, work.read_json(ROOT / "data/videos.json"))
+
+
+def validate_videos(records, videos):
     seen = set()
     covered = set()
     for code, media in videos.items():
@@ -349,7 +388,7 @@ def load_videos(records):
         if "embedded" in media:
             require(set(media) <= {"seconds", "embedded", "attachment"} and media["embedded"] is True, code)
             source = records[code]["source"]
-            require(source["platform"] in {"Blog", "Substack", "DC Inside"} and video_platform(url) == "Blog", code)
+            require(video_platform(url) == "Blog" and source["platform"] not in {"X", "YouTube", "Bilibili"}, code)
         elif yt or bili:
             require("chapters" in media and "attachment" not in media, code)
             require(("url" in media) == ("credit" in media), code)
@@ -392,6 +431,7 @@ def load_videos(records):
         key, _ = clip_for(code, videos)
         require(key not in featured and "poster" in videos.get(key, {}), f"Check featured video for {code}")
         featured.add(key)
+    require(set(LEADS) == set(TOPICS), "Check category leads")
     for cat, codes in LEADS.items():
         require(len(set(codes)) == len(codes) and all(records[c]["category"] == cat for c in codes), cat)
     for code, (en, zh, url) in FOLLOWUPS.items():
@@ -599,6 +639,33 @@ def grouped_apps(records):
     return result
 
 
+def work_nav(cn):
+    if cn:
+        return "[按职业](OCCUPATIONS.zh-CN.md) · [按行业](INDUSTRIES.zh-CN.md)"
+    return "[Occupations](OCCUPATIONS.md) · [Industries](INDUSTRIES.md)"
+
+
+def work_index(records, videos, cn, industry):
+    lang = "zh" if cn else "en"
+    n = int(cn)
+
+    def entry(code):
+        r = records[code]
+        link = r["source"]["url"]
+        key, t = clip_for(code, videos)
+        tag = ""
+        if key in videos:
+            url = video_url(key, records, videos)
+            if url == link:
+                link = watch(url, t)
+                tag = "▶ "
+        env = ENVIRONMENTS[r["environment"]][n] + " · " if "environment" in r else ""
+        return (f"{env}[{tag}{r[lang]['title']}]({link}) · {OUTCOMES[r['status']][n]} · "
+                f"{byline(r)} · `{code}`")
+
+    return CROSSWALK.codes(records).directory(cn, industry, entry)
+
+
 def app_index(records, videos, cn, reading):
     n = int(cn)
     lang = "zh" if cn else "en"
@@ -629,7 +696,7 @@ def app_index(records, videos, cn, reading):
     out = [
         '<a name="directory"></a>', "",
         p("# Skydive by app", "# 按应用找 Skydive 案例"), "",
-        p("[← All cases](README.md) · [Videos](VIDEOS.md) · [简体中文](APPS.zh-CN.md)",
+        work_nav(cn) + " · " + p("[← All cases](README.md) · [Videos](VIDEOS.md) · [简体中文](APPS.zh-CN.md)",
           "[← 全部案例](README.zh-CN.md) · [视频](VIDEOS.zh-CN.md) · [English](APPS.md)"), "",
         p(f"**{len(apps)} apps and interfaces · {len(unique)} distinct tasks**",
           f"**{len(apps)} 个应用与界面 · {len(unique)} 项不同任务**"), "",
@@ -665,7 +732,8 @@ def render(records, videos, cn, reading):
     def p(en, zh):
         return zh if cn else en
 
-    issue = "https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml"
+    issue = work.ISSUE
+    coverage = CROSSWALK.codes(records)
 
     def case_link(r):
         code = r["id"]
@@ -698,16 +766,17 @@ def render(records, videos, cn, reading):
         "# ![Awesome Skydive](assets/awesome-skydive.svg)",
         "",
         p("[简体中文](README.zh-CN.md)", "[English](README.md)")
-        + p(" · **[Browse by app](APPS.md)**", " · **[按应用查找](APPS.zh-CN.md)**")
+        + p(" · **[Occupations](OCCUPATIONS.md)** · **[Industries](INDUSTRIES.md)** · [Tasks](#topics) · [Apps](APPS.md)",
+            " · **[按职业](OCCUPATIONS.zh-CN.md)** · **[按行业](INDUSTRIES.zh-CN.md)** · [按任务](#topics) · [按应用](APPS.zh-CN.md)")
         + " · "
         + p("[Submit a case]", "[提交案例]")
         + f"({issue}) · "
         + p("[Get the data]", "[数据]")
-        + "(data/cases.jsonl)",
+        + "(data/cases.jsonl)" + p(" · [Contribute](CONTRIBUTING.md)", " · [贡献指南](CONTRIBUTING.zh-CN.md)"),
         "",
         p(
-            "A community collection of [OpenAI Skydive](https://openai.com/index/meet-skydive/) use cases, demos and firsthand reports.",
-            "[OpenAI Skydive](https://openai.com/index/meet-skydive/) 社区案例库，收录用户实测、原始演示和英文博客。",
+            "Community examples of [OpenAI Skydive](https://openai.com/index/meet-skydive/). Follow the original demos and firsthand accounts to see what people tried, where they stepped in and how it ended.",
+            "[OpenAI Skydive](https://openai.com/index/meet-skydive/) 社区案例库。跟着原始演示和一手记录，看大家尝试了什么、何时接手、最后发生了什么。",
         ),
         "",
         p(
@@ -723,6 +792,7 @@ def render(records, videos, cn, reading):
             f"[实时互动](#realtime) · [和早期 CUA 有什么不同](#cua) · [三个瞬间]({index}#moments) · [视频索引]({index})　↗ 直达 YouTube 章节",
         ),
         "",
+        *coverage.families_with_links(cn),
         *realtime_demos(records, videos, cn),
         p(
             f"**[▶ Watch the guess change]({records['SD-073']['source']['url']})**　At 0:08 it types *wine glass*. A few strokes later it tries *hourglass*. At 0:12 the game accepts it.",
@@ -769,7 +839,10 @@ def render(records, videos, cn, reading):
         "",
         p("## Browse by task", "## 按任务浏览"),
         "",
-        "| " + p("Interact and create | Research and control", "互动与创作 | 研究与操作") + " |",
+        p(f"Every case has one primary task. Browse {len(TOPICS)} groups and {sum(len(v['topics']) for v in CATEGORIES.values())} subtopics, or [find a job or industry](#work).",
+          f"每个案例只归入一个主要任务。共 {len(TOPICS)} 组、{sum(len(v['topics']) for v in CATEGORIES.values())} 个细分主题。也可[按职业或行业找](#work)。"),
+        "",
+        "| " + p("Interaction and daily work | Design, engineering and controls", "互动与日常任务 | 创作、工程与操作") + " |",
         "|---|---|",
     ]
     keys = list(TOPICS)
@@ -809,17 +882,18 @@ def render(records, videos, cn, reading):
                 continue
             if env:
                 out += [f"### {ENVIRONMENTS[env][n]} · {len(group)}", ""]
-            ordered = group if env else reversed(group)
-            rest = [r for r in ordered if r["id"] not in leads]
-            out.extend(line(records[k]) for k in leads if records[k].get("environment") == env)
-            if env and len(rest) <= 2:
-                out.extend(line(r) for r in rest)
-            else:
-                text = p(f"Explore {len(rest)} more cases", f"展开其余 {len(rest)} 个案例")
-                out += ["", "<details>", f"<summary><strong>{text}</strong></summary>", ""]
-                out.extend(line(r) for r in rest)
-                out += ["", "</details>"]
-            out.append("")
+            spotlight = [records[k] for k in leads if records[k].get("environment") == env]
+            out.extend(line(r) for r in spotlight)
+            if spotlight:
+                out.append("")
+            for slug, labels in CATEGORIES[cat]["topics"].items():
+                subset = [r for r in reversed(group) if r["topic"] == slug and r["id"] not in leads]
+                if not subset:
+                    continue
+                text = f"{labels[n]} · {len(subset)}"
+                out += ["<details>", f"<summary><strong>{escape(text)}</strong></summary>", ""]
+                out.extend(line(r) for r in subset)
+                out += ["", "</details>", ""]
         video_section = "#robotics" if cat == "robotics" else ""
         out += [
             p("[↑ Categories]", "[↑ 返回分类]")
@@ -854,12 +928,12 @@ def render(records, videos, cn, reading):
         "",
         p(
             f"[Share a case]({issue}) with the source and the outcome, or [send a pull request](CONTRIBUTING.md). Failed attempts and corrections are especially useful.",
-            f"欢迎[提交案例]({issue})或[发起 Pull Request](CONTRIBUTING.md)。请附公开来源与实际结果，尤其欢迎失败案例和勘误。",
+            f"欢迎[提交案例]({issue})或[发起 Pull Request](CONTRIBUTING.zh-CN.md)。请附公开来源与实际结果，尤其欢迎失败案例和勘误。",
         ),
         "",
         p(
-            "Independent community project, unaffiliated with OpenAI. The [MIT license](LICENSE) covers original code and editorial material. Linked posts and media belong to their authors.",
-            "本项目由社区独立维护，与 OpenAI 无隶属关系。[MIT 许可证](LICENSE)适用于仓库内的原创代码和编辑内容。外链原帖与媒体归原作者所有。",
+            "Independent community project, unaffiliated with OpenAI. The [MIT license](LICENSE) covers original code and editorial material. Linked posts and media belong to their authors. [O*NET data credits and CC BY 4.0](data/onet/README.md).",
+            "本项目由社区独立维护，与 OpenAI 无隶属关系。[MIT 许可证](LICENSE)适用于仓库内的原创代码和编辑内容。外链原帖与媒体归原作者所有。[O*NET 数据署名与 CC BY 4.0 许可](data/onet/README.md)。",
         ),
         "",
     ]
@@ -888,7 +962,7 @@ def video_index(records, videos, cn, reading):
     out = [
         p("# Skydive on video", "# Skydive 视频索引"),
         "",
-        p(
+        work_nav(cn) + " · " + p(
             "[← All cases](README.md) · [Browse by app](APPS.md) · [Reading list](READING.md) · [简体中文](VIDEOS.zh-CN.md)",
             "[← 返回案例库](README.zh-CN.md) · [按应用查找](APPS.zh-CN.md) · [英文阅读](READING.zh-CN.md) · [English](VIDEOS.md)",
         ),
@@ -1017,7 +1091,7 @@ def video_index(records, videos, cn, reading):
 
 
 def load_reading():
-    items = json.loads((ROOT / "data/reading.json").read_text(encoding="utf-8"))
+    items = work.read_json(ROOT / "data/reading.json")
     seen = set()
     for r in items:
         url = r["url"]
@@ -1045,9 +1119,9 @@ def reading_index(records, videos, cn, reading):
     out = [
         "# Skydive 英文阅读" if cn else "# Reading about Skydive",
         "",
-        "[← 案例库](README.zh-CN.md) · [按应用查找](APPS.zh-CN.md) · [视频](VIDEOS.zh-CN.md) · [English](READING.md)"
+        work_nav(cn) + " · [← 案例库](README.zh-CN.md) · [按应用查找](APPS.zh-CN.md) · [视频](VIDEOS.zh-CN.md) · [English](READING.md)"
         if cn
-        else "[← All cases](README.md) · [Browse by app](APPS.md) · [Videos](VIDEOS.md) · [简体中文](READING.zh-CN.md)",
+        else work_nav(cn) + " · [← All cases](README.md) · [Browse by app](APPS.md) · [Videos](VIDEOS.md) · [简体中文](READING.zh-CN.md)",
         "",
         f"**{len(reading)} 篇英文原文**。下方标题概括各篇看点。多家媒体可能报道了同一场演示，分析文章和未实测的教程不计入案例数。"
         if cn
@@ -1075,24 +1149,50 @@ def reading_index(records, videos, cn, reading):
     return "\n".join(out)
 
 
+def topic_guide():
+    out = ["# Task categories · 任务分类", "",
+           "[Contribute](../CONTRIBUTING.md) · [贡献指南](../CONTRIBUTING.zh-CN.md)", "",
+           "Choose one category and a topic from the same row group. "
+           "Job and industry labels are optional. 选一个主类和该类内的细分主题。职业、行业标签可选。", ""]
+    for cat, spec in CATEGORIES.items():
+        out += [f"## {spec['en']} · {spec['zh']}", "",
+                f"`category` → `{cat}`", "", spec["guide"]["en"], "", spec["guide"]["zh"], "",
+                "| `topic` | English | 中文 |", "|---|---|---|"]
+        for key, (en, zh) in spec["topics"].items():
+            out.append(f"| `{key}` | {en} | {zh} |")
+        out.append("")
+    return "\n".join(out)
+
+
+def pages(records, videos, reading):
+    output = {"data/TOPICS.md": topic_guide()}
+    for suffix, cn in [(".md", False), (".zh-CN.md", True)]:
+        for prefix, renderer in [("README", render), ("VIDEOS", video_index),
+                                 ("READING", reading_index), ("APPS", app_index)]:
+            output[prefix + suffix] = renderer(records, videos, cn, reading)
+        for prefix, industry in [("OCCUPATIONS", False), ("INDUSTRIES", True)]:
+            output[prefix + suffix] = work_index(records, videos, cn, industry)
+    return output
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--check", action="store_true", help="Fail if the checked-in reading lists are stale")
+    parser.add_argument("--check", action="store_true", help="Fail on stale generated pages")
     args = parser.parse_args()
     records = load()
     videos = load_videos(records)
     reading = load_reading()
-    for prefix, renderer in [("README", render), ("VIDEOS", video_index), ("READING", reading_index), ("APPS", app_index)]:
-        for suffix, cn in [(".md", False), (".zh-CN.md", True)]:
-            path = ROOT / (prefix + suffix)
-            output = renderer(records, videos, cn, reading)
-            if args.check:
-                require(
-                    output == path.read_text(encoding="utf-8"),
-                    f"Run python3 tools/render.py to update {path.name}",
-                )
-            else:
-                path.write_text(output, encoding="utf-8")
+    for name, output in pages(records, videos, reading).items():
+        path = ROOT / name
+        if args.check:
+            require(path.is_file() and output == path.read_text(encoding="utf-8"),
+                    f"Run python3 tools/render.py to update {name}")
+        else:
+            path.write_text(output, encoding="utf-8")
+    stats = CROSSWALK.codes(records)
+    print(f"{stats.direct_families} job families with direct matches · "
+          f"{stats.direct_roles} occupations · {len(stats.tasks)} tasks · "
+          f"{stats.work_sectors} industries with work-side cases")
     print(f"{len(records)} cases · {len(videos)} videos · {len(PICKS) + len(ROBOT_PICKS)} featured · {len(reading)} reads")
 
 

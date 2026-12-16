@@ -2,7 +2,7 @@
 
 # 按应用找 Skydive 案例
 
-[← 全部案例](README.zh-CN.md) · [视频](VIDEOS.zh-CN.md) · [English](APPS.md)
+[按职业](OCCUPATIONS.zh-CN.md) · [按行业](INDUSTRIES.zh-CN.md) · [← 全部案例](README.zh-CN.md) · [视频](VIDEOS.zh-CN.md) · [English](APPS.md)
 
 **273 个应用与界面 · 376 项不同任务**
 

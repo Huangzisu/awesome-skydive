@@ -1,0 +1,28 @@
+name: "Correction or removal · 勘误或移除"
+description: "Flag a duplicate, broken link, misclassification or privacy issue. 反馈重复、失效链接、分类或隐私问题。"
+title: "[Correction] "
+body:
+  - type: input
+    id: case
+    attributes:
+      label: "Case ID or page · 案例编号或页面"
+      placeholder: "SD-315"
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: "Request · 反馈类型"
+      options:
+        - "Evidence or outcome · 来源或结果"
+        - "Job, industry or topic · 职业、行业或主题"
+        - "Broken source · 链接失效"
+        - "Duplicate · 重复"
+        - "Removal or privacy · 移除或隐私"
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: "Correction and public evidence · 修正与公开依据"
+      description: "Leave this blank for removal or privacy requests. 如涉及隐私或请求移除，请留空，不要重复敏感信息。"

@@ -1,0 +1,73 @@
+# 参与 Awesome Skydive
+
+[English](CONTRIBUTING.md) · [提交案例](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml) · [勘误或请求移除](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=correction.yml)
+
+**有原始链接和几句话就能投稿。** 直接用中文或英文填 Issue，写明用什么软件、想做什么、实际做到哪一步。失败、人工接手和意外恢复都欢迎。也可以从[缺少实测的职业](OCCUPATIONS.zh-CN.md#gaps)或[行业](INDUSTRIES.zh-CN.md#gaps)选一个方向。
+
+## 怎样选案例
+
+- 优先找当事人的公开记录、原片或现场见证。署名并附原始链接。说明是否为官方演示、推广、加速、仿真，有没有人工介入。
+- 用自己的话写清楚原作者怎么说、片中实际能看到什么。给出时间点或原文段落。看到购物车里有商品，只能证明加购。
+- 同时查来源编号和任务。转载、翻译、同场剪辑合并到已有记录。一段视频中互相独立的目标可以分开收录。后续纠正优先补在原案例里。
+- 不提交设想、没有来源的结论、隐私、登录凭证或第三方媒体文件。请求移除时提供案例编号即可。
+
+## 只改一个文件提交 PR
+
+在仓库根目录运行，Python 3.9 及以上即可，无需联网或安装依赖。下面用库里已有的 CES 视频示范查重。
+
+```sh
+python3 tools/submit.py find 'https://youtu.be/YLgachxBf2Q?t=350'
+python3 tools/submit.py find 'Excalidraw'
+python3 tools/submit.py new your-short-slug
+```
+
+把 `your-short-slug` 换成自己的简短英文文件名。只填写 `submissions/your-short-slug.json`。
+
+| 字段 | 填写方式 |
+|---|---|
+| `category` 与 `topic` | 按用户主要目标，从[任务分类表](data/TOPICS.md)选同一组中的一对值。 |
+| `apps` | 按软件显示名写，用 ` + ` 隔开，例如 `Chrome + Excalidraw`。 |
+| `status` | `reported` 为作者报告已完成，`partial` 为部分完成，`blocked` 为目标明确失败，`unknown` 为结果未明。 |
+| `en` 与 `zh` | 分别填写简短的 `title` 和具体的 `summary`。只写一种语言可以直接交 Issue。 |
+| `source` | 平台 `platform`、作者 `credit`、日期 `date`（YYYY-MM-DD）和原始 HTTPS 链接 `url`。X 署名用 `@用户名`。同一场演示的不同链接可用 `session` 关联。 |
+| `environment` | 仅机器人案例必填。真机用 `hardware`，仿真用 `simulation`。注明预置动作、人工示范和纠正。 |
+| `work` | 可选。参照[职业与行业标注](data/onet/README.md)。例如患者挂号填 `{"industry":"62","side":"customer"}`。拿不准可留空。 |
+| `video` | YouTube 和 B 站必填，其他平台按证据填写，见下表。 |
+| `distinct` | 已有来源需要引用最接近的案例编号并解释新目标。例如“SD-248 是筛选会议，这段是用地图查酒店”。 |
+
+```sh
+python3 tools/submit.py check
+git add submissions/your-short-slug.json
+git commit -m "data(services): document the ticket selection and the manual handoff"
+```
+
+提交标题换成这次实际改动。PR 里注明原始链接、关键时间点和证据边界。**无需占用编号，也不用同时修改首页和索引。** 预览编号会随合入顺序变化，维护者复核原帖后再分配稳定编号。
+
+## 视频怎么填
+
+| 情况 | 投稿文件中 `video` 的值 |
+|---|---|
+| 新 YouTube 原片，定位到作者章节 | `{"seconds":461,"start":306}` |
+| 新 YouTube 原片，自行核画面定位 | `{"seconds":461,"start":306,"timing":"observed"}` |
+| 补已有原片的另一个任务 | `{"of":"SD-248","start":361}` |
+| X 同帖第二段视频 | `{"seconds":40,"attachment":2}` |
+| 文章页面自带的操作录屏 | `{"seconds":198,"embedded":true}` |
+
+时长填整片秒数，起点也用秒，没有可靠时间点时用 0。YouTube 填不带时间参数的 watch 原链。B 站多分 P 视频保留对应 `?p=2` 等参数，时长填该分 P 的长度。X 先确认附件是视频。只有成片或截图时，避免推测制作过程。文章与视频分开发布时，在 PR 留下两条链接和署名。
+
+## 维护者合入
+
+1. 先核原帖、独立目标与最相近的已有记录。运行 `python3 tools/submit.py accept your-short-slug`，校验通过后会分配编号、合并视频章节、生成页面并移除已采用的投稿文件。脚本只改本地文件。相互依赖的投稿先合入首个原片。
+2. 勘误在 [cases.jsonl](data/cases.jsonl) 原位修改，保留编号。[videos.json](data/videos.json) 每条原片仅一项，用首个案例编号作键。多章节见 SD-081，原文配独立视频见 SD-015，多附件见 SD-231。精选封面仅引用公开预览地址。
+3. [应用索引](APPS.zh-CN.md)按显示名精确匹配。在[生成脚本](tools/render.py)的 `APP_SECTIONS` 和 `APP_ALIASES` 维护应用和别名。[英文阅读](data/reading.json)分为亲历 `field`、分析 `analysis` 与教程 `practice`，每组首条在首页显示。单独的教程不增加案例数。
+4. 改完数据后运行下列命令。建议把来源修正、案例新增和工具改动分成独立提交。提交标题写具体，例如 `fix(SD-315): point to the author's replacement video`，正文补充复核位置与限制。
+
+```sh
+python3 tools/render.py
+python3 tools/render.py --check
+python3 tools/submit.py check
+python3 -m unittest discover -s tests -v
+git diff --check
+```
+
+自动检查覆盖数据、仓库内链接和生成结果。外链是否仍可用、原文能否支撑结论，仍需人工核对。
