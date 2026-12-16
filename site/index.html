@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data: https://pbs.twimg.com https://i.ytimg.com https://i0.hdslb.com https://i1.hdslb.com https://i2.hdslb.com; style-src 'unsafe-inline'; script-src 'sha256-<!--HASH-->'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <title>Awesome Skydive · Community demos</title>
+  <meta name="description" content="Explore how people use OpenAI Skydive. Find original videos, firsthand reports and documented outcomes by task and app.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230c2133'/%3E%3Cpath fill='%235df2ce' d='M3 15a13 12 0 0 1 26 0l-6-2-7 2-7-2Z'/%3E%3Cpath stroke='%23b3f3e7' fill='none' d='M5 15l11 11 11-11M10 13l6 13 6-13'/%3E%3C/svg%3E">
+  <style><!--STYLES--></style>
+</head>
+<body>
+  <a class="skip" href="#library" data-en="Skip to filters" data-zh="跳到筛选器"></a>
+  <header>
+    <nav class="wrap">
+      <a class="brand" href="./" id="home">
+        <svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true">
+          <rect width="40" height="40" rx="11" fill="#0d2538"/>
+          <g transform="rotate(-12 20 20)">
+            <path stroke="#8fedd9" stroke-width="1.2" d="m7 19 13 13 13-13M13 18l7 14 7-14" fill="none"/>
+            <path fill="#5ceacd" d="M5 20Q6 8 18 6 11 10 12 18Q8 17 5 20m9-2Q13 9 20 6q7 3 6 12-6-3-12 0m14 0Q29 10 22 6q12 2 13 14-4-3-7-2"/>
+            <path fill="#dcffa2" d="m17 29 8 2-4 1-2 4Z"/>
+          </g>
+        </svg>
+        Awesome Skydive
+      </a>
+      <a id="reading" class="wide" target="_blank" rel="noopener" data-en="Reading list" data-zh="延伸阅读"></a>
+      <a id="contribute" class="wide" target="_blank" rel="noopener"><span data-en="Submit a case" data-zh="投稿"></span> ↗</a>
+      <a id="repo" aria-label="GitHub" target="_blank" rel="noopener">
+        <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 .5a12 12 0 0 0-3.79 23.39c.6.1.82-.26.82-.58v-2.24c-3.34.74-4.04-1.44-4.04-1.44-.55-1.39-1.34-1.75-1.34-1.75-1.08-.75.09-.73.09-.73 1.21.09 1.84 1.24 1.84 1.24 1.08 1.86 2.83 1.32 3.52 1.01.11-.79.42-1.32.76-1.63-2.66-.3-5.46-1.34-5.46-5.95 0-1.31.46-2.38 1.24-3.22-.13-.3-.54-1.52.11-3.17 0 0 1.01-.32 3.3 1.23a11.4 11.4 0 0 1 6.02 0c2.29-1.55 3.3-1.23 3.3-1.23.65 1.65.24 2.87.12 3.17a4.6 4.6 0 0 1 1.23 3.22c0 4.62-2.81 5.64-5.48 5.94.43.38.81 1.11.81 2.24v3.48c0 .32.22.69.83.58A12 12 0 0 0 12 .5Z"/></svg>
+        <span class="wide">GitHub</span>
+      </a>
+      <button id="language" class="lang"></button>
+      <button id="theme" class="icon"></button>
+    </nav>
+  </header>
+  <main class="wrap">
+    <h1 class="sr" data-en="OpenAI Skydive community demos and case library" data-zh="OpenAI Skydive 社区演示与案例库"></h1>
+    <noscript>Open the <a href="https://github.com/Wanli-Lee/awesome-skydive#topics">GitHub catalog</a> for the full list. 无需 JavaScript 也可以查看<a href="https://github.com/Wanli-Lee/awesome-skydive/blob/main/README.zh-CN.md#topics">中文案例库</a>。</noscript>
+    <section id="featured" aria-label="Spotlight" hidden></section>
+    <section id="library" tabindex="-1">
+      <div class="toolbar">
+        <div class="tabs" id="views"></div>
+        <div class="searchbox">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+          <input type="search" id="search" autocomplete="off" maxlength="180">
+          <kbd>/</kbd>
+        </div>
+        <button class="icon bordered" id="share"></button>
+      </div>
+      <div id="groups" class="chips"></div>
+      <div class="controls">
+        <label class="select"><span id="cat-icon"></span><select id="category"></select></label>
+        <label class="select" hidden><select id="topic"></select></label>
+        <label class="select" hidden><select id="env"></select></label>
+        <button type="button" id="apps" class="select" aria-haspopup="dialog"></button>
+        <label class="select"><select id="outcome"></select></label>
+        <label class="select"><select id="platform"></select></label>
+        <label class="select" hidden><select id="source"></select></label>
+        <label class="select"><select id="collection"></select></label>
+        <button id="clear" class="text" data-en="Reset" data-zh="重置"></button>
+      </div>
+      <div class="subhead">
+        <span id="total" aria-live="polite"></span>
+        <label class="order"><select id="order"></select></label>
+      </div>
+      <div id="grid"></div>
+      <div id="empty" hidden></div>
+      <div class="load"><button id="more" class="bordered" hidden></button></div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <span data-en="An independent community collection. Media belongs to its creators." data-zh="社区独立维护，媒体版权归原作者。"></span>
+    <a id="method" target="_blank" rel="noopener" data-en="How we choose cases" data-zh="收录方法"></a>
+    <a id="reads" target="_blank" rel="noopener" data-en="Reading list" data-zh="延伸阅读"></a>
+    <a id="submit" target="_blank" rel="noopener" data-en="Submit a case ↗" data-zh="提交案例 ↗"></a>
+  </footer>
+  <dialog id="picker" aria-labelledby="picker-title">
+    <div class="modal-top"><h2 id="picker-title" data-en="Choose an app or interface" data-zh="选择应用或界面"></h2><button class="icon close" data-close></button></div>
+    <div class="app-search">
+      <input type="search" id="app-search" autocomplete="off" maxlength="100" autofocus>
+      <label class="select"><select id="app-section"></select></label>
+    </div>
+    <div id="app-count" aria-live="polite"></div>
+    <div id="app-results"></div>
+  </dialog>
+  <dialog id="details" aria-labelledby="case-title"></dialog>
+  <div id="toast" role="status" hidden></div>
+  <script type="application/json" id="dataset"><!--CATALOG--></script>
+  <script><!--JAVASCRIPT--></script>
+</body>
+</html>

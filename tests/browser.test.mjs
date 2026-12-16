@@ -1,0 +1,97 @@
+/* Exercise the deployed file in Chrome without contacting any creator or media CDN. */
+import {after, before, test} from "node:test";
+import assert from "node:assert/strict";
+import {readFileSync} from "node:fs";
+import {chromium} from "playwright-core";
+
+const html = readFileSync(new URL("../_site/index.html", import.meta.url), "utf8");
+const base = "https://example.test/awesome-skydive/";
+let browser;
+
+before(async () => {
+  browser = await chromium.launch({channel: "chrome", headless: true});
+});
+after(async () => { await browser?.close(); });
+
+for (const width of [390, 1366]) {
+  test(`browse, filter, share and reopen tasks at ${width}px`, async t => {
+    const page = await browser.newPage({
+      viewport: {width, height: 844},
+      locale: width < 600 ? "zh-CN" : "en-US",
+      colorScheme: width < 600 ? "dark" : "light",
+      permissions: ["clipboard-write", "clipboard-read"]
+    });
+    t.after(() => page.close());
+    page.setDefaultTimeout(6000);
+    const errors = [];
+    page.on("pageerror", e => errors.push(e.message));
+    await page.route("**/*", route => {
+      const request = route.request();
+      if (request.isNavigationRequest() && request.url().startsWith(base)) {
+        return route.fulfill({body: html, contentType: "text/html; charset=utf-8"});
+      }
+      return route.abort();
+    });
+    const find = selector => page.locator(selector);
+    const param = name => new URL(page.url()).searchParams.get(name);
+    const fits = async () => assert.equal(await page.evaluate(() => document.documentElement.scrollWidth), width);
+    await page.goto(base);
+    await find("#views button").first().waitFor();
+    await fits();
+    assert.equal(await find("html").getAttribute("lang"), width < 600 ? "zh-CN" : "en");
+    await find("#language").click();
+    assert.equal(await find("html").getAttribute("lang"), width < 600 ? "en" : "zh-CN");
+    // Missing cover images must not disable the original source link.
+    const original = await find("#featured a.art").getAttribute("href");
+    assert.equal(original, await find("#featured a.primary").getAttribute("href"));
+    assert.match(original, /^https:\/\//);
+    await find("#next").click();
+    assert.notEqual(await find("#featured a.art").getAttribute("href"), original);
+
+    const cards = find("#grid article");
+    const initial = await cards.count();
+    await find("#more").click();
+    assert.ok(await cards.count() > initial);
+    await cards.last().locator(".card-title").click();
+    assert.equal(param("id"), await cards.last().getAttribute("data-row"));
+    await page.keyboard.press("Escape");
+    await find("#details").waitFor({state: "hidden"});
+    assert.ok(await cards.count() > initial);
+
+    await find("#category").selectOption("robotics");
+    await find("#env").selectOption("hardware");
+    assert.equal(param("env"), "hardware");
+    assert.ok(await cards.count());
+    await fits();
+    await find("#clear").click();
+    await find("#apps").click();
+    await find("#app-section").selectOption("robotics");
+    await find('[data-app-group="robotics"]').click();
+    assert.equal(param("appGroup"), "robotics");
+    await find("#apps").click();
+    await find("#app-section").selectOption("");
+    await find("#app-search").fill("Microsoft Excel");
+    await page.keyboard.press("Enter");
+    await find("#picker").waitFor({state:"hidden"});
+    assert.equal(param("app"), "Excel");
+    assert.equal(param("appGroup"), null);
+    await find('[data-view="cases"]').click();
+    await find("#source").selectOption("Reddit");
+    assert.ok(await cards.count());
+    await find("#share").click();
+    await find("#toast").waitFor();
+    assert.equal(await page.evaluate(() => navigator.clipboard.readText()), page.url());
+
+    await page.goto(base + "?lang=zh&category=travel&q=YLgachxBf2Q");
+    assert.equal(await cards.count(), 1);
+    await find(".card-title").click();
+    await find('#details [data-case="SD-611"]').click();
+    assert.match(await find("#details .primary").getAttribute("href"), /[?&]t=361s$/);
+    assert.equal(param("id"), "SD-611");
+    await page.reload();
+    await find("#details[open]").waitFor();
+    assert.match(await find("#details .primary").getAttribute("href"), /[?&]t=361s$/);
+    await fits();
+    assert.deepEqual(errors, []);
+  });
+}

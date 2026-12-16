@@ -93,7 +93,7 @@ class CatalogTests(unittest.TestCase):
     def test_reachable_pages_and_anchors(self):
         anchors = {}
         for path in ROOT.rglob("*.md"):
-            if ".git" in path.parts:
+            if {".git", "node_modules"} & set(path.relative_to(ROOT).parts):
                 continue
             text = path.read_text(encoding="utf-8")
             for link in re.findall(r"\]\(([^()\s]+)\)", text):

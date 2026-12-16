@@ -727,17 +727,23 @@ def source_link(code, records, url, cn):
     return f" · [{label}]({origin})"
 
 
+def app_sections(apps):
+    """Keep new labels discoverable until their section is assigned."""
+    sections = dict(APP_SECTIONS)
+    named = {name for _, _, labels in sections.values() for name in labels}
+    others = sorted(apps.keys() - named, key=lambda label: (label.casefold(), label))
+    if others:
+        sections["other"] = ("Other interfaces and tools", "其他界面与工具", others)
+    return sections
+
+
 def app_index(records, videos, cn, reading):
     n = int(cn)
     lang = "zh" if cn else "en"
     readme = "README.zh-CN.md" if cn else "README.md"
     apps = grouped_apps(records)
     unique = {code for codes in apps.values() for code in codes}
-    sections = dict(APP_SECTIONS)
-    named = {name for _, _, labels in sections.values() for name in labels}
-    others = sorted(apps.keys() - named, key=lambda label: (label.casefold(), label))
-    if others:
-        sections["other"] = ("Other interfaces and tools", "其他界面与工具", others)
+    sections = app_sections(apps)
 
     def p(en, zh):
         return zh if cn else en
@@ -776,7 +782,7 @@ def app_index(records, videos, cn, reading):
           "用 ⌘F 或 Ctrl+F 搜索。跨应用任务沿用同一编号。▶ 打开原片或带录屏的原文，点编号看结果。软件名未公开时保留 Browser 等通用界面名。"), "",
     ]
     # Keep links to the former catch-all section useful once all labels have a home.
-    if not others:
+    if "other" not in sections:
         out.insert(0, '<a name="other"></a>')
     for key, section in sections.items():
         names = section[2]
