@@ -1,0 +1,182 @@
+"""Offline regression checks for the catalog, index and the one-file contributor path."""
+
+from collections import Counter
+from copy import deepcopy
+import json
+from pathlib import Path
+import re
+import shutil
+from tempfile import TemporaryDirectory
+import unittest
+from unittest.mock import patch
+from urllib.parse import urlsplit
+
+from tools import render, submit, work
+
+
+ROOT = render.ROOT
+
+
+class CatalogTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.rows = render.load()
+        cls.media = render.load_videos(cls.rows)
+        cls.pages = render.pages(cls.rows, cls.media, render.load_reading())
+
+    def test_all_pages_current(self):
+        for name, actual in self.pages.items():
+            with self.subTest(name=name):
+                self.assertEqual((ROOT / name).read_text(encoding="utf-8"), actual)
+
+    def test_each_case_appears_once_per_language(self):
+        for name in ("README.md", "README.zh-CN.md"):
+            text = self.pages[name]
+            ids = re.findall(r"`(SD-\d+)`", text)
+            self.assertEqual(Counter(ids), Counter(self.rows.keys()))
+            self.assertEqual(text.count("<details>"), text.count("</details>"))
+
+    def test_reachable_pages_and_anchors(self):
+        for path in ROOT.rglob("*.md"):
+            if ".git" in path.parts:
+                continue
+            text = path.read_text(encoding="utf-8")
+            for link in re.findall(r"\]\(([^()\s]+)\)", text):
+                url = urlsplit(link)
+                if url.scheme:
+                    self.assertEqual(url.scheme, "https", (path.name, link))
+                    continue
+                target = (path.parent / url.path).resolve() if url.path else path
+                self.assertTrue(target.exists(), (path.name, link))
+                if url.fragment:
+                    anchors = re.findall(r'<a name="([^"]+)"', target.read_text(encoding="utf-8"))
+                    self.assertIn(url.fragment, anchors, (path.name, link))
+
+    def test_crosswalk_scope(self):
+        ref = render.CROSSWALK
+        self.assertEqual(len(ref.families), 23)
+        self.assertEqual(len(ref.with_tasks), 22)
+        self.assertEqual(len(ref.industries), 20)
+        self.assertNotIn("55", ref.with_tasks)
+        for suffix in [".md", ".zh-CN.md"]:
+            for name, stem, names in [("OCCUPATIONS", "soc", ref.families),
+                                      ("INDUSTRIES", "industry", ref.industries)]:
+                doc = self.pages[name + suffix]
+                self.assertEqual(set(re.findall(f'<a name="{stem}-([0-9]+)"', doc)), set(names))
+                self.assertIn("CC BY 4.0", doc)
+                self.assertIn("template=case.yml&work=", doc)
+
+    def test_no_double_counting(self):
+        sample = {"a": {"work": {"direct": [5503, 5509, 21828], "related": [9069]}},
+                  "b": {"work": {"related": [9069]}},
+                  "c": {"work": {"industry": "62", "side": "customer"}}}
+        stats = render.CROSSWALK.codes(sample)
+        self.assertEqual(stats.direct, {"a"})
+        self.assertEqual(stats.related_only, {"b"})
+        self.assertEqual(stats.direct_families, 2)
+        self.assertEqual(stats.direct_roles, 2)
+        self.assertEqual(stats.family["19"], {"direct": {"a"}, "related": {"b"}})
+        self.assertEqual(stats.sectors["62"]["customer"], ["c"])
+        self.assertEqual(stats.work_sectors, 0)
+        self.assertFalse(stats.family["31"]["direct"])
+
+    def test_mapping_errors(self):
+        for tag in [{}, {"direct": [999999]}, {"direct": [True]}, {"direct": [5503, 5503]},
+                    {"direct": [5503], "related": [5503]}, {"occupation": "19"},
+                    {"industry": "11"}, {"side": "work"}, {"industry": "00", "side": "work"},
+                    {"industry": "62", "side": "unknown"}]:
+            with self.subTest(tag=tag), self.assertRaises(ValueError):
+                render.CROSSWALK.validate(tag, "test")
+
+    def test_unknown_topic_and_robot_environment(self):
+        record = deepcopy(self.rows["SD-226"])
+        for change in [{"topic": "unrelated"}, {"environment": "maybe"}, {"environment": None}]:
+            with self.assertRaises(ValueError):
+                render.validate_records([{**record, **change}])
+
+    def test_native_source_keys(self):
+        key = render.source_key
+        self.assertEqual(key("https://youtu.be/YLgachxBf2Q?t=33"),
+                         key("https://www.youtube.com/watch?v=YLgachxBf2Q"))
+        self.assertEqual(key("https://x.com/user/status/7331?s=5"),
+                         key("https://twitter.com/alias/status/7331"))
+        self.assertNotEqual(key("https://www.bilibili.com/video/BV1111111111?p=2"),
+                            key("https://www.bilibili.com/video/BV1111111111"))
+        self.assertNotEqual(key("https://reddit.com/r/test/comments/a/comment/c1"),
+                            key("https://reddit.com/r/test/comments/a/comment/c2"))
+
+    def test_reject_duplicate_keys_and_ids(self):
+        with self.assertRaises(ValueError):
+            work.parse('{"seconds": 1, "seconds": 2}')
+        example = self.rows["SD-001"]
+        with self.assertRaises(ValueError):
+            render.validate_records([example, example])
+        with self.assertRaises(ValueError):
+            render.validate_records([{**example, "id": "SD-0001"}])
+
+    def proposal(self):
+        example = deepcopy(self.rows["SD-248"])
+        example.pop("id")
+        example.pop("work", None)
+        example["source"].pop("session", None)
+        example["en"]["title"] = "Additional chapter for the offline test"
+        example["zh"]["title"] = "仅用于离线测试的另一章节"
+        example["distinct"] = "SD-248 is a different chapter"
+        example["video"] = {"of": "SD-248", "start": 361}
+        return example
+
+    def test_reused_url_and_chapter(self):
+        item = self.proposal()
+        snapshot = deepcopy(self.media)
+        records, videos, added = submit.stage(self.rows, self.media, {"another": item})
+        code = added["another"]
+        self.assertEqual(len(self.media), len(videos))
+        self.assertEqual(videos["SD-248"]["chapters"][code], 361)
+        self.assertEqual(self.media, snapshot)
+        self.assertNotIn("distinct", records[code])
+        self.assertEqual(render.source_group(self.rows["SD-248"]), render.source_group(records[code]))
+
+    def test_repeated_or_invalid_submission(self):
+        for field, value in (("distinct", ""), ("video", {"of": "SD-248", "start": 999999}),
+                             ("video", None), ("id", "SD-001"), ("en", self.rows["SD-248"]["en"]),
+                             ("zh", self.rows["SD-248"]["zh"])):
+            item = self.proposal()
+            item[field] = value
+            with self.subTest(field=field), self.assertRaises(ValueError):
+                submit.stage(self.rows, self.media, {"another": item})
+
+    def test_new_and_accept_in_disposable_copy(self):
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            shutil.copytree(ROOT / "data", root / "data")
+            for name, text in self.pages.items():
+                (root / name).write_text(text, encoding="utf-8")
+            with patch.object(submit, "ROOT", root), patch.object(submit, "INBOX", root / "submissions"), \
+                    patch.object(render, "ROOT", root):
+                submit.main(["new", "second-task"])
+                with self.assertRaises(FileExistsError):
+                    submit.main(["new", "second-task"])
+                with self.assertRaises(ValueError):
+                    submit.main(["new", "../bad-path"])
+                path = submit.path_for("second-task")
+                path.write_text(json.dumps(self.proposal()), encoding="utf-8")
+                submit.main(["check"])
+                self.assertTrue(path.is_file())
+                self.assertEqual(render.load(), self.rows)
+                (root / "README.md").write_text("manual edit", encoding="utf-8")
+                with self.assertRaises(ValueError):
+                    submit.main(["accept", "second-task"])
+                self.assertTrue(path.is_file())
+                self.assertEqual(render.load(), self.rows)
+                (root / "README.md").write_text(self.pages["README.md"], encoding="utf-8")
+                submit.main(["accept", "second-task"])
+                self.assertFalse(path.exists())
+                rows = render.load()
+                self.assertEqual(len(rows), len(self.rows) + 1)
+                pages = render.pages(rows, render.load_videos(rows), render.load_reading())
+                for name, output in pages.items():
+                    self.assertEqual((root / name).read_text(encoding="utf-8"), output)
+
+
+if __name__ == "__main__":
+    unittest.main()
