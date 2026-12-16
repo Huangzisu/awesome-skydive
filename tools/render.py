@@ -5,7 +5,6 @@ import datetime
 import re
 from collections import Counter
 from html import escape
-from itertools import zip_longest
 from pathlib import Path
 from urllib.parse import parse_qs, urlparse
 
@@ -16,7 +15,9 @@ else:
 
 ROOT = Path(__file__).resolve().parents[1]
 CATEGORIES = catalog.load_topics()
-TOPICS = {key: (v["en"], v["zh"]) for key, v in CATEGORIES.items()}
+NAVIGATION = catalog.load_navigation(CATEGORIES)
+LEADS = {key: picks for section in NAVIGATION.values() for key, picks in section["categories"].items()}
+TOPICS = {key: (CATEGORIES[key]["en"], CATEGORIES[key]["zh"]) for key in LEADS}
 ENVIRONMENTS = {
     "hardware": ("Real robots", "真机"),
     "simulation": ("Simulation", "仿真"),
@@ -300,22 +301,6 @@ READING_SECTIONS = {
     "analysis": ("How the interaction changes", "交互方式与技术分析"),
     "practice": ("Build notes and walkthroughs", "开发记录与使用指南"),
 }
-# Put two distinctive examples in view. The rest are one click away.
-LEADS = {
-    "live": ("SD-547", "SD-789", "SD-536", "SD-417"),
-    "robotics": ("SD-558", "SD-559", "SD-226", "SD-840", "SD-803", "SD-228", "SD-229"),
-    "guidance": ("SD-330", "SD-356"),
-    "design": ("SD-454", "SD-128"),
-    "services": ("SD-381", "SD-238"),
-    "engineering": ("SD-751", "SD-194", "SD-421"),
-    "media": ("SD-529", "SD-127", "SD-344"),
-    "office": ("SD-748", "SD-755", "SD-104"),
-    "research": ("SD-742", "SD-422", "SD-248"),
-    "data": ("SD-777", "SD-410", "SD-326"),
-    "development": ("SD-420", "SD-761", "SD-402"),
-    "desktop": ("SD-806", "SD-355", "SD-165"),
-    "games": ("SD-448", "SD-455", "SD-129"),
-}
 
 # The time points to the visible result. The chapter can start earlier.
 WORK_PICKS = {
@@ -343,6 +328,9 @@ WORK_PICKS = {
     "SD-303": (443, "Tours", "导游",
                "Four stops on a Kamakura itinerary are numbered as the map moves. Travel times are unverified.",
                "地图移动时，助手给镰仓一日游的四站编号。建议的车程未核实。"),
+    "SD-841": (None, "Care", "照护",
+               "A care manager reads numbers aloud to fill a form and still wants to check each value.",
+               "照护专员把数字念给助手，由它逐栏填写工作表单，自己仍想核实数字。"),
     "SD-400": (None, "Repair", "维修",
                "While diagnosing a printer connection, Skydive takes itself offline. The user turns Wi-Fi back on.",
                "排查打印机连接时，助手关掉 Wi-Fi，自己也断线了。用户动手重连。"),
@@ -481,9 +469,10 @@ def validate_videos(records, videos):
         key, _ = clip_for(code, videos)
         require(key not in featured and "poster" in videos.get(key, {}), f"Check featured video for {code}")
         featured.add(key)
-    require(set(LEADS) == set(TOPICS), "Check category leads")
     for cat, codes in LEADS.items():
-        require(len(set(codes)) == len(codes) and all(records[c]["category"] == cat for c in codes), cat)
+        for code in codes:
+            require(code in records and records[code]["category"] == cat,
+                    f"Featured case {code} must belong to {cat}")
     for code, (en, zh, url) in FOLLOWUPS.items():
         require(code in records and en and zh and url.startswith("https://"), f"Check follow-up for {code}")
     require(set(LIVE_CUES) <= set(REALTIME), "Unlisted live cue")
@@ -653,8 +642,9 @@ def note_file(code, cn):
     return f"CASES-{first:04d}-{first + NOTE_BATCH - 1:04d}{suffix}"
 
 
-def note_link(code, cn):
-    return f"[`{code}`](data/{note_file(code, cn)}#{code.lower()})"
+def note_link(code, cn, label=None):
+    text = label or f"`{code}`"
+    return f"[{text}](data/{note_file(code, cn)}#{code.lower()})"
 
 
 def original(r, records, videos, cn):
@@ -763,8 +753,8 @@ def app_index(records, videos, cn, reading):
     out = [
         '<a name="directory"></a>', "",
         p("# Skydive by app", "# 按应用找 Skydive 案例"), "",
-        p("[← All cases](README.md) · [Videos](VIDEOS.md) · [简体中文](APPS.zh-CN.md)",
-          "[← 全部案例](README.zh-CN.md) · [视频](VIDEOS.zh-CN.md) · [English](APPS.md)"), "",
+        p("[← All cases](README.md) · [By task](README.md#topics) · [Videos](VIDEOS.md) · [简体中文](APPS.zh-CN.md)",
+          "[← 全部案例](README.zh-CN.md) · [按场景](README.zh-CN.md#topics) · [视频](VIDEOS.zh-CN.md) · [English](APPS.md)"), "",
         p(f"**{len(apps)} apps and interfaces · {len(unique)} distinct tasks**",
           f"**{len(apps)} 个应用与界面 · {len(unique)} 项不同任务**"), "",
         p("Use ⌘F or Ctrl+F. The same task can appear under several tools. Follow ▶ to watch or the case ID to read the outcome. Generic labels such as “Browser” identify interfaces when the specific app is unknown.",
@@ -786,11 +776,50 @@ def app_index(records, videos, cn, reading):
     return "\n".join(out + [""])
 
 
+def video_groups(records, videos):
+    """Index a recording once in each category represented by its chapters."""
+    groups = {key: [] for key in TOPICS}
+    for code, media in reversed(videos.items()):
+        categories = {records[c]["category"] for c in media.get("chapters", {code: 0})}
+        for cat in categories:
+            groups[cat].append(code)
+    return groups
+
+
+def video_anchor(cat):
+    return "robotics" if cat == "robotics" else f"watch-{cat}"
+
+
+def task_directory(records, cn, recordings=None):
+    """The two directories share labels and ordering, but count different units."""
+    lang = "zh" if cn else "en"
+    counts = Counter(r["category"] for r in records.values())
+    if recordings is None:
+        heading = "按场景找案例" if cn else "Browse by task"
+        hint = ("数字为案例数，每条按主要目标归入一个场景。点标题看原帖，点编号看结果。" if cn else
+                "Counts show cases by main goal. Open a title for the source or a case ID for the outcome.")
+    else:
+        heading = "按场景看视频" if cn else "Watch by task"
+        hint = ("数字为原片数。同一原片可以跨场景，每个场景只列相关片段，总数按原片去重。" if cn else
+                "Counts show original videos. A video can span several tasks. Each section shows only relevant chapters.")
+    out = ['<a name="topics"></a>', "", "## " + heading, "", hint, ""]
+    for section in NAVIGATION.values():
+        links = []
+        for key in section["categories"]:
+            total = counts[key] if recordings is None else len(recordings[key])
+            if total:
+                anchor = key if recordings is None else video_anchor(key)
+                links.append(f"[{TOPICS[key][int(cn)]}\u00a0{total}](#{anchor})")
+        if links:
+            out += [f"**{section[lang]}**<br>" + " · ".join(links), ""]
+    return out
+
+
 def render(records, videos, cn, reading):
     rows = list(records.values())
     n = int(cn)
     lang = "zh" if cn else "en"
-    counts = Counter(r["category"] for r in rows)
+    recordings = video_groups(records, videos)
     index = "VIDEOS.zh-CN.md" if cn else "VIDEOS.md"
     articles = "READING.zh-CN.md" if cn else "READING.md"
     nav = "#topics"
@@ -803,9 +832,6 @@ def render(records, videos, cn, reading):
 
     def case_link(r):
         return original(r, records, videos, cn)
-
-    def topic(k):
-        return f"[{TOPICS[k][n]}](#{k}) · {counts[k]}"
 
     def line(r, short=False):
         status = r["status"]
@@ -849,6 +875,7 @@ def render(records, videos, cn, reading):
             f"[实时互动](#realtime) · [和早期 CUA 有什么不同](#cua) · [三个瞬间]({index}#moments) · [视频索引]({index})　↗ 直达 YouTube 章节",
         ),
         "",
+        *task_directory(records, cn),
         *work_demos(records, videos, cn),
         *realtime_demos(records, videos, cn, compact=True),
         p(
@@ -892,29 +919,10 @@ def render(records, videos, cn, reading):
             f"[查看全部 {len(reading)} 篇博客、报道与指南 →]({articles})",
         ),
         "",
-        '<a name="topics"></a>',
-        "",
-        p("## Browse by task", "## 按任务浏览"),
-        "",
-        p(f"Every case has one primary task. Browse {len(TOPICS)} groups and {sum(len(v['topics']) for v in CATEGORIES.values())} subtopics.",
-          f"每个案例只归入一个主要任务。共 {len(TOPICS)} 组、{sum(len(v['topics']) for v in CATEGORIES.values())} 个细分主题。"),
-        "",
-        "| " + p("Interaction and daily work | Design, engineering and controls", "互动与日常任务 | 创作、工程与操作") + " |",
-        "|---|---|",
-    ]
-    keys = list(TOPICS)
-    middle = (len(keys) + 1) // 2
-    for a, b in zip_longest(keys[:middle], keys[middle:]):
-        right = topic(b) if b else p("[How we select cases](#method)", "[收录方法](#method)")
-        out.append(f"| {topic(a)} | {right} |")
-    out += [
-        "",
         "　".join(MEDIUM[k] + " " + v[n] for k, v in OUTCOMES.items()),
         "",
-        p(
-            "Open a title for the source or a case ID for notes and outcomes. Expand a topic for more examples.",
-            "点标题看原帖，点编号看实际结果、作者和补充证据。展开细分主题可查看更多案例。",
-        ),
+        p("Titles open the source. Case IDs open the outcome, author and supporting evidence.",
+          "点标题看原帖或演示，点编号看结果、作者和补充证据。"),
         "",
     ]
 
@@ -930,6 +938,11 @@ def render(records, videos, cn, reading):
         here = [r for r in rows if r["category"] == cat]
         leads = LEADS[cat]
         section(cat, titles[n] + f" · {len(here)}")
+        if recordings[cat]:
+            count = len(recordings[cat])
+            out += [p(f"[▶ Watch {count} {'video' if count == 1 else 'videos'}]({index}#{video_anchor(cat)})",
+                      f"[▶ 看本类的 {count} 条原片]({index}#{video_anchor(cat)})")
+                    + p(f" · [Browse all categories]({nav})", f" · [返回分类]({nav})"), ""]
         if cat == "robotics":
             out += gallery(records, videos, n, ROBOT_PICKS) + [""]
         environments = ENVIRONMENTS if cat == "robotics" else [None]
@@ -947,18 +960,12 @@ def render(records, videos, cn, reading):
                 subset = [r for r in reversed(group) if r["topic"] == slug and r["id"] not in leads]
                 if not subset:
                     continue
-                text = f"{labels[n]} · {len(subset)}"
+                text = f"{labels[n]} · " + p(f"{len(subset)} more", f"另 {len(subset)} 条")
                 out += ["<details>", f"<summary><strong>{escape(text)}</strong></summary>", ""]
                 out.extend(line(r, short=True) for r in subset)
                 out += ["", "</details>", ""]
-        video_section = "#robotics" if cat == "robotics" else ""
-        out += [
-            p("[↑ Categories]", "[↑ 返回分类]")
-            + f"({nav}) · "
-            + p("[Video index]", "[视频索引]")
-            + f"({index}{video_section})",
-            "",
-        ]
+        out += [p("[↑ Categories]", "[↑ 返回分类]") + f"({nav}) · "
+                + p("[Video index]", "[视频索引]") + f"({index})", ""]
     section("method", p("How we select cases", "收录方法"))
     out += [
         p(
@@ -1012,8 +1019,8 @@ def video_index(records, videos, cn, reading):
     long = [k for k in x_clips if videos[k]["seconds"] >= 60]
     # Each platform owns a recording once. A thematic view can span platforms
     # and include only the relevant chapters of a mixed-topic recording.
-    robots = {k for k, v in videos.items()
-              if any(records[c]["category"] == "robotics" for c in v.get("chapters", {k: 0}))}
+    recordings = video_groups(records, videos)
+    robots = recordings["robotics"]
     require(Counter(yt + bili + short + long + embedded) == Counter(videos.keys()),
             "Every recording must have one platform section")
 
@@ -1024,8 +1031,8 @@ def video_index(records, videos, cn, reading):
         p("# Skydive on video", "# Skydive 视频索引"),
         "",
         p(
-            "[← All cases](README.md) · [Browse by app](APPS.md) · [Reading list](READING.md) · [简体中文](VIDEOS.zh-CN.md)",
-            "[← 返回案例库](README.zh-CN.md) · [按应用查找](APPS.zh-CN.md) · [延伸阅读](READING.zh-CN.md) · [English](VIDEOS.md)",
+            "[← All cases](README.md) · **[By task](#topics)** · [By app](APPS.md) · [Reading list](READING.md) · [简体中文](VIDEOS.zh-CN.md)",
+            "[← 返回案例库](README.zh-CN.md) · **[按场景](#topics)** · [按应用](APPS.zh-CN.md) · [延伸阅读](READING.zh-CN.md) · [English](VIDEOS.md)",
         ),
         "",
         p(
@@ -1042,11 +1049,12 @@ def video_index(records, videos, cn, reading):
         ),
         "",
     ]
+    out += task_directory(records, cn, recordings)
     out += realtime_demos(records, videos, cn)
     out += review_demos(records, videos, cn)
     readme = "README.zh-CN.md" if cn else "README.md"
 
-    def block(codes, show_topic=False, environment=None):
+    def block(codes, show_topic=False, environment=None, category=None):
         out.extend([p("| Length | Video and creator |", "| 时长 | 视频与作者 |"), "|---:|---|"])
         for code in codes:
             r = records[code]
@@ -1057,6 +1065,8 @@ def video_index(records, videos, cn, reading):
             tasks = []
             topics = []
             for child, start in video.get("chapters", {code: 0}).items():
+                if category and records[child]["category"] != category:
+                    continue
                 if environment and records[child].get("environment") != environment:
                     continue
                 title = records[child][lang]["title"]
@@ -1066,13 +1076,16 @@ def video_index(records, videos, cn, reading):
                 when = length(start) + " " if start else ""
                 task = f"[▶ {when}{title}]({watch(url, start)})"
                 task += source_link(child, records, url, cn)
-                if "chapters" in video and not environment:
+                if category or environment:
+                    status = records[child]["status"]
+                    task += f" · {MEDIUM[status]} " + note_link(child, cn, OUTCOMES[status][n])
+                elif "chapters" in video:
                     task += " · " + note_link(child, cn)
                 tasks.append(task)
             by = f"*{credit}*"
             if label:
                 by += f" · {label}"
-            if environment:
+            if environment or category:
                 platform = r["source"]["platform"] if video.get("embedded") else video_platform(url)
                 by = f"{platform} · {by}"
             elif "chapters" not in video:
@@ -1086,12 +1099,13 @@ def video_index(records, videos, cn, reading):
     sec("robotics", TOPICS["robotics"][n] + f" · {len(robots)}")
     out += [p(f"[All robot cases and outcomes]({readme}#robotics)", f"[查看机器人案例与结果]({readme}#robotics)"), ""]
     for env, labels in ENVIRONMENTS.items():
-        group = [k for k in reversed(videos) if k in robots
-                 and any(records[c].get("environment") == env for c in videos[k].get("chapters", {k: 0}))]
+        group = [k for k in robots
+                 if any(records[c].get("environment") == env for c in videos[k].get("chapters", {k: 0}))]
         if not group:
             continue
         out += [f"### {labels[n]} · {len(group)}", ""]
         block(group, environment=env)
+    out += [p("[↑ Watch by task](#topics)", "[↑ 按场景看视频](#topics)"), ""]
     sec("moments", p("Three moments to watch", "再看这三个瞬间"))
     out += [
         p(
@@ -1150,6 +1164,13 @@ def video_index(records, videos, cn, reading):
         if codes:
             out += [f"### [{name[n]}]({readme}#{key})", ""]
             block(sorted(codes, key=lambda k: videos[k]["seconds"]))
+    for cat, codes in recordings.items():
+        if cat == "robotics" or not codes:
+            continue
+        sec(video_anchor(cat), f"{TOPICS[cat][n]} · {len(codes)}")
+        out += [p(f"[All cases and outcomes]({readme}#{cat}) · [↑ Watch by task](#topics)",
+                  f"[本类全部案例和结果]({readme}#{cat}) · [↑ 按场景看视频](#topics)"), ""]
+        block(codes, category=cat)
     out += [
         p(
             "Durations come from platform metadata. YouTube times come from creator chapters, selected frames or transcripts. Transcript times are approximate. Some accounts rely on the creator’s description alone.",
@@ -1158,7 +1179,7 @@ def video_index(records, videos, cn, reading):
         "",
         p(
             "[← All cases](README.md) · [How to contribute](CONTRIBUTING.md)",
-            "[← 返回案例库](README.zh-CN.md) · [参与贡献](CONTRIBUTING.md)",
+            "[← 返回案例库](README.zh-CN.md) · [参与贡献](CONTRIBUTING.zh-CN.md)",
         ),
         "",
     ]
@@ -1224,23 +1245,38 @@ def reading_index(records, videos, cn, reading):
     return "\n".join(out)
 
 
-def topic_guide():
-    out = ["# Task categories · 任务分类", "",
-           "[Contribute](../CONTRIBUTING.md) · [贡献指南](../CONTRIBUTING.zh-CN.md)", "",
-           "Choose one category and a topic from the same row group. "
-           "选一个场景和该场景下的细分主题。", ""]
-    for cat, spec in CATEGORIES.items():
-        out += [f"## {spec['en']} · {spec['zh']}", "",
-                f"`category` → `{cat}`", "", spec["guide"]["en"], "", spec["guide"]["zh"], "",
-                "| `topic` | English | 中文 |", "|---|---|---|"]
+def topic_guide(records):
+    """Give contributors one concrete example for each accepted category and topic."""
+    out = ['<a name="top"></a>', "", "# Choose a task · 选择场景", "",
+           "[Contribute](../CONTRIBUTING.md) · [贡献指南](../CONTRIBUTING.zh-CN.md) · "
+           "[Browse](../README.md#topics) · [浏览案例](../README.zh-CN.md#topics)", "",
+           "Choose a category for the user’s main goal, then pick a topic in that section. "
+           "Each example opens a real case. Issue submissions can describe the goal in plain language.", "",
+           "按主要目标选场景，再选下属主题。表中示例可直达真实案例。提交 Issue 时用自己的话描述即可。", ""]
+    for group in NAVIGATION.values():
+        links = [f"[{TOPICS[c][0]} · {TOPICS[c][1]}](#{c})" for c in group["categories"]]
+        out.append(f"- **{group['en']} · {group['zh']}**　" + " / ".join(links))
+    for cat, picks in LEADS.items():
+        spec = CATEGORIES[cat]
+        out += ["", f'<a name="{cat}"></a>', "", f"## {spec['en']} · {spec['zh']}", "",
+                f"`category` → `{cat}`　[↑ Index · 目录](#top)", "", spec["guide"]["en"], "",
+                spec["guide"]["zh"], "", "| `topic` | Task and example · 任务与示例 |", "|---|---|"]
+        examples = {}
+        for code in [*picks, *records]:
+            record = records[code]
+            if record["category"] == cat:
+                examples.setdefault(record["topic"], code)
         for key, (en, zh) in spec["topics"].items():
-            out.append(f"| `{key}` | {en} | {zh} |")
-        out.append("")
-    return "\n".join(out)
+            require(key in examples, f"No example for {cat}/{key}")
+            code = examples[key]
+            anchor = code.lower()
+            out.append(f"| `{key}` | {en} · {zh}<br>[{code}]({note_file(code, False)}#{anchor})"
+                       f" · [中文]({note_file(code, True)}#{anchor}) |")
+    return "\n".join(out + [""])
 
 
 def pages(records, videos, reading):
-    output = {"data/TOPICS.md": topic_guide()}
+    output = {"data/TOPICS.md": topic_guide(records)}
     for suffix, cn in [(".md", False), (".zh-CN.md", True)]:
         output.update(case_notes(records, videos, cn))
         for prefix, renderer in [("README", render), ("VIDEOS", video_index),
@@ -1263,7 +1299,7 @@ def main():
                     f"Run python3 tools/render.py to update {name}")
         else:
             path.write_text(output, encoding="utf-8")
-    print(f"{len(CATEGORIES)} categories · {sum(len(v['topics']) for v in CATEGORIES.values())} topics")
+    print(f"{len(NAVIGATION)} groups · {len(CATEGORIES)} categories · {sum(len(v['topics']) for v in CATEGORIES.values())} topics")
     print(f"{len(records)} cases · {len(videos)} videos · {len(PICKS) + len(ROBOT_PICKS)} featured · {len(reading)} reads")
 
 

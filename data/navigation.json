@@ -1,0 +1,206 @@
+{
+  "interaction": {
+    "en": "Interaction",
+    "zh": "人机互动",
+    "categories": {
+      "live": [
+        "SD-268",
+        "SD-844",
+        "SD-547"
+      ],
+      "voice": [
+        "SD-789",
+        "SD-409"
+      ],
+      "multitasking": [
+        "SD-350",
+        "SD-148",
+        "SD-512"
+      ],
+      "guidance": [
+        "SD-330",
+        "SD-360"
+      ],
+      "accessibility": [
+        "SD-356",
+        "SD-109"
+      ]
+    }
+  },
+  "daily": {
+    "en": "Daily life",
+    "zh": "生活服务",
+    "categories": {
+      "travel": [
+        "SD-248",
+        "SD-303"
+      ],
+      "shopping": [
+        "SD-381",
+        "SD-779"
+      ],
+      "food": [
+        "SD-801",
+        "SD-416"
+      ],
+      "services": [
+        "SD-238",
+        "SD-291"
+      ],
+      "care": [
+        "SD-841",
+        "SD-378"
+      ],
+      "civic": [
+        "SD-312",
+        "SD-842"
+      ]
+    }
+  },
+  "workplace": {
+    "en": "Work",
+    "zh": "办公与经营",
+    "categories": {
+      "office": [
+        "SD-386",
+        "SD-297"
+      ],
+      "documents": [
+        "SD-614",
+        "SD-787"
+      ],
+      "finance": [
+        "SD-755",
+        "SD-247",
+        "SD-468"
+      ],
+      "business": [
+        "SD-777",
+        "SD-742",
+        "SD-748"
+      ],
+      "publishing": [
+        "SD-687",
+        "SD-322"
+      ],
+      "property": [
+        "SD-241",
+        "SD-483",
+        "SD-751"
+      ]
+    }
+  },
+  "knowledge": {
+    "en": "Learning and research",
+    "zh": "学习与研究",
+    "categories": {
+      "education": [
+        "SD-412",
+        "SD-843"
+      ],
+      "research": [
+        "SD-244",
+        "SD-411"
+      ],
+      "visual": [
+        "SD-422",
+        "SD-308",
+        "SD-712"
+      ],
+      "data": [
+        "SD-410",
+        "SD-326"
+      ]
+    }
+  },
+  "creative": {
+    "en": "Creative work",
+    "zh": "内容创作",
+    "categories": {
+      "design": [
+        "SD-454",
+        "SD-385"
+      ],
+      "photo": [
+        "SD-128",
+        "SD-845"
+      ],
+      "modeling": [
+        "SD-680",
+        "SD-403"
+      ],
+      "media": [
+        "SD-344",
+        "SD-354"
+      ],
+      "music": [
+        "SD-127",
+        "SD-529"
+      ],
+      "streaming": [
+        "SD-003",
+        "SD-201"
+      ]
+    }
+  },
+  "technical": {
+    "en": "Tech",
+    "zh": "技术与设备",
+    "categories": {
+      "development": [
+        "SD-761",
+        "SD-531"
+      ],
+      "testing": [
+        "SD-420",
+        "SD-402"
+      ],
+      "agents": [
+        "SD-477",
+        "SD-759"
+      ],
+      "engineering": [
+        "SD-194",
+        "SD-421",
+        "SD-493"
+      ],
+      "desktop": [
+        "SD-400",
+        "SD-123"
+      ],
+      "devices": [
+        "SD-806",
+        "SD-476",
+        "SD-355"
+      ],
+      "robotics": [
+        "SD-558",
+        "SD-559",
+        "SD-226",
+        "SD-840",
+        "SD-803",
+        "SD-228",
+        "SD-229"
+      ]
+    }
+  },
+  "play": {
+    "en": "Games and sport",
+    "zh": "游戏与运动",
+    "categories": {
+      "tabletop": [
+        "SD-073",
+        "SD-455"
+      ],
+      "games": [
+        "SD-448",
+        "SD-074",
+        "SD-129"
+      ],
+      "sports": [
+        "SD-536",
+        "SD-790"
+      ]
+    }
+  }
+}

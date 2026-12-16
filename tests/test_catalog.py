@@ -36,6 +36,58 @@ class CatalogTests(unittest.TestCase):
             self.assertEqual(Counter(ids), Counter(self.rows.keys()))
             self.assertEqual(text.count("<details>"), text.count("</details>"))
 
+    def test_navigation_covers_each_category_and_topic(self):
+        categories = [cat for group in render.NAVIGATION.values() for cat in group["categories"]]
+        self.assertEqual(Counter(categories), Counter(render.CATEGORIES.keys()))
+        pairs = {(r["category"], r["topic"]) for r in self.rows.values()}
+        self.assertEqual(pairs, {(c, t) for c, spec in render.CATEGORIES.items() for t in spec["topics"]})
+        for cn, suffix in enumerate((".md", ".zh-CN.md")):
+            directory = self.pages["README" + suffix].split('<a name="topics"></a>')[1].split('<a name="work"></a>')[0]
+            for cat in categories:
+                count = sum(r["category"] == cat for r in self.rows.values())
+                self.assertEqual(directory.count(f"[{render.TOPICS[cat][cn]}\u00a0{count}](#{cat})"), 1)
+
+    def test_navigation_rejects_missing_repeated_and_unknown_categories(self):
+        first = next(iter(render.NAVIGATION.values()))
+        cat = next(iter(first["categories"]))
+        for error in ("Missing", "Repeated", "Unknown"):
+            nav = deepcopy(render.NAVIGATION)
+            primary, other = list(nav.values())[:2]
+            if error == "Missing":
+                del primary["categories"][cat]
+            elif error == "Repeated":
+                other["categories"][cat] = first["categories"][cat]
+            else:
+                other["categories"]["typo"] = first["categories"][cat]
+            with self.subTest(error=error), patch.object(catalog, "read_json", return_value=nav):
+                with self.assertRaisesRegex(ValueError, error):
+                    catalog.load_navigation(render.CATEGORIES)
+
+    def test_task_video_views_keep_relevant_chapters_only(self):
+        groups = render.video_groups(self.rows, self.media)
+        for cat, parents in groups.items():
+            expected = {}
+            for parent, media in self.media.items():
+                for child in media.get("chapters", {parent: 0}):
+                    if self.rows[child]["category"] == cat:
+                        expected[child] = parent
+            self.assertEqual(set(parents), set(expected.values()))
+            self.assertEqual(len(parents), len(set(parents)))
+            if not parents:
+                continue
+            anchor = render.video_anchor(cat)
+            for cn, suffix in enumerate((".md", ".zh-CN.md")):
+                videos = self.pages["VIDEOS" + suffix]
+                self.assertIn(f"(VIDEOS{suffix}#{anchor})", self.pages["README" + suffix])
+                self.assertIn(f"[{render.TOPICS[cat][cn]}\u00a0{len(parents)}](#{anchor})", videos)
+                section = videos.split(f'<a name="{anchor}"></a>')[1].split('<a name="')[0]
+                notes = re.findall(r"#(sd-\d+)\)", section)
+                self.assertEqual(Counter(i.upper() for i in notes), Counter(expected.keys()))
+                for code, parent in expected.items():
+                    url = render.video_url(parent, self.rows, self.media)
+                    cue = self.media[parent].get("chapters", {}).get(code, 0)
+                    self.assertIn(render.watch(url, cue), section)
+
     def test_reachable_pages_and_anchors(self):
         anchors = {}
         for path in ROOT.rglob("*.md"):

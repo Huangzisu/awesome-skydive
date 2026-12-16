@@ -45,3 +45,21 @@ def load_topics(path=BASE / "topics.json"):
             require(SLUG.fullmatch(slug) and isinstance(pair, list) and len(pair) == 2
                     and all(plain(s) for s in pair), f"{key}/{slug}")
     return topics
+
+
+def load_navigation(topics, path=BASE / "navigation.json"):
+    """Read the display order and featured case IDs for each task category."""
+    sections = read_json(path)
+    seen = set()
+    for key, section in sections.items():
+        require(SLUG.fullmatch(key) and set(section) == {"en", "zh", "categories"}, key)
+        require(plain(section["en"]) and plain(section["zh"]), key)
+        require(isinstance(section["categories"], dict) and section["categories"], key)
+        for category, picks in section["categories"].items():
+            require(category in topics, f"Unknown category in navigation: {category}")
+            require(category not in seen, f"Repeated category in navigation: {category}")
+            require(isinstance(picks, list) and picks and all(plain(code) for code in picks)
+                    and len(set(picks)) == len(picks), f"Check featured cases for {category}")
+            seen.add(category)
+    require(set(topics) == seen, f"Missing from navigation: {sorted(set(topics) - seen)}")
+    return sections
