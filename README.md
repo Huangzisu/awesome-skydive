@@ -4,7 +4,7 @@
 
 Community examples of [OpenAI Skydive](https://openai.com/index/meet-skydive/). Browse original demos and firsthand accounts by app, task and outcome. See where people stepped in and what happened next.
 
-**[882 cases](#topics)** · **[342 videos](VIDEOS.md)** · **[38 reads](READING.md)** · [37 failures](#blocked) · [Latest](data/CASES-0751-1000.md) · [🤖 Robotics](#robotics) · [🔎 Visual review](#find-and-check)
+**[883 cases](#topics)** · **[342 videos](VIDEOS.md)** · **[38 reads](READING.md)** · [37 failures](#blocked) · [Latest](data/CASES-0751-1000.md) · [🤖 Robotics](#robotics) · [🔎 Visual review](#find-and-check)
 
 <table>
 <tr>
@@ -55,7 +55,7 @@ Counts show cases by main goal. Open a title for the source or a case ID for the
 
 **Daily life**<br>[Travel 22](#travel) · [Shopping 18](#shopping) · [Food and dining 11](#food) · [Tickets and support 10](#services) · [Family and care 5](#care) · [Public services 5](#civic)
 
-**Work**<br>[Mail and meetings 39](#office) · [Documents and forms 21](#documents) · [Finance 28](#finance) · [Sales, ads and hiring 10](#business) · [Writing and publishing 29](#publishing) · [Property and construction 10](#property)
+**Work**<br>[Mail and meetings 40](#office) · [Documents and forms 21](#documents) · [Finance 28](#finance) · [Sales, ads and hiring 10](#business) · [Writing and publishing 29](#publishing) · [Property and construction 10](#property)
 
 **Learning and research**<br>[Education 10](#education) · [Research 38](#research) · [Visual search and review 12](#visual) · [Data analysis 25](#data)
 
@@ -661,7 +661,7 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 
 <a name="office"></a>
 
-## Mail and meetings · 39
+## Mail and meetings · 40
 
 [▶ Watch 17 videos](VIDEOS.md#watch-office) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=office) · [All categories](#topics)
 
@@ -688,8 +688,9 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 </details>
 
 <details>
-<summary><strong>Chat and team updates · 10 more</strong></summary>
+<summary><strong>Chat and team updates · 11 more</strong></summary>
 
+- **[Send a batch of emails and update an events team in Slack](https://www.linkedin.com/posts/rachel-dye_meet-skydive-in-chatgpt-activity-7538454586223800321-LkBu)** · 🟢 Reported done · *LinkedIn · Rachel Dye* · [`SD-883`](data/CASES-0751-1000.md#sd-883)
 - **[Try to read chat history when the WeChat window is missing](https://x.com/KandaoMaster/status/2132885137121841208)** · 🔴 Blocked · *X · KandaoMaster* · [`SD-736`](data/CASES-0501-0750.md#sd-736)
 - **[Type WeChat replies hands-free, then see an unexpected exit](https://m.weibo.cn/2/detail/5376684822104650)** · 🟡 Partial · *Weibo · latter21* · [`SD-649`](data/CASES-0501-0750.md#sd-649)
 - **[▶ Send a morning greeting to a partner](https://www.youtube.com/watch?v=iwrjSkTQ2-w&t=159s)** · 🟢 Reported done · *YouTube · Muratcan Safyürek* · [`SD-622`](data/CASES-0501-0750.md#sd-622)
