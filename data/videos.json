@@ -2161,5 +2161,44 @@
   },
   "SD-890": {
     "seconds": 31
+  },
+  "SD-905": {
+    "seconds": 28,
+    "embedded": true,
+    "attachment": 2
+  },
+  "SD-924": {
+    "seconds": 500,
+    "chapters": {
+      "SD-924": 0
+    }
+  },
+  "SD-925": {
+    "seconds": 976,
+    "chapters": {
+      "SD-927": 407,
+      "SD-926": 527,
+      "SD-925": 604
+    }
+  },
+  "SD-928": {
+    "seconds": 397,
+    "chapters": {
+      "SD-928": 13
+    }
+  },
+  "SD-929": {
+    "seconds": 655,
+    "chapters": {
+      "SD-929": 225
+    }
+  },
+  "SD-930": {
+    "seconds": 1152,
+    "chapters": {
+      "SD-932": 417,
+      "SD-930": 574,
+      "SD-931": 846
+    }
   }
 }

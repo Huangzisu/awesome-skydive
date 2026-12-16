@@ -598,5 +598,38 @@
     "cases": [
       "SD-569"
     ]
+  },
+  {
+    "url": "https://note.com/believe_diary/n/n4fab9973f209",
+    "en": "Host’s written recap",
+    "zh": "主持人文字复盘",
+    "cases": [
+      "SD-891",
+      "SD-892"
+    ]
+  },
+  {
+    "url": "https://ucc.alicdn.com/izaygszy44qyc/developer-article1799841/20261215/84615fd07d684b48bb896ea601994ee2.webp?x-oss-process=image/resize,w_1400/format,webp",
+    "en": "Public preview",
+    "zh": "公开预览图",
+    "cases": [
+      "SD-904"
+    ]
+  },
+  {
+    "url": "https://book.oiloil.org/assets/issues/openai-skydive-review/demo-cross-app-voice-poster.webp?v=95673b",
+    "en": "Public preview",
+    "zh": "公开预览图",
+    "cases": [
+      "SD-905"
+    ]
+  },
+  {
+    "url": "https://i.ytimg.com/vi/-f-mti1EkPs/maxres3.jpg",
+    "en": "Public preview",
+    "zh": "公开预览图",
+    "cases": [
+      "SD-924"
+    ]
   }
 ]
