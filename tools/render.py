@@ -399,16 +399,20 @@ def validate_videos(records, videos):
                 require(records[code]["source"]["platform"] == video_platform(url), code)
         else:
             source = records[code]["source"]
-            require(source["platform"] == "X" and "credit" not in media, code)
+            if source["platform"] == "X":
+                require("credit" not in media, f"Use the X author from {code}")
+            else:
+                require("url" in media and media.get("credit"), f"Credit the X recording for {code}")
             author = re.fullmatch(r"https://x\.com/([A-Za-z0-9_]+)/status/[0-9]+", url)
-            require(author and ("@" + author[1]).lower() == source["credit"].lower(), code)
+            require(author and ("@" + author[1]).lower() == media.get("credit", source["credit"]).lower(), code)
         chapters = media.get("chapters", {code: 0})
         require(code in chapters, code)
         for child, start in chapters.items():
             require(child in records and child not in covered, child)
             require(source_group(records[code]) == source_group(records[child]), child)
-            require(child == code or records[child]["source"]["url"] in
-                    {url, records[code]["source"]["url"]}, f"Unrelated recording for {child}")
+            child_source = records[child]["source"]
+            if child_source["platform"] in {"X", "YouTube", "Bilibili"}:
+                require(child == code or child_source["url"] == url, f"Unrelated recording for {child}")
             require(type(start) is int and 0 <= start < media["seconds"], child)
             covered.add(child)
         attachment = media.get("attachment", 1)
@@ -543,84 +547,9 @@ def review_demos(records, videos, cn):
 
 # The directory groups named interfaces, independently of the task categories.
 # Keep these as exact app labels. A single task may visit several interfaces.
-APP_SECTIONS = {
-    "images": ("Photos and design", "查图与设计", (
-        "Adobe Illustrator", "Affinity", "Blender", "Canva", "Excalidraw", "Figma",
-        "Freeform", "Google Flow", "Google Photos", "Lightroom", "Microsoft Paint", "Studio website builder",
-        "Photo Booth", "Photos", "Photoshop", "tldraw", "Kleki", "Meshy", "Pixelmator Pro", "Preview",
-        "Stampin", "Topaz Gigapixel", "ウェブポ",
-    )),
-    "video": ("Video and streaming", "视频与直播", (
-        "CapCut", "DaVinci Resolve", "Descript", "Filmora", "Final Cut Pro", "iMovie",
-        "Kdenlive", "OBS", "Premiere Pro", "QuickTime Player", "Screen Studio", "Higgsfield", "Kling",
-        "Twitch", "YouTube", "YouTube Live", "YouTube Shorts", "YouTube Studio", "AITuber OnAir", "Frame.io", "VODForge", "剪映",
-    )),
-    "audio": ("Music and voice", "音乐与语音", (
-        "Ableton Live", "Apple Music", "BlackHole", "DJ decks", "ElevenLabs",
-        "ElevenLabs Music", "FL Studio", "GarageBand", "Logic Pro", "MuseScore",
-        "ClipVision Studio", "Guitoro", "Spotify", "Suno", "Virtual piano",
-    )),
-    "work": ("Documents and data", "文档与数据", (
-        "Apple Numbers", "Excel", "Google Docs", "Google Drive", "Google Sheets",
-        "Google Slides", "Keynote", "Notes", "Pages", "PowerPoint", "QuickBooks Online",
-        "TextEdit", "TradingView", "Word", "CoinGlass", "Linden", "Calendar", "Jedit", "TechnoEdge CMS",
-        "Calculator", "Positron", "R", "tidycensus", "WPS Office",
-    )),
-    "messages": ("Messaging and social", "通信与社区", (
-        "Discord", "Feishu", "Gmail", "Google Calendar", "Google Meet", "KakaoTalk",
-        "Messages", "Notion Calendar", "OrcaBot", "Reddit", "Slack", "Threads",
-        "Hacker News", "LINUX DO", "Naver Blog", "backspace.fm", "note", "WeChat", "WhatsApp", "X", "X Analytics",
-        "FaceTime", "LINE", "Typefully", "Zoom",
-    )),
-    "lookup": ("Search, maps and services", "检索、地图与服务", (
-        "Airbnb", "Al Jazeera", "Amazon", "Google Maps", "Google Search",
-        "Axios", "BBC", "Blinkit", "Google Flights", "The Guardian", "The New York Times", "The Washington Post", "Zocdoc",
-        "DoorDash", "Fast.com", "Google Reviews", "Japan Airlines", "Jeju Air", "Korean Air", "Oregon Coast Trail",
-        "Japan Meteorological Agency", "NASA APOD", "NBS website",
-        "Nuremberg Opera seating chart", "PAN application portal", "Renfe",
-        "Northline demo form", "SUUMO", "Swiggy", "Target", "TripMate", "Turo", "Umai Eats", "Wikipedia", "ふれんず BtoB",
-    )),
-    "coding": ("Code and AI tools", "开发与 AI 工具", (
-        "AlgoLab", "Amp for Mac", "Apple Intelligence", "ChatGPT", "Claude", "Claude Code", "Codex",
-        "Gemini", "Gemini Notebook", "GitHub", "GitHub Actions", "Google Antigravity", "Google Cloud", "Linear", "Sora",
-        "T3 Code", "Terminal", "Unreal Engine", "VibeBar", "VS Code", "Clock Replica", "WebXR", "Lolipop! web hosting",
-    )),
-    "machines": ("Engineering and robotics", "工程与机器人", (
-        "AutoCAD", "Bambu Studio", "FreeCAD", "JLC EDA", "KLayout", "LTspice", "MolmoAct2 · YAM", "Panda Bench", "RP1 simulator",
-        "Procore", "RoboDojo", "Robot Use · Server assembly", "RoboTwin 2.0",
-        "Runtime · robot arm", "SolidCraft", "Sonny · 6-DOF control", "sysid.tools", "Unitree G1",
-    )),
-    "assist": ("Speech and accessibility", "语音与辅助功能", (
-        "BUSY Bar", "Dive Bar", "Hey Skydive", "macOS Live Speech", "Siri", "Skydive Speech",
-        "VoiceOver", "WeChat Input", "EnviousWispr Local",
-    )),
-    "desktop": ("Desktop and remote control", "桌面与跨设备", (
-        "Activity Monitor", "AirDrop", "AirPods", "AltTab", "Android screen mirroring", "App Store", "Chrome Remote Desktop", "Finder",
-        "Meta Quest", "Raycast", "Xbox Remote Play",
-        "Chrome", "Dock", "iCloud Drive", "iPhone Mirroring", "macOS Screen Sharing", "Moonlight", "Pop!_OS",
-        "Remote Buddy", "Remote Desktop", "Screens 5", "Shortcuts", "Spotlight",
-        "Safari", "Skydive Remote", "System Settings", "UU Remote", "Windows File Explorer",
-    )),
-    "play": ("Games and live controls", "游戏与动态操控", (
-        "2048", "Baldur’s Gate 3", "Chess.com", "Chrome Dino", "Civilization VI", "Clash Royale",
-        "Balatro", "Celeste", "Fiftieth Floor", "Gamer Physical Clinic", "League of Legends", "Spot the Diff · Dream Style",
-        "Drawize", "FPVSIM (browser)", "GeForce NOW", "GeoGuessr", "Hearthstone", "Chess", "NYT Games",
-        "Minecraft", "Minesweeper", "Mobalytics", "Slay the Spire", "StarCraft II",
-        "Teamfight Tactics", "TFT mobile", "The World’s Hardest Game", "World of Warcraft",
-        "Blue Archive", "Cyberpunk 2077", "Ellie", "Find Pekora", "Genshin Impact Cloud", "GTA 6",
-        "Hearthline", "Little War Game", "Mahjong Soul", "Marchwire", "Medieval II: Total War", "Moon Goons",
-        "Plants vs. Zombies", "Pool Champs", "Reversi", "Rome: Total War Remastered", "Snake", "Snake.io",
-        "Quito Drive", "Sudoku", "TypeRacer", "Wuthering Waves", "Zenless Zone Zero",
-    )),
-}
-APP_ALIASES = {
-    "ChatGPT for macOS": "ChatGPT", "ChatGPT image editing": "ChatGPT",
-    "Illustrator": "Adobe Illustrator", "Numbers": "Apple Numbers", "Slides": "Google Slides",
-    "Freeform (iPad + Mac)": "Freeform", "WeChat for Mac": "WeChat",
-    "Remote desktop": "Remote Desktop", "macOS settings": "System Settings",
-    "macOS Accessibility settings": "System Settings",
-    "Zenless Zone Zero (cloud gaming in a browser)": "Zenless Zone Zero",
-}
+APP_DIRECTORY = work.read_json(ROOT / "data/apps.json")
+APP_SECTIONS = APP_DIRECTORY["sections"]
+APP_ALIASES = APP_DIRECTORY["aliases"]
 
 
 def grouped_apps(records):

@@ -59,7 +59,7 @@ git commit -m "data(services): document the ticket selection and the manual hand
 
 1. 先核原帖、独立目标与最相近的已有记录。运行 `python3 tools/submit.py accept your-short-slug`，校验通过后会分配编号、合并视频章节、生成页面并移除已采用的投稿文件。脚本只改本地文件。相互依赖的投稿先合入首个原片。
 2. 勘误在 [cases.jsonl](data/cases.jsonl) 原位修改，保留编号。[videos.json](data/videos.json) 每条原片仅一项，用首个案例编号作键。多章节见 SD-081，原文配独立视频见 SD-015，多附件见 SD-231。精选封面仅引用公开预览地址。
-3. [应用索引](APPS.zh-CN.md)按显示名精确匹配。在[生成脚本](tools/render.py)的 `APP_SECTIONS` 和 `APP_ALIASES` 维护应用和别名。[英文阅读](data/reading.json)分为亲历 `field`、分析 `analysis` 与教程 `practice`，每组首条在首页显示。单独的教程不增加案例数。
+3. [应用索引](APPS.zh-CN.md)按显示名精确匹配。在[应用表](data/apps.json)的 `sections` 和 `aliases` 维护应用和别名。[英文阅读](data/reading.json)分为亲历 `field`、分析 `analysis` 与教程 `practice`，每组首条在首页显示。单独的教程不增加案例数。
 4. 改完数据后运行下列命令。建议把来源修正、案例新增和工具改动分成独立提交。提交标题写具体，例如 `fix(SD-315): point to the author's replacement video`，正文补充复核位置与限制。
 
 ```sh

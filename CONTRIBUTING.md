@@ -59,7 +59,7 @@ Use the full duration in whole seconds. Start is the cue in seconds, zero when n
 
 1. Check the original, the task and the closest existing records. A maintainer can apply a reviewed file with `python3 tools/submit.py accept your-short-slug`. It validates first, allocates the next ID, joins chapters, renders the pages and removes the consumed proposal. It does not commit, push or merge. If proposals depend on each other, accept the original recording first.
 2. For corrections, update the record in [cases.jsonl](data/cases.jsonl) in place. Keep IDs stable. Add one entry per recording in [videos.json](data/videos.json), keyed by its first case. See SD-081 for chapters, SD-015 for an article with separate video credit, and SD-231 for multiple attachments. Use a public poster URL only for a featured clip.
-3. [Apps](APPS.md) use exact display names. Update `APP_SECTIONS` and `APP_ALIASES` in [the renderer](tools/render.py) for new directory entries. The [reading list](data/reading.json) accepts `field`, `analysis` and `practice`. The first item per section is featured. A tutorial by itself adds no case.
+3. [Apps](APPS.md) use exact display names. Update `sections` and `aliases` in [apps.json](data/apps.json) for new directory entries. The [reading list](data/reading.json) accepts `field`, `analysis` and `practice`. The first item per section is featured. A tutorial by itself adds no case.
 4. Regenerate after canonical edits. Review all changed data and pages together. Separate source corrections, new records and tooling when practical. A useful title might be `fix(SD-315): point to the author's replacement video`. Put verification and uncertainty in the commit body.
 
 ```sh
