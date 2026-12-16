@@ -156,7 +156,7 @@ class Coverage:
         self.sector_counts = {side: sum(len(v[side]) for v in self.sectors.values()) for side in SIDES}
         self.work_sectors = sum(bool(v["work"]) for v in self.sectors.values())
 
-    def families_with_links(self, cn):
+    def families_with_links(self, cn, examples=()):
         """Small, phone-friendly directory for the project front page."""
         n = int(cn)
         ext = ".zh-CN.md" if cn else ".md"
@@ -178,16 +178,20 @@ class Coverage:
         out = [
             '<a name="work"></a>', "",
             p("## Find a demo by job or industry", "## 按职业或行业找演示"), "",
-            p(f"**[O*NET® job families]({jobs})** · Direct task matches in {self.direct_families} of "
-              f"{len(self.ref.with_tasks)} families with task descriptions. "
-              f"[See the gaps]({jobs}#gaps).",
-              f"**[O*NET® 职业大类]({jobs})** · 有任务说明的 {len(self.ref.with_tasks)} 类中，"
-              f"{self.direct_families} 类有直接对应的操作。[查看还缺哪些实测]({jobs}#gaps)。"), "",
+            p(f"**[O*NET® occupations]({jobs})** · {len(self.direct)} cases match tasks in "
+              f"{self.direct_roles} occupations across {self.direct_families} of {len(self.ref.with_tasks)} job families. "
+              f"[Find a gap to fill]({jobs}#gaps).",
+              f"**[O*NET® 职业目录]({jobs})** · {len(self.direct)} 条案例直接对应 {self.direct_roles} 个职业的任务，"
+              f"覆盖有任务说明的 {len(self.ref.with_tasks)} 个大类中的 {self.direct_families} 类。"
+              f"[查看还缺哪些实测]({jobs}#gaps)。"), "",
+            *examples,
         ]
         for en, zh, keys in rows:
             out.append(f"- **{p(en, zh)}**　" + links(self.ref.families, jobs, "soc", keys))
-        out += ["", p(f"**[All {len(self.sectors)} industries]({industries})** · Browse the service provider, customer and demo perspectives separately.",
-                      f"**[全部 {len(self.sectors)} 个行业]({industries})** · 区分从业侧、用户侧和模拟演示。"), ""]
+        out += ["", p(f"**[All {len(self.sectors)} industries]({industries})** · {self.work_sectors} have examples "
+                      f"from the provider side. [Contribute to the others]({industries}#gaps).",
+                      f"**[全部 {len(self.sectors)} 个行业]({industries})** · {self.work_sectors} 个有从业侧记录。"
+                      f"[为其他行业补充实测]({industries}#gaps)。"), ""]
         for keys in ("11 21 22 23 31", "42 44 48 51 52", "53 54 55 56 61", "62 71 72 81 93"):
             out.append("- " + links(self.ref.industries, industries, "industry", keys))
         return out + ["", p(f"A booking on the [patient side]({industries}#industry-62) leaves [clinic scheduling]({jobs}#soc-31) open for a staff demo. "
@@ -291,8 +295,8 @@ class Coverage:
                     out.append(f"- {name(k)}　{seek(k)}")
             elif values[2] and not self.family[k]["direct"]:
                 out.append(f"- {name(k)}　{seek(k, values[2])}")
-        out += ["", p("Titles open the original source. ▶ marks video. Use the case ID to find the full notes in the README.",
-                      "点击标题打开原始来源。▶ 表示视频。在首页搜索案例编号可读完整记录。"), ""]
+        out += ["", p("Titles open the original source. ▶ marks video. Follow the case ID for the full notes.",
+                      "点击标题打开原始来源。▶ 表示视频。点案例编号可读完整记录。"), ""]
         for k, values in groups.items():
             out += [f'<a name="{stem}-{k}"></a>', "", f"## {k} · {values[n]}", ""]
             directory = f"[{p('O*NET directory', '官方目录')}]({ONLINE}/find/{selector}{k})"

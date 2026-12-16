@@ -59,11 +59,14 @@
         "AITuber OnAir",
         "Frame.io",
         "VODForge",
-        "剪映",
-        "Jianying",
         "Ecamm Live",
         "HyperFrames",
-        "Edits"
+        "Edits",
+        "Bilibili",
+        "剪映 (Jianying)",
+        "Video player",
+        "Video editor",
+        "Screen recording"
       ]
     ],
     "audio": [
@@ -84,7 +87,6 @@
         "Guitoro",
         "Spotify",
         "Suno",
-        "Virtual piano",
         "FLEX",
         "REAPER",
         "Super8",
@@ -131,7 +133,12 @@
         "Skool",
         "Internal expense tools",
         "Apple Mail",
-        "Meta Ads Manager"
+        "Meta Ads Manager",
+        "Notion",
+        "PDF",
+        "Spreadsheet",
+        "Expense form",
+        "Earnings call transcripts"
       ]
     ],
     "messages": [
@@ -169,7 +176,10 @@
         "Clien",
         "Lステップ",
         "LinkedIn",
-        "Instagram"
+        "Instagram",
+        "Email",
+        "Chat",
+        "Video calls"
       ]
     ],
     "lookup": [
@@ -231,7 +241,12 @@
         "OLX",
         "Vinted",
         "H&M",
-        "Zara"
+        "Zara",
+        "Yahoo Finance",
+        "Google",
+        "Browser",
+        "Web search",
+        "Flight search"
       ]
     ],
     "coding": [
@@ -272,7 +287,12 @@
         "Tormie",
         "AGY",
         "Herdr",
-        "Lovable"
+        "Lovable",
+        "CC Switch",
+        "Gemini API",
+        "Xcode",
+        "Python",
+        "HTML"
       ]
     ],
     "machines": [
@@ -318,7 +338,10 @@
         "MotrixSim",
         "S0",
         "Extrudo",
-        "RoomPilot"
+        "RoomPilot",
+        "ARX X5",
+        "CAD",
+        "3D printer"
       ]
     ],
     "assist": [
@@ -335,7 +358,11 @@
         "WeChat Input",
         "EnviousWispr Local",
         "Tacit",
-        "OASIS 1"
+        "OASIS 1",
+        "Microphone",
+        "Camera",
+        "Webcam",
+        "Screen annotations"
       ]
     ],
     "desktop": [
@@ -381,7 +408,17 @@
         "Android Auto",
         "Apple TV",
         "Ghostty",
-        "Tailscale"
+        "Tailscale",
+        "iCloud",
+        "macOS",
+        "iPhone",
+        "Linux",
+        "Ubuntu",
+        "Windows",
+        "Multiple displays",
+        "Mac",
+        "MacBook",
+        "Skydive"
       ]
     ],
     "play": [
@@ -464,11 +501,15 @@
         "Slop QWOP",
         "ARC-AGI",
         "Tic-tac-toe",
-        "Minecraft Classic"
+        "Minecraft Classic",
+        "Human Benchmark",
+        "2048.io"
       ]
     ]
   },
   "aliases": {
+    "Virtual piano": "Virtual Piano",
+    "chat": "Chat",
     "ChatGPT for macOS": "ChatGPT",
     "ChatGPT image editing": "ChatGPT",
     "Illustrator": "Adobe Illustrator",
@@ -480,6 +521,30 @@
     "macOS settings": "System Settings",
     "macOS Accessibility settings": "System Settings",
     "Zenless Zone Zero (cloud gaming in a browser)": "Zenless Zone Zero",
-    "Microsoft Excel": "Excel"
+    "Microsoft Excel": "Excel",
+    "剪映": "剪映 (Jianying)",
+    "Jianying": "剪映 (Jianying)",
+    "Apple Notes": "Notes",
+    "Adobe Photoshop": "Photoshop",
+    "ChatGPT image generation": "ChatGPT",
+    "Human Benchmark · Aim Trainer": "Human Benchmark",
+    "Human Benchmark · Reaction Time": "Human Benchmark",
+    "Personal + work email": "Email",
+    "Earnings call + transcripts": "Earnings call transcripts",
+    "On-screen annotations": "Screen annotations",
+    "screen annotation": "Screen annotations",
+    "screen annotations": "Screen annotations",
+    "macOS screen annotation": "Screen annotations",
+    "Web browser": "Browser",
+    "browser": "Browser",
+    "email": "Email",
+    "microphone": "Microphone",
+    "Video call": "Video calls",
+    "calendar": "Calendar",
+    "Excel workbook": "Excel",
+    "Webmail": "Email",
+    "macOS windows": "macOS",
+    "Skydive microphone": "Skydive",
+    "Skydive settings": "Skydive"
   }
 }

@@ -37,6 +37,7 @@ class CatalogTests(unittest.TestCase):
             self.assertEqual(text.count("<details>"), text.count("</details>"))
 
     def test_reachable_pages_and_anchors(self):
+        anchors = {}
         for path in ROOT.rglob("*.md"):
             if ".git" in path.parts:
                 continue
@@ -49,8 +50,38 @@ class CatalogTests(unittest.TestCase):
                 target = (path.parent / url.path).resolve() if url.path else path
                 self.assertTrue(target.exists(), (path.name, link))
                 if url.fragment:
-                    anchors = re.findall(r'<a name="([^"]+)"', target.read_text(encoding="utf-8"))
-                    self.assertIn(url.fragment, anchors, (path.name, link))
+                    if target not in anchors:
+                        names = re.findall(r'<a name="([^"]+)"', target.read_text(encoding="utf-8"))
+                        self.assertEqual(len(names), len(set(names)), target.name)
+                        anchors[target] = set(names)
+                    self.assertIn(url.fragment, anchors[target], (path.name, link))
+
+    def test_indexes_link_to_every_case(self):
+        chapters = {c: key for key, v in self.media.items() for c in v.get("chapters", {key: 0})}
+        apps = render.grouped_apps(self.rows)
+        for suffix in (".md", ".zh-CN.md"):
+            directory, videos = (self.pages[name + suffix] for name in ("APPS", "VIDEOS"))
+            self.assertEqual(set(re.findall(r"`(SD-\d+)`", directory)), set(self.rows))
+            self.assertEqual(Counter(re.findall(r"`(SD-\d+)`", directory)),
+                             Counter(c for entries in apps.values() for c in entries))
+            self.assertEqual(Counter(re.findall(r"`(SD-\d+)`", videos)), Counter(chapters.keys()))
+            robots = videos.split('<a name="robotics"></a>')[1].split('<a name="moments"></a>')[0]
+            for code, key in chapters.items():
+                self.assertIn(f"[`{code}`](README{suffix}#{code.lower()})", videos)
+                if self.rows[code]["category"] == "robotics":
+                    url = render.video_url(key, self.rows, self.media)
+                    self.assertIn(render.watch(url, self.media[key].get("chapters", {}).get(code, 0)), robots)
+
+    def test_secondary_recordings_keep_primary_credits(self):
+        for suffix in (".md", ".zh-CN.md"):
+            for code, row in self.rows.items():
+                key, time = render.clip_for(code, self.media)
+                if key not in self.media or "url" not in self.media[key]:
+                    continue
+                for name in ("README", "VIDEOS", "APPS"):
+                    page = self.pages[name + suffix]
+                    self.assertIn(row["source"]["url"], page)
+                    self.assertIn(render.watch(render.video_url(key, self.rows, self.media), time), page)
 
     def test_crosswalk_scope(self):
         ref = render.CROSSWALK

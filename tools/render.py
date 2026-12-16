@@ -113,15 +113,15 @@ def validate_records(items):
 
 # Keep featured titles short enough for a three-column GitHub gallery.
 PICKS = {
-    "SD-417": ("Knock down a virtual tower", "推倒它刚搭的积木塔"),
     "SD-424": ("Draw to a beatbox", "听口技画音响"),
-    "SD-448": ("Two hearts left", "两颗心，切水桶灭火"),
-    "SD-127": ("Mix a DJ set", "一起打碟"),
-    "SD-159": ("Rename a live stream", "直播改名"),
-    "SD-074": ("Play StarCraft II", "星际争霸"),
+    "SD-127": ("Share the DJ decks", "共用 DJ 台混音"),
+    "SD-074": ("Play StarCraft II", "打星际争霸 II"),
+    "SD-559": ("Retry a missed grab", "夹空两次再抓"),
+    "SD-803": ("Find the bookshelf", "小车找书架"),
+    "SD-806": ("Talk into a ring", "对着戒指切应用"),
 }
 ROBOT_PICKS = {
-    "SD-226": ("Pack a gift box", "双臂装礼盒"),
+    "SD-558": ("Put away a pen", "把笔放回笔筒"),
     "SD-228": ("Switch to yellow", "改口换黄块"),
     "SD-229": ("Retry a failed boot", "自检失败再重试"),
 }
@@ -131,6 +131,12 @@ MOMENTS = {
     "SD-027": (20, "Speed up mid-song", "弹到一半喊加速"),
 }
 REALTIME = {
+    "SD-547": (
+        "✋ Pause with a palm",
+        "✋ 张手暂停，握拳继续",
+        "At 0:29 an open palm pauses the night scene. A fist resumes playback at 0:32. Watch for an extra exit from full screen three seconds later.",
+        "0:29 张开手掌，夜景停住。握拳后，0:32 画面继续。再过三秒，播放器又退出了全屏。",
+    ),
     "SD-268": (
         "🪶 Fold a crane",
         "🪶 跟着折纸鹤",
@@ -140,14 +146,38 @@ REALTIME = {
     "SD-001": (
         "🎙️ Catch “um”",
         "🎙️ 抓口头禅",
-        "It tags the wrong speaker first. Alex says it caught his “um” 13 minutes later, even after a game.",
-        "首次标错人。Alex 说，隔了 13 分钟，中间还玩了场游戏，他一说“嗯”又触发了标注。",
+        "It tags the wrong speaker first. Alex says it caught his next “um” after a game, while it was also transcribing Peter.",
+        "首次标错人。Alex 说，玩过一轮游戏后，助手还在转写 Peter 说的话，同时又抓到了自己的一声“嗯”。",
     ),
     "SD-003": (
         "🎥 Live replies",
         "🎥 弹幕互动",
         "A viewer doubts the demo works. Skydive spots that very comment and answers aloud through ElevenLabs.",
         "观众发弹幕质疑它能不能用。Skydive 读到这条评论，借助 ElevenLabs 当场语音回应。",
+    ),
+    "SD-789": (
+        "💬 Two speakers, two languages",
+        "💬 两个人，两种字幕",
+        "At 0:52 the labels Sam and Han appear. Chinese text appears on the right at 1:16, then an English bubble about hot pot on the left at 1:52. Translation accuracy is unverified.",
+        "0:52 标出 Sam 和 Han。1:16 右侧出现中文，1:52 左侧冒出聊火锅的英文气泡。未核对逐句翻译。",
+    ),
+    "SD-536": (
+        "🏈 Read a play",
+        "🏈 边看比赛边标注",
+        "Finn asks for play-by-play notes. By 22:02 an overlay explains how the defense closed a running lane. The tactical reading is unverified.",
+        "Finn 要求逐回合标注。22:02 画面上已经出现防守方怎样堵住跑动路线的解释。战术判断是否正确仍待核实。",
+    ),
+    "SD-417": (
+        "🧱 Disrupt the build",
+        "🧱 推倒刚搭的积木塔",
+        "At 0:08 the blocks are stacked. By 0:12 they are scattered. The creator says he knocked them over in a shared simulation, using a Quest while Skydive used a Mac.",
+        "0:08 积木叠成塔，0:12 已经散开。作者说是他戴着 Quest 推倒的，助手从 Mac 操作同一仿真场景。",
+    ),
+    "SD-790": (
+        "⛳ Cue a sound effect",
+        "⛳ 看球赛配音效",
+        "A mini-golf video plays beside RallyFM. At 1:23 the pointer and status both show “Womp womp.” This OpenAI employee demo does not establish spoken commentary.",
+        "迷你高尔夫录像旁开着 RallyFM 音效板。1:23 指针和状态栏同时指向“Womp womp”。这是 OpenAI 员工演示，未确认是否另有语音解说。",
     ),
     "SD-414": (
         "✏️ Draw the next word",
@@ -273,19 +303,41 @@ READING_SECTIONS = {
 }
 # Put two distinctive examples in view. The rest are one click away.
 LEADS = {
-    "live": ("SD-417", "SD-450", "SD-414", "SD-334"),
-    "robotics": ("SD-226", "SD-228", "SD-229", "SD-078"),
+    "live": ("SD-547", "SD-789", "SD-536", "SD-417"),
+    "robotics": ("SD-558", "SD-559", "SD-226", "SD-803", "SD-228", "SD-229"),
     "guidance": ("SD-330", "SD-356"),
     "design": ("SD-454", "SD-128"),
     "services": ("SD-381", "SD-238"),
-    "engineering": ("SD-194", "SD-199", "SD-421"),
-    "media": ("SD-127", "SD-344"),
-    "office": ("SD-104", "SD-029"),
-    "research": ("SD-422", "SD-411", "SD-248"),
-    "data": ("SD-410", "SD-326", "SD-237"),
-    "development": ("SD-420", "SD-402", "SD-266"),
-    "desktop": ("SD-355", "SD-165"),
+    "engineering": ("SD-751", "SD-194", "SD-421"),
+    "media": ("SD-529", "SD-127", "SD-344"),
+    "office": ("SD-748", "SD-755", "SD-104"),
+    "research": ("SD-742", "SD-422", "SD-248"),
+    "data": ("SD-777", "SD-410", "SD-326"),
+    "development": ("SD-420", "SD-761", "SD-402"),
+    "desktop": ("SD-806", "SD-355", "SD-165"),
     "games": ("SD-448", "SD-455", "SD-129"),
+}
+
+# The time points to the visible result. The chapter can start earlier.
+WORK_PICKS = {
+    "SD-777": (21218, 280, "Advertising", "广告投放",
+               "Meta Ads ranks a paused campaign first. The figures reach an email draft.",
+               "Meta 广告按购买金额排名，第一名已停投。数字随后进入邮件草稿。"),
+    "SD-751": (21917, 43, "Drafting", "建筑制图",
+               "A canopy appears in a FreeCAD house model after the window is widened.",
+               "FreeCAD 里先改窗宽，再给住宅模型的入口加雨棚。"),
+    "SD-410": (5503, 146, "Geography", "地理分析",
+               "County housing values appear on an R map. Watch the filter change at 2:40.",
+               "用 R 按县绘制住房价值地图。2:40 调整筛选范围，大片县被筛掉。"),
+    "SD-742": (23231, 539, "Sales", "销售拓客",
+               "A Google Doc lists prospects and flags contacts to check. No outreach is shown.",
+               "Google 文档列出潜在客户，单列待核实的联系人。未展示实际联络。"),
+    "SD-748": (2701, None, "Recruiting", "招聘",
+               "Kim says he posted this job opening on LinkedIn entirely by voice.",
+               "Kim 称自己全程用语音发布了这条带申请入口的领英招聘帖。"),
+    "SD-755": (11401, None, "Data entry", "单据录入",
+               "Three receipts become 15 fields and a ₩57,200 total on a test form.",
+               "三张收据填进测试表的 15 栏，合计 57,200 韩元。"),
 }
 
 
@@ -366,7 +418,10 @@ def validate_videos(records, videos):
         yt = re.fullmatch(r"https://www\.youtube\.com/watch\?v=([A-Za-z0-9_-]{11})", url)
         bili = re.fullmatch(r"https://www\.bilibili\.com/video/BV[A-Za-z0-9]{10}(?:\?p=[1-9]\d*)?", url)
         if "timing" in media:
-            require(yt and media["timing"] == "observed" and "chapters" in media, f"Check cue origin for {code}")
+            require(yt and media["timing"] in {"observed", "transcript"} and "chapters" in media,
+                    f"Check cue origin for {code}")
+            if media["timing"] == "transcript":
+                require(code in FOLLOWUPS, f"Link the transcript for {code}")
         if "embedded" in media:
             require(set(media) <= {"seconds", "embedded", "attachment"} and media["embedded"] is True, code)
             source = records[code]["source"]
@@ -473,7 +528,27 @@ def gallery(records, videos, n, picks=PICKS):
     return result + ["</table>"]
 
 
-def realtime_demos(records, videos, cn):
+def work_demos(records, videos, cn):
+    jobs = "OCCUPATIONS.zh-CN.md" if cn else "OCCUPATIONS.md"
+    out = ["| O*NET | 原始案例 |" if cn else "| O*NET | Firsthand example |", "|---|---|"]
+    for code, (task, cue, en, zh, outcome, result) in WORK_PICKS.items():
+        r = records[code]
+        require(task in r.get("work", {}).get("direct", []), f"Check featured occupation for {code}")
+        family = CROSSWALK.role_of[task][:2]
+        link = r["source"]["url"]
+        source = r["source"]["platform"]
+        if cue is not None:
+            key, _ = clip_for(code, videos)
+            require(0 <= cue < videos[key]["seconds"], f"Check work timestamp for {code}")
+            url = video_url(key, records, videos)
+            source = f"▶ {video_platform(url)} · {length(cue)}"
+            link = watch(url, cue)
+        out.append(f"| [{zh if cn else en}]({jobs}#soc-{family}) | "
+                   f"**[{source}]({link})**　{result if cn else outcome} |")
+    return out + [""]
+
+
+def realtime_demos(records, videos, cn, compact=False):
     n = int(cn)
     lines = [
         '<a name="realtime"></a>',
@@ -483,7 +558,14 @@ def realtime_demos(records, videos, cn):
         "| 实时演示 | 现场发生了什么 |" if cn else "| Live demo | What to watch for |",
         "|---|---|",
     ]
-    for code, entry in REALTIME.items():
+    visible = 6
+    folded = compact and len(REALTIME) > visible
+    header = lines[-2:]
+    for i, (code, entry) in enumerate(REALTIME.items()):
+        if folded and i == visible:
+            count = len(REALTIME) - visible
+            label = f"再看 {count} 段实时互动" if cn else f"Watch {count} more live interactions"
+            lines += ["", "<details>", f"<summary><strong>{label}</strong></summary>", "", *header]
         source = records[code]["source"]
         url = source["url"]
         note = entry[n + 2]
@@ -503,8 +585,10 @@ def realtime_demos(records, videos, cn):
             if video_platform(url) == "YouTube":
                 credit = f"YT ↗ {length(start)}"
             else:
-                credit = f"X · {length(videos[key]['seconds'])}"
+                credit = f"{video_platform(url)} · {length(videos[key]['seconds'])}"
         lines.append(f"| **[{entry[n]}]({url})**<br>{credit} | {note} |")
+    if folded:
+        lines += ["", "</details>"]
     return lines + [""]
 
 
@@ -544,11 +628,25 @@ def grouped_apps(records):
         labels = r["apps"]
         parts = [labels] if labels in APP_ALIASES else labels.split(" + ")
         for name in dict.fromkeys(APP_ALIASES.get(part, part) for part in parts):
-            if name in result:
-                result[name].append(code)
+            require(name.strip() and "|" not in name, f"Check application label for {code}")
+            result.setdefault(name, []).append(code)
     for name, codes in result.items():
         require(codes, f"No case for {name} in the app directory")
     return result
+
+
+def note_link(code, cn):
+    """A stable link to the outcome and attribution, including cases in folded groups."""
+    readme = "README.zh-CN.md" if cn else "README.md"
+    return f"[`{code}`]({readme}#{code.lower()})"
+
+
+def source_link(code, records, url, cn):
+    origin = records[code]["source"]["url"]
+    if origin == url:
+        return ""
+    label = "原文" if cn else "Account"
+    return f" · [{label}]({origin})"
 
 
 def work_nav(cn):
@@ -565,15 +663,17 @@ def work_index(records, videos, cn, industry):
         r = records[code]
         link = r["source"]["url"]
         key, t = clip_for(code, videos)
-        tag = ""
+        tag = extra = ""
         if key in videos:
             url = video_url(key, records, videos)
-            if url == link:
-                link = watch(url, t)
-                tag = "▶ "
+            extra = source_link(code, records, url, cn)
+            link = watch(url, t)
+            tag = "▶ "
+            if clip_label(videos[key], cn):
+                tag += clip_label(videos[key], cn) + " "
         env = ENVIRONMENTS[r["environment"]][n] + " · " if "environment" in r else ""
-        return (f"{env}[{tag}{r[lang]['title']}]({link}) · {OUTCOMES[r['status']][n]} · "
-                f"{byline(r)} · `{code}`")
+        return (f"{env}[{tag}{r[lang]['title']}]({link}){extra} · {OUTCOMES[r['status']][n]} · "
+                f"{byline(r)} · {note_link(code, cn)}")
 
     return CROSSWALK.codes(records).directory(cn, industry, entry)
 
@@ -583,6 +683,11 @@ def app_index(records, videos, cn, reading):
     lang = "zh" if cn else "en"
     apps = grouped_apps(records)
     unique = {code for codes in apps.values() for code in codes}
+    sections = dict(APP_SECTIONS)
+    named = {name for _, _, labels in sections.values() for name in labels}
+    others = sorted(apps.keys() - named, key=lambda label: (label.casefold(), label))
+    if others:
+        sections["other"] = ("Other interfaces and tools", "其他界面与工具", others)
 
     def p(en, zh):
         return zh if cn else en
@@ -591,19 +696,20 @@ def app_index(records, videos, cn, reading):
         r = records[code]
         key, t = clip_for(code, videos)
         link = r["source"]["url"]
-        tag = ""
+        tag = extra = ""
         author = byline(r)
         if key in videos:
             media = videos[key]
             url = video_url(key, records, videos)
+            extra = source_link(code, records, url, cn)
             link = watch(url, t)
             if "credit" in media:
                 author = video_platform(url) + " · " + md(media["credit"].lstrip("@"))
             cue = clip_label(media, cn) or (length(t) if t else "")
             tag = "▶ " + (cue + " " if cue else "")
         status = r["status"]
-        return (f"[{tag}{r[lang]['title']}]({link})<br>"
-                f"{MEDIUM[status]} {OUTCOMES[status][n]} · {author} · `{code}`")
+        return (f"[{tag}{r[lang]['title']}]({link}){extra}<br>"
+                f"{MEDIUM[status]} {OUTCOMES[status][n]} · {author} · {note_link(code, cn)}")
 
     out = [
         '<a name="directory"></a>', "",
@@ -612,16 +718,16 @@ def app_index(records, videos, cn, reading):
           "[← 全部案例](README.zh-CN.md) · [视频](VIDEOS.zh-CN.md) · [English](APPS.md)"), "",
         p(f"**{len(apps)} apps and interfaces · {len(unique)} distinct tasks**",
           f"**{len(apps)} 个应用与界面 · {len(unique)} 项不同任务**"), "",
-        p("Search with ⌘F or Ctrl+F. Cross-app tasks appear under each app with the same ID. ▶ links to a video or the article hosting it.",
-          "用 ⌘F 或 Ctrl+F 搜软件名。跨应用任务沿用同一编号。▶ 打开原片或带录屏的原文。"), "",
+        p("Use ⌘F or Ctrl+F. The same task can appear under several tools. Follow ▶ to watch or the case ID to read the outcome. Generic labels such as “Browser” identify interfaces when the specific app is unknown.",
+          "用 ⌘F 或 Ctrl+F 搜索。跨应用任务沿用同一编号。▶ 打开原片或带录屏的原文，点编号看结果。软件名未公开时保留 Browser 等通用界面名。"), "",
     ]
-    for key, section in APP_SECTIONS.items():
+    for key, section in sections.items():
         names = section[2]
         sample = sorted(names, key=lambda name: -len(apps[name]))[:3]
         out.append(f"- **[{section[n]}](#{key})** · {len(names)}　{' / '.join(sample)}")
     out += ["", p("X times are manual cues. Outcomes apply to the whole task. [How to read the labels](README.md#method)",
                   "X 需手动定位。状态对应整项任务。[如何理解结果](README.zh-CN.md#method)")]
-    for key, section in APP_SECTIONS.items():
+    for key, section in sections.items():
         out += ["", f'<a name="{key}"></a>', "", "## " + section[n], "",
                 p("| App or interface | Original demos and reports |", "| 应用或界面 | 原始演示与实测 |"), "|---|---|"]
         for name in sorted(section[2], key=str.casefold):
@@ -669,7 +775,7 @@ def render(records, videos, cn, reading):
         more = FOLLOWUPS.get(r["id"])
         followup = f" · [{more[n]}]({more[2]})" if more else ""
         return (
-            f"- {case_link(r)} · {MEDIUM[status]} {OUTCOMES[status][n]}<br>"
+            f'- <a name="{r["id"].lower()}"></a>{case_link(r)} · {MEDIUM[status]} {OUTCOMES[status][n]}<br>'
             f"{r[lang]['summary']}<br>{r['apps']} · *{byline(r)}* · `{r['id']}`{followup}"
         )
 
@@ -704,8 +810,8 @@ def render(records, videos, cn, reading):
             f"[实时互动](#realtime) · [和早期 CUA 有什么不同](#cua) · [三个瞬间]({index}#moments) · [视频索引]({index})　↗ 直达 YouTube 章节",
         ),
         "",
-        *coverage.families_with_links(cn),
-        *realtime_demos(records, videos, cn),
+        *coverage.families_with_links(cn, work_demos(records, videos, cn)),
+        *realtime_demos(records, videos, cn, compact=True),
         p(
             f"**[▶ Watch the guess change]({records['SD-073']['source']['url']})**　At 0:08 it types *wine glass*. A few strokes later it tries *hourglass*. At 0:12 the game accepts it.",
             f"**[▶ 再看这 {videos['SD-073']['seconds']} 秒]({records['SD-073']['source']['url']})**　0:08 猜酒杯，画面多了几笔，0:10 改猜沙漏，0:12 答对了。",
@@ -738,7 +844,7 @@ def render(records, videos, cn, reading):
             "[OpenAI 用同一个 GPT‑6.1 Terra 测了两种界面](https://openai.com/index/meet-skydive/)。在 OSWorld 2.1 上，每题耗时从约 11 分钟降到 2 分钟，准确率相近。另一项测试单独测量从看到新信息到点击的反应速度。相比 ChatGPT 电脑操作的 Fast 档，Skydive 的 Default 档快 17 倍，Fastest 档快 26 倍。",
         ),
         "",
-        p("### From the community", "### 英文社区怎么说"),
+        p("### From the community", "### 社区实测与解读"),
         "",
         *reading_picks(reading, lang),
         "",
@@ -863,10 +969,14 @@ def video_index(records, videos, cn, reading):
     bili = [k for k in videos if video_platform(video_url(k, records, videos)) == "Bilibili"]
     x_clips = [k for k in videos if video_platform(video_url(k, records, videos)) == "X"]
     embedded = [k for k, m in videos.items() if m.get("embedded")]
-    robots = [k for k in x_clips if records[k]["category"] == "robotics"]
-    clips = [k for k in x_clips if k not in robots]
-    short = [k for k in clips if videos[k]["seconds"] < 60]
-    long = [k for k in clips if videos[k]["seconds"] >= 60]
+    short = [k for k in x_clips if videos[k]["seconds"] < 60]
+    long = [k for k in x_clips if videos[k]["seconds"] >= 60]
+    # Each platform owns a recording once. A thematic view can span platforms
+    # and include only the relevant chapters of a mixed-topic recording.
+    robots = {k for k, v in videos.items()
+              if any(records[c]["category"] == "robotics" for c in v.get("chapters", {k: 0}))}
+    require(Counter(yt + bili + short + long + embedded) == Counter(videos.keys()),
+            "Every recording must have one platform section")
 
     def sec(key, title):
         out.extend([f'<a name="{key}"></a>', "", "## " + title, ""])
@@ -876,17 +986,20 @@ def video_index(records, videos, cn, reading):
         "",
         work_nav(cn) + " · " + p(
             "[← All cases](README.md) · [Browse by app](APPS.md) · [Reading list](READING.md) · [简体中文](VIDEOS.zh-CN.md)",
-            "[← 返回案例库](README.zh-CN.md) · [按应用查找](APPS.zh-CN.md) · [英文阅读](READING.zh-CN.md) · [English](VIDEOS.md)",
+            "[← 返回案例库](README.zh-CN.md) · [按应用查找](APPS.zh-CN.md) · [延伸阅读](READING.zh-CN.md) · [English](VIDEOS.md)",
         ),
         "",
         p(
-            f"**{len(videos)} original videos** / [🤖 Robotics · {len(robots)}](#robotics) / [YouTube · {len(yt)}](#youtube) / [Bilibili · {len(bili)}](#bilibili) / [Other X shorts · {len(short)}](#short) / [Longer X clips · {len(long)}](#long)",
-            f"**{len(videos)} 条原片** / [🤖 机器人 · {len(robots)}](#robotics) / [YouTube · {len(yt)}](#youtube) / [B 站 · {len(bili)}](#bilibili) / [其他 X 短片 · {len(short)}](#short) / [X 长视频 · {len(long)}](#long)",
-        ) + (f" / [{p('In articles', '文内录屏')} · {len(embedded)}](#embedded)" if embedded else ""),
+            f"**{len(videos)} original videos** · [YouTube · {len(yt)}](#youtube) · [Bilibili · {len(bili)}](#bilibili) · [X shorts · {len(short)}](#short) · [Longer X clips · {len(long)}](#long)",
+            f"**{len(videos)} 条原片** · [YouTube · {len(yt)}](#youtube) · [B 站 · {len(bili)}](#bilibili) · [X 短片 · {len(short)}](#short) · [X 长视频 · {len(long)}](#long)",
+        ) + (f" · [{p('In posts', '文内录屏')} · {len(embedded)}](#embedded)" if embedded else ""),
+        "",
+        p(f"[🤖 Robotics across platforms · {len(robots)}](#robotics) · [Timing](#realtime) · [Visual review](#find-and-check)",
+          f"[🤖 跨平台机器人演示 · {len(robots)}](#robotics) · [实时互动](#realtime) · [查图与审查](#find-and-check)"),
         "",
         p(
-            "YouTube and Bilibili links include chapter times where available. X links open the post. Use the clip number and seek manually. Durations cover the full recording or the linked part of a series.",
-            "YouTube 和 B 站链接有章节时可直达对应操作。X 链接打开原帖，请按片段序号和时间定位。时长为整段原片或所链接分集的长度。",
+            "YouTube and Bilibili links include chapter times where available. X links open the post. Use the clip number and seek manually. Durations cover the recording or the linked part of a series. Case IDs open the notes.",
+            "YouTube 和 B 站链接有章节时可直达对应操作。X 链接打开原帖，请按片段序号和时间定位。时长为整段原片或所链接分集的长度。点案例编号可读实测结果。",
         ),
         "",
     ]
@@ -894,7 +1007,7 @@ def video_index(records, videos, cn, reading):
     out += review_demos(records, videos, cn)
     readme = "README.zh-CN.md" if cn else "README.md"
 
-    def block(codes, show_topic=False):
+    def block(codes, show_topic=False, environment=None):
         out.extend([p("| Length | Video and creator |", "| 时长 | 视频与作者 |"), "|---:|---|"])
         for code in codes:
             r = records[code]
@@ -905,20 +1018,26 @@ def video_index(records, videos, cn, reading):
             tasks = []
             topics = []
             for child, start in video.get("chapters", {code: 0}).items():
+                if environment and records[child].get("environment") != environment:
+                    continue
                 title = records[child][lang]["title"]
                 cat = records[child]["category"]
                 if cat not in topics:
                     topics.append(cat)
                 when = length(start) + " " if start or len(video.get("chapters", {})) > 1 else ""
                 task = f"[▶ {when}{title}]({watch(url, start)})"
-                if "chapters" in video:
-                    task += f" · `{child}`"
+                task += source_link(child, records, url, cn)
+                if "chapters" in video and not environment:
+                    task += " · " + note_link(child, cn)
                 tasks.append(task)
             by = f"*{credit}*"
             if label:
                 by += f" · {label}"
-            if "chapters" not in video:
-                by += f" · `{code}`"
+            if environment:
+                platform = r["source"]["platform"] if video.get("embedded") else video_platform(url)
+                by = f"{platform} · {by}"
+            elif "chapters" not in video:
+                by += " · " + note_link(code, cn)
             if show_topic:
                 for cat in topics:
                     by += f" · [{TOPICS[cat][n]}]({readme}#{cat})"
@@ -928,11 +1047,12 @@ def video_index(records, videos, cn, reading):
     sec("robotics", TOPICS["robotics"][n] + f" · {len(robots)}")
     out += [p(f"[All robot cases and outcomes]({readme}#robotics)", f"[查看机器人案例与结果]({readme}#robotics)"), ""]
     for env, labels in ENVIRONMENTS.items():
-        group = [k for k in robots if records[k]["environment"] == env]
+        group = [k for k in reversed(videos) if k in robots
+                 and any(records[c].get("environment") == env for c in videos[k].get("chapters", {k: 0}))]
         if not group:
             continue
         out += [f"### {labels[n]} · {len(group)}", ""]
-        block(group)
+        block(group, environment=env)
     sec("moments", p("Three moments to watch", "再看这三个瞬间"))
     out += [
         p(
@@ -962,22 +1082,26 @@ def video_index(records, videos, cn, reading):
         m = videos[code]
         url = video_url(code, records, videos)
         credit = m.get("credit", records[code]["source"]["credit"])
-        tasks = list(m["chapters"].items())
+        tasks = sorted(m["chapters"].items(), key=lambda item: item[1])
         cue = p(" · times from footage", " · 按画面定位") if m.get("timing") == "observed" else ""
+        if m.get("timing") == "transcript":
+            evidence = FOLLOWUPS[code]
+            cue = p(" · approximate times from ", " · 约略时间来自") + f"[{evidence[n]}]({evidence[2]})"
         out.append("### [" + md(credit) + "](" + url + ") · " + length(m["seconds"]) + cue)
         out.append("")
         for child, start in tasks:
             r = records[child]
             tag = "▶ " + (length(start) + "　" if start else "")
             out.append(
-                f"- [{tag}{r[lang]['title']}]({watch(url, start)}) · {r['apps']} · {MEDIUM[r['status']]} {OUTCOMES[r['status']][n]} · `{child}`"
+                f"- [{tag}{r[lang]['title']}]({watch(url, start)}){source_link(child, records, url, cn)}"
+                f" · {r['apps']} · {MEDIUM[r['status']]} {OUTCOMES[r['status']][n]} · {note_link(child, cn)}"
             )
         out.append("")
 
     sec("bilibili", p("Bilibili · workflows and chapters", "B 站 · 工作流与章节"))
     block(sorted(bili, key=lambda k: (-len(videos[k]["chapters"]), -int(k[3:]))), show_topic=True)
     if embedded:
-        sec("embedded", p("Recordings in the original articles", "原文内嵌录屏"))
+        sec("embedded", p("Videos in posts and articles", "原文内嵌录屏"))
         block(embedded, show_topic=True)
     sec("short", p("X · under one minute", "X · 一分钟内短片"))
     block(sorted(short, key=lambda k: videos[k]["seconds"]), show_topic=True)
@@ -989,8 +1113,8 @@ def video_index(records, videos, cn, reading):
             block(sorted(codes, key=lambda k: videos[k]["seconds"]))
     out += [
         p(
-            "Durations come from platform metadata. YouTube entries use creator chapters or, where marked, times we located in the footage. We sampled selected clips. Other summaries rely on descriptions, chapters and original posts.",
-            "时长来自平台元数据。YouTube 优先采用作者章节，标有「按画面定位」的时间点来自抽查画面。其余摘要依据作者简介、章节和原帖整理。",
+            "Durations come from platform metadata. YouTube times come from creator chapters, selected frames or transcripts. Transcript times are approximate. Some accounts rely on the creator’s description alone.",
+            "时长来自平台元数据。YouTube 时间点来自作者章节、抽查画面或逐字稿。逐字稿时间为近似值。部分摘要只有作者描述可供核对。",
         ),
         "",
         p(
@@ -1029,15 +1153,15 @@ def reading_picks(items, lang):
 def reading_index(records, videos, cn, reading):
     lang = "zh" if cn else "en"
     out = [
-        "# Skydive 英文阅读" if cn else "# Reading about Skydive",
+        "# Skydive 延伸阅读" if cn else "# Reading about Skydive",
         "",
         work_nav(cn) + " · [← 案例库](README.zh-CN.md) · [按应用查找](APPS.zh-CN.md) · [视频](VIDEOS.zh-CN.md) · [English](READING.md)"
         if cn
         else work_nav(cn) + " · [← All cases](README.md) · [Browse by app](APPS.md) · [Videos](VIDEOS.md) · [简体中文](READING.zh-CN.md)",
         "",
-        f"**{len(reading)} 篇英文原文**。下方标题概括各篇看点。多家媒体可能报道了同一场演示，分析文章和未实测的教程不计入案例数。"
+        f"**{len(reading)} 篇原始资料**。下方标题概括各篇看点。多家媒体可能报道了同一场演示，分析文章和未实测的教程不计入案例数。"
         if cn
-        else f"**{len(reading)} English sources.** Each link describes what to look for. Several writers attended the same briefing. Analysis and untested tutorials are excluded from the case count.",
+        else f"**{len(reading)} original sources.** Each link describes what to look for. Several writers attended the same briefing. Analysis and untested tutorials are excluded from the case count.",
         "",
         " / ".join(f"[{names[int(cn)]}](#{k})" for k, names in READING_SECTIONS.items()),
         "",

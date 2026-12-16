@@ -1203,7 +1203,8 @@
       "SD-540": 1177,
       "SD-536": 1301
     },
-    "poster": "https://i.ytimg.com/vi/8V-f9Eka0rM/mqdefault.jpg"
+    "poster": "https://i.ytimg.com/vi/8V-f9Eka0rM/mqdefault.jpg",
+    "timing": "transcript"
   },
   "SD-541": {
     "seconds": 325,
@@ -1753,7 +1754,8 @@
       "SD-813": 446,
       "SD-814": 495,
       "SD-815": 534
-    }
+    },
+    "timing": "transcript"
   },
   "SD-816": {
     "seconds": 1509,
@@ -1776,6 +1778,7 @@
       "SD-824": 1281,
       "SD-831": 1302,
       "SD-825": 1382
-    }
+    },
+    "timing": "transcript"
   }
 }
