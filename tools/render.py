@@ -304,6 +304,7 @@ FOLLOWUPS = {
     "SD-540": ("Transcript", "逐字稿", "https://moderncreator.app/2026-12-15-alex-finn-chatgpt-skydive-is-agi"),
     "SD-542": ("Trial log", "实验说明", "https://github.com/ShengqianChen/Skydive-Humanoid"),
     "SD-611": ("Creator’s mirror", "作者另发原片", "https://x.com/xiaohuiyuan/status/2132799766807355847"),
+    "SD-303": ("Map clip", "地图短片", "https://x.com/nishinokousuke/status/2133043647436538349"),
     "SD-021": ("Sharma’s Final Cut Pro chapter", "作者的 Final Cut Pro 完整章节",
                "https://www.youtube.com/watch?v=ufDPeZyYPAo&t=232s"),
     "SD-051": ("Sharma compares topics in the channel data", "按选题重新整理频道数据",

@@ -314,7 +314,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 ### [西埜巧祐Nishino Kosuke](https://www.youtube.com/watch?v=Yq6-ars5k9U) · 14:52
 
-- [▶ 7:23　在移动的地图上给镰仓一日游编号](https://www.youtube.com/watch?v=Yq6-ars5k9U&t=443s) · Interactive map · 🟢 自述完成 · `SD-303`
+- [▶ 7:23　在移动的地图上给镰仓一日游编号](https://www.youtube.com/watch?v=Yq6-ars5k9U&t=443s) · Google Maps · 🟢 自述完成 · `SD-303`
 - [▶ 10:15　把研讨会内容做成课堂讲义，却找不到保存位置](https://www.youtube.com/watch?v=Yq6-ars5k9U&t=615s) · Seminar materials · 🟡 部分完成 · `SD-595`
 - [▶ 11:41　在自己的落地页上直接批注修改建议](https://www.youtube.com/watch?v=Yq6-ars5k9U&t=701s) · Landing page · 🟡 部分完成 · `SD-304`
 
@@ -755,7 +755,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 | 0:36 | [▶ 和助手下一盘棋，看到残局](https://x.com/rhonin/status/2132625655229739243)<br>*rhonin* · `SD-143` · [游戏与操控](README.zh-CN.md#games) |
 | 0:36 | [▶ 对着五线谱，在 GarageBand 弹一段进行曲](https://x.com/mustafaergisi/status/2132645539233824996)<br>*mustafaergisi* · `SD-324` · [音视频制作](README.zh-CN.md#media) |
 | 0:37 | [▶ 在网页上用测试数据拟合模型](https://x.com/jonas_eschmann/status/2132588702560117086)<br>*jonas\_eschmann* · `SD-250` · [数据与分析](README.zh-CN.md#data) |
-| 0:37 | [▶ 想看 freee 账簿，停在两步验证](https://x.com/araiyusuke_vb/status/2133012861161234537)<br>*araiyusuke\_vb* · `SD-470` · [数据与分析](README.zh-CN.md#data) |
+| 0:37 | [▶ 从 30 天的日程里找练习安排](https://x.com/araiyusuke_vb/status/2133012861161234537)<br>*araiyusuke\_vb* · `SD-695` · [检索与核对](README.zh-CN.md#research) |
 | 0:38 | [▶ 边播放旁白边指向原文](https://x.com/altryne/status/2132623139884654826)<br>*altryne* · `SD-002` · [实时互动](README.zh-CN.md#live) |
 | 0:40 | [▶ 为机械蝎模型绑定骨骼](https://x.com/emmanuel_2m/status/2132738801915105691)<br>*emmanuel\_2m* · `SD-017` · [设计与制图](README.zh-CN.md#design) |
 | 0:40 | [▶ 0:15 对着摄像头张掌暂停，握拳继续播放](https://x.com/AlchainHust/status/2132725733269348396) · `SD-547`<br>*AlchainHust* · [实时互动](README.zh-CN.md#live) |

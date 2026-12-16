@@ -1000,7 +1000,7 @@
 
 **调取账务记录** · Task 2494
 
-- [▶ 想看 freee 账簿，停在两步验证](https://x.com/araiyusuke_vb/status/2133012861161234537) · 遇阻 · X · araiyusuke\_vb · `SD-470`
+- [想看 freee 账簿，停在两步验证](https://x.com/araiyusuke_vb/status/2133012861161234537) · 遇阻 · X · araiyusuke\_vb · `SD-470`
 
 **核对账目并找出差异** · Task 2496
 

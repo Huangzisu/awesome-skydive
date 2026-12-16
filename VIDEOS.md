@@ -314,7 +314,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 ### [西埜巧祐Nishino Kosuke](https://www.youtube.com/watch?v=Yq6-ars5k9U) · 14:52
 
-- [▶ 7:23　Number a day trip directly on the map](https://www.youtube.com/watch?v=Yq6-ars5k9U&t=443s) · Interactive map · 🟢 Reported done · `SD-303`
+- [▶ 7:23　Number a day trip directly on the map](https://www.youtube.com/watch?v=Yq6-ars5k9U&t=443s) · Google Maps · 🟢 Reported done · `SD-303`
 - [▶ 10:15　Turn a seminar into course materials](https://www.youtube.com/watch?v=Yq6-ars5k9U&t=615s) · Seminar materials · 🟡 Partial · `SD-595`
 - [▶ 11:41　Mark suggested changes on a live landing page](https://www.youtube.com/watch?v=Yq6-ars5k9U&t=701s) · Landing page · 🟡 Partial · `SD-304`
 
@@ -755,7 +755,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 | 0:36 | [▶ Play the agent through an endgame](https://x.com/rhonin/status/2132625655229739243)<br>*rhonin* · `SD-143` · [Games and controls](README.md#games) |
 | 0:36 | [▶ Read a march from sheet music and play part of it](https://x.com/mustafaergisi/status/2132645539233824996)<br>*mustafaergisi* · `SD-324` · [Audio and video](README.md#media) |
 | 0:37 | [▶ Fit a model to sample data in a browser](https://x.com/jonas_eschmann/status/2132588702560117086)<br>*jonas\_eschmann* · `SD-250` · [Data analysis](README.md#data) |
-| 0:37 | [▶ Try to open the ledger in freee](https://x.com/araiyusuke_vb/status/2133012861161234537)<br>*araiyusuke\_vb* · `SD-470` · [Data analysis](README.md#data) |
+| 0:37 | [▶ Look through 30 days of events for a practice session](https://x.com/araiyusuke_vb/status/2133012861161234537)<br>*araiyusuke\_vb* · `SD-695` · [Search and verification](README.md#research) |
 | 0:38 | [▶ Point along with a narration](https://x.com/altryne/status/2132623139884654826)<br>*altryne* · `SD-002` · [Live interaction](README.md#live) |
 | 0:40 | [▶ Rig a mechanical scorpion](https://x.com/emmanuel_2m/status/2132738801915105691)<br>*emmanuel\_2m* · `SD-017` · [Design and illustration](README.md#design) |
 | 0:40 | [▶ 0:15 Pause a video with an open palm and resume with a fist](https://x.com/AlchainHust/status/2132725733269348396) · `SD-547`<br>*AlchainHust* · [Live interaction](README.md#live) |

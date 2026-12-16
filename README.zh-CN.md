@@ -4,7 +4,7 @@
 
 [OpenAI Skydive](https://openai.com/index/meet-skydive/) 社区案例库。跟着原始演示和一手记录，看大家尝试了什么、何时接手、最后发生了什么。
 
-**[案例 694](#topics)** · **[视频 287](VIDEOS.zh-CN.md)** · **[文章 29](READING.zh-CN.md)** · [遇阻 29](#blocked) · [🤖 机器人与具身智能](#robotics) · [🔎 查找与审查](#find-and-check)
+**[案例 695](#topics)** · **[视频 287](VIDEOS.zh-CN.md)** · **[文章 29](READING.zh-CN.md)** · [遇阻 29](#blocked) · [🤖 机器人与具身智能](#robotics) · [🔎 查找与审查](#find-and-check)
 
 <table>
 <tr>
@@ -118,7 +118,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 | [实时互动](#live) · 62 | [设计与制图](#design) · 88 |
 | [机器人与具身智能](#robotics) · 31 | [工程与制造](#engineering) · 18 |
 | [指点与教学](#guidance) · 30 | [音视频制作](#media) · 77 |
-| [检索与核对](#research) · 64 | [开发与测试](#development) · 39 |
+| [检索与核对](#research) · 65 | [开发与测试](#development) · 39 |
 | [购物与预约](#services) · 27 | [桌面操作](#desktop) · 55 |
 | [办公与通信](#office) · 84 | [游戏与操控](#games) · 80 |
 | [数据与分析](#data) · 39 | [收录方法](#method) |
@@ -173,7 +173,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 - **[用录像和游戏内两套时钟复盘一场败局](https://github.com/anneheartrecord/skydive-eval/tree/main/littlewargame)** · 作者公布的截图中，人口从 29 降到 13，金币却从 115 涨到 630。录像 8:03 出现败北画面，游戏时钟是 7:28。只记录了一局对战默认电脑的结果。 · *GitHub · anneheartrecord*
 - **[▶ 扫雷时追问哪格能点，转眼要求开到最快](https://www.youtube.com/watch?v=h9cjkIrU-CA&t=401s)** · 7:24 JM 追问数字 3 旁的不确定格。7:39 要求提到最高速，8:04 说这局输了，随后喊停。这些片段不能证明提速导致了失败。 · *YouTube · JM*
 - **[接完电话，耳机切回 Mac 了，助手却听不见](https://substack.com/@danielsemperepico/note/c-413506002)** · 作者说，电话结束后 AirPods 已经切回电脑，Skydive 却没有继续接收他说的话。没有定位问题发生在音频链路的哪一段，也没有说明如何恢复。 · *Substack · Daniel Sempere Pico*
-- **[▶ 想看 freee 账簿，停在两步验证](https://x.com/araiyusuke_vb/status/2133012861161234537)** · 用户口述想看 freee 里的账簿。作者说助手尝试登录，到了两步验证就停下了，没交代后来是否打开了账簿。 · *X · araiyusuke\_vb*
+- **[想看 freee 账簿，停在两步验证](https://x.com/araiyusuke_vb/status/2133012861161234537)** · 用户口述想看 freee 里的账簿。作者说助手尝试登录，到了两步验证就停下了，没交代后来是否打开了账簿。 · *X · araiyusuke\_vb*
 - **[给 Skydive 录屏时遇到连接错误](https://x.com/toecheese/status/2132786289720377563)** · 作者尝试在 Mac 上录下 Skydive 的操作，随即遇到连接错误，任务不再推进。作者猜测和录屏权限有关，原因尚未确认。 · *X · toecheese*
 - **[鼠标点不动，切回笔记本内屏仍然无效](https://github.com/openai/codex/issues/68242)** · 一位接有 DisplayLink 扩展坞的 Mac 用户说，录屏授权提示反复弹出，两次遇到画面仍在刷新、鼠标却点不动。停用 DisplayLink 后画面切回内屏，点击仍无效，两次都得强制重启。原因未确认。 · *GitHub · bengreen927*
 - **[直播中途查了外部地图，研究员从手机看到后叫停](https://x.com/ValsAI/status/2132739861560078708)** · Vals AI 说，Skydive 用游戏世界的种子在 Chunkbase 查地图。研究员从手机上看到角色正向要塞前进，团队随即结束了这次通关尝试。原帖没有交代最初的限制，也无法判断动机。 · *X · ValsAI*
@@ -452,7 +452,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 <a name="research"></a>
 
-## 检索与核对 · 64
+## 检索与核对 · 65
 
 - **[▶ 文件名里没有猫头鹰，能从 18 张缩略图里找到它吗？](https://x.com/shunchi_uu/status/2132685267614204087)** · 🟢 自述完成<br>Finder 里能看到 18 张动物插画。作者说原文件名里没有猫头鹰。0:30 猫头鹰缩略图被选中，接近 0:34 时，文件名已变成日语的「フクロウ.jpeg」。<br>Finder · *X · shunchi\_uu* · `SD-422`
 - **[▶ 扫完四家媒体头版，再追同一条 G20 新闻](https://x.com/fdaudens/status/2132574771564929112)** · 🟢 自述完成<br>0:38 华邮出现订阅提示，0:45 屏幕摘要逐条注明来源。接着打开卫报、BBC 和纽约时报的报道，1:48 按乌克兰、AI 和贸易三条线整理 G20 议题。没有核验报道本身的真伪。<br>BBC + The Guardian + The New York Times + The Washington Post · *X · fdaudens* · `SD-411`
@@ -490,8 +490,9 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 </details>
 
 <details>
-<summary><strong>文件与消息查找 · 18</strong></summary>
+<summary><strong>文件与消息查找 · 19</strong></summary>
 
+- **[▶ 从 30 天的日程里找练习安排](https://x.com/araiyusuke_vb/status/2133012861161234537)** · ⚪ 结果未明<br>作者说，原速片段展示的是查 30 天内的练习安排。0:31，Google 日历列出多条结果。没有确认具体日期。同帖提到的 freee 登录只有文字记录。<br>Google Calendar · *X · araiyusuke\_vb* · `SD-695`
 - **[▶ 查 Codex 待办时没听到回答，原来回复在屏幕上](https://www.youtube.com/watch?v=5unvoKLTTHA&t=84s)** · 🟢 自述完成<br>按 Vinicius 的简介和 1:24 章节，他让助手查看 Codex 待办，一度以为耳机坏了，后来才发现回答已经显示在屏幕上。他没有说这些任务已经处理完。<br>Codex · *YouTube · Vinicius da IA Rodrigues* · `SD-625`
 - **[为苏黎世挑选天气模型，预报到年底](https://de.linkedin.com/posts/marie-astrid-langer-91032352_manchmal-testet-man-als-tech-korrespondentin-activity-7538444330391302144-G9lp)** · ⚪ 结果未明<br>视频文字稿里，记者 Marie-Astrid Langer 要求 Skydive 为苏黎世地区挑选合适的天气模型，给出直到年底的预报。帖文和文字稿没有列出选用的模型或预报值。<br>Weather forecast · *LinkedIn · Marie-Astrid Langer* · `SD-607`
 - **[复试发布演示中的天气查询](https://www.reddit.com/r/ChatGPT/comments/1yl10bz/im_pretty_blown_away_by_skydive_in_chatgpt/)** · 🟢 自述完成<br>Dacadey 说自己照着演示查了天气，几项测试中遇到过轻微延迟。原帖没有列出城市、查询结果或天气服务。<br>Weather lookup · *Reddit · Dacadey · post* · `SD-601`
@@ -527,7 +528,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 - **[▶ 从壁纸认城市，再把航班目的地从奥克兰纠正到旧金山](https://www.youtube.com/watch?v=ufDPeZyYPAo&t=1704s)** · 🟡 部分完成<br>27:37 先问壁纸拍的是哪座城市，再查从班加罗尔出发、未来半年的商务舱。28:46 作者指出要去旧金山，28:56 认可了调整。没有购票回执。<br>Desktop wallpaper + Flight search · *YouTube · Ishan Sharma* · `SD-384`
 - **[▶ 查去迈索尔的火车，出发地是车站还是机场？](https://x.com/arsh_goyal/status/2132847106742460514)** · 🟡 部分完成<br>6:44 出现从班加罗尔到迈索尔的火车时刻表。6:59 出发栏显示 KSR Bengaluru，助手仍在问指的是车站还是机场。未见出票。<br>Google Search + Train timetable · *X · arsh\_goyal* · `SD-320`
 - **[▶ 租车比价时查到结算页的含税总价](https://www.youtube.com/watch?v=MBM7soMfkBs&t=1251s)** · 🟢 自述完成<br>21:45 的 Model 3 结算页显示合计 355.23 美元，其中税费等为 42.25 美元。未见下单。<br>Turo · *YouTube · AI with Amit* · `SD-314`
-- **[在移动的地图上给镰仓一日游编号](https://note.com/kousuke_nishino/n/n2535541400fe)** · [▶ 视频](https://www.youtube.com/watch?v=Yq6-ars5k9U&t=443s) · 🟢 自述完成<br>作者说助手边移动地图边在图上标出 1 至 4 号站和行程，从东京出发，经咖啡馆后从镰仓站返程。时间为助手建议，未逐班核对。<br>Interactive map · *note · 西埜巧祐* · `SD-303`
+- **[在移动的地图上给镰仓一日游编号](https://note.com/kousuke_nishino/n/n2535541400fe)** · [▶ 视频](https://www.youtube.com/watch?v=Yq6-ars5k9U&t=443s) · 🟢 自述完成<br>作者说助手边移动地图边在图上标出 1 至 4 号站和行程，从东京出发，经咖啡馆后从镰仓站返程。时间为助手建议，未逐班核对。<br>Google Maps · *note · 西埜巧祐* · `SD-303` · [地图短片](https://x.com/nishinokousuke/status/2133043647436538349)
 - **[▶ 发现途经点放错，把地点拖回正确顺序](https://www.youtube.com/watch?v=m5YPCq76aUQ&t=120s)** · 🟢 自述完成<br>作者说途经点被放到了路线末尾。Skydive 重新拖动排序，2:13 的地图预计步行时间从 10 分钟变为 12 分钟。视频没有实走计时。<br>Google Maps · *YouTube · AGIラボ* · `SD-239`
 - **[检索复杂航线的机票](https://www.reddit.com/r/ChatGPT/comments/1yl10bz/im_pretty_blown_away_by_skydive_in_chatgpt/)** · 🟢 自述完成<br>作者试过查询复杂行程的机票，称几项试用中只遇到轻微延迟。没有给出订票或比价记录。<br>Flight search · *Reddit · Dacadey · post* · `SD-107`
 - **[从预约消息查车程和路边停车](https://news.ycombinator.com/item?id=50898272)** · 🟢 自述完成<br>作者说它先取得口头同意再将地址用于地图，并用街景查看附近停车情况。<br>Messages + Google Maps · *Hacker News · rzimmerman* · `SD-045`
@@ -752,7 +753,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 - **[从公司内部系统找出待核对的费用并填好信息](https://finance.yahoo.com/technology/article/openai-goes-big-on-voice-controlled-ai-with-skydive-app-195018085.html)** · 🟡 部分完成<br>Howley 想报销几笔未处理的费用。助手进入公司内部系统，找出需要他核对的项目并录入信息。文章没有说明报销单是否提交或款项是否到账。<br>Internal expense tools · *Yahoo Finance · Daniel Howley* · `SD-546`
 - **[▶ 查销售合计差错，按分店汇总未收款项](https://x.com/shota7180/status/2133034442231042303)** · 🟢 自述完成<br>作者说，助手查出销售合计不符的原因并修正，按金额排列未收款项，再按分店统计笔数和金额、制作图表。原帖没有给出更正后的数字或复核结果。<br>Microsoft Excel · *X · shota7180* · `SD-473`
 - **[下载收据、改文件名，再跟账务记录核对](https://x.com/mkbunkai/status/2133008139582874078)** · 🟢 自述完成<br>作者称，平常需要十小时以上的一整套工作，这回用两小时完成，包括下载收据、改名和对账。没有附逐笔核验结果。<br>Receipt files + accounting software · *X · mkbunkai* · `SD-471`
-- **[▶ 想看 freee 账簿，停在两步验证](https://x.com/araiyusuke_vb/status/2133012861161234537)** · 🔴 遇阻<br>用户口述想看 freee 里的账簿。作者说助手尝试登录，到了两步验证就停下了，没交代后来是否打开了账簿。<br>freee · *X · araiyusuke\_vb* · `SD-470`
+- **[想看 freee 账簿，停在两步验证](https://x.com/araiyusuke_vb/status/2133012861161234537)** · 🔴 遇阻<br>用户口述想看 freee 里的账簿。作者说助手尝试登录，到了两步验证就停下了，没交代后来是否打开了账簿。<br>freee · *X · araiyusuke\_vb* · `SD-470`
 - **[▶ 算一家四口去圣迭戈的总预算，把餐费也算上](https://www.youtube.com/watch?v=MBM7soMfkBs&t=1396s)** · 🟢 自述完成<br>比过机票、住宿和租车费用后，Amit 说助手估出了全家出游的开销。23:16 的章节把餐费也算了进去，简介没给预算总额。<br>Travel budget · *YouTube · AI with Amit* · `SD-467`
 - **[第一次用 PayPal 给海外客户开账单](https://listen.style/p/shupeiman/d7teprir)** · ⚪ 结果未明<br>播客 4:17 起，主播讲到一笔海外推广合作。他把开账单交给 Skydive，称操作快到自己看不清，没说明账单是否保存或发出。<br>PayPal · *LISTEN · しゅうへい* · `SD-465`
 - **[三张收据，既有日本年号，又有两种税率](https://ai-data-base.com/archives/165339)** · 🟢 自述完成<br>AIDB 编辑部用三张虚构收据测试，逐格对照 PDF、Numbers 和 CSV。年号换算、8% 与 10% 税额汇总及合计 48,654 日元均相符。82 秒从新建表格算到导出 CSV，没计入打开文件的时间。<br>Apple Numbers + PDF · *Blog · AIDB編集部* · `SD-359`

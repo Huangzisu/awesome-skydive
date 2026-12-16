@@ -1000,7 +1000,7 @@ Wanted · [Retail Salespersons](https://www.onetonline.org/link/summary/41-2031.
 
 **Retrieve account information** · Task 2494
 
-- [▶ Try to open the ledger in freee](https://x.com/araiyusuke_vb/status/2133012861161234537) · Blocked · X · araiyusuke\_vb · `SD-470`
+- [Try to open the ledger in freee](https://x.com/araiyusuke_vb/status/2133012861161234537) · Blocked · X · araiyusuke\_vb · `SD-470`
 
 **Reconcile records and flag discrepancies** · Task 2496
 
