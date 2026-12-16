@@ -81,7 +81,9 @@
         "Desktop forms",
         "DEVONthink",
         "Documents",
+        "Dropbox",
         "E-book reader",
+        "GoHighLevel",
         "Google Docs",
         "Google Drive",
         "Google Slides",
@@ -133,6 +135,7 @@
         "freee",
         "FX chart",
         "Google Analytics 4",
+        "Google Search Console",
         "Google Sheets",
         "Internal expense tools",
         "Linden",
@@ -145,6 +148,7 @@
         "S&P 500 chart",
         "SaaS billing",
         "sales chart",
+        "Site Kit",
         "Spreadsheet",
         "Standings table",
         "tidycensus",
@@ -481,7 +485,9 @@
         "Lovable",
         "Offline test page",
         "Python",
+        "RealityKit",
         "Roblox Studio",
+        "Shader tool",
         "Sparkle",
         "T3 Code",
         "Terminal",
@@ -510,11 +516,13 @@
         "Grok Bot",
         "Hermes",
         "Muse",
+        "OpenBot",
         "Orca",
         "OrcaBot",
         "Other AI chats",
         "Skydive",
-        "Skysight"
+        "Skysight",
+        "Sonic"
       ]
     ],
     "machines": [
@@ -526,6 +534,7 @@
         "3D printer",
         "Active suspension simulator",
         "AutoCAD",
+        "Autodesk Fusion",
         "Bambu Studio",
         "Blender",
         "CAD",
@@ -536,13 +545,18 @@
         "JLC EDA",
         "KLayout",
         "LTspice",
+        "Mastercam",
         "Meshy",
         "Procore",
         "Procore Drawings",
+        "SketchUp",
         "SolidCraft",
+        "SOLIDWORKS",
         "sysid.tools",
         "Takeoff Desk",
-        "Takeoff software"
+        "Takeoff software",
+        "Tanzen Cabinet Maker",
+        "woodWOP"
       ]
     ],
     "robotics": [

@@ -2,7 +2,7 @@
 
 **[▶ 打开视频筛选器 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh)** · [← 返回案例库](README.zh-CN.md) · **[按场景](#topics)** · [按应用](APPS.zh-CN.md) · [延伸阅读](READING.zh-CN.md) · [English](VIDEOS.md)
 
-**351 条原片** · [YouTube · 125](#youtube) · [B 站 · 50](#bilibili) · [X 短片 · 74](#short) · [X 长视频 · 87](#long) · [文内录屏 · 15](#embedded)
+**371 条原片** · [YouTube · 142](#youtube) · [B 站 · 50](#bilibili) · [X 短片 · 74](#short) · [X 长视频 · 89](#long) · [文内录屏 · 16](#embedded)
 
 [🤖 跨平台机器人演示 · 36](#robotics) · [实时互动](#realtime) · [查图与审查](#find-and-check)
 
@@ -14,19 +14,19 @@ YouTube 和 B 站链接有章节时可直达对应操作。X 链接打开原帖�
 
 数字为原片数。同一原片可以跨场景，每个场景只列相关片段，总数按原片去重。
 
-**人机互动**<br>[实时响应 22](#watch-live) · [听写与翻译 6](#watch-voice) · [多任务与接管 17](#watch-multitasking) · [指点与教学 13](#watch-guidance) · [辅助功能 5](#watch-accessibility)
+**人机互动**<br>[实时响应 23](#watch-live) · [听写与翻译 6](#watch-voice) · [多任务与接管 17](#watch-multitasking) · [指点与教学 16](#watch-guidance) · [辅助功能 5](#watch-accessibility)
 
-**生活服务**<br>[差旅出行 16](#watch-travel) · [购物与退换 9](#watch-shopping) · [餐饮与食谱 6](#watch-food) · [票务与客服 2](#watch-services) · [家庭与照护 1](#watch-care) · [政务与公共服务 3](#watch-civic)
+**生活服务**<br>[差旅出行 16](#watch-travel) · [购物与退换 11](#watch-shopping) · [餐饮与食谱 6](#watch-food) · [票务与客服 2](#watch-services) · [家庭与照护 1](#watch-care) · [政务与公共服务 3](#watch-civic)
 
-**办公与经营**<br>[沟通与日程 17](#watch-office) · [文档与表单 12](#watch-documents) · [财务与行情 18](#watch-finance) · [销售、广告与招聘 9](#watch-business) · [编辑与发布 10](#watch-publishing) · [房产与建筑 5](#watch-property)
+**办公与经营**<br>[沟通与日程 18](#watch-office) · [文档与表单 13](#watch-documents) · [财务与行情 19](#watch-finance) · [销售、广告与招聘 10](#watch-business) · [编辑与发布 11](#watch-publishing) · [房产与建筑 5](#watch-property)
 
-**学习与研究**<br>[教育学习 6](#watch-education) · [检索与核实 19](#watch-research) · [查图与审片 9](#watch-visual) · [数据分析 18](#watch-data)
+**学习与研究**<br>[教育学习 6](#watch-education) · [检索与核实 21](#watch-research) · [查图与审片 9](#watch-visual) · [数据分析 20](#watch-data)
 
-**内容创作**<br>[绘图与设计 44](#watch-design) · [照片处理 8](#watch-photo) · [三维与动画 11](#watch-modeling) · [视频制作 43](#watch-media) · [音乐与音频 15](#watch-music) · [直播与播客 9](#watch-streaming)
+**内容创作**<br>[绘图与设计 50](#watch-design) · [照片处理 9](#watch-photo) · [三维与动画 13](#watch-modeling) · [视频制作 47](#watch-media) · [音乐与音频 16](#watch-music) · [直播与播客 9](#watch-streaming)
 
-**技术与设备**<br>[软件开发 7](#watch-development) · [测试与排错 9](#watch-testing) · [多助手协作 15](#watch-agents) · [工程设计与印前 12](#watch-engineering) · [桌面与运维 9](#watch-desktop) · [跨设备与智能家居 10](#watch-devices) · [机器人与具身智能 36](#robotics)
+**技术与设备**<br>[软件开发 9](#watch-development) · [测试与排错 10](#watch-testing) · [多助手协作 16](#watch-agents) · [工程设计与印前 13](#watch-engineering) · [桌面与运维 12](#watch-desktop) · [跨设备与智能家居 10](#watch-devices) · [机器人与具身智能 36](#robotics)
 
-**游戏与运动**<br>[棋牌与解谜 25](#watch-tabletop) · [动作与策略游戏 37](#watch-games) · [体育赛事 2](#watch-sports)
+**游戏与运动**<br>[棋牌与解谜 26](#watch-tabletop) · [动作与策略游戏 38](#watch-games) · [体育赛事 2](#watch-sports)
 
 <a name="realtime"></a>
 
@@ -247,6 +247,26 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 - [▶ 6:41　扫雷时追问哪格能点，转眼要求开到最快](https://www.youtube.com/watch?v=h9cjkIrU-CA&t=401s) · Minesweeper · 🔴 遇阻 · [`SD-335`](data/CASES-0251-0500.zh-CN.md#sd-335)
 - [▶ 8:12　镜像里的悬浮控件没出现，改走菜单回主屏](https://www.youtube.com/watch?v=h9cjkIrU-CA&t=492s) · iPhone Mirroring + App Store · 🟢 自述完成 · [`SD-336`](data/CASES-0251-0500.zh-CN.md#sd-336)
 
+### [Jack Roberts](https://www.youtube.com/watch?v=AxQf3-gJwRY) · 13:51
+
+- [▶ 0:38　查近 28 天播放量最高的视频，再看前 30 秒留住了多少人](https://www.youtube.com/watch?v=AxQf3-gJwRY&t=38s) · YouTube Studio · 🟢 自述完成 · [`SD-957`](data/CASES-0751-1000.zh-CN.md#sd-957)
+- [▶ 1:20　只说狗的品种，从照片图库找出自家史宾格犬](https://www.youtube.com/watch?v=AxQf3-gJwRY&t=80s) · Photos · 🟢 自述完成 · [`SD-958`](data/CASES-0751-1000.zh-CN.md#sd-958)
+- [▶ 1:44　用 QuickTime 预览找出绿幕的暗区和亮斑](https://www.youtube.com/watch?v=AxQf3-gJwRY&t=104s) · QuickTime Player + Camera · 🟢 自述完成 · [`SD-959`](data/CASES-0751-1000.zh-CN.md#sd-959)
+- [▶ 2:18　从 Mac 查看自己的 Instagram 视频三秒留存率](https://www.youtube.com/watch?v=AxQf3-gJwRY&t=138s) · iPhone Mirroring + Instagram · 🟢 自述完成 · [`SD-766`](data/CASES-0751-1000.zh-CN.md#sd-766)
+- [▶ 4:01　把 Glaido 注册流程画成分支图，标出入口改进建议](https://www.youtube.com/watch?v=AxQf3-gJwRY&t=241s) · Browser + Excalidraw · 🟢 自述完成 · [`SD-960`](data/CASES-0751-1000.zh-CN.md#sd-960)
+- [▶ 5:40　在 YouTube 视频里找到鱼出现的片段](https://www.youtube.com/watch?v=AxQf3-gJwRY&t=340s) · YouTube · 🟢 自述完成 · [`SD-765`](data/CASES-0751-1000.zh-CN.md#sd-765)
+- [▶ 8:23　边看演讲课，边标出镜头切换、布光和手势](https://www.youtube.com/watch?v=AxQf3-gJwRY&t=503s) · YouTube + Screen annotations · 🟢 自述完成 · [`SD-961`](data/CASES-0751-1000.zh-CN.md#sd-961)
+
+### [Melvynx](https://www.youtube.com/watch?v=1tGUSXRge2k) · 17:37
+
+- [▶ 7:10　读完旁边的文章，画出两行电脑操作流程](https://www.youtube.com/watch?v=1tGUSXRge2k&t=430s) · Browser + Excalidraw · 🟢 自述完成 · [`SD-979`](data/CASES-0751-1000.zh-CN.md#sd-979)
+- [▶ 9:03　询问怎样分享白板链接，让助手圈出入口](https://www.youtube.com/watch?v=1tGUSXRge2k&t=543s) · Excalidraw · 🟢 自述完成 · [`SD-980`](data/CASES-0751-1000.zh-CN.md#sd-980)
+- [▶ 9:44　找到指针大小滑块，留给用户自己拖动](https://www.youtube.com/watch?v=1tGUSXRge2k&t=584s) · System Settings · 🟢 自述完成 · [`SD-981`](data/CASES-0751-1000.zh-CN.md#sd-981)
+- [▶ 10:29　对着镜头隔空画图，让白板跟着描线](https://www.youtube.com/watch?v=1tGUSXRge2k&t=629s) · Camera + Excalidraw · 🟡 部分完成 · [`SD-982`](data/CASES-0751-1000.zh-CN.md#sd-982)
+- [▶ 11:29　拍一下手，让屏幕上的波浪升起来](https://www.youtube.com/watch?v=1tGUSXRge2k&t=689s) · Microphone + On-screen drawing · 🟢 自述完成 · [`SD-983`](data/CASES-0751-1000.zh-CN.md#sd-983)
+- [▶ 12:03　拍手控制音乐播放](https://www.youtube.com/watch?v=1tGUSXRge2k&t=723s) · YouTube Music · 🟢 自述完成 · [`SD-570`](data/CASES-0501-0750.zh-CN.md#sd-570)
+- [▶ 13:43　想换掉冲突的快捷键，录入时按键又被截走](https://www.youtube.com/watch?v=1tGUSXRge2k&t=823s) · Raycast + Skydive · 🔴 遇阻 · [`SD-984`](data/CASES-0751-1000.zh-CN.md#sd-984)
+
 ### [Ishan Sharma](https://www.youtube.com/watch?v=ufDPeZyYPAo) · 31:29
 
 - [▶ 1:42　把 Zoom 链接贴回原邮件，再发日历邀请](https://www.youtube.com/watch?v=ufDPeZyYPAo&t=102s) · Zoom + Gmail + Google Calendar · 🟡 部分完成 · [`SD-380`](data/CASES-0251-0500.zh-CN.md#sd-380)
@@ -265,6 +285,14 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 - [▶ 9:22　语音指挥玩小猫找星星网页游戏](https://www.youtube.com/watch?v=w_qSAdzX8Xw&t=562s) · Browser game · ⚪ 结果未明 · [`SD-215`](data/CASES-0001-0250.zh-CN.md#sd-215)
 - [▶ 11:51　查一年 CPI 填进 Excel 并标注](https://www.youtube.com/watch?v=w_qSAdzX8Xw&t=711s) · Google + Excel + NBS website · 🟢 自述完成 · [`SD-213`](data/CASES-0001-0250.zh-CN.md#sd-213)
 - [▶ 14:05　翻译官网并在屏幕上划重点](https://www.youtube.com/watch?v=w_qSAdzX8Xw&t=845s) · Browser translation extension + screen annotations · 🟢 自述完成 · [`SD-214`](data/CASES-0001-0250.zh-CN.md#sd-214)
+
+### [Paul J Lipsky](https://www.youtube.com/watch?v=LWGo6K3vrM0) · 17:12 · 约略时间来自[带时码的文字稿](https://moderncreator.app/2026-12-15-paul-j-lipsky-chatgpt-skydive-is-truly-insane-how-i-m-using-it)
+
+- [▶ 3:10　桌面没有报告，改写邮件说明稍后补发](https://www.youtube.com/watch?v=LWGo6K3vrM0&t=190s) · Gmail · 🟡 部分完成 · [`SD-985`](data/CASES-0751-1000.zh-CN.md#sd-985)
+- [▶ 4:51　回看第一条待审评论，作者收回垃圾信息判断](https://www.youtube.com/watch?v=LWGo6K3vrM0&t=291s) · YouTube Studio · 🟡 部分完成 · [`SD-986`](data/CASES-0751-1000.zh-CN.md#sd-986)
+- [▶ 8:09　关闭 GarageBand 节拍器，再请助手标出按钮](https://www.youtube.com/watch?v=LWGo6K3vrM0&t=489s) · GarageBand · 🟢 自述完成 · [`SD-987`](data/CASES-0751-1000.zh-CN.md#sd-987)
+- [▶ 9:31　在 iPhone 镜像里换张笑脸照，再试着调平](https://www.youtube.com/watch?v=LWGo6K3vrM0&t=571s) · iPhone Mirroring + Photos · 🟡 部分完成 · [`SD-988`](data/CASES-0751-1000.zh-CN.md#sd-988)
+- [▶ 11:30　借助 iPhone 镜像试飞无人机](https://www.youtube.com/watch?v=LWGo6K3vrM0&t=690s) · iPhone Mirroring + Drone app · 🟡 部分完成 · [`SD-569`](data/CASES-0501-0750.zh-CN.md#sd-569)
 
 ### [Rahul Vaishnav](https://www.youtube.com/watch?v=fOp5dhU0GQg) · 18:28 · 按画面定位
 
@@ -312,6 +340,13 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 - [▶ 5:11　一分钟快棋，算两盘里平均每步用时](https://www.youtube.com/watch?v=-YaX5E6_iJQ&t=311s) · Chess.com · 🟢 自述完成 · [`SD-394`](data/CASES-0251-0500.zh-CN.md#sd-394)
 - [▶ 5:46　边看真人量牙刷，边在 SolidCraft 里复刻外形](https://www.youtube.com/watch?v=-YaX5E6_iJQ&t=346s) · SolidCraft + Camera · 🟡 部分完成 · [`SD-395`](data/CASES-0251-0500.zh-CN.md#sd-395)
 
+### [GlobalCobots](https://www.youtube.com/watch?v=nWUYQGX5QF8) · 7:28
+
+- [▶ 4:47　本地行情页跑起来了，中间的图表却没加载](https://www.youtube.com/watch?v=nWUYQGX5QF8&t=287s) · Browser + TradingView · 🟡 部分完成 · [`SD-315`](data/CASES-0251-0500.zh-CN.md#sd-315)
+- [▶ 4:56　在 Mac 上做一款 3D 游戏，再让助手自己玩](https://www.youtube.com/watch?v=nWUYQGX5QF8&t=296s) · Custom 3D game · 🟢 自述完成 · [`SD-970`](data/CASES-0751-1000.zh-CN.md#sd-970)
+- [▶ 5:43　让另一个语音助手对着麦克风指挥 Skydive](https://www.youtube.com/watch?v=nWUYQGX5QF8&t=343s) · Dot + microphone · ⚪ 结果未明 · [`SD-682`](data/CASES-0501-0750.zh-CN.md#sd-682)
+- [▶ 6:46　剪辑时能不能改口保留一段？](https://www.youtube.com/watch?v=nWUYQGX5QF8&t=406s) · Final Cut Pro · ⚪ 结果未明 · [`SD-683`](data/CASES-0501-0750.zh-CN.md#sd-683)
+
 ### [晓辉博士](https://www.youtube.com/watch?v=YLgachxBf2Q) · 7:41
 
 - [▶ 0:20　带孩子看演出，边选票边说清需求](https://www.youtube.com/watch?v=YLgachxBf2Q&t=20s) · Ctrip · ⚪ 结果未明 · [`SD-612`](data/CASES-0501-0750.zh-CN.md#sd-612)
@@ -347,6 +382,13 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 - [▶ 8:11　按评论数排出八家中介，再在地图上圈位置](https://www.youtube.com/watch?v=y3-hv8zXMJg&t=491s) · Google Maps · 🟢 自述完成 · [`SD-242`](data/CASES-0001-0250.zh-CN.md#sd-242)
 - [▶ 11:16　地图查完，回头看卖方调查有没有进展](https://www.youtube.com/watch?v=y3-hv8zXMJg&t=676s) · SUUMO + Google Sheets · 🔴 遇阻 · [`SD-243`](data/CASES-0001-0250.zh-CN.md#sd-243)
 
+### [Avenox](https://www.youtube.com/watch?v=fcrek1lgrFI) · 13:08
+
+- [▶ 3:06　在模拟收件箱里给八封邮件排优先级](https://www.youtube.com/watch?v=fcrek1lgrFI&t=186s) · Simulated inbox · 🟢 自述完成 · [`SD-785`](data/CASES-0751-1000.zh-CN.md#sd-785)
+- [▶ 8:46　先自己玩 2048，再交给 Skydive 接手](https://www.youtube.com/watch?v=fcrek1lgrFI&t=526s) · 2048 · 🟢 自述完成 · [`SD-976`](data/CASES-0751-1000.zh-CN.md#sd-976)
+- [▶ 9:38　查出金额为 77,520 的订单适用哪档折扣](https://www.youtube.com/watch?v=fcrek1lgrFI&t=578s) · Spreadsheet · 🟡 部分完成 · [`SD-786`](data/CASES-0751-1000.zh-CN.md#sd-786)
+- [▶ 10:41　让它做标着“防 AI”的测试](https://www.youtube.com/watch?v=fcrek1lgrFI&t=641s) · Online test · ⚪ 结果未明 · [`SD-208`](data/CASES-0001-0250.zh-CN.md#sd-208)
+
 ### [AI超元域](https://www.youtube.com/watch?v=xnoo6TJWm2Q) · 14:32
 
 - [▶ 1:58　猫画到一半喊停，接着改额头、鼻子和面具](https://www.youtube.com/watch?v=xnoo6TJWm2Q&t=118s) · Browser drawing · 🟢 自述完成 · [`SD-652`](data/CASES-0501-0750.zh-CN.md#sd-652)
@@ -367,12 +409,6 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 - [▶ 0:55　在对局中要求放慢操作](https://www.youtube.com/watch?v=2YJkQ2wXHXE&t=55s) · Hearthstone · 🟡 部分完成 · [`SD-086`](data/CASES-0001-0250.zh-CN.md#sd-086)
 - [▶ 1:19　对话中临时要求画指数图](https://www.youtube.com/watch?v=2YJkQ2wXHXE&t=79s) · S&P 500 chart · ⚪ 结果未明 · [`SD-087`](data/CASES-0001-0250.zh-CN.md#sd-087)
 
-### [GlobalCobots](https://www.youtube.com/watch?v=nWUYQGX5QF8) · 7:28
-
-- [▶ 4:47　本地行情页跑起来了，中间的图表却没加载](https://www.youtube.com/watch?v=nWUYQGX5QF8&t=287s) · Browser + TradingView · 🟡 部分完成 · [`SD-315`](data/CASES-0251-0500.zh-CN.md#sd-315)
-- [▶ 5:43　让另一个语音助手对着麦克风指挥 Skydive](https://www.youtube.com/watch?v=nWUYQGX5QF8&t=343s) · Dot + microphone · ⚪ 结果未明 · [`SD-682`](data/CASES-0501-0750.zh-CN.md#sd-682)
-- [▶ 6:46　剪辑时能不能改口保留一段？](https://www.youtube.com/watch?v=nWUYQGX5QF8&t=406s) · Final Cut Pro · ⚪ 结果未明 · [`SD-683`](data/CASES-0501-0750.zh-CN.md#sd-683)
-
 ### [Mehmet Eren Dikmen](https://www.youtube.com/watch?v=Kd6LNibZPwg) · 7:40
 
 - [▶ 2:19　在七个项目的混剪里找到巴黎地铁驾驶室](https://www.youtube.com/watch?v=Kd6LNibZPwg&t=139s) · Video player · 🟢 自述完成 · [`SD-298`](data/CASES-0251-0500.zh-CN.md#sd-298)
@@ -391,17 +427,23 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 - [▶ 5:02　发 KakaoTalk 消息并清空未读](https://www.youtube.com/watch?v=tTJOMX8Z2hs&t=302s) · KakaoTalk · 🟢 自述完成 · [`SD-202`](data/CASES-0001-0250.zh-CN.md#sd-202)
 - [▶ 5:50　一边改幻灯片一边写博客](https://www.youtube.com/watch?v=tTJOMX8Z2hs&t=350s) · PowerPoint + Naver Blog · 🟢 自述完成 · [`SD-203`](data/CASES-0001-0250.zh-CN.md#sd-203)
 
+### [Feras Byte · RealFeras](https://www.youtube.com/watch?v=oNbantrpTJs) · 10:33
+
+- [▶ 1:27　根据 GeoGuessr 的街景猜地点](https://www.youtube.com/watch?v=oNbantrpTJs&t=87s) · GeoGuessr · 🟢 自述完成 · [`SD-685`](data/CASES-0501-0750.zh-CN.md#sd-685)
+- [▶ 5:04　松开鼠标，让助手在 Mac 上画一朵花和一颗心](https://www.youtube.com/watch?v=oNbantrpTJs&t=304s) · Drawing app · 🟢 自述完成 · [`SD-977`](data/CASES-0751-1000.zh-CN.md#sd-977)
+- [▶ 8:24　下完井字棋，教完渐变，又回去做联赛表](https://www.youtube.com/watch?v=oNbantrpTJs&t=504s) · Standings table + Adobe Illustrator · 🟡 部分完成 · [`SD-461`](data/CASES-0251-0500.zh-CN.md#sd-461)
+
 ### [Peter Yang](https://www.youtube.com/watch?v=2lDQHLyMngI) · 11:36
 
 - [▶ 0:40　星际争霸 II，简单和困难难度表现如何](https://www.youtube.com/watch?v=2lDQHLyMngI&t=40s) · [原文](https://x.com/petergyang/status/2132709803478905193) · StarCraft II · 🟡 部分完成 · [`SD-074`](data/CASES-0001-0250.zh-CN.md#sd-074)
 - [▶ 7:24　按曝光量整理近 14 天的帖子](https://www.youtube.com/watch?v=2lDQHLyMngI&t=444s) · X Analytics + CSV + Google Docs · 🟢 自述完成 · [`SD-125`](data/CASES-0001-0250.zh-CN.md#sd-125)
 - [▶ 8:21　找车并开到指定地点](https://www.youtube.com/watch?v=2lDQHLyMngI&t=501s) · Cyberpunk 2077 · 🔴 遇阻 · [`SD-126`](data/CASES-0001-0250.zh-CN.md#sd-126)
 
-### [Avenox](https://www.youtube.com/watch?v=fcrek1lgrFI) · 13:08
+### [Ryan Leonard · Lemur Marketing](https://www.youtube.com/watch?v=J75A6ExlMfA) · 12:59
 
-- [▶ 3:06　在模拟收件箱里给八封邮件排优先级](https://www.youtube.com/watch?v=fcrek1lgrFI&t=186s) · Simulated inbox · 🟢 自述完成 · [`SD-785`](data/CASES-0751-1000.zh-CN.md#sd-785)
-- [▶ 9:38　查出金额为 77,520 的订单适用哪档折扣](https://www.youtube.com/watch?v=fcrek1lgrFI&t=578s) · Spreadsheet · 🟡 部分完成 · [`SD-786`](data/CASES-0751-1000.zh-CN.md#sd-786)
-- [▶ 10:41　让它做标着“防 AI”的测试](https://www.youtube.com/watch?v=fcrek1lgrFI&t=641s) · Online test · ⚪ 结果未明 · [`SD-208`](data/CASES-0001-0250.zh-CN.md#sd-208)
+- [▶ 1:34　对比前后两个 28 天，找出有展示却没点击的搜索词](https://www.youtube.com/watch?v=J75A6ExlMfA&t=94s) · Sonic + Site Kit + Google Search Console · 🟢 自述完成 · [`SD-948`](data/CASES-0751-1000.zh-CN.md#sd-948)
+- [▶ 3:00　找出旅行咨询表里可以晚些再问的项目](https://www.youtube.com/watch?v=J75A6ExlMfA&t=180s) · Chrome + Sonic · 🟢 自述完成 · [`SD-945`](data/CASES-0751-1000.zh-CN.md#sd-945)
+- [▶ 6:14　把网站检查时的关麦快捷键简化为两个键](https://www.youtube.com/watch?v=J75A6ExlMfA&t=374s) · Skydive + macOS · 🟢 自述完成 · [`SD-946`](data/CASES-0751-1000.zh-CN.md#sd-946)
 
 ### [Nimrod](https://www.youtube.com/watch?v=PMIqurhGkOI) · 14:23
 
@@ -497,6 +539,11 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 - [▶ 1:09　复购木糖醇时改口要两件](https://www.youtube.com/watch?v=5unvoKLTTHA&t=69s) · Mercado Livre · ⚪ 结果未明 · [`SD-624`](data/CASES-0501-0750.zh-CN.md#sd-624)
 - [▶ 1:24　查 Codex 待办时没听到回答，原来回复在屏幕上](https://www.youtube.com/watch?v=5unvoKLTTHA&t=84s) · Codex · 🟢 自述完成 · [`SD-625`](data/CASES-0501-0750.zh-CN.md#sd-625)
 
+### [OpenAI](https://www.youtube.com/watch?v=HyCI00V-rDA) · 4:06
+
+- [▶ 用语音参与剪辑，再看影片里的对话切换](https://www.youtube.com/watch?v=HyCI00V-rDA) · Premiere Pro · 🟢 自述完成 · [`SD-097`](data/CASES-0001-0250.zh-CN.md#sd-097)
+- [▶ 0:52　试调饱和度和曝光，再要求撤回上一步](https://www.youtube.com/watch?v=HyCI00V-rDA&t=52s) · Premiere Pro · 🟡 部分完成 · [`SD-941`](data/CASES-0751-1000.zh-CN.md#sd-941)
+
 ### [Carol Monroe](https://www.youtube.com/watch?v=KmiMBQhGaac) · 4:11
 
 - [▶ 0:32　用语音重新分配桌面窗口](https://www.youtube.com/watch?v=KmiMBQhGaac&t=32s) · Terminal + Discord + Slack · 🟢 自述完成 · [`SD-150`](data/CASES-0001-0250.zh-CN.md#sd-150)
@@ -542,20 +589,30 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 - [▶ 3:59　口述调整剪映国际版时间线](https://www.youtube.com/watch?v=XiEGjUuuzh8&t=239s) · CapCut · ⚪ 结果未明 · [`SD-157`](data/CASES-0001-0250.zh-CN.md#sd-157)
 - [▶ 5:00　把播放量写进文档，再换数据源](https://www.youtube.com/watch?v=XiEGjUuuzh8&t=300s) · YouTube + Google Docs · ⚪ 结果未明 · [`SD-158`](data/CASES-0001-0250.zh-CN.md#sd-158)
 
+### [CreativeDesignTools](https://www.youtube.com/watch?v=aVqRP1CYuW8) · 9:26
+
+- [▶ 1:31　剪出 15 秒广告，再用时间线标记提修改意见](https://www.youtube.com/watch?v=aVqRP1CYuW8&t=91s) · DaVinci Resolve · 🟢 自述完成 · [`SD-956`](data/CASES-0751-1000.zh-CN.md#sd-956)
+- [▶ 5:32　在 Blender 里给产品按钮分组，再比较机位](https://www.youtube.com/watch?v=aVqRP1CYuW8&t=332s) · Blender · 🟢 自述完成 · [`SD-955`](data/CASES-0751-1000.zh-CN.md#sd-955)
+
 ### [科技兔](https://www.youtube.com/watch?v=Ny5PicSTNOs) · 10:09
 
 - [▶ 只圈下一步，等人点完再教他把 HEIC 存成 JPG](https://www.youtube.com/watch?v=Ny5PicSTNOs) · [原文](https://www.techrabbit.biz/50922/) · Preview · 🟢 自述完成 · [`SD-584`](data/CASES-0501-0750.zh-CN.md#sd-584)
 - [▶ 输错银行网址后自行纠正，核对三家日元现钞卖出价](https://www.youtube.com/watch?v=Ny5PicSTNOs) · [原文](https://www.techrabbit.biz/50922/) · Safari + Numbers · 🟢 自述完成 · [`SD-585`](data/CASES-0501-0750.zh-CN.md#sd-585)
 
-### [Feras Byte · RealFeras](https://www.youtube.com/watch?v=oNbantrpTJs) · 10:33
+### [Justin Diaz](https://www.youtube.com/watch?v=GJ2Zr_LGXII) · 10:45
 
-- [▶ 1:27　根据 GeoGuessr 的街景猜地点](https://www.youtube.com/watch?v=oNbantrpTJs&t=87s) · GeoGuessr · 🟢 自述完成 · [`SD-685`](data/CASES-0501-0750.zh-CN.md#sd-685)
-- [▶ 8:24　下完井字棋，教完渐变，又回去做联赛表](https://www.youtube.com/watch?v=oNbantrpTJs&t=504s) · Standings table + Adobe Illustrator · 🟡 部分完成 · [`SD-461`](data/CASES-0251-0500.zh-CN.md#sd-461)
+- [▶ 0:52　让三个助手并行找职位，申请填到附上简历为止](https://www.youtube.com/watch?v=GJ2Zr_LGXII&t=52s) · LinkedIn + Codex + macOS · 🟢 自述完成 · [`SD-967`](data/CASES-0751-1000.zh-CN.md#sd-967)
+- [▶ 9:10　在 Excalidraw 画好样稿，交给助手照着画](https://www.youtube.com/watch?v=GJ2Zr_LGXII&t=550s) · Excalidraw · 🟡 部分完成 · [`SD-968`](data/CASES-0751-1000.zh-CN.md#sd-968)
 
 ### [Copfy (Lucas Bernardes)](https://www.youtube.com/watch?v=xAqJqvHyglI) · 11:53
 
 - [▶ 9:05　在 iPhone 上给 OLX 的皮划艇卖家出价](https://www.youtube.com/watch?v=xAqJqvHyglI&t=545s) · OLX + iPhone Mirroring · 🟢 自述完成 · [`SD-779`](data/CASES-0751-1000.zh-CN.md#sd-779)
 - [▶ 10:28　在 iPhone 的 Edits 里加好字幕和配乐，回放时声音出问题](https://www.youtube.com/watch?v=xAqJqvHyglI&t=628s) · Edits + iPhone Mirroring · 🟡 部分完成 · [`SD-780`](data/CASES-0751-1000.zh-CN.md#sd-780)
+
+### [DevClub · Programação](https://www.youtube.com/watch?v=4wVlAGfzRNM) · 12:15
+
+- [▶ 2:45　在 Canva 做标志时，临时改口换颜色](https://www.youtube.com/watch?v=4wVlAGfzRNM&t=165s) · Canva · 🟡 部分完成 · [`SD-974`](data/CASES-0751-1000.zh-CN.md#sd-974)
+- [▶ 5:48　让助手剪掉静音片段，它先去查工具和软件更新](https://www.youtube.com/watch?v=4wVlAGfzRNM&t=348s) · DaVinci Resolve + Web search · 🟡 部分完成 · [`SD-971`](data/CASES-0751-1000.zh-CN.md#sd-971)
 
 ### [旁白君 AI 实验室](https://www.youtube.com/watch?v=0Wa6txiaHvY) · 12:37
 
@@ -571,11 +628,6 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 - [▶ 照着头像逐像素临摹](https://www.youtube.com/watch?v=p-o3cCNQhPc) · Profile photo · ⚪ 结果未明 · [`SD-149`](data/CASES-0001-0250.zh-CN.md#sd-149)
 - [▶ 7:29　剪辑时故意动鼠标，看怎么接着做](https://www.youtube.com/watch?v=p-o3cCNQhPc&t=449s) · DaVinci Resolve · 🟡 部分完成 · [`SD-148`](data/CASES-0001-0250.zh-CN.md#sd-148)
-
-### [Jack Roberts](https://www.youtube.com/watch?v=AxQf3-gJwRY) · 13:51
-
-- [▶ 2:18　从 Mac 查看自己的 Instagram 视频三秒留存率](https://www.youtube.com/watch?v=AxQf3-gJwRY&t=138s) · iPhone Mirroring + Instagram · 🟢 自述完成 · [`SD-766`](data/CASES-0751-1000.zh-CN.md#sd-766)
-- [▶ 5:40　在 YouTube 视频里找到鱼出现的片段](https://www.youtube.com/watch?v=AxQf3-gJwRY&t=340s) · YouTube · 🟢 自述完成 · [`SD-765`](data/CASES-0751-1000.zh-CN.md#sd-765)
 
 ### [Tim Maines](https://www.youtube.com/watch?v=DwIkADNk6Uo) · 13:55
 
@@ -617,6 +669,11 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 - [▶ 5:21　做海报时换成卡纳达语指挥](https://www.youtube.com/watch?v=nZ7w6HxRoNU&t=321s) · Codex + Photoshop · 🟢 自述完成 · [`SD-253`](data/CASES-0251-0500.zh-CN.md#sd-253)
 - [▶ 13:16　用成片镜头对齐分镜，检查声音从哪来](https://www.youtube.com/watch?v=nZ7w6HxRoNU&t=796s) · DaVinci Resolve · 🟡 部分完成 · [`SD-254`](data/CASES-0251-0500.zh-CN.md#sd-254)
 
+### [Julio · Lucrar com IA](https://www.youtube.com/watch?v=4Wx2hQR1CvE) · 20:27
+
+- [▶ 5:46　口述一个研究主题，让助手把来源摘要写进备忘录](https://www.youtube.com/watch?v=4Wx2hQR1CvE&t=346s) · Web search + Notes · 🟢 自述完成 · [`SD-973`](data/CASES-0751-1000.zh-CN.md#sd-973)
+- [▶ 9:27　口述比较麦克风，把结果整理到 Google 表格](https://www.youtube.com/watch?v=4Wx2hQR1CvE&t=567s) · Google Sheets · 🟢 自述完成 · [`SD-972`](data/CASES-0751-1000.zh-CN.md#sd-972)
+
 ### [Akshay Saini](https://www.youtube.com/watch?v=Xq9wCSB9Mf8) · 24:11 · 按画面定位
 
 - [▶ 2:38　左边写井字棋，右边查航班，打开棋盘后又切回来](https://www.youtube.com/watch?v=Xq9wCSB9Mf8&t=158s) · VS Code + Google Flights · 🟢 自述完成 · [`SD-388`](data/CASES-0251-0500.zh-CN.md#sd-388)
@@ -636,9 +693,17 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 - [▶ 图表没被看见，先把窗口切到前台再圈出销量最高的一天](https://www.youtube.com/watch?v=OeQrJNZ80RE) · macOS windows + sales chart · 🟡 部分完成 · [`SD-681`](data/CASES-0501-0750.zh-CN.md#sd-681)
 
+### [AI Tool Drop](https://www.youtube.com/watch?v=FJ_QyPUB_Wk) · 0:41
+
+- [▶ 把咖啡销量折线图改成柱状图，再核对三个数值](https://www.youtube.com/watch?v=FJ_QyPUB_Wk) · sales chart · 🟢 自述完成 · [`SD-965`](data/CASES-0751-1000.zh-CN.md#sd-965)
+
 ### [AI Tool Drop](https://www.youtube.com/watch?v=jB8fcxVpEc0) · 0:43
 
 - [▶ 查去曼谷的机票，临时加上下午起飞和伊斯坦布尔短转机](https://www.youtube.com/watch?v=jB8fcxVpEc0) · Skyscanner · 🟢 自述完成 · [`SD-631`](data/CASES-0501-0750.zh-CN.md#sd-631)
+
+### [Cesar Zayas · Under the Hood](https://www.youtube.com/watch?v=8hbzlowgfpc) · 0:59
+
+- [▶ 0:11　从表格旁的模拟估价单读出项目编号](https://www.youtube.com/watch?v=8hbzlowgfpc&t=11s) · Mac + Spreadsheet · 🟢 自述完成 · [`SD-949`](data/CASES-0751-1000.zh-CN.md#sd-949)
 
 ### [AgentMsgr](https://www.youtube.com/watch?v=LG134x00LiI) · 1:01
 
@@ -676,10 +741,6 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 - [▶ 1:00　把美联储议息结果标到比特币图上](https://www.youtube.com/watch?v=JPbP1Cq4r1A&t=60s) · Bitcoin chart · 🟢 自述完成 · [`SD-468`](data/CASES-0251-0500.zh-CN.md#sd-468)
 
-### [OpenAI](https://www.youtube.com/watch?v=HyCI00V-rDA) · 4:06
-
-- [▶ 用语音参与剪辑，再看影片里的对话切换](https://www.youtube.com/watch?v=HyCI00V-rDA) · Premiere Pro · 🟢 自述完成 · [`SD-097`](data/CASES-0001-0250.zh-CN.md#sd-097)
-
 ### [Loyal Moses](https://www.youtube.com/watch?v=L64Ecj1BIdM) · 4:42
 
 - [▶ 用语音给底板加两排共六个凸点](https://www.youtube.com/watch?v=L64Ecj1BIdM) · CAD · 🟢 自述完成 · [`SD-493`](data/CASES-0251-0500.zh-CN.md#sd-493)
@@ -716,6 +777,10 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 - [▶ 3:16　等封面时切到 Skool，口述一条社区回复](https://www.youtube.com/watch?v=9FVsNFxLh-E&t=196s) · Higgsfield + Skool · 🟡 部分完成 · [`SD-628`](data/CASES-0501-0750.zh-CN.md#sd-628)
 
+### [Tomoyuki Maeda · Tanzen Makers Channel](https://www.youtube.com/watch?v=oqHF3ZbxWuE) · 6:00
+
+- [▶ 0:28　口述柜体尺寸，导出加工文件再检查孔和槽](https://www.youtube.com/watch?v=oqHF3ZbxWuE&t=28s) · Dropbox + SketchUp + Tanzen Cabinet Maker + woodWOP · 🟢 自述完成 · [`SD-951`](data/CASES-0751-1000.zh-CN.md#sd-951)
+
 ### [グローバルYSインテリジェンス(合同会社)](https://www.youtube.com/watch?v=wbpD0UOTMvE) · 6:26
 
 - [▶ 0:37　口述五页幻灯片，中途改成橙色](https://www.youtube.com/watch?v=wbpD0UOTMvE&t=37s) · Google Slides · 🟢 自述完成 · [`SD-513`](data/CASES-0501-0750.zh-CN.md#sd-513)
@@ -739,6 +804,10 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 ### [Paul Omeally](https://www.youtube.com/watch?v=aaMg-DCegBI) · 7:40
 
 - [▶ 口述球路，让助手控制鼠标](https://www.youtube.com/watch?v=aaMg-DCegBI) · Pool Champs · ⚪ 结果未明 · [`SD-118`](data/CASES-0001-0250.zh-CN.md#sd-118)
+
+### [AI akademija](https://www.youtube.com/watch?v=LZv5SloeBag) · 7:59
+
+- [▶ 1:15　打一声响指打开 Safari](https://www.youtube.com/watch?v=LZv5SloeBag&t=75s) · Safari + macOS · 🟢 自述完成 · [`SD-992`](data/CASES-0751-1000.zh-CN.md#sd-992)
 
 ### [凍番薯](https://www.youtube.com/watch?v=YE8aZ78_hPM) · 8:15
 
@@ -768,6 +837,10 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 - [▶ 7:58　口头调度画中画、背景和台标](https://www.youtube.com/watch?v=bdaJIZwkqR8&t=478s) · Ecamm Live · 🟡 部分完成 · [`SD-636`](data/CASES-0501-0750.zh-CN.md#sd-636)
 
+### [Christian Beatty](https://www.youtube.com/watch?v=UbEeSJLnXuw) · 9:19
+
+- [▶ 3:50　复制发票，导出 PDF 附到 Gmail 草稿](https://www.youtube.com/watch?v=UbEeSJLnXuw&t=230s) · Google Docs + Gmail + PDF · 🟢 自述完成 · [`SD-943`](data/CASES-0751-1000.zh-CN.md#sd-943)
+
 ### [ZELDOgiq](https://www.youtube.com/watch?v=4nPTr3YXRB8) · 9:26
 
 - [▶ 3:37　在 Canva 里改标题、找标志、合成封面](https://www.youtube.com/watch?v=4nPTr3YXRB8&t=217s) · Canva · 🟢 自述完成 · [`SD-351`](data/CASES-0251-0500.zh-CN.md#sd-351)
@@ -788,6 +861,10 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 - [▶ 7:26　预览觉得太小，从 70% 改口要 85%](https://www.youtube.com/watch?v=_AuKt0fi4e0&t=446s) · Final Cut Pro · 🟡 部分完成 · [`SD-249`](data/CASES-0001-0250.zh-CN.md#sd-249)
 
+### [Cesar Varela](https://www.youtube.com/watch?v=txOEbBCcjDc) · 11:47
+
+- [▶ 5:50　用 Google 表格搭出俄罗斯方块，再请助手试玩](https://www.youtube.com/watch?v=txOEbBCcjDc&t=350s) · Google Sheets · 🟡 部分完成 · [`SD-966`](data/CASES-0751-1000.zh-CN.md#sd-966)
+
 ### [WhatAboutSaaS](https://www.youtube.com/watch?v=dRMOgEB-HiA) · 12:02
 
 - [▶ 3:42　给视频草稿补上对应带货链接](https://www.youtube.com/watch?v=dRMOgEB-HiA&t=222s) · YouTube Studio + Amazon · 🟢 自述完成 · [`SD-207`](data/CASES-0001-0250.zh-CN.md#sd-207)
@@ -796,9 +873,17 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 - [▶ 6:48　给正在用的 Blender 界面写一张俄语速查图](https://www.youtube.com/watch?v=Dv8FYXFturk&t=408s) · Blender · 🟢 自述完成 · [`SD-281`](data/CASES-0251-0500.zh-CN.md#sd-281)
 
+### [Justin Diaz](https://www.youtube.com/watch?v=IJIwd4RqytY) · 12:26
+
+- [▶ 2:46　做一款网页赛车，先让 Skydive 试跑](https://www.youtube.com/watch?v=IJIwd4RqytY&t=166s) · Racing game + Excalidraw + Codex · 🟢 自述完成 · [`SD-969`](data/CASES-0751-1000.zh-CN.md#sd-969)
+
 ### [AI Mevzuları · Yapay Zeka](https://www.youtube.com/watch?v=9_LY4imfYVg) · 12:43
 
 - [▶ 5:30　选两张猫图作为视频首尾帧](https://www.youtube.com/watch?v=9_LY4imfYVg&t=330s) · Higgsfield + Kling · 🟡 部分完成 · [`SD-282`](data/CASES-0251-0500.zh-CN.md#sd-282)
+
+### [Adam Stewart Marketing](https://www.youtube.com/watch?v=u3q9B4JcaSg) · 12:48
+
+- [▶ 10:24　用语音剪辑 Premiere 片段，配乐是《Hot Pill》](https://www.youtube.com/watch?v=u3q9B4JcaSg&t=624s) · Premiere Pro · 🟢 自述完成 · [`SD-937`](data/CASES-0751-1000.zh-CN.md#sd-937)
 
 ### [fussa AI ch](https://www.youtube.com/watch?v=tV4o_U_132I) · 12:49
 
@@ -808,13 +893,17 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 - [▶ 6:10　第一次用 Affinity，让助手标出抠图该点哪里](https://www.youtube.com/watch?v=BQhqmQjxQ48&t=370s) · Affinity · 🟢 自述完成 · [`SD-669`](data/CASES-0501-0750.zh-CN.md#sd-669)
 
-### [Paul J Lipsky](https://www.youtube.com/watch?v=LWGo6K3vrM0) · 17:12 · 约略时间来自[带时码的文字稿](https://moderncreator.app/2026-12-15-paul-j-lipsky-chatgpt-skydive-is-truly-insane-how-i-m-using-it)
+### [Jasper Aiken](https://www.youtube.com/watch?v=Gpf4VRoFqdE) · 14:57 · 按画面定位
 
-- [▶ 11:30　借助 iPhone 镜像试飞无人机](https://www.youtube.com/watch?v=LWGo6K3vrM0&t=690s) · iPhone Mirroring + Drone app · 🟡 部分完成 · [`SD-569`](data/CASES-0501-0750.zh-CN.md#sd-569)
+- [▶ 10:05　从地图查到暖通商家，再建 GoHighLevel 子账户](https://www.youtube.com/watch?v=Gpf4VRoFqdE&t=605s) · Google Maps + GoHighLevel · 🟢 自述完成 · [`SD-944`](data/CASES-0751-1000.zh-CN.md#sd-944)
 
-### [Melvynx](https://www.youtube.com/watch?v=1tGUSXRge2k) · 17:37
+### [Real IA](https://www.youtube.com/watch?v=c1da7WRqCKU) · 15:22
 
-- [▶ 12:03　拍手控制音乐播放](https://www.youtube.com/watch?v=1tGUSXRge2k&t=723s) · YouTube Music · 🟢 自述完成 · [`SD-570`](data/CASES-0501-0750.zh-CN.md#sd-570)
+- [▶ 1:22　在 Logic Pro 喊停后，约七秒才响起最后一个新音](https://www.youtube.com/watch?v=c1da7WRqCKU&t=82s) · Logic Pro · 🟢 自述完成 · [`SD-964`](data/CASES-0751-1000.zh-CN.md#sd-964)
+
+### [Greg Isenberg · Dan Shipper](https://www.youtube.com/watch?v=7H-_TUMqiQA) · 18:00 · 约略时间来自[带时码的文字稿](https://moderncreator.app/2026-12-16-greg-isenberg-chatgpt-s-skydive-just-changed-how-i-ll-use-my-computer)
+
+- [▶ 2:21　参考主持人的 X 帖子，给听众写推介稿](https://www.youtube.com/watch?v=7H-_TUMqiQA&t=141s) · X + Google Docs · 🟢 自述完成 · [`SD-947`](data/CASES-0751-1000.zh-CN.md#sd-947)
 
 ### [Teku AI](https://www.youtube.com/watch?v=bz5M6_j4hdk) · 19:16
 
@@ -847,6 +936,10 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 ### [Lawl Games](https://www.youtube.com/watch?v=AQF18LX_Nts) · 2:24:36
 
 - [▶ 1:04　靠口述把球体雕成头骨，再加骨骼纹理](https://www.youtube.com/watch?v=AQF18LX_Nts&t=64s) · Blender · 🟢 自述完成 · [`SD-680`](data/CASES-0501-0750.zh-CN.md#sd-680)
+
+### [EDteam](https://www.youtube.com/watch?v=X16RodZiQBw) · 2:49:47
+
+- [▶ 1:53:27　口述改版 Figma 海报，暂停后继续创建组件](https://www.youtube.com/watch?v=X16RodZiQBw&t=6807s) · Figma · 🟢 自述完成 · [`SD-950`](data/CASES-0751-1000.zh-CN.md#sd-950)
 
 <a name="bilibili"></a>
 
@@ -926,6 +1019,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 | 0:15 | [▶ 客户临时转介绍，电话还没挂就备好下一通话术](https://www.linkedin.com/posts/alexandernewiger_openais-skydive-is-insane-i-asked-it-to-activity-7538408420136214528-yYhf)<br>*Alex Newiger* · [`SD-884`](data/CASES-0751-1000.zh-CN.md#sd-884) · [销售、广告与招聘](README.zh-CN.md#business) |
 | 4:14 | [▶ 准备圣诞营业时间公告，穿插测试节日邮件](https://www.linkedin.com/posts/danielwje_openai-skydive-salesforce-activity-7538637081728827410-Dboo)<br>*Dan Williams* · [`SD-886`](data/CASES-0751-1000.zh-CN.md#sd-886) · [编辑与发布](README.zh-CN.md#publishing) |
 | 0:28 | [▶ 浏览网页时开口，让助手切到 ChatGPT 问天气](https://book.oiloil.org/blog/openai-skydive-review)<br>*Oil 欧呦* · 第 2 段 · [`SD-905`](data/CASES-0751-1000.zh-CN.md#sd-905) · [多助手协作](README.zh-CN.md#agents) |
+| 1:04 | [▶ 筛选社群岗位，中途补充偏好 IT 的条件](https://vc.ru/id6049545/3324941-kak-ispolzovat-skydive-dlya-poiska-rabotyi-golosom)<br>*Кристина Гегеглия* · [`SD-989`](data/CASES-0751-1000.zh-CN.md#sd-989) · [检索与核实](README.zh-CN.md#research) |
 
 <a name="short"></a>
 
@@ -1049,7 +1143,13 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 | 时长 | 视频与作者 |
 |---:|---|
 | 1:10 | [▶ 从马德里订火车去塞维利亚](https://x.com/DotCSV/status/2132616647961985437)<br>*DotCSV* · [`SD-269`](data/CASES-0251-0500.zh-CN.md#sd-269) |
-| 2:20 | [▶ 0:24 把纸质布朗尼食谱举到镜头前，转成配料清单](https://x.com/OpenAI/status/2132557293476823050) · [`SD-801`](data/CASES-0751-1000.zh-CN.md#sd-801)<br>[▶ 1:01 把五天徒步行程画在海拔曲线上，再放进回信](https://x.com/OpenAI/status/2132557293476823050) · [`SD-433`](data/CASES-0251-0500.zh-CN.md#sd-433)<br>*OpenAI* |
+| 2:20 | [▶ 0:24 把纸质布朗尼食谱举到镜头前，转成配料清单](https://x.com/OpenAI/status/2132557293476823050) · [`SD-801`](data/CASES-0751-1000.zh-CN.md#sd-801)<br>[▶ 1:01 把五天徒步行程画在海拔曲线上，再放进回信](https://x.com/OpenAI/status/2132557293476823050) · [`SD-433`](data/CASES-0251-0500.zh-CN.md#sd-433)<br>[▶ 1:31 边看着色器动效边改配色，再要求录三秒附在回信里](https://x.com/OpenAI/status/2132557293476823050) · [`SD-942`](data/CASES-0751-1000.zh-CN.md#sd-942)<br>*OpenAI* |
+
+### [购物与退换](README.zh-CN.md#shopping)
+
+| 时长 | 视频与作者 |
+|---:|---|
+| 1:36 | [▶ 口述找毛衣，让助手搜索并筛选商品](https://x.com/vthallam/status/2132881370443575740)<br>*vthallam* · [`SD-935`](data/CASES-0751-1000.zh-CN.md#sd-935) |
 
 ### [沟通与日程](README.zh-CN.md#office)
 
@@ -1133,6 +1233,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 | 时长 | 视频与作者 |
 |---:|---|
+| 1:00 | [▶ 让助手玩自制农场游戏，录屏后用达芬奇剪片](https://x.com/DanielZambrini/status/2132650184702050325)<br>*DanielZambrini* · [`SD-963`](data/CASES-0751-1000.zh-CN.md#sd-963) |
 | 1:15 | [▶ 查完 Premiere Pro 手册，给检索录屏加字幕和音效](https://x.com/akira_papa_IT/status/2132960288781766717)<br>*akira\_papa\_IT* · [`SD-729`](data/CASES-0501-0750.zh-CN.md#sd-729) |
 | 2:20 | [▶ 上传视频并配标题、简介与封面](https://x.com/danielvoTech/status/2132723418479067563)<br>*danielvoTech* · [`SD-023`](data/CASES-0001-0250.zh-CN.md#sd-023) |
 | 3:11 | [▶ 从录屏到成片](https://x.com/KCG3D/status/2132619506459787302) · [`SD-024`](data/CASES-0001-0250.zh-CN.md#sd-024)<br>[▶ 2:01 车还在往前开，口头纠偏来得及吗？](https://x.com/KCG3D/status/2132619506459787302) · [`SD-408`](data/CASES-0251-0500.zh-CN.md#sd-408)<br>[▶ 2:53 只改第二句，听到发布口令后再发出去](https://x.com/KCG3D/status/2132619506459787302) · [`SD-409`](data/CASES-0251-0500.zh-CN.md#sd-409)<br>*KCG3D* |
@@ -1236,19 +1337,20 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 <a name="watch-live"></a>
 
-## 实时响应 · 22
+## 实时响应 · 23
 
 [筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=live) · [本类全部案例和结果](README.zh-CN.md#live) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
+| 7:59 | [▶ 1:15 打一声响指打开 Safari](https://www.youtube.com/watch?v=LZv5SloeBag&t=75s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-992)<br>YouTube · *AI akademija* |
 | 8:14 | [▶ 1:56 两位主持人还在商量，助手已经开始找照片](https://www.youtube.com/watch?v=j7pXJoDDG88&t=116s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-844)<br>YouTube · *Nil Arkan & Tarık Gandur* |
 | 25:09 | [▶ 11:32 一个响指退出全屏，随后改成来回切换](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=692s) · ⚪ [结果未明](data/CASES-0751-1000.zh-CN.md#sd-821)<br>YouTube · *Theo - t3․gg* |
 | 34:31 | [▶ 8:54 录节目时复述刚才的指令，助手没有再做一遍](https://www.youtube.com/watch?v=hi9qzouwN4s&t=534s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-815)<br>YouTube · *Tom Merritt · Daily Tech News Show* |
 | 21:15 | [▶ 2:45 比完连续点击速度，再追移动目标](https://www.youtube.com/watch?v=yNlvLy2K76o&t=165s) · 🟢 [自述完成](data/CASES-0501-0750.zh-CN.md#sd-679)<br>YouTube · *Alex Grankin* |
 | 8:51 | [▶ 给摄像头里的手指画一支指示箭头](https://www.youtube.com/watch?v=sGB_RwM2-mY) · 🟢 [自述完成](data/CASES-0501-0750.zh-CN.md#sd-673)<br>YouTube · *แมวนูน* |
 | 19:42 | [▶ 5:50 把纸币逐张举到镜头前，看屏幕上的合计怎么变](https://www.youtube.com/watch?v=iwrjSkTQ2-w&t=350s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-856)<br>YouTube · *Muratcan Safyürek* |
-| 17:37 | [▶ 12:03 拍手控制音乐播放](https://www.youtube.com/watch?v=1tGUSXRge2k&t=723s) · 🟢 [自述完成](data/CASES-0501-0750.zh-CN.md#sd-570)<br>YouTube · *Melvynx* |
+| 17:37 | [▶ 10:29 对着镜头隔空画图，让白板跟着描线](https://www.youtube.com/watch?v=1tGUSXRge2k&t=629s) · 🟡 [部分完成](data/CASES-0751-1000.zh-CN.md#sd-982)<br>[▶ 11:29 拍一下手，让屏幕上的波浪升起来](https://www.youtube.com/watch?v=1tGUSXRge2k&t=689s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-983)<br>[▶ 12:03 拍手控制音乐播放](https://www.youtube.com/watch?v=1tGUSXRge2k&t=723s) · 🟢 [自述完成](data/CASES-0501-0750.zh-CN.md#sd-570)<br>YouTube · *Melvynx* |
 | 0:40 | [▶ 0:15 用四种手势控制 B 站播放器](https://x.com/AlchainHust/status/2132725733269348396) · 🟢 [自述完成](data/CASES-0501-0750.zh-CN.md#sd-547)<br>X · *AlchainHust* |
 | 0:30 | [▶ 真人表演口技，桌面上画出音响](https://x.com/DaichiBeatboxer/status/2132806569326936331) · 🟢 [自述完成](data/CASES-0251-0500.zh-CN.md#sd-424)<br>X · *DaichiBeatboxer* |
 | 0:54 | [▶ 0:06 助手在客厅搭虚拟积木，人伸手把塔推倒](https://x.com/h4nkdog/status/2132846356817485995) · 🟢 [自述完成](data/CASES-0251-0500.zh-CN.md#sd-417)<br>[▶ 0:39 把二维点击变成客厅圣诞树上的虚拟挂饰](https://x.com/h4nkdog/status/2132846356817485995) · 🟢 [自述完成](data/CASES-0251-0500.zh-CN.md#sd-419)<br>[▶ 0:44 在客厅里用虚拟积木变魔术](https://x.com/h4nkdog/status/2132846356817485995) · ⚪ [结果未明](data/CASES-0251-0500.zh-CN.md#sd-485)<br>X · *h4nkdog* |
@@ -1308,17 +1410,20 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 <a name="watch-guidance"></a>
 
-## 指点与教学 · 13
+## 指点与教学 · 16
 
 [筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=guidance) · [本类全部案例和结果](README.zh-CN.md#guidance) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
 | 27:07 | [▶ 18:37 在 DaVinci Resolve 里试用分步指导](https://www.youtube.com/watch?v=m33aKci70LI&t=1117s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-788)<br>YouTube · *Carlos Alarcón - AI* |
+| 13:51 | [▶ 8:23 边看演讲课，边标出镜头切换、布光和手势](https://www.youtube.com/watch?v=AxQf3-gJwRY&t=503s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-961)<br>YouTube · *Jack Roberts* |
 | 1:12:28 | [▶ 10:21 直接在棋盘上标出接下来的走法](https://www.youtube.com/watch?v=DE0oYPelM3U&t=621s) · 🟢 [自述完成](data/CASES-0501-0750.zh-CN.md#sd-693)<br>YouTube · *AKIN YILMAZ* |
 | 13:59 | [▶ 6:10 第一次用 Affinity，让助手标出抠图该点哪里](https://www.youtube.com/watch?v=BQhqmQjxQ48&t=370s) · 🟢 [自述完成](data/CASES-0501-0750.zh-CN.md#sd-669)<br>YouTube · *Rodrigo Rojo* |
 | 3:17 | [▶ 0:21 讲解五个常见问题时，桌面上现场生成题卡](https://www.bilibili.com/video/BV1Yhm2zsE4g?t=21) · 🟢 [自述完成](data/CASES-0501-0750.zh-CN.md#sd-650)<br>Bilibili · *Token杰-自然智群* |
 | 10:09 | [▶ 只圈下一步，等人点完再教他把 HEIC 存成 JPG](https://www.youtube.com/watch?v=Ny5PicSTNOs) · [原文](https://www.techrabbit.biz/50922/) · 🟢 [自述完成](data/CASES-0501-0750.zh-CN.md#sd-584)<br>YouTube · *科技兔* |
+| 17:37 | [▶ 9:03 询问怎样分享白板链接，让助手圈出入口](https://www.youtube.com/watch?v=1tGUSXRge2k&t=543s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-980)<br>[▶ 9:44 找到指针大小滑块，留给用户自己拖动](https://www.youtube.com/watch?v=1tGUSXRge2k&t=584s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-981)<br>YouTube · *Melvynx* |
+| 17:12 | [▶ 8:09 关闭 GarageBand 节拍器，再请助手标出按钮](https://www.youtube.com/watch?v=LWGo6K3vrM0&t=489s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-987)<br>YouTube · *Paul J Lipsky* |
 | 22:38 | [▶ 初次看 Codex，先让它画四个箭头](https://www.youtube.com/watch?v=eDxivJuAP6k) · 🟢 [自述完成](data/CASES-0501-0750.zh-CN.md#sd-522)<br>YouTube · *Nate Herk* |
 | 0:19 | [▶ 同一张透视表，先让人跟着箭头点，再让助手自己做](https://ai-data-base.com/archives/165339) · 🟢 [自述完成](data/CASES-0251-0500.zh-CN.md#sd-360)<br>Blog · *AIDB編集部* |
 | 2:45 | [▶ 1:48 先指给你看星云在哪，再画一张形成过程图](https://x.com/OnlyTerp/status/2132650535106789568) · 🟢 [自述完成](data/CASES-0251-0500.zh-CN.md#sd-330)<br>X · *OnlyTerp* |
@@ -1369,12 +1474,14 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 <a name="watch-shopping"></a>
 
-## 购物与退换 · 9
+## 购物与退换 · 11
 
 [筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=shopping) · [本类全部案例和结果](README.zh-CN.md#shopping) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
+| 20:27 | [▶ 9:27 口述比较麦克风，把结果整理到 Google 表格](https://www.youtube.com/watch?v=4Wx2hQR1CvE&t=567s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-972)<br>YouTube · *Julio · Lucrar com IA* |
+| 1:36 | [▶ 口述找毛衣，让助手搜索并筛选商品](https://x.com/vthallam/status/2132881370443575740) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-935)<br>X · *vthallam* |
 | 11:53 | [▶ 9:05 在 iPhone 上给 OLX 的皮划艇卖家出价](https://www.youtube.com/watch?v=xAqJqvHyglI&t=545s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-779)<br>YouTube · *Copfy (Lucas Bernardes)* |
 | 1:15 | [▶ 先查自己这台 MacBook 的配置，再把网上报价做成网页](https://kr.linkedin.com/posts/kjh941213_openai-skydive-aiagent-activity-7538444710021898240-RB7C) · 🟢 [自述完成](data/CASES-0501-0750.zh-CN.md#sd-746)<br>LinkedIn · *Jaehyun KIM* |
 | 15:31 | [▶ 4:57 不用鼠标，在速卖通查退货和包裹进度](https://www.youtube.com/watch?v=NA3fpe_JQAU&t=297s) · ⚪ [结果未明](data/CASES-0501-0750.zh-CN.md#sd-674)<br>YouTube · *Maksim Lukashevich* |
@@ -1435,7 +1542,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 <a name="watch-office"></a>
 
-## 沟通与日程 · 17
+## 沟通与日程 · 18
 
 [筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=office) · [本类全部案例和结果](README.zh-CN.md#office) · [↑ 按场景看视频](#topics)
 
@@ -1445,6 +1552,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 | 0:37 | [▶ 从 30 天的日程里找练习安排](https://x.com/araiyusuke_vb/status/2133012861161234537) · ⚪ [结果未明](data/CASES-0501-0750.zh-CN.md#sd-695)<br>X · *araiyusuke\_vb* |
 | 19:42 | [▶ 2:39 用 WhatsApp 向伴侣发早安消息](https://www.youtube.com/watch?v=iwrjSkTQ2-w&t=159s) · 🟢 [自述完成](data/CASES-0501-0750.zh-CN.md#sd-622)<br>[▶ 5:04 先给待办排序，再对着摄像头补上手写内容](https://www.youtube.com/watch?v=iwrjSkTQ2-w&t=304s) · 🟢 [自述完成](data/CASES-0501-0750.zh-CN.md#sd-618)<br>YouTube · *Muratcan Safyürek* |
 | 26:26 | [▶ 15:36 用语音操作 Gmail，给 Muse 发一封测试邮件](https://www.youtube.com/watch?v=uEAsMPyqwBk&t=936s) · 🟢 [自述完成](data/CASES-0501-0750.zh-CN.md#sd-603)<br>YouTube · *社長のAI実践チャンネル -眼から鱗 長島-* |
+| 17:12 | [▶ 3:10 桌面没有报告，改写邮件说明稍后补发](https://www.youtube.com/watch?v=LWGo6K3vrM0&t=190s) · 🟡 [部分完成](data/CASES-0751-1000.zh-CN.md#sd-985)<br>YouTube · *Paul J Lipsky* |
 | 22:38 | [▶ 3:34 约两名同事开会，登录时由本人接手](https://www.youtube.com/watch?v=eDxivJuAP6k&t=214s) · 🟡 [部分完成](data/CASES-0501-0750.zh-CN.md#sd-507)<br>YouTube · *Nate Herk* |
 | 9:46 | [▶ 1:58 正文还没说完，Gmail 已经弹出发送提示](https://www.youtube.com/watch?v=Sp0hJxc1OcQ&t=118s) · 🟡 [部分完成](data/CASES-0251-0500.zh-CN.md#sd-442)<br>YouTube · *Elber Domingos · IMPACTUS Academy* |
 | 15:06 | [▶ 6:25 口述写信并发送，作者觉得 Gmail 跟不上](https://www.youtube.com/watch?v=pBHuXs3txJE&t=385s) · 🟢 [自述完成](data/CASES-0501-0750.zh-CN.md#sd-684)<br>YouTube · *Tim Hildesheim* |
@@ -1461,12 +1569,13 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 <a name="watch-documents"></a>
 
-## 文档与表单 · 12
+## 文档与表单 · 13
 
 [筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=documents) · [本类全部案例和结果](README.zh-CN.md#documents) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
+| 18:00 | [▶ 2:21 参考主持人的 X 帖子，给听众写推介稿](https://www.youtube.com/watch?v=7H-_TUMqiQA&t=141s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-947)<br>YouTube · *Greg Isenberg · Dan Shipper* |
 | 2:12 | [▶ 把深圳站活动从 Luma 搬到观猹，转换海报格式后送审](https://x.com/cgnot996/status/2132777887438868788) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-879)<br>X · *cgnot996* |
 | 27:07 | [▶ 22:25 用 Numbers 填 Excel 格式的供应商评估问卷](https://www.youtube.com/watch?v=m33aKci70LI&t=1345s) · 🟡 [部分完成](data/CASES-0751-1000.zh-CN.md#sd-787)<br>YouTube · *Carlos Alarcón - AI* |
 | 12:54 | [▶ 2:56 把新的 Gemini 智能体补进 Keynote 幻灯片](https://www.youtube.com/watch?v=FOan91D-_eg&t=176s) · 🟢 [自述完成](data/CASES-0501-0750.zh-CN.md#sd-667)<br>YouTube · *Raúl Ordóñez* |
@@ -1482,12 +1591,13 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 <a name="watch-finance"></a>
 
-## 财务与行情 · 18
+## 财务与行情 · 19
 
 [筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=finance) · [本类全部案例和结果](README.zh-CN.md#finance) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
+| 9:19 | [▶ 3:50 复制发票，导出 PDF 附到 Gmail 草稿](https://www.youtube.com/watch?v=UbEeSJLnXuw&t=230s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-943)<br>YouTube · *Christian Beatty* |
 | 8:20 | [▶ 用 30 笔模拟开支核对月度预算](https://www.youtube.com/watch?v=-f-mti1EkPs) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-924)<br>YouTube · *Keeping Up With AI* |
 | 5:37 | [▶ 2:40 口述切换 freee 报表期间，再让助手写损益分析](https://www.youtube.com/watch?v=TWp85G6pMGM&t=160s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-863)<br>YouTube · *荒井悠輔* |
 | 21:08 | [▶ 2:27 在 Sheets 分析营收，再到 Docs 写经营计划](https://www.youtube.com/watch?v=5lp-J5XDZ9w&t=147s) · 🟡 [部分完成](data/CASES-0501-0750.zh-CN.md#sd-726)<br>YouTube · *코드팩토리* |
@@ -1509,12 +1619,13 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 <a name="watch-business"></a>
 
-## 销售、广告与招聘 · 9
+## 销售、广告与招聘 · 10
 
 [筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=business) · [本类全部案例和结果](README.zh-CN.md#business) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
+| 14:57 | [▶ 10:05 从地图查到暖通商家，再建 GoHighLevel 子账户](https://www.youtube.com/watch?v=Gpf4VRoFqdE&t=605s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-944)<br>YouTube · *Jasper Aiken* |
 | 19:12 | [▶ 14:06 配置 Meta 广告时，助手追问总预算](https://www.youtube.com/watch?v=_61p9ma5hPo&t=846s) · 🟡 [部分完成](data/CASES-0751-1000.zh-CN.md#sd-931)<br>YouTube · *หัวหน้าแบงค์ Full Funnel* |
 | 0:31 | [▶ 口述配置转化跟踪，在 G4 的分析后台编辑漏斗](https://x.com/joaovitor2763/status/2133036134133387551) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-890)<br>X · *joaovitor2763* |
 | 0:15 | [▶ 客户临时转介绍，电话还没挂就备好下一通话术](https://www.linkedin.com/posts/alexandernewiger_openais-skydive-is-insane-i-asked-it-to-activity-7538408420136214528-yYhf) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-884)<br>LinkedIn · *Alex Newiger* |
@@ -1527,7 +1638,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 <a name="watch-publishing"></a>
 
-## 编辑与发布 · 10
+## 编辑与发布 · 11
 
 [筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=publishing) · [本类全部案例和结果](README.zh-CN.md#publishing) · [↑ 按场景看视频](#topics)
 
@@ -1538,6 +1649,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 | 10:32 | [▶ 0:43 给小红书改半句话，后来又遇到断线](https://www.bilibili.com/video/BV1HDUTzwE9q?t=43) · 🟡 [部分完成](data/CASES-0501-0750.zh-CN.md#sd-651)<br>Bilibili · *一个话剧爱好者* |
 | 5:29 | [▶ 在博客后台把一篇文章发出去](https://www.bilibili.com/video/BV1hhUNzTEK9) · 🟢 [自述完成](data/CASES-0501-0750.zh-CN.md#sd-643)<br>Bilibili · *benphant聊AI* |
 | 19:42 | [▶ 1:12 先查资料，再写 YouTube 评论回复](https://www.youtube.com/watch?v=iwrjSkTQ2-w&t=72s) · 🟢 [自述完成](data/CASES-0501-0750.zh-CN.md#sd-623)<br>YouTube · *Muratcan Safyürek* |
+| 17:12 | [▶ 4:51 回看第一条待审评论，作者收回垃圾信息判断](https://www.youtube.com/watch?v=LWGo6K3vrM0&t=291s) · 🟡 [部分完成](data/CASES-0751-1000.zh-CN.md#sd-986)<br>YouTube · *Paul J Lipsky* |
 | 5:20 | [▶ 一段连续录屏里切换多个平台发帖](https://x.com/rileybrown/status/2132604277881176326) · 🟡 [部分完成](data/CASES-0501-0750.zh-CN.md#sd-534)<br>X · *rileybrown* |
 | 15:22 | [▶ 12:18 刚搭好 AlgoLab，就把它介绍给 X 上的读者](https://x.com/arsh_goyal/status/2132847106742460514) · 🟢 [自述完成](data/CASES-0251-0500.zh-CN.md#sd-322)<br>X · *arsh\_goyal* |
 | 26:12 | [▶ 6:31 把一则发布公告改成三个平台的发帖素材](https://www.youtube.com/watch?v=MBM7soMfkBs&t=391s) · 🟡 [部分完成](data/CASES-0501-0750.zh-CN.md#sd-501)<br>YouTube · *AI with Amit* |
@@ -1575,12 +1687,14 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 <a name="watch-research"></a>
 
-## 检索与核实 · 19
+## 检索与核实 · 21
 
 [筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=research) · [本类全部案例和结果](README.zh-CN.md#research) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
+| 1:04 | [▶ 筛选社群岗位，中途补充偏好 IT 的条件](https://vc.ru/id6049545/3324941-kak-ispolzovat-skydive-dlya-poiska-rabotyi-golosom) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-989)<br>vc.ru · *Кристина Гегеглия* |
+| 20:27 | [▶ 5:46 口述一个研究主题，让助手把来源摘要写进备忘录](https://www.youtube.com/watch?v=4Wx2hQR1CvE&t=346s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-973)<br>YouTube · *Julio · Lucrar com IA* |
 | 25:09 | [▶ 4:49 准备对照 GitHub 补充视频提纲，11 秒后改口](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=289s) · ⚪ [结果未明](data/CASES-0751-1000.zh-CN.md#sd-832)<br>[▶ 11:49 让助手往回翻出额度帖，主播随后更正自己的说法](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=709s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-827)<br>[▶ 15:45 回到发布文章，拼出 Terra 让助手页内查找](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=945s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-829)<br>YouTube · *Theo - t3․gg* |
 | 0:33 | [▶ 让 Skydive 通过 Gemini 查自己能连续用多久](https://x.com/akira_papa_IT/status/2132959554229117106) · 🟢 [自述完成](data/CASES-0501-0750.zh-CN.md#sd-728)<br>X · *akira\_papa\_IT* |
 | 2:41 | [▶ 1:24 查 Codex 待办时没听到回答，原来回复在屏幕上](https://www.youtube.com/watch?v=5unvoKLTTHA&t=84s) · 🟢 [自述完成](data/CASES-0501-0750.zh-CN.md#sd-625)<br>YouTube · *Vinicius da IA Rodrigues* |
@@ -1610,7 +1724,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 | 时长 | 视频与作者 |
 |---:|---|
 | 5:02 | [▶ 0:57 看剪辑师交来的样片，回到 Slack 跟进反馈](https://www.youtube.com/watch?v=IHfHkJvXhY8&t=57s) · 🟡 [部分完成](data/CASES-0751-1000.zh-CN.md#sd-778)<br>YouTube · *WhatAboutSaaS* |
-| 13:51 | [▶ 5:40 在 YouTube 视频里找到鱼出现的片段](https://www.youtube.com/watch?v=AxQf3-gJwRY&t=340s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-765)<br>YouTube · *Jack Roberts* |
+| 13:51 | [▶ 1:20 只说狗的品种，从照片图库找出自家史宾格犬](https://www.youtube.com/watch?v=AxQf3-gJwRY&t=80s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-958)<br>[▶ 1:44 用 QuickTime 预览找出绿幕的暗区和亮斑](https://www.youtube.com/watch?v=AxQf3-gJwRY&t=104s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-959)<br>[▶ 5:40 在 YouTube 视频里找到鱼出现的片段](https://www.youtube.com/watch?v=AxQf3-gJwRY&t=340s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-765)<br>YouTube · *Jack Roberts* |
 | 17:44 | [▶ 11:55 在 Frame.io 里替剪辑团队看一遍版本](https://www.youtube.com/watch?v=B0ORCHd6VBM&t=715s) · 🟢 [自述完成](data/CASES-0251-0500.zh-CN.md#sd-441)<br>YouTube · *Vaibhav Sisinty* |
 | 0:34 | [▶ 文件名里没有猫头鹰，能从 18 张缩略图里找到它吗？](https://x.com/shunchi_uu/status/2132685267614204087) · 🟢 [自述完成](data/CASES-0251-0500.zh-CN.md#sd-422)<br>X · *shunchi\_uu* |
 | 17:06 | [▶ 8:30 把纸质海报举到摄像头前，挪近后再读](https://www.youtube.com/watch?v=o4WhkoatqiM&t=510s) · 🟢 [自述完成](data/CASES-0251-0500.zh-CN.md#sd-308)<br>YouTube · *Izzat Azizi* |
@@ -1621,15 +1735,17 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 <a name="watch-data"></a>
 
-## 数据分析 · 18
+## 数据分析 · 20
 
 [筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=data) · [本类全部案例和结果](README.zh-CN.md#data) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
+| 0:41 | [▶ 把咖啡销量折线图改成柱状图，再核对三个数值](https://www.youtube.com/watch?v=FJ_QyPUB_Wk) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-965)<br>YouTube · *AI Tool Drop* |
+| 12:59 | [▶ 1:34 对比前后两个 28 天，找出有展示却没点击的搜索词](https://www.youtube.com/watch?v=J75A6ExlMfA&t=94s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-948)<br>YouTube · *Ryan Leonard · Lemur Marketing* |
 | 19:12 | [▶ 9:34 库存图画好了，表里仍差 183,758.43](https://www.youtube.com/watch?v=_61p9ma5hPo&t=574s) · 🟡 [部分完成](data/CASES-0751-1000.zh-CN.md#sd-930)<br>YouTube · *หัวหน้าแบงค์ Full Funnel* |
 | 32:49 | [▶ 13:10 按销售员和商品类别分别画出美妆销售额](https://www.youtube.com/watch?v=UGqArZ2VbOo&t=790s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-855)<br>YouTube · *Pablo Martínez* |
-| 13:51 | [▶ 2:18 从 Mac 查看自己的 Instagram 视频三秒留存率](https://www.youtube.com/watch?v=AxQf3-gJwRY&t=138s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-766)<br>YouTube · *Jack Roberts* |
+| 13:51 | [▶ 0:38 查近 28 天播放量最高的视频，再看前 30 秒留住了多少人](https://www.youtube.com/watch?v=AxQf3-gJwRY&t=38s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-957)<br>[▶ 2:18 从 Mac 查看自己的 Instagram 视频三秒留存率](https://www.youtube.com/watch?v=AxQf3-gJwRY&t=138s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-766)<br>YouTube · *Jack Roberts* |
 | 1:10 | [▶ 把播放量和点击率抄进 Numbers，半途追加平均观看时长](https://x.com/chatgpt_kazlily/status/2132793712828981249) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-752)<br>X · *chatgpt\_kazlily* |
 | 0:41 | [▶ 图表没被看见，先把窗口切到前台再圈出销量最高的一天](https://www.youtube.com/watch?v=OeQrJNZ80RE) · 🟡 [部分完成](data/CASES-0501-0750.zh-CN.md#sd-681)<br>YouTube · *AI Tool Drop* |
 | 26:26 | [▶ 17:03 分析热门 AI 视频的共同点，再整理成表](https://www.youtube.com/watch?v=uEAsMPyqwBk&t=1023s) · 🟢 [自述完成](data/CASES-0501-0750.zh-CN.md#sd-604)<br>YouTube · *社長のAI実践チャンネル -眼から鱗 長島-* |
@@ -1648,22 +1764,28 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 <a name="watch-design"></a>
 
-## 绘图与设计 · 44
+## 绘图与设计 · 50
 
 [筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=design) · [本类全部案例和结果](README.zh-CN.md#design) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
+| 12:15 | [▶ 2:45 在 Canva 做标志时，临时改口换颜色](https://www.youtube.com/watch?v=4wVlAGfzRNM&t=165s) · 🟡 [部分完成](data/CASES-0751-1000.zh-CN.md#sd-974)<br>YouTube · *DevClub · Programação* |
+| 10:45 | [▶ 9:10 在 Excalidraw 画好样稿，交给助手照着画](https://www.youtube.com/watch?v=GJ2Zr_LGXII&t=550s) · 🟡 [部分完成](data/CASES-0751-1000.zh-CN.md#sd-968)<br>YouTube · *Justin Diaz* |
+| 2:49:47 | [▶ 1:53:27 口述改版 Figma 海报，暂停后继续创建组件](https://www.youtube.com/watch?v=X16RodZiQBw&t=6807s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-950)<br>YouTube · *EDteam* |
 | 16:16 | [▶ 6:47 从空白画布开始，在 Photopea 里画钟](https://www.youtube.com/watch?v=Qn7TZQn64ig&t=407s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-927)<br>YouTube · *Mia 码上 AI* |
 | 25:09 | [▶ 5:05 查看项目时临时改口，先画自画像再用画笔画狗](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=305s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-818)<br>YouTube · *Theo - t3․gg* |
 | 2:30 | [▶ 0:28 在 Excalidraw 里画出 ChatGPT 的界面草图](https://x.com/TheMoustafa_/status/2132682993068016069) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-797)<br>X · *TheMoustafa\_* |
+| 13:51 | [▶ 4:01 把 Glaido 注册流程画成分支图，标出入口改进建议](https://www.youtube.com/watch?v=AxQf3-gJwRY&t=241s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-960)<br>YouTube · *Jack Roberts* |
 | 15:31 | [▶ 6:48 先在屏幕上画对比，再听口述画智能体结构图](https://www.youtube.com/watch?v=NA3fpe_JQAU&t=408s) · 🟢 [自述完成](data/CASES-0501-0750.zh-CN.md#sd-675)<br>YouTube · *Maksim Lukashevich* |
 | 9:53 | [▶ 8:30 用 Canva 重做这期视频封面](https://www.youtube.com/watch?v=aJzVxkvcfiM&t=510s) · 🟢 [自述完成](data/CASES-0501-0750.zh-CN.md#sd-672)<br>YouTube · *2noobs* |
 | 5:34 | [▶ 把每天从收片到发布的工作画成流程图](https://www.bilibili.com/video/BV1DhUNzTEEy) · 🟢 [自述完成](data/CASES-0501-0750.zh-CN.md#sd-642)<br>Bilibili · *AI刀客寒哥* |
 | 19:42 | [▶ 7:43 设计好频道头图，准备替换时被作者叫停](https://www.youtube.com/watch?v=iwrjSkTQ2-w&t=463s) · 🟡 [部分完成](data/CASES-0501-0750.zh-CN.md#sd-617)<br>YouTube · *Muratcan Safyürek* |
 | 26:26 | [▶ 14:51 查大阪天气，直接画在屏幕上](https://www.youtube.com/watch?v=uEAsMPyqwBk&t=891s) · 🟢 [自述完成](data/CASES-0501-0750.zh-CN.md#sd-602)<br>YouTube · *社長のAI実践チャンネル -眼から鱗 長島-* |
 | 3:35 | [▶ 给 VLOOKUP 教程换首图，滚动方式也临时改了](https://www.youtube.com/watch?v=J4BQbeN6U7k) · 🟢 [自述完成](data/CASES-0501-0750.zh-CN.md#sd-587)<br>YouTube · *천추의 IT 이야기* |
+| 17:37 | [▶ 7:10 读完旁边的文章，画出两行电脑操作流程](https://www.youtube.com/watch?v=1tGUSXRge2k&t=430s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-979)<br>YouTube · *Melvynx* |
 | 22:38 | [▶ 10:07 在 Canva 照着照片画头像，挂到游戏广告牌上](https://www.youtube.com/watch?v=eDxivJuAP6k&t=607s) · 🟢 [自述完成](data/CASES-0501-0750.zh-CN.md#sd-510)<br>YouTube · *Nate Herk* |
+| 10:33 | [▶ 5:04 松开鼠标，让助手在 Mac 上画一朵花和一颗心](https://www.youtube.com/watch?v=oNbantrpTJs&t=304s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-977)<br>YouTube · *Feras Byte · RealFeras* |
 | 1:41 | [▶ 让它照着画一遍，怎么两张照片一模一样？](https://x.com/maddiedreese/status/2132590953244627331) · 🟡 [部分完成](data/CASES-0251-0500.zh-CN.md#sd-454)<br>X · *maddiedreese* |
 | 1:19 | [▶ 把聊天里的常用回复做成一套表情贴纸](https://x.com/take_pla/status/2132846611525247461) · 🟢 [自述完成](data/CASES-0251-0500.zh-CN.md#sd-444)<br>X · *take\_pla* |
 | 6:26 | [▶ 0:35 让 AutoCAD 画自行车，画完两只轮子就催它快点](https://www.bilibili.com/video/BV167UuzaEHN?t=35) · 🟢 [自述完成](data/CASES-0251-0500.zh-CN.md#sd-399)<br>Bilibili · *Token杰-自然智群* |
@@ -1701,7 +1823,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 <a name="watch-photo"></a>
 
-## 照片处理 · 8
+## 照片处理 · 9
 
 [筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=photo) · [本类全部案例和结果](README.zh-CN.md#photo) · [↑ 按场景看视频](#topics)
 
@@ -1709,6 +1831,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 |---:|---|
 | 6:37 | [▶ 0:13 把 Facebook 头像抠出来，放回 Canva 生成的舞台中央](https://www.youtube.com/watch?v=Nhou_9uCU3w&t=13s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-928)<br>YouTube · *Urdu Ai* |
 | 8:14 | [▶ 2:30 把照片背景换成草地，客厅却没去干净](https://www.youtube.com/watch?v=j7pXJoDDG88&t=150s) · 🟡 [部分完成](data/CASES-0751-1000.zh-CN.md#sd-845)<br>YouTube · *Nil Arkan & Tarık Gandur* |
+| 17:12 | [▶ 9:31 在 iPhone 镜像里换张笑脸照，再试着调平](https://www.youtube.com/watch?v=LWGo6K3vrM0&t=571s) · 🟡 [部分完成](data/CASES-0751-1000.zh-CN.md#sd-988)<br>YouTube · *Paul J Lipsky* |
 | 15:06 | [▶ 7:50 让照片里的驼鹿更显眼，按原始分辨率导出](https://www.youtube.com/watch?v=pBHuXs3txJE&t=470s) · 🟢 [自述完成](data/CASES-0251-0500.zh-CN.md#sd-390)<br>YouTube · *Tim Hildesheim* |
 | 25:48 | [▶ 12:40 让狗缩小 30%，对照改前改后检查是否达标](https://www.youtube.com/watch?v=BKqxazDdDeo&t=760s) · 🟡 [部分完成](data/CASES-0251-0500.zh-CN.md#sd-310)<br>YouTube · *감자나라ai* |
 | 39:20 | [▶ 2:42 第一张裁框往下挪一点，余下 12 张照着裁](https://www.youtube.com/watch?v=Hw-r6TkfZ0g&t=162s) · [原文](https://ktlog.net/posts/chatgpt-skydive-guide) · 🟢 [自述完成](data/CASES-0501-0750.zh-CN.md#sd-574)<br>[▶ 16:21 三张猫图分别裁成脸部居中的方形头像](https://www.youtube.com/watch?v=Hw-r6TkfZ0g&t=981s) · [原文](https://ktlog.net/posts/chatgpt-skydive-guide) · 🟢 [自述完成](data/CASES-0501-0750.zh-CN.md#sd-577)<br>YouTube · *KEITO【AI&WEB ch】* |
@@ -1718,15 +1841,17 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 <a name="watch-modeling"></a>
 
-## 三维与动画 · 11
+## 三维与动画 · 13
 
 [筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=modeling) · [本类全部案例和结果](README.zh-CN.md#modeling) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
+| 9:26 | [▶ 5:32 在 Blender 里给产品按钮分组，再比较机位](https://www.youtube.com/watch?v=aVqRP1CYuW8&t=332s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-955)<br>YouTube · *CreativeDesignTools* |
 | 2:24:36 | [▶ 1:04 靠口述把球体雕成头骨，再加骨骼纹理](https://www.youtube.com/watch?v=AQF18LX_Nts&t=64s) · 🟢 [自述完成](data/CASES-0501-0750.zh-CN.md#sd-680)<br>YouTube · *Lawl Games* |
 | 15:10 | [▶ 1:13 用两个球体试雕龙头，后来换上预先做好的模型](https://www.youtube.com/watch?v=OjzyWGZms_0&t=73s) · 🟡 [部分完成](data/CASES-0501-0750.zh-CN.md#sd-655)<br>[▶ 5:23 给三维角色的胸甲上色，再调到合身](https://www.youtube.com/watch?v=OjzyWGZms_0&t=323s) · 🟡 [部分完成](data/CASES-0501-0750.zh-CN.md#sd-677)<br>[▶ 11:38 让 Blender 里的角色走起来](https://www.youtube.com/watch?v=OjzyWGZms_0&t=698s) · 🟢 [自述完成](data/CASES-0501-0750.zh-CN.md#sd-678)<br>YouTube · *Stefan 3D AI* |
 | 17:44 | [▶ 7:10 给一张参考图，在 Blender 里做小屋](https://www.youtube.com/watch?v=B0ORCHd6VBM&t=430s) · 🟢 [自述完成](data/CASES-0251-0500.zh-CN.md#sd-439)<br>YouTube · *Vaibhav Sisinty* |
+| 2:20 | [▶ 1:31 边看着色器动效边改配色，再要求录三秒附在回信里](https://x.com/OpenAI/status/2132557293476823050) · 🟡 [部分完成](data/CASES-0751-1000.zh-CN.md#sd-942)<br>X · *OpenAI* |
 | 6:58 | [▶ 0:36 给五个已经绑好骨骼的动物配上参考动作](https://www.youtube.com/watch?v=-YaX5E6_iJQ&t=36s) · 🟢 [自述完成](data/CASES-0251-0500.zh-CN.md#sd-392)<br>YouTube · *JC BuenaVentura* |
 | 17:06 | [▶ 14:45 把个人简介排进 Blender 片头场景](https://www.youtube.com/watch?v=o4WhkoatqiM&t=885s) · 🟡 [部分完成](data/CASES-0251-0500.zh-CN.md#sd-353)<br>YouTube · *Izzat Azizi* |
 | 7:40 | [▶ 4:36 白色还没说完，就改口要红色](https://www.youtube.com/watch?v=Kd6LNibZPwg&t=276s) · 🟢 [自述完成](data/CASES-0251-0500.zh-CN.md#sd-299)<br>YouTube · *Mehmet Eren Dikmen* |
@@ -1738,12 +1863,16 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 <a name="watch-media"></a>
 
-## 视频制作 · 43
+## 视频制作 · 47
 
 [筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=media) · [本类全部案例和结果](README.zh-CN.md#media) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
+| 12:15 | [▶ 5:48 让助手剪掉静音片段，它先去查工具和软件更新](https://www.youtube.com/watch?v=4wVlAGfzRNM&t=348s) · 🟡 [部分完成](data/CASES-0751-1000.zh-CN.md#sd-971)<br>YouTube · *DevClub · Programação* |
+| 1:00 | [▶ 让助手玩自制农场游戏，录屏后用达芬奇剪片](https://x.com/DanielZambrini/status/2132650184702050325) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-963)<br>X · *DanielZambrini* |
+| 9:26 | [▶ 1:31 剪出 15 秒广告，再用时间线标记提修改意见](https://www.youtube.com/watch?v=aVqRP1CYuW8&t=91s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-956)<br>YouTube · *CreativeDesignTools* |
+| 12:48 | [▶ 10:24 用语音剪辑 Premiere 片段，配乐是《Hot Pill》](https://www.youtube.com/watch?v=u3q9B4JcaSg&t=624s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-937)<br>YouTube · *Adam Stewart Marketing* |
 | 19:12 | [▶ 6:57 在 CapCut 里改字幕颜色，再把挡画面的标题移开](https://www.youtube.com/watch?v=_61p9ma5hPo&t=417s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-932)<br>YouTube · *หัวหน้าแบงค์ Full Funnel* |
 | 10:55 | [▶ 3:45 用乌尔都语指挥 CapCut 剪一条 15 秒短片](https://www.youtube.com/watch?v=jchH5AFjJTw&t=225s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-929)<br>YouTube · *Urdu Ai* |
 | 15:20 | [▶ 4:51 把一段舞蹈变成卡通骑士表演](https://www.youtube.com/watch?v=RVffp6RyYsY&t=291s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-791)<br>[▶ 8:24 把一张手绘草图交给 Higgsfield 做成视频](https://www.youtube.com/watch?v=RVffp6RyYsY&t=504s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-792)<br>YouTube · *Brock Mesarich* |
@@ -1778,7 +1907,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 | 11:27 | [▶ 7:26 预览觉得太小，从 70% 改口要 85%](https://www.youtube.com/watch?v=_AuKt0fi4e0&t=446s) · 🟡 [部分完成](data/CASES-0001-0250.zh-CN.md#sd-249)<br>YouTube · *丹妮tech* |
 | 16:30 | [▶ 从制作封面、整理素材到上传视频并填标题与简介](https://www.bilibili.com/video/BV15FUKz7EZs) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-838)<br>Bilibili · *DK弥彦* |
 | 9:14 | [▶ 3:59 口述调整剪映国际版时间线](https://www.youtube.com/watch?v=XiEGjUuuzh8&t=239s) · ⚪ [结果未明](data/CASES-0001-0250.zh-CN.md#sd-157)<br>YouTube · *Brock Mesarich* |
-| 4:06 | [▶ 用语音参与剪辑，再看影片里的对话切换](https://www.youtube.com/watch?v=HyCI00V-rDA) · 🟢 [自述完成](data/CASES-0001-0250.zh-CN.md#sd-097)<br>YouTube · *OpenAI* |
+| 4:06 | [▶ 用语音参与剪辑，再看影片里的对话切换](https://www.youtube.com/watch?v=HyCI00V-rDA) · 🟢 [自述完成](data/CASES-0001-0250.zh-CN.md#sd-097)<br>[▶ 0:52 试调饱和度和曝光，再要求撤回上一步](https://www.youtube.com/watch?v=HyCI00V-rDA&t=52s) · 🟡 [部分完成](data/CASES-0751-1000.zh-CN.md#sd-941)<br>YouTube · *OpenAI* |
 | 25:10 | [▶ 10:13 剪掉静音段并补章节标题](https://www.youtube.com/watch?v=TJ3qG4S9fY0&t=613s) · 🟡 [部分完成](data/CASES-0001-0250.zh-CN.md#sd-094)<br>[▶ 17:54 让提示箭头只在需要时出现](https://www.youtube.com/watch?v=TJ3qG4S9fY0&t=1074s) · 🟢 [自述完成](data/CASES-0001-0250.zh-CN.md#sd-095)<br>YouTube · *AI共創イノベーション* |
 | 9:11 | [▶ 6:09 在视频副本上裁去六秒](https://www.youtube.com/watch?v=91J8-553lLk&t=369s) · 🟡 [部分完成](data/CASES-0001-0250.zh-CN.md#sd-083)<br>YouTube · *Beau Johnson* |
 | 0:24 | [▶ 把查资料过程剪成视频](https://x.com/ytaro_re/status/2132637634711421017) · 🟢 [自述完成](data/CASES-0001-0250.zh-CN.md#sd-028)<br>X · *ytaro\_re* |
@@ -1790,12 +1919,13 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 <a name="watch-music"></a>
 
-## 音乐与音频 · 15
+## 音乐与音频 · 16
 
 [筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=music) · [本类全部案例和结果](README.zh-CN.md#music) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
+| 15:22 | [▶ 1:22 在 Logic Pro 喊停后，约七秒才响起最后一个新音](https://www.youtube.com/watch?v=c1da7WRqCKU&t=82s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-964)<br>YouTube · *Real IA* |
 | 1:08 | [▶ 0:07 在网页钢琴上实时逐音演奏](https://x.com/juberti/status/2132647769919848808) · 🟢 [自述完成](data/CASES-0501-0750.zh-CN.md#sd-556)<br>X · *juberti* |
 | 13:55 | [▶ 3:41 把摇摆节奏唱给助手，让它编成 MIDI 鼓轨](https://www.youtube.com/watch?v=DwIkADNk6Uo&t=221s) · 🟢 [自述完成](data/CASES-0501-0750.zh-CN.md#sd-529)<br>[▶ 4:45 录长号、改耳机路由，再试现场循环](https://www.youtube.com/watch?v=DwIkADNk6Uo&t=285s) · 🟡 [部分完成](data/CASES-0501-0750.zh-CN.md#sd-530)<br>YouTube · *Tim Maines* |
 | 24:38 | [▶ 4:22 加完效果器，又回头修旋律音色](https://www.youtube.com/watch?v=QycO3W4Vlto&t=262s) · 🟡 [部分完成](data/CASES-0501-0750.zh-CN.md#sd-526)<br>[▶ 14:08 先口述鼓点，再编一条 808 贝斯线](https://www.youtube.com/watch?v=QycO3W4Vlto&t=848s) · 🟢 [自述完成](data/CASES-0501-0750.zh-CN.md#sd-527)<br>[▶ 20:53 用语音逐个配置母带处理器](https://www.youtube.com/watch?v=QycO3W4Vlto&t=1253s) · 🟢 [自述完成](data/CASES-0501-0750.zh-CN.md#sd-528)<br>YouTube · *Busy Works Beats* |
@@ -1832,28 +1962,31 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 <a name="watch-development"></a>
 
-## 软件开发 · 7
+## 软件开发 · 9
 
 [筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=development) · [本类全部案例和结果](README.zh-CN.md#development) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
+| 11:47 | [▶ 5:50 用 Google 表格搭出俄罗斯方块，再请助手试玩](https://www.youtube.com/watch?v=txOEbBCcjDc&t=350s) · 🟡 [部分完成](data/CASES-0751-1000.zh-CN.md#sd-966)<br>YouTube · *Cesar Varela* |
 | 16:16 | [▶ 8:47 让 Skydive 写好贪吃蛇再自己玩](https://www.youtube.com/watch?v=Qn7TZQn64ig&t=527s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-926)<br>YouTube · *Mia 码上 AI* |
 | 1:12:28 | [▶ 12:04 直播中用语音让 Lovable 搭网站](https://www.youtube.com/watch?v=DE0oYPelM3U&t=724s) · 🟡 [部分完成](data/CASES-0751-1000.zh-CN.md#sd-811)<br>[▶ 24:04 临时做一款游戏，打开启动界面](https://www.youtube.com/watch?v=DE0oYPelM3U&t=1444s) · 🟡 [部分完成](data/CASES-0501-0750.zh-CN.md#sd-694)<br>YouTube · *AKIN YILMAZ* |
 | 9:53 | [▶ 5:11 在 Roblox Studio 里搭泰式寺庙，再进游戏试玩](https://www.youtube.com/watch?v=aJzVxkvcfiM&t=311s) · 🟢 [自述完成](data/CASES-0501-0750.zh-CN.md#sd-671)<br>YouTube · *2noobs* |
 | 4:12 | [▶ 2:18 隔着远程桌面搭 Unreal 场景，再把角色跑起来](https://www.youtube.com/watch?v=eKB8LNV_Qdk&t=138s) · 🟢 [自述完成](data/CASES-0251-0500.zh-CN.md#sd-342)<br>YouTube · *CuriAWEsity - The Awe in Curiosity* |
+| 7:28 | [▶ 4:56 在 Mac 上做一款 3D 游戏，再让助手自己玩](https://www.youtube.com/watch?v=nWUYQGX5QF8&t=296s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-970)<br>YouTube · *GlobalCobots* |
 | 28:26 | [▶ 19:19 下棋途中穿插写游戏](https://www.youtube.com/watch?v=xPQhHj4Gprw&t=1159s) · ⚪ [结果未明](data/CASES-0001-0250.zh-CN.md#sd-153)<br>YouTube · *Max Blade* |
 | 4:11 | [▶ 2:01 看着预览要求再加一个气球](https://www.youtube.com/watch?v=KmiMBQhGaac&t=121s) · ⚪ [结果未明](data/CASES-0001-0250.zh-CN.md#sd-151)<br>YouTube · *Carol Monroe* |
 | 0:52 | [▶ 开发后换阵营试玩并评估平衡](https://x.com/turtleand_world/status/2132714985482530882) · 🟢 [自述完成](data/CASES-0001-0250.zh-CN.md#sd-057)<br>X · *turtleand\_world* |
 
 <a name="watch-testing"></a>
 
-## 测试与排错 · 9
+## 测试与排错 · 10
 
 [筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=testing) · [本类全部案例和结果](README.zh-CN.md#testing) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
+| 12:59 | [▶ 3:00 找出旅行咨询表里可以晚些再问的项目](https://www.youtube.com/watch?v=J75A6ExlMfA&t=180s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-945)<br>YouTube · *Ryan Leonard · Lemur Marketing* |
 | 26:59 | [▶ 12:46 试玩新版本，角色阵亡后把改进意见留在输入框里](https://www.youtube.com/watch?v=8V-f9Eka0rM&t=766s) · 🟢 [自述完成](data/CASES-0501-0750.zh-CN.md#sd-539)<br>YouTube · *Alex Finn* |
 | 0:59 | [▶ 41 个单测都过了，倒计时响了却找不到停止键](https://x.com/VaibhavSisinty/status/2132872081692098583) · 🟢 [自述完成](data/CASES-0251-0500.zh-CN.md#sd-420)<br>X · *VaibhavSisinty* |
 | 2:04 | [▶ 切换设置分类，怎么还停在上一页的滚动位置？](https://x.com/shinshin86/status/2132667225958158672) · 🟢 [自述完成](data/CASES-0251-0500.zh-CN.md#sd-402)<br>X · *shinshin86* |
@@ -1866,12 +1999,13 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 <a name="watch-agents"></a>
 
-## 多助手协作 · 15
+## 多助手协作 · 16
 
 [筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=agents) · [本类全部案例和结果](README.zh-CN.md#agents) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
+| 10:45 | [▶ 0:52 让三个助手并行找职位，申请填到附上简历为止](https://www.youtube.com/watch?v=GJ2Zr_LGXII&t=52s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-967)<br>YouTube · *Justin Diaz* |
 | 0:28 | [▶ 浏览网页时开口，让助手切到 ChatGPT 问天气](https://book.oiloil.org/blog/openai-skydive-review) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-905)<br>Blog · *Oil 欧呦* · 第 2 段 |
 | 25:09 | [▶ 15:12 切到另一条线程调用技能，再追问为什么只有十台机器在线](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=912s) · 🟡 [部分完成](data/CASES-0751-1000.zh-CN.md#sd-822)<br>YouTube · *Theo - t3․gg* |
 | 0:23 | [▶ 接到任务后，助手自己打开 ChatGPT 开始生图](https://x.com/takeoinvests1/status/2132718706002378834) · 🟡 [部分完成](data/CASES-0751-1000.zh-CN.md#sd-810)<br>X · *takeoinvests1* |
@@ -1890,12 +2024,13 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 <a name="watch-engineering"></a>
 
-## 工程设计与印前 · 12
+## 工程设计与印前 · 13
 
 [筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=engineering) · [本类全部案例和结果](README.zh-CN.md#engineering) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
+| 6:00 | [▶ 0:28 口述柜体尺寸，导出加工文件再检查孔和槽](https://www.youtube.com/watch?v=oqHF3ZbxWuE&t=28s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-951)<br>YouTube · *Tomoyuki Maeda · Tanzen Makers Channel* |
 | 6:56 | [▶ 4:53 口述建模，做出两排各四个凸点的蓝色积木](https://www.youtube.com/watch?v=Jy7dAqtW1aE&t=293s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-774)<br>YouTube · *Van Did This! and Loyal Moses* |
 | 1:07 | [▶ 在 Extrudo 中为一块乐高积木建模并讲解步骤](https://x.com/derrickcchoi/status/2132848130660196362) · 🟢 [自述完成](data/CASES-0501-0750.zh-CN.md#sd-745)<br>X · *derrickcchoi* |
 | 1:33 | [▶ 飞轮放大一倍，红箭头标出下缘与底座的重叠](https://www.bilibili.com/video/BV1JZUTz4Egn) · 🟢 [自述完成](data/CASES-0501-0750.zh-CN.md#sd-637)<br>Bilibili · *胖虎遛二狗* |
@@ -1911,14 +2046,17 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 <a name="watch-desktop"></a>
 
-## 桌面与运维 · 9
+## 桌面与运维 · 12
 
 [筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=desktop) · [本类全部案例和结果](README.zh-CN.md#desktop) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
+| 0:59 | [▶ 0:11 从表格旁的模拟估价单读出项目编号](https://www.youtube.com/watch?v=8hbzlowgfpc&t=11s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-949)<br>YouTube · *Cesar Zayas · Under the Hood* |
+| 12:59 | [▶ 6:14 把网站检查时的关麦快捷键简化为两个键](https://www.youtube.com/watch?v=J75A6ExlMfA&t=374s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-946)<br>YouTube · *Ryan Leonard · Lemur Marketing* |
 | 25:09 | [▶ 7:33 游戏旁边只留聊天，缩窄窗口再藏起管理图标](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=453s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-820)<br>[▶ 7:57 暂停会话后自己试，还是改不了模型速度](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=477s) · 🔴 [遇阻](data/CASES-0751-1000.zh-CN.md#sd-826)<br>[▶ 14:22 查找久未使用的 T3 Code 项目，尝试批量归档](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=862s) · ⚪ [结果未明](data/CASES-0751-1000.zh-CN.md#sd-828)<br>[▶ 17:18 换到 ARC-AGI-3 之后，再要求静音、缩小页面](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=1038s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-830)<br>YouTube · *Theo - t3․gg* |
 | 8:08 | [▶ 1:36 用土耳其语设置截屏快捷键](https://www.youtube.com/watch?v=NATGVf0tPcI&t=96s) · 🟢 [自述完成](data/CASES-0501-0750.zh-CN.md#sd-627)<br>YouTube · *Orbix* |
+| 17:37 | [▶ 13:43 想换掉冲突的快捷键，录入时按键又被截走](https://www.youtube.com/watch?v=1tGUSXRge2k&t=823s) · 🔴 [遇阻](data/CASES-0751-1000.zh-CN.md#sd-984)<br>YouTube · *Melvynx* |
 | 1:30 | [▶ 文件归好了，边整理边讲的说明跑到哪块屏幕了？](https://x.com/reach_vb/status/2132561200055787682) · 🟢 [自述完成](data/CASES-0251-0500.zh-CN.md#sd-348)<br>X · *reach\_vb* |
 | 17:06 | [▶ 10:30 让助手查自己占了多少 CPU](https://www.youtube.com/watch?v=o4WhkoatqiM&t=630s) · 🟢 [自述完成](data/CASES-0251-0500.zh-CN.md#sd-309)<br>YouTube · *Izzat Azizi* |
 | 39:20 | [▶ 25:43 在四个编程工具里找出唯一未连接的一项](https://www.youtube.com/watch?v=Hw-r6TkfZ0g&t=1543s) · [原文](https://ktlog.net/posts/chatgpt-skydive-guide) · 🟡 [部分完成](data/CASES-0501-0750.zh-CN.md#sd-579)<br>[▶ 37:29 找回 Premiere Pro 更新后丢失的波纹删除快捷键](https://www.youtube.com/watch?v=Hw-r6TkfZ0g&t=2249s) · [原文](https://ktlog.net/posts/chatgpt-skydive-guide) · 🟢 [自述完成](data/CASES-0501-0750.zh-CN.md#sd-580)<br>YouTube · *KEITO【AI&WEB ch】* |
@@ -1948,7 +2086,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 <a name="watch-tabletop"></a>
 
-## 棋牌与解谜 · 25
+## 棋牌与解谜 · 26
 
 [筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=tabletop) · [本类全部案例和结果](README.zh-CN.md#tabletop) · [↑ 按场景看视频](#topics)
 
@@ -1967,6 +2105,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 | 0:54 | [▶ 0:22 同一盘棋，人戴头显捏棋子，助手在 Mac 上点格子](https://x.com/h4nkdog/status/2132846356817485995) · 🟢 [自述完成](data/CASES-0251-0500.zh-CN.md#sd-418)<br>X · *h4nkdog* |
 | 6:58 | [▶ 5:11 一分钟快棋，算两盘里平均每步用时](https://www.youtube.com/watch?v=-YaX5E6_iJQ&t=311s) · 🟢 [自述完成](data/CASES-0251-0500.zh-CN.md#sd-394)<br>YouTube · *JC BuenaVentura* |
 | 12:15 | [▶ 6:41 扫雷时追问哪格能点，转眼要求开到最快](https://www.youtube.com/watch?v=h9cjkIrU-CA&t=401s) · 🔴 [遇阻](data/CASES-0251-0500.zh-CN.md#sd-335)<br>YouTube · *JM* |
+| 13:08 | [▶ 8:46 先自己玩 2048，再交给 Skydive 接手](https://www.youtube.com/watch?v=fcrek1lgrFI&t=526s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-976)<br>YouTube · *Avenox* |
 | 11:19 | [▶ 打一局雀魂](https://www.bilibili.com/video/BV1EDUNzWEkC) · 🟢 [自述完成](data/CASES-0001-0250.zh-CN.md#sd-197)<br>Bilibili · *LuckyOrz轩皥* |
 | 39:35 | [▶ 自主通关《杀戮尖塔》进阶二](https://www.bilibili.com/video/BV1s6UNzcECN) · 🟢 [自述完成](data/CASES-0001-0250.zh-CN.md#sd-189)<br>Bilibili · *nnzbw* |
 | 20:43 | [▶ 9:04 试玩作者自己的谜题游戏](https://www.youtube.com/watch?v=HsvhH4tyEyQ&t=544s) · 🟡 [部分完成](data/CASES-0001-0250.zh-CN.md#sd-154)<br>YouTube · *Matt Johnston* |
@@ -1982,12 +2121,13 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 <a name="watch-games"></a>
 
-## 动作与策略游戏 · 37
+## 动作与策略游戏 · 38
 
 [筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=games) · [本类全部案例和结果](README.zh-CN.md#games) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
+| 12:26 | [▶ 2:46 做一款网页赛车，先让 Skydive 试跑](https://www.youtube.com/watch?v=IJIwd4RqytY&t=166s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-969)<br>YouTube · *Justin Diaz* |
 | 25:09 | [▶ 6:16 跑步游戏失手后继续重试，能跑赢主播的 27 秒吗？](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=376s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-819)<br>[▶ 23:02 搭房子时提醒别进信息窗口，再教数字键选物品](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=1382s) · 🟡 [部分完成](data/CASES-0751-1000.zh-CN.md#sd-825)<br>YouTube · *Theo - t3․gg* |
 | 3:34 | [▶ 试玩开发者自己的 P0NIC，遇到攻击就回溯时间](https://www.bilibili.com/video/BV1cYUMzYE2Q) · 🟢 [自述完成](data/CASES-0501-0750.zh-CN.md#sd-735)<br>Bilibili · *BenignX* |
 | 2:52 | [▶ 快丢城时议和，读档后走向分数胜利](https://www.bilibili.com/video/BV1fFmmzeEvL) · 🟢 [自述完成](data/CASES-0501-0750.zh-CN.md#sd-724)<br>Bilibili · *Nuseikci* |

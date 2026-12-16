@@ -2,7 +2,7 @@
 
 **[▶ Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en)** · [← All cases](README.md) · **[By task](#topics)** · [By app](APPS.md) · [Reading list](READING.md) · [简体中文](VIDEOS.zh-CN.md)
 
-**351 original videos** · [YouTube · 125](#youtube) · [Bilibili · 50](#bilibili) · [X shorts · 74](#short) · [Longer X clips · 87](#long) · [In posts · 15](#embedded)
+**371 original videos** · [YouTube · 142](#youtube) · [Bilibili · 50](#bilibili) · [X shorts · 74](#short) · [Longer X clips · 89](#long) · [In posts · 16](#embedded)
 
 [🤖 Robotics across platforms · 36](#robotics) · [Timing](#realtime) · [Visual review](#find-and-check)
 
@@ -14,19 +14,19 @@ YouTube and Bilibili links include chapter times where available. X links open t
 
 Counts show original videos. A video can span several tasks. Each section shows only relevant chapters.
 
-**Interaction**<br>[Live reactions 22](#watch-live) · [Dictation and translation 6](#watch-voice) · [Task switching 17](#watch-multitasking) · [On-screen help 13](#watch-guidance) · [Accessibility 5](#watch-accessibility)
+**Interaction**<br>[Live reactions 23](#watch-live) · [Dictation and translation 6](#watch-voice) · [Task switching 17](#watch-multitasking) · [On-screen help 16](#watch-guidance) · [Accessibility 5](#watch-accessibility)
 
-**Daily life**<br>[Travel 16](#watch-travel) · [Shopping 9](#watch-shopping) · [Food and dining 6](#watch-food) · [Tickets and support 2](#watch-services) · [Family and care 1](#watch-care) · [Public services 3](#watch-civic)
+**Daily life**<br>[Travel 16](#watch-travel) · [Shopping 11](#watch-shopping) · [Food and dining 6](#watch-food) · [Tickets and support 2](#watch-services) · [Family and care 1](#watch-care) · [Public services 3](#watch-civic)
 
-**Work**<br>[Mail and meetings 17](#watch-office) · [Documents and forms 12](#watch-documents) · [Finance 18](#watch-finance) · [Sales, ads and hiring 9](#watch-business) · [Writing and publishing 10](#watch-publishing) · [Property and construction 5](#watch-property)
+**Work**<br>[Mail and meetings 18](#watch-office) · [Documents and forms 13](#watch-documents) · [Finance 19](#watch-finance) · [Sales, ads and hiring 10](#watch-business) · [Writing and publishing 11](#watch-publishing) · [Property and construction 5](#watch-property)
 
-**Learning and research**<br>[Education 6](#watch-education) · [Research 19](#watch-research) · [Visual search and review 9](#watch-visual) · [Data analysis 18](#watch-data)
+**Learning and research**<br>[Education 6](#watch-education) · [Research 21](#watch-research) · [Visual search and review 9](#watch-visual) · [Data analysis 20](#watch-data)
 
-**Creative work**<br>[Drawing and design 44](#watch-design) · [Photo editing 8](#watch-photo) · [3D and animation 11](#watch-modeling) · [Video production 43](#watch-media) · [Music and audio 15](#watch-music) · [Streaming and podcasts 9](#watch-streaming)
+**Creative work**<br>[Drawing and design 50](#watch-design) · [Photo editing 9](#watch-photo) · [3D and animation 13](#watch-modeling) · [Video production 47](#watch-media) · [Music and audio 16](#watch-music) · [Streaming and podcasts 9](#watch-streaming)
 
-**Tech**<br>[Development 7](#watch-development) · [Testing and debugging 9](#watch-testing) · [AI collaboration 15](#watch-agents) · [Engineering and print 12](#watch-engineering) · [Desktop and IT 9](#watch-desktop) · [Connected devices 10](#watch-devices) · [Robotics & Embodied AI 36](#robotics)
+**Tech**<br>[Development 9](#watch-development) · [Testing and debugging 10](#watch-testing) · [AI collaboration 16](#watch-agents) · [Engineering and print 13](#watch-engineering) · [Desktop and IT 12](#watch-desktop) · [Connected devices 10](#watch-devices) · [Robotics & Embodied AI 36](#robotics)
 
-**Games and sport**<br>[Boards and puzzles 25](#watch-tabletop) · [Action and strategy 37](#watch-games) · [Sports 2](#watch-sports)
+**Games and sport**<br>[Boards and puzzles 26](#watch-tabletop) · [Action and strategy 38](#watch-games) · [Sports 2](#watch-sports)
 
 <a name="realtime"></a>
 
@@ -247,6 +247,26 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 - [▶ 6:41　Question a move, then ask for maximum speed](https://www.youtube.com/watch?v=h9cjkIrU-CA&t=401s) · Minesweeper · 🔴 Blocked · [`SD-335`](data/CASES-0251-0500.md#sd-335)
 - [▶ 8:12　Take the menu route back to the iPhone home screen](https://www.youtube.com/watch?v=h9cjkIrU-CA&t=492s) · iPhone Mirroring + App Store · 🟢 Reported done · [`SD-336`](data/CASES-0251-0500.md#sd-336)
 
+### [Jack Roberts](https://www.youtube.com/watch?v=AxQf3-gJwRY) · 13:51
+
+- [▶ 0:38　Check 30-second retention on the most-viewed video of the past 28 days](https://www.youtube.com/watch?v=AxQf3-gJwRY&t=38s) · YouTube Studio · 🟢 Reported done · [`SD-957`](data/CASES-0751-1000.md#sd-957)
+- [▶ 1:20　Find a dog photo by breed in Photos](https://www.youtube.com/watch?v=AxQf3-gJwRY&t=80s) · Photos · 🟢 Reported done · [`SD-958`](data/CASES-0751-1000.md#sd-958)
+- [▶ 1:44　Spot uneven green screen lighting in QuickTime](https://www.youtube.com/watch?v=AxQf3-gJwRY&t=104s) · QuickTime Player + Camera · 🟢 Reported done · [`SD-959`](data/CASES-0751-1000.md#sd-959)
+- [▶ 2:18　Check viewer retention at the three-second mark](https://www.youtube.com/watch?v=AxQf3-gJwRY&t=138s) · iPhone Mirroring + Instagram · 🟢 Reported done · [`SD-766`](data/CASES-0751-1000.md#sd-766)
+- [▶ 4:01　Map Glaido’s sign-up paths and suggest a clearer entry point](https://www.youtube.com/watch?v=AxQf3-gJwRY&t=241s) · Browser + Excalidraw · 🟢 Reported done · [`SD-960`](data/CASES-0751-1000.md#sd-960)
+- [▶ 5:40　Find the moment a fish appears in a video](https://www.youtube.com/watch?v=AxQf3-gJwRY&t=340s) · YouTube · 🟢 Reported done · [`SD-765`](data/CASES-0751-1000.md#sd-765)
+- [▶ 8:23　Annotate how a speaking coach holds the viewer’s attention](https://www.youtube.com/watch?v=AxQf3-gJwRY&t=503s) · YouTube + Screen annotations · 🟢 Reported done · [`SD-961`](data/CASES-0751-1000.md#sd-961)
+
+### [Melvynx](https://www.youtube.com/watch?v=1tGUSXRge2k) · 17:37
+
+- [▶ 7:10　Diagram two ways to control a computer in Excalidraw](https://www.youtube.com/watch?v=1tGUSXRge2k&t=430s) · Browser + Excalidraw · 🟢 Reported done · [`SD-979`](data/CASES-0751-1000.md#sd-979)
+- [▶ 9:03　Find where to share an Excalidraw link](https://www.youtube.com/watch?v=1tGUSXRge2k&t=543s) · Excalidraw · 🟢 Reported done · [`SD-980`](data/CASES-0751-1000.md#sd-980)
+- [▶ 9:44　Locate the pointer size slider without changing it](https://www.youtube.com/watch?v=1tGUSXRge2k&t=584s) · System Settings · 🟢 Reported done · [`SD-981`](data/CASES-0751-1000.md#sd-981)
+- [▶ 10:29　Trace a drawing made in midair](https://www.youtube.com/watch?v=1tGUSXRge2k&t=629s) · Camera + Excalidraw · 🟡 Partial · [`SD-982`](data/CASES-0751-1000.md#sd-982)
+- [▶ 11:29　Make a wave rise with a handclap](https://www.youtube.com/watch?v=1tGUSXRge2k&t=689s) · Microphone + On-screen drawing · 🟢 Reported done · [`SD-983`](data/CASES-0751-1000.md#sd-983)
+- [▶ 12:03　Clap to control YouTube Music](https://www.youtube.com/watch?v=1tGUSXRge2k&t=723s) · YouTube Music · 🟢 Reported done · [`SD-570`](data/CASES-0501-0750.md#sd-570)
+- [▶ 13:43　Try to reclaim the Raycast shortcut](https://www.youtube.com/watch?v=1tGUSXRge2k&t=823s) · Raycast + Skydive · 🔴 Blocked · [`SD-984`](data/CASES-0751-1000.md#sd-984)
+
 ### [Ishan Sharma](https://www.youtube.com/watch?v=ufDPeZyYPAo) · 31:29
 
 - [▶ 1:42　Carry one Zoom link into an email thread and a calendar invite](https://www.youtube.com/watch?v=ufDPeZyYPAo&t=102s) · Zoom + Gmail + Google Calendar · 🟡 Partial · [`SD-380`](data/CASES-0251-0500.md#sd-380)
@@ -265,6 +285,14 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 - [▶ 9:22　Coach the agent through a cat-and-stars web game](https://www.youtube.com/watch?v=w_qSAdzX8Xw&t=562s) · Browser game · ⚪ Unclear · [`SD-215`](data/CASES-0001-0250.md#sd-215)
 - [▶ 11:51　Put a year of CPI figures into Excel](https://www.youtube.com/watch?v=w_qSAdzX8Xw&t=711s) · Google + Excel + NBS website · 🟢 Reported done · [`SD-213`](data/CASES-0001-0250.md#sd-213)
 - [▶ 14:05　Translate a website and mark key points on screen](https://www.youtube.com/watch?v=w_qSAdzX8Xw&t=845s) · Browser translation extension + screen annotations · 🟢 Reported done · [`SD-214`](data/CASES-0001-0250.md#sd-214)
+
+### [Paul J Lipsky](https://www.youtube.com/watch?v=LWGo6K3vrM0) · 17:12 · approximate times from [Time-coded transcript](https://moderncreator.app/2026-12-15-paul-j-lipsky-chatgpt-skydive-is-truly-insane-how-i-m-using-it)
+
+- [▶ 3:10　Revise a Gmail draft when the attachment is missing](https://www.youtube.com/watch?v=LWGo6K3vrM0&t=190s) · Gmail · 🟡 Partial · [`SD-985`](data/CASES-0751-1000.md#sd-985)
+- [▶ 4:51　Recheck a comment flagged for removal](https://www.youtube.com/watch?v=LWGo6K3vrM0&t=291s) · YouTube Studio · 🟡 Partial · [`SD-986`](data/CASES-0751-1000.md#sd-986)
+- [▶ 8:09　Turn off the GarageBand metronome and locate its button](https://www.youtube.com/watch?v=LWGo6K3vrM0&t=489s) · GarageBand · 🟢 Reported done · [`SD-987`](data/CASES-0751-1000.md#sd-987)
+- [▶ 9:31　Choose another portrait and try to straighten it](https://www.youtube.com/watch?v=LWGo6K3vrM0&t=571s) · iPhone Mirroring + Photos · 🟡 Partial · [`SD-988`](data/CASES-0751-1000.md#sd-988)
+- [▶ 11:30　Try flying a drone through a mirrored iPhone](https://www.youtube.com/watch?v=LWGo6K3vrM0&t=690s) · iPhone Mirroring + Drone app · 🟡 Partial · [`SD-569`](data/CASES-0501-0750.md#sd-569)
 
 ### [Rahul Vaishnav](https://www.youtube.com/watch?v=fOp5dhU0GQg) · 18:28 · times from footage
 
@@ -312,6 +340,13 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 - [▶ 5:11　Measure time per move in one-minute chess](https://www.youtube.com/watch?v=-YaX5E6_iJQ&t=311s) · Chess.com · 🟢 Reported done · [`SD-394`](data/CASES-0251-0500.md#sd-394)
 - [▶ 5:46　Watch a toothbrush being measured and model its shape in CAD](https://www.youtube.com/watch?v=-YaX5E6_iJQ&t=346s) · SolidCraft + Camera · 🟡 Partial · [`SD-395`](data/CASES-0251-0500.md#sd-395)
 
+### [GlobalCobots](https://www.youtube.com/watch?v=nWUYQGX5QF8) · 7:28
+
+- [▶ 4:47　Check that the chart in a local market page actually loads](https://www.youtube.com/watch?v=nWUYQGX5QF8&t=287s) · Browser + TradingView · 🟡 Partial · [`SD-315`](data/CASES-0251-0500.md#sd-315)
+- [▶ 4:56　Build a 3D game and let Skydive play it](https://www.youtube.com/watch?v=nWUYQGX5QF8&t=296s) · Custom 3D game · 🟢 Reported done · [`SD-970`](data/CASES-0751-1000.md#sd-970)
+- [▶ 5:43　Let a second voice assistant give Skydive instructions](https://www.youtube.com/watch?v=nWUYQGX5QF8&t=343s) · Dot + microphone · ⚪ Unclear · [`SD-682`](data/CASES-0501-0750.md#sd-682)
+- [▶ 6:46　Try to keep a section while the cut is underway](https://www.youtube.com/watch?v=nWUYQGX5QF8&t=406s) · Final Cut Pro · ⚪ Unclear · [`SD-683`](data/CASES-0501-0750.md#sd-683)
+
 ### [晓辉博士](https://www.youtube.com/watch?v=YLgachxBf2Q) · 7:41
 
 - [▶ 0:20　Ask for show tickets for a family trip](https://www.youtube.com/watch?v=YLgachxBf2Q&t=20s) · Ctrip · ⚪ Unclear · [`SD-612`](data/CASES-0501-0750.md#sd-612)
@@ -347,6 +382,13 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 - [▶ 8:11　Rank nearby agencies and mark the map](https://www.youtube.com/watch?v=y3-hv8zXMJg&t=491s) · Google Maps · 🟢 Reported done · [`SD-242`](data/CASES-0001-0250.md#sd-242)
 - [▶ 11:16　Check whether seller research kept running](https://www.youtube.com/watch?v=y3-hv8zXMJg&t=676s) · SUUMO + Google Sheets · 🔴 Blocked · [`SD-243`](data/CASES-0001-0250.md#sd-243)
 
+### [Avenox](https://www.youtube.com/watch?v=fcrek1lgrFI) · 13:08
+
+- [▶ 3:06　Prioritize eight messages in a simulated inbox](https://www.youtube.com/watch?v=fcrek1lgrFI&t=186s) · Simulated inbox · 🟢 Reported done · [`SD-785`](data/CASES-0751-1000.md#sd-785)
+- [▶ 8:46　Start a game of 2048 and hand control to Skydive](https://www.youtube.com/watch?v=fcrek1lgrFI&t=526s) · 2048 · 🟢 Reported done · [`SD-976`](data/CASES-0751-1000.md#sd-976)
+- [▶ 9:38　Find the discount tier for an order worth 77,520](https://www.youtube.com/watch?v=fcrek1lgrFI&t=578s) · Spreadsheet · 🟡 Partial · [`SD-786`](data/CASES-0751-1000.md#sd-786)
+- [▶ 10:41　Take a test labeled "AI-resistant"](https://www.youtube.com/watch?v=fcrek1lgrFI&t=641s) · Online test · ⚪ Unclear · [`SD-208`](data/CASES-0001-0250.md#sd-208)
+
 ### [AI超元域](https://www.youtube.com/watch?v=xnoo6TJWm2Q) · 14:32
 
 - [▶ 1:58　Interrupt a cat drawing and ask for five changes](https://www.youtube.com/watch?v=xnoo6TJWm2Q&t=118s) · Browser drawing · 🟢 Reported done · [`SD-652`](data/CASES-0501-0750.md#sd-652)
@@ -367,12 +409,6 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 - [▶ 0:55　Ask a fast player to slow down](https://www.youtube.com/watch?v=2YJkQ2wXHXE&t=55s) · Hearthstone · 🟡 Partial · [`SD-086`](data/CASES-0001-0250.md#sd-086)
 - [▶ 1:19　Request a chart during a live conversation](https://www.youtube.com/watch?v=2YJkQ2wXHXE&t=79s) · S&P 500 chart · ⚪ Unclear · [`SD-087`](data/CASES-0001-0250.md#sd-087)
 
-### [GlobalCobots](https://www.youtube.com/watch?v=nWUYQGX5QF8) · 7:28
-
-- [▶ 4:47　Check that the chart in a local market page actually loads](https://www.youtube.com/watch?v=nWUYQGX5QF8&t=287s) · Browser + TradingView · 🟡 Partial · [`SD-315`](data/CASES-0251-0500.md#sd-315)
-- [▶ 5:43　Let a second voice assistant give Skydive instructions](https://www.youtube.com/watch?v=nWUYQGX5QF8&t=343s) · Dot + microphone · ⚪ Unclear · [`SD-682`](data/CASES-0501-0750.md#sd-682)
-- [▶ 6:46　Try to keep a section while the cut is underway](https://www.youtube.com/watch?v=nWUYQGX5QF8&t=406s) · Final Cut Pro · ⚪ Unclear · [`SD-683`](data/CASES-0501-0750.md#sd-683)
-
 ### [Mehmet Eren Dikmen](https://www.youtube.com/watch?v=Kd6LNibZPwg) · 7:40
 
 - [▶ 2:19　Find the Paris Métro cab in a seven-project reel](https://www.youtube.com/watch?v=Kd6LNibZPwg&t=139s) · Video player · 🟢 Reported done · [`SD-298`](data/CASES-0251-0500.md#sd-298)
@@ -391,17 +427,23 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 - [▶ 5:02　Send a KakaoTalk message and clear unread chats](https://www.youtube.com/watch?v=tTJOMX8Z2hs&t=302s) · KakaoTalk · 🟢 Reported done · [`SD-202`](data/CASES-0001-0250.md#sd-202)
 - [▶ 5:50　Write a blog post while redesigning slides](https://www.youtube.com/watch?v=tTJOMX8Z2hs&t=350s) · PowerPoint + Naver Blog · 🟢 Reported done · [`SD-203`](data/CASES-0001-0250.md#sd-203)
 
+### [Feras Byte · RealFeras](https://www.youtube.com/watch?v=oNbantrpTJs) · 10:33
+
+- [▶ 1:27　Identify a location in GeoGuessr](https://www.youtube.com/watch?v=oNbantrpTJs&t=87s) · GeoGuessr · 🟢 Reported done · [`SD-685`](data/CASES-0501-0750.md#sd-685)
+- [▶ 5:04　Draw a flower and a heart on a Mac](https://www.youtube.com/watch?v=oNbantrpTJs&t=304s) · Drawing app · 🟢 Reported done · [`SD-977`](data/CASES-0751-1000.md#sd-977)
+- [▶ 8:24　Return to league standings after an Illustrator lesson](https://www.youtube.com/watch?v=oNbantrpTJs&t=504s) · Standings table + Adobe Illustrator · 🟡 Partial · [`SD-461`](data/CASES-0251-0500.md#sd-461)
+
 ### [Peter Yang](https://www.youtube.com/watch?v=2lDQHLyMngI) · 11:36
 
 - [▶ 0:40　Play StarCraft II against the computer](https://www.youtube.com/watch?v=2lDQHLyMngI&t=40s) · [Account](https://x.com/petergyang/status/2132709803478905193) · StarCraft II · 🟡 Partial · [`SD-074`](data/CASES-0001-0250.md#sd-074)
 - [▶ 7:24　Sort two weeks of post analytics](https://www.youtube.com/watch?v=2lDQHLyMngI&t=444s) · X Analytics + CSV + Google Docs · 🟢 Reported done · [`SD-125`](data/CASES-0001-0250.md#sd-125)
 - [▶ 8:21　Find a car and drive to a waypoint](https://www.youtube.com/watch?v=2lDQHLyMngI&t=501s) · Cyberpunk 2077 · 🔴 Blocked · [`SD-126`](data/CASES-0001-0250.md#sd-126)
 
-### [Avenox](https://www.youtube.com/watch?v=fcrek1lgrFI) · 13:08
+### [Ryan Leonard · Lemur Marketing](https://www.youtube.com/watch?v=J75A6ExlMfA) · 12:59
 
-- [▶ 3:06　Prioritize eight messages in a simulated inbox](https://www.youtube.com/watch?v=fcrek1lgrFI&t=186s) · Simulated inbox · 🟢 Reported done · [`SD-785`](data/CASES-0751-1000.md#sd-785)
-- [▶ 9:38　Find the discount tier for an order worth 77,520](https://www.youtube.com/watch?v=fcrek1lgrFI&t=578s) · Spreadsheet · 🟡 Partial · [`SD-786`](data/CASES-0751-1000.md#sd-786)
-- [▶ 10:41　Take a test labeled "AI-resistant"](https://www.youtube.com/watch?v=fcrek1lgrFI&t=641s) · Online test · ⚪ Unclear · [`SD-208`](data/CASES-0001-0250.md#sd-208)
+- [▶ 1:34　Compare two 28-day periods in Search Console](https://www.youtube.com/watch?v=J75A6ExlMfA&t=94s) · Sonic + Site Kit + Google Search Console · 🟢 Reported done · [`SD-948`](data/CASES-0751-1000.md#sd-948)
+- [▶ 3:00　Check which travel inquiry fields can wait](https://www.youtube.com/watch?v=J75A6ExlMfA&t=180s) · Chrome + Sonic · 🟢 Reported done · [`SD-945`](data/CASES-0751-1000.md#sd-945)
+- [▶ 6:14　Reduce a microphone mute shortcut to two keys](https://www.youtube.com/watch?v=J75A6ExlMfA&t=374s) · Skydive + macOS · 🟢 Reported done · [`SD-946`](data/CASES-0751-1000.md#sd-946)
 
 ### [Nimrod](https://www.youtube.com/watch?v=PMIqurhGkOI) · 14:23
 
@@ -497,6 +539,11 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 - [▶ 1:09　Change a repeat purchase to two units mid-order](https://www.youtube.com/watch?v=5unvoKLTTHA&t=69s) · Mercado Livre · ⚪ Unclear · [`SD-624`](data/CASES-0501-0750.md#sd-624)
 - [▶ 1:24　Look for the Codex reply on screen](https://www.youtube.com/watch?v=5unvoKLTTHA&t=84s) · Codex · 🟢 Reported done · [`SD-625`](data/CASES-0501-0750.md#sd-625)
 
+### [OpenAI](https://www.youtube.com/watch?v=HyCI00V-rDA) · 4:06
+
+- [▶ Return to voice-controlled editing in Premiere Pro](https://www.youtube.com/watch?v=HyCI00V-rDA) · Premiere Pro · 🟢 Reported done · [`SD-097`](data/CASES-0001-0250.md#sd-097)
+- [▶ 0:52　Try two color adjustments in Premiere and ask to undo the last](https://www.youtube.com/watch?v=HyCI00V-rDA&t=52s) · Premiere Pro · 🟡 Partial · [`SD-941`](data/CASES-0751-1000.md#sd-941)
+
 ### [Carol Monroe](https://www.youtube.com/watch?v=KmiMBQhGaac) · 4:11
 
 - [▶ 0:32　Rearrange a workday across desktops](https://www.youtube.com/watch?v=KmiMBQhGaac&t=32s) · Terminal + Discord + Slack · 🟢 Reported done · [`SD-150`](data/CASES-0001-0250.md#sd-150)
@@ -542,20 +589,30 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 - [▶ 3:59　Reorder clips in a live edit](https://www.youtube.com/watch?v=XiEGjUuuzh8&t=239s) · CapCut · ⚪ Unclear · [`SD-157`](data/CASES-0001-0250.md#sd-157)
 - [▶ 5:00　Transfer channel views to a document](https://www.youtube.com/watch?v=XiEGjUuuzh8&t=300s) · YouTube + Google Docs · ⚪ Unclear · [`SD-158`](data/CASES-0001-0250.md#sd-158)
 
+### [CreativeDesignTools](https://www.youtube.com/watch?v=aVqRP1CYuW8) · 9:26
+
+- [▶ 1:31　Cut a 15-second ad and request changes with timeline markers](https://www.youtube.com/watch?v=aVqRP1CYuW8&t=91s) · DaVinci Resolve · 🟢 Reported done · [`SD-956`](data/CASES-0751-1000.md#sd-956)
+- [▶ 5:32　Group the buttons on a product model in Blender](https://www.youtube.com/watch?v=aVqRP1CYuW8&t=332s) · Blender · 🟢 Reported done · [`SD-955`](data/CASES-0751-1000.md#sd-955)
+
 ### [科技兔](https://www.youtube.com/watch?v=Ny5PicSTNOs) · 10:09
 
 - [▶ Guide an HEIC export one click at a time](https://www.youtube.com/watch?v=Ny5PicSTNOs) · [Account](https://www.techrabbit.biz/50922/) · Preview · 🟢 Reported done · [`SD-584`](data/CASES-0501-0750.md#sd-584)
 - [▶ Recover from a mistyped bank address and compare three yen rates](https://www.youtube.com/watch?v=Ny5PicSTNOs) · [Account](https://www.techrabbit.biz/50922/) · Safari + Numbers · 🟢 Reported done · [`SD-585`](data/CASES-0501-0750.md#sd-585)
 
-### [Feras Byte · RealFeras](https://www.youtube.com/watch?v=oNbantrpTJs) · 10:33
+### [Justin Diaz](https://www.youtube.com/watch?v=GJ2Zr_LGXII) · 10:45
 
-- [▶ 1:27　Identify a location in GeoGuessr](https://www.youtube.com/watch?v=oNbantrpTJs&t=87s) · GeoGuessr · 🟢 Reported done · [`SD-685`](data/CASES-0501-0750.md#sd-685)
-- [▶ 8:24　Return to league standings after an Illustrator lesson](https://www.youtube.com/watch?v=oNbantrpTJs&t=504s) · Standings table + Adobe Illustrator · 🟡 Partial · [`SD-461`](data/CASES-0251-0500.md#sd-461)
+- [▶ 0:52　Search for jobs in parallel and reach the résumé upload step](https://www.youtube.com/watch?v=GJ2Zr_LGXII&t=52s) · LinkedIn + Codex + macOS · 🟢 Reported done · [`SD-967`](data/CASES-0751-1000.md#sd-967)
+- [▶ 9:10　Hand a sketch to Skydive to copy in Excalidraw](https://www.youtube.com/watch?v=GJ2Zr_LGXII&t=550s) · Excalidraw · 🟡 Partial · [`SD-968`](data/CASES-0751-1000.md#sd-968)
 
 ### [Copfy (Lucas Bernardes)](https://www.youtube.com/watch?v=xAqJqvHyglI) · 11:53
 
 - [▶ 9:05　Make a lower offer for a kayak on OLX](https://www.youtube.com/watch?v=xAqJqvHyglI&t=545s) · OLX + iPhone Mirroring · 🟢 Reported done · [`SD-779`](data/CASES-0751-1000.md#sd-779)
 - [▶ 10:28　Add subtitles and music in Edits, then check playback](https://www.youtube.com/watch?v=xAqJqvHyglI&t=628s) · Edits + iPhone Mirroring · 🟡 Partial · [`SD-780`](data/CASES-0751-1000.md#sd-780)
+
+### [DevClub · Programação](https://www.youtube.com/watch?v=4wVlAGfzRNM) · 12:15
+
+- [▶ 2:45　Change the requested logo color midtask in Canva](https://www.youtube.com/watch?v=4wVlAGfzRNM&t=165s) · Canva · 🟡 Partial · [`SD-974`](data/CASES-0751-1000.md#sd-974)
+- [▶ 5:48　Look up a way to cut silent passages in DaVinci Resolve](https://www.youtube.com/watch?v=4wVlAGfzRNM&t=348s) · DaVinci Resolve + Web search · 🟡 Partial · [`SD-971`](data/CASES-0751-1000.md#sd-971)
 
 ### [旁白君 AI 实验室](https://www.youtube.com/watch?v=0Wa6txiaHvY) · 12:37
 
@@ -571,11 +628,6 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 - [▶ Redraw a profile picture from a reference](https://www.youtube.com/watch?v=p-o3cCNQhPc) · Profile photo · ⚪ Unclear · [`SD-149`](data/CASES-0001-0250.md#sd-149)
 - [▶ 7:29　Move the mouse during a video edit](https://www.youtube.com/watch?v=p-o3cCNQhPc&t=449s) · DaVinci Resolve · 🟡 Partial · [`SD-148`](data/CASES-0001-0250.md#sd-148)
-
-### [Jack Roberts](https://www.youtube.com/watch?v=AxQf3-gJwRY) · 13:51
-
-- [▶ 2:18　Check viewer retention at the three-second mark](https://www.youtube.com/watch?v=AxQf3-gJwRY&t=138s) · iPhone Mirroring + Instagram · 🟢 Reported done · [`SD-766`](data/CASES-0751-1000.md#sd-766)
-- [▶ 5:40　Find the moment a fish appears in a video](https://www.youtube.com/watch?v=AxQf3-gJwRY&t=340s) · YouTube · 🟢 Reported done · [`SD-765`](data/CASES-0751-1000.md#sd-765)
 
 ### [Tim Maines](https://www.youtube.com/watch?v=DwIkADNk6Uo) · 13:55
 
@@ -617,6 +669,11 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 - [▶ 5:21　Switch to Kannada while assembling a poster](https://www.youtube.com/watch?v=nZ7w6HxRoNU&t=321s) · Codex + Photoshop · 🟢 Reported done · [`SD-253`](data/CASES-0251-0500.md#sd-253)
 - [▶ 13:16　Match final shots to a storyboard timeline](https://www.youtube.com/watch?v=nZ7w6HxRoNU&t=796s) · DaVinci Resolve · 🟡 Partial · [`SD-254`](data/CASES-0251-0500.md#sd-254)
 
+### [Julio · Lucrar com IA](https://www.youtube.com/watch?v=4Wx2hQR1CvE) · 20:27
+
+- [▶ 5:46　Research a topic and summarize the sources in Notes](https://www.youtube.com/watch?v=4Wx2hQR1CvE&t=346s) · Web search + Notes · 🟢 Reported done · [`SD-973`](data/CASES-0751-1000.md#sd-973)
+- [▶ 9:27　Compare microphones in a Google Sheets table](https://www.youtube.com/watch?v=4Wx2hQR1CvE&t=567s) · Google Sheets · 🟢 Reported done · [`SD-972`](data/CASES-0751-1000.md#sd-972)
+
 ### [Akshay Saini](https://www.youtube.com/watch?v=Xq9wCSB9Mf8) · 24:11 · times from footage
 
 - [▶ 2:38　Switch from a fare search to a game in the editor and back](https://www.youtube.com/watch?v=Xq9wCSB9Mf8&t=158s) · VS Code + Google Flights · 🟢 Reported done · [`SD-388`](data/CASES-0251-0500.md#sd-388)
@@ -636,9 +693,17 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 - [▶ Bring the chart forward so Skydive can circle the busiest day](https://www.youtube.com/watch?v=OeQrJNZ80RE) · macOS windows + sales chart · 🟡 Partial · [`SD-681`](data/CASES-0501-0750.md#sd-681)
 
+### [AI Tool Drop](https://www.youtube.com/watch?v=FJ_QyPUB_Wk) · 0:41
+
+- [▶ Turn a coffee sales line chart into bars and rename it](https://www.youtube.com/watch?v=FJ_QyPUB_Wk) · sales chart · 🟢 Reported done · [`SD-965`](data/CASES-0751-1000.md#sd-965)
+
 ### [AI Tool Drop](https://www.youtube.com/watch?v=jB8fcxVpEc0) · 0:43
 
 - [▶ Ask by voice for an afternoon flight and a short Istanbul layover](https://www.youtube.com/watch?v=jB8fcxVpEc0) · Skyscanner · 🟢 Reported done · [`SD-631`](data/CASES-0501-0750.md#sd-631)
+
+### [Cesar Zayas · Under the Hood](https://www.youtube.com/watch?v=8hbzlowgfpc) · 0:59
+
+- [▶ 0:11　Read a project code from the window beside a spreadsheet](https://www.youtube.com/watch?v=8hbzlowgfpc&t=11s) · Mac + Spreadsheet · 🟢 Reported done · [`SD-949`](data/CASES-0751-1000.md#sd-949)
 
 ### [AgentMsgr](https://www.youtube.com/watch?v=LG134x00LiI) · 1:01
 
@@ -676,10 +741,6 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 - [▶ 1:00　Mark Fed decisions on a Bitcoin chart](https://www.youtube.com/watch?v=JPbP1Cq4r1A&t=60s) · Bitcoin chart · 🟢 Reported done · [`SD-468`](data/CASES-0251-0500.md#sd-468)
 
-### [OpenAI](https://www.youtube.com/watch?v=HyCI00V-rDA) · 4:06
-
-- [▶ Return to voice-controlled editing in Premiere Pro](https://www.youtube.com/watch?v=HyCI00V-rDA) · Premiere Pro · 🟢 Reported done · [`SD-097`](data/CASES-0001-0250.md#sd-097)
-
 ### [Loyal Moses](https://www.youtube.com/watch?v=L64Ecj1BIdM) · 4:42
 
 - [▶ Model a six-stud part by voice](https://www.youtube.com/watch?v=L64Ecj1BIdM) · CAD · 🟢 Reported done · [`SD-493`](data/CASES-0251-0500.md#sd-493)
@@ -716,6 +777,10 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 - [▶ 3:16　Dictate a community reply while waiting for a thumbnail](https://www.youtube.com/watch?v=9FVsNFxLh-E&t=196s) · Higgsfield + Skool · 🟡 Partial · [`SD-628`](data/CASES-0501-0750.md#sd-628)
 
+### [Tomoyuki Maeda · Tanzen Makers Channel](https://www.youtube.com/watch?v=oqHF3ZbxWuE) · 6:00
+
+- [▶ 0:28　Check shelf pin holes and a back panel groove in woodWOP](https://www.youtube.com/watch?v=oqHF3ZbxWuE&t=28s) · Dropbox + SketchUp + Tanzen Cabinet Maker + woodWOP · 🟢 Reported done · [`SD-951`](data/CASES-0751-1000.md#sd-951)
+
 ### [グローバルYSインテリジェンス(合同会社)](https://www.youtube.com/watch?v=wbpD0UOTMvE) · 6:26
 
 - [▶ 0:37　Change the color while dictating a five-slide deck](https://www.youtube.com/watch?v=wbpD0UOTMvE&t=37s) · Google Slides · 🟢 Reported done · [`SD-513`](data/CASES-0501-0750.md#sd-513)
@@ -739,6 +804,10 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 ### [Paul Omeally](https://www.youtube.com/watch?v=aaMg-DCegBI) · 7:40
 
 - [▶ Coach a pool player by voice](https://www.youtube.com/watch?v=aaMg-DCegBI) · Pool Champs · ⚪ Unclear · [`SD-118`](data/CASES-0001-0250.md#sd-118)
+
+### [AI akademija](https://www.youtube.com/watch?v=LZv5SloeBag) · 7:59
+
+- [▶ 1:15　Open Safari with a finger snap](https://www.youtube.com/watch?v=LZv5SloeBag&t=75s) · Safari + macOS · 🟢 Reported done · [`SD-992`](data/CASES-0751-1000.md#sd-992)
 
 ### [凍番薯](https://www.youtube.com/watch?v=YE8aZ78_hPM) · 8:15
 
@@ -768,6 +837,10 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 - [▶ 7:58　Cue a new camera position, background and logo](https://www.youtube.com/watch?v=bdaJIZwkqR8&t=478s) · Ecamm Live · 🟡 Partial · [`SD-636`](data/CASES-0501-0750.md#sd-636)
 
+### [Christian Beatty](https://www.youtube.com/watch?v=UbEeSJLnXuw) · 9:19
+
+- [▶ 3:50　Attach an invoice PDF to a Gmail draft](https://www.youtube.com/watch?v=UbEeSJLnXuw&t=230s) · Google Docs + Gmail + PDF · 🟢 Reported done · [`SD-943`](data/CASES-0751-1000.md#sd-943)
+
 ### [ZELDOgiq](https://www.youtube.com/watch?v=4nPTr3YXRB8) · 9:26
 
 - [▶ 3:37　Change the title and find a logo for a Canva cover](https://www.youtube.com/watch?v=4nPTr3YXRB8&t=217s) · Canva · 🟢 Reported done · [`SD-351`](data/CASES-0251-0500.md#sd-351)
@@ -788,6 +861,10 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 - [▶ 7:26　Resize a shot after seeing the preview](https://www.youtube.com/watch?v=_AuKt0fi4e0&t=446s) · Final Cut Pro · 🟡 Partial · [`SD-249`](data/CASES-0001-0250.md#sd-249)
 
+### [Cesar Varela](https://www.youtube.com/watch?v=txOEbBCcjDc) · 11:47
+
+- [▶ 5:50　Build Tetris in Google Sheets and ask Skydive to play](https://www.youtube.com/watch?v=txOEbBCcjDc&t=350s) · Google Sheets · 🟡 Partial · [`SD-966`](data/CASES-0751-1000.md#sd-966)
+
 ### [WhatAboutSaaS](https://www.youtube.com/watch?v=dRMOgEB-HiA) · 12:02
 
 - [▶ 3:42　Add matching affiliate links to video drafts](https://www.youtube.com/watch?v=dRMOgEB-HiA&t=222s) · YouTube Studio + Amazon · 🟢 Reported done · [`SD-207`](data/CASES-0001-0250.md#sd-207)
@@ -796,9 +873,17 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 - [▶ 6:48　Turn the current Blender window into a Russian reference sheet](https://www.youtube.com/watch?v=Dv8FYXFturk&t=408s) · Blender · 🟢 Reported done · [`SD-281`](data/CASES-0251-0500.md#sd-281)
 
+### [Justin Diaz](https://www.youtube.com/watch?v=IJIwd4RqytY) · 12:26
+
+- [▶ 2:46　Give Skydive the first run in an HTML racing game](https://www.youtube.com/watch?v=IJIwd4RqytY&t=166s) · Racing game + Excalidraw + Codex · 🟢 Reported done · [`SD-969`](data/CASES-0751-1000.md#sd-969)
+
 ### [AI Mevzuları · Yapay Zeka](https://www.youtube.com/watch?v=9_LY4imfYVg) · 12:43
 
 - [▶ 5:30　Set two cat images as the first and last frames](https://www.youtube.com/watch?v=9_LY4imfYVg&t=330s) · Higgsfield + Kling · 🟡 Partial · [`SD-282`](data/CASES-0251-0500.md#sd-282)
+
+### [Adam Stewart Marketing](https://www.youtube.com/watch?v=u3q9B4JcaSg) · 12:48
+
+- [▶ 10:24　Edit a clip by voice in Premiere with “Hot Pill” as the soundtrack](https://www.youtube.com/watch?v=u3q9B4JcaSg&t=624s) · Premiere Pro · 🟢 Reported done · [`SD-937`](data/CASES-0751-1000.md#sd-937)
 
 ### [fussa AI ch](https://www.youtube.com/watch?v=tV4o_U_132I) · 12:49
 
@@ -808,13 +893,17 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 - [▶ 6:10　Ask where to click to remove a background in Affinity](https://www.youtube.com/watch?v=BQhqmQjxQ48&t=370s) · Affinity · 🟢 Reported done · [`SD-669`](data/CASES-0501-0750.md#sd-669)
 
-### [Paul J Lipsky](https://www.youtube.com/watch?v=LWGo6K3vrM0) · 17:12 · approximate times from [Time-coded transcript](https://moderncreator.app/2026-12-15-paul-j-lipsky-chatgpt-skydive-is-truly-insane-how-i-m-using-it)
+### [Jasper Aiken](https://www.youtube.com/watch?v=Gpf4VRoFqdE) · 14:57 · times from footage
 
-- [▶ 11:30　Try flying a drone through a mirrored iPhone](https://www.youtube.com/watch?v=LWGo6K3vrM0&t=690s) · iPhone Mirroring + Drone app · 🟡 Partial · [`SD-569`](data/CASES-0501-0750.md#sd-569)
+- [▶ 10:05　Create a GoHighLevel sub-account for an HVAC business](https://www.youtube.com/watch?v=Gpf4VRoFqdE&t=605s) · Google Maps + GoHighLevel · 🟢 Reported done · [`SD-944`](data/CASES-0751-1000.md#sd-944)
 
-### [Melvynx](https://www.youtube.com/watch?v=1tGUSXRge2k) · 17:37
+### [Real IA](https://www.youtube.com/watch?v=c1da7WRqCKU) · 15:22
 
-- [▶ 12:03　Clap to control YouTube Music](https://www.youtube.com/watch?v=1tGUSXRge2k&t=723s) · YouTube Music · 🟢 Reported done · [`SD-570`](data/CASES-0501-0750.md#sd-570)
+- [▶ 1:22　Listen for the last piano note after saying stop](https://www.youtube.com/watch?v=c1da7WRqCKU&t=82s) · Logic Pro · 🟢 Reported done · [`SD-964`](data/CASES-0751-1000.md#sd-964)
+
+### [Greg Isenberg · Dan Shipper](https://www.youtube.com/watch?v=7H-_TUMqiQA) · 18:00 · approximate times from [Time-coded transcript](https://moderncreator.app/2026-12-16-greg-isenberg-chatgpt-s-skydive-just-changed-how-i-ll-use-my-computer)
+
+- [▶ 2:21　Turn a host’s X posts into a pitch for his listeners](https://www.youtube.com/watch?v=7H-_TUMqiQA&t=141s) · X + Google Docs · 🟢 Reported done · [`SD-947`](data/CASES-0751-1000.md#sd-947)
 
 ### [Teku AI](https://www.youtube.com/watch?v=bz5M6_j4hdk) · 19:16
 
@@ -847,6 +936,10 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 ### [Lawl Games](https://www.youtube.com/watch?v=AQF18LX_Nts) · 2:24:36
 
 - [▶ 1:04　Sculpt a skull by voice, from sphere to bone texture](https://www.youtube.com/watch?v=AQF18LX_Nts&t=64s) · Blender · 🟢 Reported done · [`SD-680`](data/CASES-0501-0750.md#sd-680)
+
+### [EDteam](https://www.youtube.com/watch?v=X16RodZiQBw) · 2:49:47
+
+- [▶ 1:53:27　Redesign a Figma poster by voice and resume after a pause](https://www.youtube.com/watch?v=X16RodZiQBw&t=6807s) · Figma · 🟢 Reported done · [`SD-950`](data/CASES-0751-1000.md#sd-950)
 
 <a name="bilibili"></a>
 
@@ -926,6 +1019,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 | 0:15 | [▶ Prepare for a new contact before the first sales call ends](https://www.linkedin.com/posts/alexandernewiger_openais-skydive-is-insane-i-asked-it-to-activity-7538408420136214528-yYhf)<br>*Alex Newiger* · [`SD-884`](data/CASES-0751-1000.md#sd-884) · [Sales, ads and hiring](README.md#business) |
 | 4:14 | [▶ Prepare a holiday notice while the Christmas email is in progress](https://www.linkedin.com/posts/danielwje_openai-skydive-salesforce-activity-7538637081728827410-Dboo)<br>*Dan Williams* · [`SD-886`](data/CASES-0751-1000.md#sd-886) · [Writing and publishing](README.md#publishing) |
 | 0:28 | [▶ Send a weather question to ChatGPT from the browser](https://book.oiloil.org/blog/openai-skydive-review)<br>*Oil 欧呦* · Clip 2 · [`SD-905`](data/CASES-0751-1000.md#sd-905) · [AI collaboration](README.md#agents) |
+| 1:04 | [▶ Narrow a HireSeeker search to three community roles](https://vc.ru/id6049545/3324941-kak-ispolzovat-skydive-dlya-poiska-rabotyi-golosom)<br>*Кристина Гегеглия* · [`SD-989`](data/CASES-0751-1000.md#sd-989) · [Research](README.md#research) |
 
 <a name="short"></a>
 
@@ -1049,7 +1143,13 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 | Length | Video and creator |
 |---:|---|
 | 1:10 | [▶ Try booking a train from Madrid to Seville](https://x.com/DotCSV/status/2132616647961985437)<br>*DotCSV* · [`SD-269`](data/CASES-0251-0500.md#sd-269) |
-| 2:20 | [▶ 0:24 Turn a paper brownie recipe into an ingredient list on screen](https://x.com/OpenAI/status/2132557293476823050) · [`SD-801`](data/CASES-0751-1000.md#sd-801)<br>[▶ 1:01 Turn a five-day hike into an elevation chart inside a reply](https://x.com/OpenAI/status/2132557293476823050) · [`SD-433`](data/CASES-0251-0500.md#sd-433)<br>*OpenAI* |
+| 2:20 | [▶ 0:24 Turn a paper brownie recipe into an ingredient list on screen](https://x.com/OpenAI/status/2132557293476823050) · [`SD-801`](data/CASES-0751-1000.md#sd-801)<br>[▶ 1:01 Turn a five-day hike into an elevation chart inside a reply](https://x.com/OpenAI/status/2132557293476823050) · [`SD-433`](data/CASES-0251-0500.md#sd-433)<br>[▶ 1:31 Revise a shader animation and request a three-second email clip](https://x.com/OpenAI/status/2132557293476823050) · [`SD-942`](data/CASES-0751-1000.md#sd-942)<br>*OpenAI* |
+
+### [Shopping](README.md#shopping)
+
+| Length | Video and creator |
+|---:|---|
+| 1:36 | [▶ Find a sweater by voice and filter the results](https://x.com/vthallam/status/2132881370443575740)<br>*vthallam* · [`SD-935`](data/CASES-0751-1000.md#sd-935) |
 
 ### [Mail and meetings](README.md#office)
 
@@ -1133,6 +1233,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 | Length | Video and creator |
 |---:|---|
+| 1:00 | [▶ Record a farming game and edit the footage in DaVinci Resolve](https://x.com/DanielZambrini/status/2132650184702050325)<br>*DanielZambrini* · [`SD-963`](data/CASES-0751-1000.md#sd-963) |
 | 1:15 | [▶ Edit the screen recording after consulting the Premiere manual](https://x.com/akira_papa_IT/status/2132960288781766717)<br>*akira\_papa\_IT* · [`SD-729`](data/CASES-0501-0750.md#sd-729) |
 | 2:20 | [▶ Prepare a video upload](https://x.com/danielvoTech/status/2132723418479067563)<br>*danielvoTech* · [`SD-023`](data/CASES-0001-0250.md#sd-023) |
 | 3:11 | [▶ Edit a screen recording by voice](https://x.com/KCG3D/status/2132619506459787302) · [`SD-024`](data/CASES-0001-0250.md#sd-024)<br>[▶ 2:01 Try to steer through an intersection while the car keeps moving](https://x.com/KCG3D/status/2132619506459787302) · [`SD-408`](data/CASES-0251-0500.md#sd-408)<br>[▶ 2:53 Revise just the second sentence and wait for the cue to post](https://x.com/KCG3D/status/2132619506459787302) · [`SD-409`](data/CASES-0251-0500.md#sd-409)<br>*KCG3D* |
@@ -1236,19 +1337,20 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 <a name="watch-live"></a>
 
-## Live reactions · 22
+## Live reactions · 23
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=live) · [All cases and outcomes](README.md#live) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
+| 7:59 | [▶ 1:15 Open Safari with a finger snap](https://www.youtube.com/watch?v=LZv5SloeBag&t=75s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-992)<br>YouTube · *AI akademija* |
 | 8:14 | [▶ 1:56 A conversation between two presenters starts a photo search](https://www.youtube.com/watch?v=j7pXJoDDG88&t=116s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-844)<br>YouTube · *Nil Arkan & Tarık Gandur* |
 | 25:09 | [▶ 11:32 Turn a one-off finger snap into a full-screen toggle](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=692s) · ⚪ [Unclear](data/CASES-0751-1000.md#sd-821)<br>YouTube · *Theo - t3․gg* |
 | 34:31 | [▶ 8:54 Repeat commands on air without running them again](https://www.youtube.com/watch?v=hi9qzouwN4s&t=534s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-815)<br>YouTube · *Tom Merritt · Daily Tech News Show* |
 | 21:15 | [▶ 2:45 Compare rapid clicks, then try moving targets](https://www.youtube.com/watch?v=yNlvLy2K76o&t=165s) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-679)<br>YouTube · *Alex Grankin* |
 | 8:51 | [▶ Point to the presenter’s finger in a camera feed](https://www.youtube.com/watch?v=sGB_RwM2-mY) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-673)<br>YouTube · *แมวนูน* |
 | 19:42 | [▶ 5:50 Keep a running cash total as banknotes pass the camera](https://www.youtube.com/watch?v=iwrjSkTQ2-w&t=350s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-856)<br>YouTube · *Muratcan Safyürek* |
-| 17:37 | [▶ 12:03 Clap to control YouTube Music](https://www.youtube.com/watch?v=1tGUSXRge2k&t=723s) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-570)<br>YouTube · *Melvynx* |
+| 17:37 | [▶ 10:29 Trace a drawing made in midair](https://www.youtube.com/watch?v=1tGUSXRge2k&t=629s) · 🟡 [Partial](data/CASES-0751-1000.md#sd-982)<br>[▶ 11:29 Make a wave rise with a handclap](https://www.youtube.com/watch?v=1tGUSXRge2k&t=689s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-983)<br>[▶ 12:03 Clap to control YouTube Music](https://www.youtube.com/watch?v=1tGUSXRge2k&t=723s) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-570)<br>YouTube · *Melvynx* |
 | 0:40 | [▶ 0:15 Control Bilibili playback with four hand gestures](https://x.com/AlchainHust/status/2132725733269348396) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-547)<br>X · *AlchainHust* |
 | 0:30 | [▶ Beatbox into the mic and watch a speaker take shape](https://x.com/DaichiBeatboxer/status/2132806569326936331) · 🟢 [Reported done](data/CASES-0251-0500.md#sd-424)<br>X · *DaichiBeatboxer* |
 | 0:54 | [▶ 0:06 Knock over Skydive’s virtual tower in the living room](https://x.com/h4nkdog/status/2132846356817485995) · 🟢 [Reported done](data/CASES-0251-0500.md#sd-417)<br>[▶ 0:39 Place virtual decorations on a real tree](https://x.com/h4nkdog/status/2132846356817485995) · 🟢 [Reported done](data/CASES-0251-0500.md#sd-419)<br>[▶ 0:44 Stage a magic trick with virtual blocks in a living room](https://x.com/h4nkdog/status/2132846356817485995) · ⚪ [Unclear](data/CASES-0251-0500.md#sd-485)<br>X · *h4nkdog* |
@@ -1308,17 +1410,20 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 <a name="watch-guidance"></a>
 
-## On-screen help · 13
+## On-screen help · 16
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=guidance) · [All cases and outcomes](README.md#guidance) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
 | 27:07 | [▶ 18:37 Follow step-by-step guidance in DaVinci Resolve](https://www.youtube.com/watch?v=m33aKci70LI&t=1117s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-788)<br>YouTube · *Carlos Alarcón - AI* |
+| 13:51 | [▶ 8:23 Annotate how a speaking coach holds the viewer’s attention](https://www.youtube.com/watch?v=AxQf3-gJwRY&t=503s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-961)<br>YouTube · *Jack Roberts* |
 | 1:12:28 | [▶ 10:21 Ask for a plan drawn over the chessboard](https://www.youtube.com/watch?v=DE0oYPelM3U&t=621s) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-693)<br>YouTube · *AKIN YILMAZ* |
 | 13:59 | [▶ 6:10 Ask where to click to remove a background in Affinity](https://www.youtube.com/watch?v=BQhqmQjxQ48&t=370s) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-669)<br>YouTube · *Rodrigo Rojo* |
 | 3:17 | [▶ 0:21 Put five question cards on the desktop during a presentation](https://www.bilibili.com/video/BV1Yhm2zsE4g?t=21) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-650)<br>Bilibili · *Token杰-自然智群* |
 | 10:09 | [▶ Guide an HEIC export one click at a time](https://www.youtube.com/watch?v=Ny5PicSTNOs) · [Account](https://www.techrabbit.biz/50922/) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-584)<br>YouTube · *科技兔* |
+| 17:37 | [▶ 9:03 Find where to share an Excalidraw link](https://www.youtube.com/watch?v=1tGUSXRge2k&t=543s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-980)<br>[▶ 9:44 Locate the pointer size slider without changing it](https://www.youtube.com/watch?v=1tGUSXRge2k&t=584s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-981)<br>YouTube · *Melvynx* |
+| 17:12 | [▶ 8:09 Turn off the GarageBand metronome and locate its button](https://www.youtube.com/watch?v=LWGo6K3vrM0&t=489s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-987)<br>YouTube · *Paul J Lipsky* |
 | 22:38 | [▶ Ask for a map of the Codex window](https://www.youtube.com/watch?v=eDxivJuAP6k) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-522)<br>YouTube · *Nate Herk* |
 | 0:19 | [▶ Take turns at the controls for the same pivot table](https://ai-data-base.com/archives/165339) · 🟢 [Reported done](data/CASES-0251-0500.md#sd-360)<br>Blog · *AIDB編集部* |
 | 2:45 | [▶ 1:48 Trace a feature in a nebula image, then sketch an explanation](https://x.com/OnlyTerp/status/2132650535106789568) · 🟢 [Reported done](data/CASES-0251-0500.md#sd-330)<br>X · *OnlyTerp* |
@@ -1369,12 +1474,14 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 <a name="watch-shopping"></a>
 
-## Shopping · 9
+## Shopping · 11
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=shopping) · [All cases and outcomes](README.md#shopping) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
+| 20:27 | [▶ 9:27 Compare microphones in a Google Sheets table](https://www.youtube.com/watch?v=4Wx2hQR1CvE&t=567s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-972)<br>YouTube · *Julio · Lucrar com IA* |
+| 1:36 | [▶ Find a sweater by voice and filter the results](https://x.com/vthallam/status/2132881370443575740) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-935)<br>X · *vthallam* |
 | 11:53 | [▶ 9:05 Make a lower offer for a kayak on OLX](https://www.youtube.com/watch?v=xAqJqvHyglI&t=545s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-779)<br>YouTube · *Copfy (Lucas Bernardes)* |
 | 1:15 | [▶ Look up a MacBook’s specs and collect price quotes on an HTML page](https://kr.linkedin.com/posts/kjh941213_openai-skydive-aiagent-activity-7538444710021898240-RB7C) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-746)<br>LinkedIn · *Jaehyun KIM* |
 | 15:31 | [▶ 4:57 Check a return and track a parcel without using the mouse](https://www.youtube.com/watch?v=NA3fpe_JQAU&t=297s) · ⚪ [Unclear](data/CASES-0501-0750.md#sd-674)<br>YouTube · *Maksim Lukashevich* |
@@ -1435,7 +1542,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 <a name="watch-office"></a>
 
-## Mail and meetings · 17
+## Mail and meetings · 18
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=office) · [All cases and outcomes](README.md#office) · [↑ Watch by task](#topics)
 
@@ -1445,6 +1552,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 | 0:37 | [▶ Look through 30 days of events for a practice session](https://x.com/araiyusuke_vb/status/2133012861161234537) · ⚪ [Unclear](data/CASES-0501-0750.md#sd-695)<br>X · *araiyusuke\_vb* |
 | 19:42 | [▶ 2:39 Send a morning greeting to a partner](https://www.youtube.com/watch?v=iwrjSkTQ2-w&t=159s) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-622)<br>[▶ 5:04 Read a handwritten task into an existing list](https://www.youtube.com/watch?v=iwrjSkTQ2-w&t=304s) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-618)<br>YouTube · *Muratcan Safyürek* |
 | 26:26 | [▶ 15:36 Send a test message to Muse by voice](https://www.youtube.com/watch?v=uEAsMPyqwBk&t=936s) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-603)<br>YouTube · *社長のAI実践チャンネル -眼から鱗 長島-* |
+| 17:12 | [▶ 3:10 Revise a Gmail draft when the attachment is missing](https://www.youtube.com/watch?v=LWGo6K3vrM0&t=190s) · 🟡 [Partial](data/CASES-0751-1000.md#sd-985)<br>YouTube · *Paul J Lipsky* |
 | 22:38 | [▶ 3:34 Schedule a test meeting with a handoff for sign-in](https://www.youtube.com/watch?v=eDxivJuAP6k&t=214s) · 🟡 [Partial](data/CASES-0501-0750.md#sd-507)<br>YouTube · *Nate Herk* |
 | 9:46 | [▶ 1:58 Get a sent notice while still dictating the email](https://www.youtube.com/watch?v=Sp0hJxc1OcQ&t=118s) · 🟡 [Partial](data/CASES-0251-0500.md#sd-442)<br>YouTube · *Elber Domingos · IMPACTUS Academy* |
 | 15:06 | [▶ 6:25 Write and send a Gmail message by voice](https://www.youtube.com/watch?v=pBHuXs3txJE&t=385s) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-684)<br>YouTube · *Tim Hildesheim* |
@@ -1461,12 +1569,13 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 <a name="watch-documents"></a>
 
-## Documents and forms · 12
+## Documents and forms · 13
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=documents) · [All cases and outcomes](README.md#documents) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
+| 18:00 | [▶ 2:21 Turn a host’s X posts into a pitch for his listeners](https://www.youtube.com/watch?v=7H-_TUMqiQA&t=141s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-947)<br>YouTube · *Greg Isenberg · Dan Shipper* |
 | 2:12 | [▶ Move a Shenzhen event from Luma to 观猹 and submit it for review](https://x.com/cgnot996/status/2132777887438868788) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-879)<br>X · *cgnot996* |
 | 27:07 | [▶ 22:25 Work through a supplier questionnaire in an Excel file](https://www.youtube.com/watch?v=m33aKci70LI&t=1345s) · 🟡 [Partial](data/CASES-0751-1000.md#sd-787)<br>YouTube · *Carlos Alarcón - AI* |
 | 12:54 | [▶ 2:56 Update a Keynote slide with a new Gemini agent](https://www.youtube.com/watch?v=FOan91D-_eg&t=176s) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-667)<br>YouTube · *Raúl Ordóñez* |
@@ -1482,12 +1591,13 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 <a name="watch-finance"></a>
 
-## Finance · 18
+## Finance · 19
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=finance) · [All cases and outcomes](README.md#finance) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
+| 9:19 | [▶ 3:50 Attach an invoice PDF to a Gmail draft](https://www.youtube.com/watch?v=UbEeSJLnXuw&t=230s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-943)<br>YouTube · *Christian Beatty* |
 | 8:20 | [▶ Check a monthly budget against 30 sample expenses](https://www.youtube.com/watch?v=-f-mti1EkPs) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-924)<br>YouTube · *Keeping Up With AI* |
 | 5:37 | [▶ 2:40 Turn a monthly profit and loss table into an analysis memo](https://www.youtube.com/watch?v=TWp85G6pMGM&t=160s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-863)<br>YouTube · *荒井悠輔* |
 | 21:08 | [▶ 2:27 Review revenue in Sheets, then draft a business plan](https://www.youtube.com/watch?v=5lp-J5XDZ9w&t=147s) · 🟡 [Partial](data/CASES-0501-0750.md#sd-726)<br>YouTube · *코드팩토리* |
@@ -1509,12 +1619,13 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 <a name="watch-business"></a>
 
-## Sales, ads and hiring · 9
+## Sales, ads and hiring · 10
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=business) · [All cases and outcomes](README.md#business) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
+| 14:57 | [▶ 10:05 Create a GoHighLevel sub-account for an HVAC business](https://www.youtube.com/watch?v=Gpf4VRoFqdE&t=605s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-944)<br>YouTube · *Jasper Aiken* |
 | 19:12 | [▶ 14:06 Set up a Meta ad until Skydive asks for the budget](https://www.youtube.com/watch?v=_61p9ma5hPo&t=846s) · 🟡 [Partial](data/CASES-0751-1000.md#sd-931)<br>YouTube · *หัวหน้าแบงค์ Full Funnel* |
 | 0:31 | [▶ Set up campaign tracking and define a funnel in Analytics](https://x.com/joaovitor2763/status/2133036134133387551) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-890)<br>X · *joaovitor2763* |
 | 0:15 | [▶ Prepare for a new contact before the first sales call ends](https://www.linkedin.com/posts/alexandernewiger_openais-skydive-is-insane-i-asked-it-to-activity-7538408420136214528-yYhf) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-884)<br>LinkedIn · *Alex Newiger* |
@@ -1527,7 +1638,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 <a name="watch-publishing"></a>
 
-## Writing and publishing · 10
+## Writing and publishing · 11
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=publishing) · [All cases and outcomes](README.md#publishing) · [↑ Watch by task](#topics)
 
@@ -1538,6 +1649,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 | 10:32 | [▶ 0:43 Revise a Xiaohongshu caption and encounter a disconnect](https://www.bilibili.com/video/BV1HDUTzwE9q?t=43) · 🟡 [Partial](data/CASES-0501-0750.md#sd-651)<br>Bilibili · *一个话剧爱好者* |
 | 5:29 | [▶ Publish an article through a blog dashboard](https://www.bilibili.com/video/BV1hhUNzTEK9) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-643)<br>Bilibili · *benphant聊AI* |
 | 19:42 | [▶ 1:12 Look up an answer for a YouTube comment](https://www.youtube.com/watch?v=iwrjSkTQ2-w&t=72s) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-623)<br>YouTube · *Muratcan Safyürek* |
+| 17:12 | [▶ 4:51 Recheck a comment flagged for removal](https://www.youtube.com/watch?v=LWGo6K3vrM0&t=291s) · 🟡 [Partial](data/CASES-0751-1000.md#sd-986)<br>YouTube · *Paul J Lipsky* |
 | 5:20 | [▶ Move a post across platforms in one recording](https://x.com/rileybrown/status/2132604277881176326) · 🟡 [Partial](data/CASES-0501-0750.md#sd-534)<br>X · *rileybrown* |
 | 15:22 | [▶ 12:18 Publish the introduction to the app built on the call](https://x.com/arsh_goyal/status/2132847106742460514) · 🟢 [Reported done](data/CASES-0251-0500.md#sd-322)<br>X · *arsh\_goyal* |
 | 26:12 | [▶ 6:31 Turn a launch announcement into material for three social networks](https://www.youtube.com/watch?v=MBM7soMfkBs&t=391s) · 🟡 [Partial](data/CASES-0501-0750.md#sd-501)<br>YouTube · *AI with Amit* |
@@ -1575,12 +1687,14 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 <a name="watch-research"></a>
 
-## Research · 19
+## Research · 21
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=research) · [All cases and outcomes](README.md#research) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
+| 1:04 | [▶ Narrow a HireSeeker search to three community roles](https://vc.ru/id6049545/3324941-kak-ispolzovat-skydive-dlya-poiska-rabotyi-golosom) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-989)<br>vc.ru · *Кристина Гегеглия* |
+| 20:27 | [▶ 5:46 Research a topic and summarize the sources in Notes](https://www.youtube.com/watch?v=4Wx2hQR1CvE&t=346s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-973)<br>YouTube · *Julio · Lucrar com IA* |
 | 25:09 | [▶ 4:49 Drop an issue review before the assistant gives suggestions](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=289s) · ⚪ [Unclear](data/CASES-0751-1000.md#sd-832)<br>[▶ 11:49 Scroll back to a usage post and correct a claim on air](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=709s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-827)<br>[▶ 15:45 Look for the model name in the launch post](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=945s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-829)<br>YouTube · *Theo - t3․gg* |
 | 0:33 | [▶ Ask Gemini how long Skydive can run](https://x.com/akira_papa_IT/status/2132959554229117106) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-728)<br>X · *akira\_papa\_IT* |
 | 2:41 | [▶ 1:24 Look for the Codex reply on screen](https://www.youtube.com/watch?v=5unvoKLTTHA&t=84s) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-625)<br>YouTube · *Vinicius da IA Rodrigues* |
@@ -1610,7 +1724,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 | Length | Video and creator |
 |---:|---|
 | 5:02 | [▶ 0:57 Review an editor’s sample cut and follow up in Slack](https://www.youtube.com/watch?v=IHfHkJvXhY8&t=57s) · 🟡 [Partial](data/CASES-0751-1000.md#sd-778)<br>YouTube · *WhatAboutSaaS* |
-| 13:51 | [▶ 5:40 Find the moment a fish appears in a video](https://www.youtube.com/watch?v=AxQf3-gJwRY&t=340s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-765)<br>YouTube · *Jack Roberts* |
+| 13:51 | [▶ 1:20 Find a dog photo by breed in Photos](https://www.youtube.com/watch?v=AxQf3-gJwRY&t=80s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-958)<br>[▶ 1:44 Spot uneven green screen lighting in QuickTime](https://www.youtube.com/watch?v=AxQf3-gJwRY&t=104s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-959)<br>[▶ 5:40 Find the moment a fish appears in a video](https://www.youtube.com/watch?v=AxQf3-gJwRY&t=340s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-765)<br>YouTube · *Jack Roberts* |
 | 17:44 | [▶ 11:55 Review a cut for the editing team in Frame.io](https://www.youtube.com/watch?v=B0ORCHd6VBM&t=715s) · 🟢 [Reported done](data/CASES-0251-0500.md#sd-441)<br>YouTube · *Vaibhav Sisinty* |
 | 0:34 | [▶ Find the owl without a filename clue](https://x.com/shunchi_uu/status/2132685267614204087) · 🟢 [Reported done](data/CASES-0251-0500.md#sd-422)<br>X · *shunchi\_uu* |
 | 17:06 | [▶ 8:30 Read a paper poster through the Mac camera](https://www.youtube.com/watch?v=o4WhkoatqiM&t=510s) · 🟢 [Reported done](data/CASES-0251-0500.md#sd-308)<br>YouTube · *Izzat Azizi* |
@@ -1621,15 +1735,17 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 <a name="watch-data"></a>
 
-## Data analysis · 18
+## Data analysis · 20
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=data) · [All cases and outcomes](README.md#data) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
+| 0:41 | [▶ Turn a coffee sales line chart into bars and rename it](https://www.youtube.com/watch?v=FJ_QyPUB_Wk) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-965)<br>YouTube · *AI Tool Drop* |
+| 12:59 | [▶ 1:34 Compare two 28-day periods in Search Console](https://www.youtube.com/watch?v=J75A6ExlMfA&t=94s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-948)<br>YouTube · *Ryan Leonard · Lemur Marketing* |
 | 19:12 | [▶ 9:34 Chart sample inventory and check an unresolved discrepancy](https://www.youtube.com/watch?v=_61p9ma5hPo&t=574s) · 🟡 [Partial](data/CASES-0751-1000.md#sd-930)<br>YouTube · *หัวหน้าแบงค์ Full Funnel* |
 | 32:49 | [▶ 13:10 Chart cosmetics sales by salesperson and product category](https://www.youtube.com/watch?v=UGqArZ2VbOo&t=790s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-855)<br>YouTube · *Pablo Martínez* |
-| 13:51 | [▶ 2:18 Check viewer retention at the three-second mark](https://www.youtube.com/watch?v=AxQf3-gJwRY&t=138s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-766)<br>YouTube · *Jack Roberts* |
+| 13:51 | [▶ 0:38 Check 30-second retention on the most-viewed video of the past 28 days](https://www.youtube.com/watch?v=AxQf3-gJwRY&t=38s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-957)<br>[▶ 2:18 Check viewer retention at the three-second mark](https://www.youtube.com/watch?v=AxQf3-gJwRY&t=138s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-766)<br>YouTube · *Jack Roberts* |
 | 1:10 | [▶ Add average view duration halfway through copying YouTube metrics](https://x.com/chatgpt_kazlily/status/2132793712828981249) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-752)<br>X · *chatgpt\_kazlily* |
 | 0:41 | [▶ Bring the chart forward so Skydive can circle the busiest day](https://www.youtube.com/watch?v=OeQrJNZ80RE) · 🟡 [Partial](data/CASES-0501-0750.md#sd-681)<br>YouTube · *AI Tool Drop* |
 | 26:26 | [▶ 17:03 Chart trends in popular AI videos and tabulate the results](https://www.youtube.com/watch?v=uEAsMPyqwBk&t=1023s) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-604)<br>YouTube · *社長のAI実践チャンネル -眼から鱗 長島-* |
@@ -1648,22 +1764,28 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 <a name="watch-design"></a>
 
-## Drawing and design · 44
+## Drawing and design · 50
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=design) · [All cases and outcomes](README.md#design) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
+| 12:15 | [▶ 2:45 Change the requested logo color midtask in Canva](https://www.youtube.com/watch?v=4wVlAGfzRNM&t=165s) · 🟡 [Partial](data/CASES-0751-1000.md#sd-974)<br>YouTube · *DevClub · Programação* |
+| 10:45 | [▶ 9:10 Hand a sketch to Skydive to copy in Excalidraw](https://www.youtube.com/watch?v=GJ2Zr_LGXII&t=550s) · 🟡 [Partial](data/CASES-0751-1000.md#sd-968)<br>YouTube · *Justin Diaz* |
+| 2:49:47 | [▶ 1:53:27 Redesign a Figma poster by voice and resume after a pause](https://www.youtube.com/watch?v=X16RodZiQBw&t=6807s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-950)<br>YouTube · *EDteam* |
 | 16:16 | [▶ 6:47 Draw a clock on a blank Photopea canvas](https://www.youtube.com/watch?v=Qn7TZQn64ig&t=407s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-927)<br>YouTube · *Mia 码上 AI* |
 | 25:09 | [▶ 5:05 Interrupt an issue review to draw a self-portrait and a dog](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=305s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-818)<br>YouTube · *Theo - t3․gg* |
 | 2:30 | [▶ 0:28 Sketch the ChatGPT interface on a whiteboard](https://x.com/TheMoustafa_/status/2132682993068016069) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-797)<br>X · *TheMoustafa\_* |
+| 13:51 | [▶ 4:01 Map Glaido’s sign-up paths and suggest a clearer entry point](https://www.youtube.com/watch?v=AxQf3-gJwRY&t=241s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-960)<br>YouTube · *Jack Roberts* |
 | 15:31 | [▶ 6:48 Switch from an on-screen comparison to an agent diagram](https://www.youtube.com/watch?v=NA3fpe_JQAU&t=408s) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-675)<br>YouTube · *Maksim Lukashevich* |
 | 9:53 | [▶ 8:30 Recreate the video’s thumbnail in Canva](https://www.youtube.com/watch?v=aJzVxkvcfiM&t=510s) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-672)<br>YouTube · *2noobs* |
 | 5:34 | [▶ Map a video workflow from incoming footage to publication](https://www.bilibili.com/video/BV1DhUNzTEEy) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-642)<br>Bilibili · *AI刀客寒哥* |
 | 19:42 | [▶ 7:43 Stop a new banner from replacing the current one](https://www.youtube.com/watch?v=iwrjSkTQ2-w&t=463s) · 🟡 [Partial](data/CASES-0501-0750.md#sd-617)<br>YouTube · *Muratcan Safyürek* |
 | 26:26 | [▶ 14:51 Illustrate Osaka’s weather on screen](https://www.youtube.com/watch?v=uEAsMPyqwBk&t=891s) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-602)<br>YouTube · *社長のAI実践チャンネル -眼から鱗 長島-* |
 | 3:35 | [▶ Replace a VLOOKUP tutorial’s lead image by voice](https://www.youtube.com/watch?v=J4BQbeN6U7k) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-587)<br>YouTube · *천추의 IT 이야기* |
+| 17:37 | [▶ 7:10 Diagram two ways to control a computer in Excalidraw](https://www.youtube.com/watch?v=1tGUSXRge2k&t=430s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-979)<br>YouTube · *Melvynx* |
 | 22:38 | [▶ 10:07 Draw a portrait in Canva for a Tiny City billboard](https://www.youtube.com/watch?v=eDxivJuAP6k&t=607s) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-510)<br>YouTube · *Nate Herk* |
+| 10:33 | [▶ 5:04 Draw a flower and a heart on a Mac](https://www.youtube.com/watch?v=oNbantrpTJs&t=304s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-977)<br>YouTube · *Feras Byte · RealFeras* |
 | 1:41 | [▶ Did it draw the portrait or just copy it?](https://x.com/maddiedreese/status/2132590953244627331) · 🟡 [Partial](data/CASES-0251-0500.md#sd-454)<br>X · *maddiedreese* |
 | 1:19 | [▶ Turn short acknowledgments into a set of chat stickers](https://x.com/take_pla/status/2132846611525247461) · 🟢 [Reported done](data/CASES-0251-0500.md#sd-444)<br>X · *take\_pla* |
 | 6:26 | [▶ 0:35 Ask for a bicycle, then hurry the drawing along](https://www.bilibili.com/video/BV167UuzaEHN?t=35) · 🟢 [Reported done](data/CASES-0251-0500.md#sd-399)<br>Bilibili · *Token杰-自然智群* |
@@ -1701,7 +1823,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 <a name="watch-photo"></a>
 
-## Photo editing · 8
+## Photo editing · 9
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=photo) · [All cases and outcomes](README.md#photo) · [↑ Watch by task](#topics)
 
@@ -1709,6 +1831,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 |---:|---|
 | 6:37 | [▶ 0:13 Layer a Facebook portrait over a generated stage in Canva](https://www.youtube.com/watch?v=Nhou_9uCU3w&t=13s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-928)<br>YouTube · *Urdu Ai* |
 | 8:14 | [▶ 2:30 Replace a living room with grass and spot what stayed behind](https://www.youtube.com/watch?v=j7pXJoDDG88&t=150s) · 🟡 [Partial](data/CASES-0751-1000.md#sd-845)<br>YouTube · *Nil Arkan & Tarık Gandur* |
+| 17:12 | [▶ 9:31 Choose another portrait and try to straighten it](https://www.youtube.com/watch?v=LWGo6K3vrM0&t=571s) · 🟡 [Partial](data/CASES-0751-1000.md#sd-988)<br>YouTube · *Paul J Lipsky* |
 | 15:06 | [▶ 7:50 Bring a moose out of the background and export at full size](https://www.youtube.com/watch?v=pBHuXs3txJE&t=470s) · 🟢 [Reported done](data/CASES-0251-0500.md#sd-390)<br>YouTube · *Tim Hildesheim* |
 | 25:48 | [▶ 12:40 Check whether an image edit really shrank the dog by 30%](https://www.youtube.com/watch?v=BKqxazDdDeo&t=760s) · 🟡 [Partial](data/CASES-0251-0500.md#sd-310)<br>YouTube · *감자나라ai* |
 | 39:20 | [▶ 2:42 Set one crop by voice and apply it to 12 more images](https://www.youtube.com/watch?v=Hw-r6TkfZ0g&t=162s) · [Account](https://ktlog.net/posts/chatgpt-skydive-guide) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-574)<br>[▶ 16:21 Turn three generated cat portraits into square icons](https://www.youtube.com/watch?v=Hw-r6TkfZ0g&t=981s) · [Account](https://ktlog.net/posts/chatgpt-skydive-guide) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-577)<br>YouTube · *KEITO【AI&WEB ch】* |
@@ -1718,15 +1841,17 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 <a name="watch-modeling"></a>
 
-## 3D and animation · 11
+## 3D and animation · 13
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=modeling) · [All cases and outcomes](README.md#modeling) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
+| 9:26 | [▶ 5:32 Group the buttons on a product model in Blender](https://www.youtube.com/watch?v=aVqRP1CYuW8&t=332s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-955)<br>YouTube · *CreativeDesignTools* |
 | 2:24:36 | [▶ 1:04 Sculpt a skull by voice, from sphere to bone texture](https://www.youtube.com/watch?v=AQF18LX_Nts&t=64s) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-680)<br>YouTube · *Lawl Games* |
 | 15:10 | [▶ 1:13 Start a dragon head from two spheres and switch to prebuilt models](https://www.youtube.com/watch?v=OjzyWGZms_0&t=73s) · 🟡 [Partial](data/CASES-0501-0750.md#sd-655)<br>[▶ 5:23 Paint a 3D character’s chest plate and fit the armor](https://www.youtube.com/watch?v=OjzyWGZms_0&t=323s) · 🟡 [Partial](data/CASES-0501-0750.md#sd-677)<br>[▶ 11:38 Ask a Blender character to walk](https://www.youtube.com/watch?v=OjzyWGZms_0&t=698s) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-678)<br>YouTube · *Stefan 3D AI* |
 | 17:44 | [▶ 7:10 Build a cabin in Blender from one picture](https://www.youtube.com/watch?v=B0ORCHd6VBM&t=430s) · 🟢 [Reported done](data/CASES-0251-0500.md#sd-439)<br>YouTube · *Vaibhav Sisinty* |
+| 2:20 | [▶ 1:31 Revise a shader animation and request a three-second email clip](https://x.com/OpenAI/status/2132557293476823050) · 🟡 [Partial](data/CASES-0751-1000.md#sd-942)<br>X · *OpenAI* |
 | 6:58 | [▶ 0:36 Use reference clips to animate five pre-rigged animals](https://www.youtube.com/watch?v=-YaX5E6_iJQ&t=36s) · 🟢 [Reported done](data/CASES-0251-0500.md#sd-392)<br>YouTube · *JC BuenaVentura* |
 | 17:06 | [▶ 14:45 Build a title scene with 3D text](https://www.youtube.com/watch?v=o4WhkoatqiM&t=885s) · 🟡 [Partial](data/CASES-0251-0500.md#sd-353)<br>YouTube · *Izzat Azizi* |
 | 7:40 | [▶ 4:36 Change the color request mid-sentence](https://www.youtube.com/watch?v=Kd6LNibZPwg&t=276s) · 🟢 [Reported done](data/CASES-0251-0500.md#sd-299)<br>YouTube · *Mehmet Eren Dikmen* |
@@ -1738,12 +1863,16 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 <a name="watch-media"></a>
 
-## Video production · 43
+## Video production · 47
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=media) · [All cases and outcomes](README.md#media) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
+| 12:15 | [▶ 5:48 Look up a way to cut silent passages in DaVinci Resolve](https://www.youtube.com/watch?v=4wVlAGfzRNM&t=348s) · 🟡 [Partial](data/CASES-0751-1000.md#sd-971)<br>YouTube · *DevClub · Programação* |
+| 1:00 | [▶ Record a farming game and edit the footage in DaVinci Resolve](https://x.com/DanielZambrini/status/2132650184702050325) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-963)<br>X · *DanielZambrini* |
+| 9:26 | [▶ 1:31 Cut a 15-second ad and request changes with timeline markers](https://www.youtube.com/watch?v=aVqRP1CYuW8&t=91s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-956)<br>YouTube · *CreativeDesignTools* |
+| 12:48 | [▶ 10:24 Edit a clip by voice in Premiere with “Hot Pill” as the soundtrack](https://www.youtube.com/watch?v=u3q9B4JcaSg&t=624s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-937)<br>YouTube · *Adam Stewart Marketing* |
 | 19:12 | [▶ 6:57 Move a title that obscures the picture in CapCut](https://www.youtube.com/watch?v=_61p9ma5hPo&t=417s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-932)<br>YouTube · *หัวหน้าแบงค์ Full Funnel* |
 | 10:55 | [▶ 3:45 Edit a clip in CapCut with spoken Urdu instructions](https://www.youtube.com/watch?v=jchH5AFjJTw&t=225s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-929)<br>YouTube · *Urdu Ai* |
 | 15:20 | [▶ 4:51 Turn a recorded dance into a cartoon knight performance](https://www.youtube.com/watch?v=RVffp6RyYsY&t=291s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-791)<br>[▶ 8:24 Animate a rough sketch through Higgsfield](https://www.youtube.com/watch?v=RVffp6RyYsY&t=504s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-792)<br>YouTube · *Brock Mesarich* |
@@ -1778,7 +1907,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 | 11:27 | [▶ 7:26 Resize a shot after seeing the preview](https://www.youtube.com/watch?v=_AuKt0fi4e0&t=446s) · 🟡 [Partial](data/CASES-0001-0250.md#sd-249)<br>YouTube · *丹妮tech* |
 | 16:30 | [▶ Package and upload the demo to Bilibili](https://www.bilibili.com/video/BV15FUKz7EZs) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-838)<br>Bilibili · *DK弥彦* |
 | 9:14 | [▶ 3:59 Reorder clips in a live edit](https://www.youtube.com/watch?v=XiEGjUuuzh8&t=239s) · ⚪ [Unclear](data/CASES-0001-0250.md#sd-157)<br>YouTube · *Brock Mesarich* |
-| 4:06 | [▶ Return to voice-controlled editing in Premiere Pro](https://www.youtube.com/watch?v=HyCI00V-rDA) · 🟢 [Reported done](data/CASES-0001-0250.md#sd-097)<br>YouTube · *OpenAI* |
+| 4:06 | [▶ Return to voice-controlled editing in Premiere Pro](https://www.youtube.com/watch?v=HyCI00V-rDA) · 🟢 [Reported done](data/CASES-0001-0250.md#sd-097)<br>[▶ 0:52 Try two color adjustments in Premiere and ask to undo the last](https://www.youtube.com/watch?v=HyCI00V-rDA&t=52s) · 🟡 [Partial](data/CASES-0751-1000.md#sd-941)<br>YouTube · *OpenAI* |
 | 25:10 | [▶ 10:13 Cut silence and add chapter titles](https://www.youtube.com/watch?v=TJ3qG4S9fY0&t=613s) · 🟡 [Partial](data/CASES-0001-0250.md#sd-094)<br>[▶ 17:54 Time an arrow to a specific scene](https://www.youtube.com/watch?v=TJ3qG4S9fY0&t=1074s) · 🟢 [Reported done](data/CASES-0001-0250.md#sd-095)<br>YouTube · *AI共創イノベーション* |
 | 9:11 | [▶ 6:09 Trim six seconds from a video copy](https://www.youtube.com/watch?v=91J8-553lLk&t=369s) · 🟡 [Partial](data/CASES-0001-0250.md#sd-083)<br>YouTube · *Beau Johnson* |
 | 0:24 | [▶ Turn a comparison into a video](https://x.com/ytaro_re/status/2132637634711421017) · 🟢 [Reported done](data/CASES-0001-0250.md#sd-028)<br>X · *ytaro\_re* |
@@ -1790,12 +1919,13 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 <a name="watch-music"></a>
 
-## Music and audio · 15
+## Music and audio · 16
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=music) · [All cases and outcomes](README.md#music) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
+| 15:22 | [▶ 1:22 Listen for the last piano note after saying stop](https://www.youtube.com/watch?v=c1da7WRqCKU&t=82s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-964)<br>YouTube · *Real IA* |
 | 1:08 | [▶ 0:07 Play a virtual piano one note at a time](https://x.com/juberti/status/2132647769919848808) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-556)<br>X · *juberti* |
 | 13:55 | [▶ 3:41 Sing a swing beat and watch it become MIDI drums](https://www.youtube.com/watch?v=DwIkADNk6Uo&t=221s) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-529)<br>[▶ 4:45 Change headphone routing and try live looping](https://www.youtube.com/watch?v=DwIkADNk6Uo&t=285s) · 🟡 [Partial](data/CASES-0501-0750.md#sd-530)<br>YouTube · *Tim Maines* |
 | 24:38 | [▶ 4:22 Revisit a melody after adding mixer effects](https://www.youtube.com/watch?v=QycO3W4Vlto&t=262s) · 🟡 [Partial](data/CASES-0501-0750.md#sd-526)<br>[▶ 14:08 Coach a drum pattern and add a bass line](https://www.youtube.com/watch?v=QycO3W4Vlto&t=848s) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-527)<br>[▶ 20:53 Talk through three processors on the master channel](https://www.youtube.com/watch?v=QycO3W4Vlto&t=1253s) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-528)<br>YouTube · *Busy Works Beats* |
@@ -1832,28 +1962,31 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 <a name="watch-development"></a>
 
-## Development · 7
+## Development · 9
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=development) · [All cases and outcomes](README.md#development) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
+| 11:47 | [▶ 5:50 Build Tetris in Google Sheets and ask Skydive to play](https://www.youtube.com/watch?v=txOEbBCcjDc&t=350s) · 🟡 [Partial](data/CASES-0751-1000.md#sd-966)<br>YouTube · *Cesar Varela* |
 | 16:16 | [▶ 8:47 Build Snake in CodePen and have Skydive play it](https://www.youtube.com/watch?v=Qn7TZQn64ig&t=527s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-926)<br>YouTube · *Mia 码上 AI* |
 | 1:12:28 | [▶ 12:04 Direct a website build in Lovable by voice](https://www.youtube.com/watch?v=DE0oYPelM3U&t=724s) · 🟡 [Partial](data/CASES-0751-1000.md#sd-811)<br>[▶ 24:04 Build a game and bring up its start screen](https://www.youtube.com/watch?v=DE0oYPelM3U&t=1444s) · 🟡 [Partial](data/CASES-0501-0750.md#sd-694)<br>YouTube · *AKIN YILMAZ* |
 | 9:53 | [▶ 5:11 Build a Thai temple scene and try it in Roblox](https://www.youtube.com/watch?v=aJzVxkvcfiM&t=311s) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-671)<br>YouTube · *2noobs* |
 | 4:12 | [▶ 2:18 Build a scene on a remote PC and move the character](https://www.youtube.com/watch?v=eKB8LNV_Qdk&t=138s) · 🟢 [Reported done](data/CASES-0251-0500.md#sd-342)<br>YouTube · *CuriAWEsity - The Awe in Curiosity* |
+| 7:28 | [▶ 4:56 Build a 3D game and let Skydive play it](https://www.youtube.com/watch?v=nWUYQGX5QF8&t=296s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-970)<br>YouTube · *GlobalCobots* |
 | 28:26 | [▶ 19:19 Switch between chess and building a game](https://www.youtube.com/watch?v=xPQhHj4Gprw&t=1159s) · ⚪ [Unclear](data/CASES-0001-0250.md#sd-153)<br>YouTube · *Max Blade* |
 | 4:11 | [▶ 2:01 Ask for a second balloon while watching a preview](https://www.youtube.com/watch?v=KmiMBQhGaac&t=121s) · ⚪ [Unclear](data/CASES-0001-0250.md#sd-151)<br>YouTube · *Carol Monroe* |
 | 0:52 | [▶ Playtest both sides of a strategy game](https://x.com/turtleand_world/status/2132714985482530882) · 🟢 [Reported done](data/CASES-0001-0250.md#sd-057)<br>X · *turtleand\_world* |
 
 <a name="watch-testing"></a>
 
-## Testing and debugging · 9
+## Testing and debugging · 10
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=testing) · [All cases and outcomes](README.md#testing) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
+| 12:59 | [▶ 3:00 Check which travel inquiry fields can wait](https://www.youtube.com/watch?v=J75A6ExlMfA&t=180s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-945)<br>YouTube · *Ryan Leonard · Lemur Marketing* |
 | 26:59 | [▶ 12:46 Playtest a game and leave feedback in an unsent draft](https://www.youtube.com/watch?v=8V-f9Eka0rM&t=766s) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-539)<br>YouTube · *Alex Finn* |
 | 0:59 | [▶ All 41 unit tests passed. Where is the Stop button?](https://x.com/VaibhavSisinty/status/2132872081692098583) · 🟢 [Reported done](data/CASES-0251-0500.md#sd-420)<br>X · *VaibhavSisinty* |
 | 2:04 | [▶ Notice the old scroll position after switching settings](https://x.com/shinshin86/status/2132667225958158672) · 🟢 [Reported done](data/CASES-0251-0500.md#sd-402)<br>X · *shinshin86* |
@@ -1866,12 +1999,13 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 <a name="watch-agents"></a>
 
-## AI collaboration · 15
+## AI collaboration · 16
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=agents) · [All cases and outcomes](README.md#agents) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
+| 10:45 | [▶ 0:52 Search for jobs in parallel and reach the résumé upload step](https://www.youtube.com/watch?v=GJ2Zr_LGXII&t=52s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-967)<br>YouTube · *Justin Diaz* |
 | 0:28 | [▶ Send a weather question to ChatGPT from the browser](https://book.oiloil.org/blog/openai-skydive-review) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-905)<br>Blog · *Oil 欧呦* · Clip 2 |
 | 25:09 | [▶ 15:12 Send a skill name in one thread and open a question in another](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=912s) · 🟡 [Partial](data/CASES-0751-1000.md#sd-822)<br>YouTube · *Theo - t3․gg* |
 | 0:23 | [▶ Skydive opens ChatGPT to start an image](https://x.com/takeoinvests1/status/2132718706002378834) · 🟡 [Partial](data/CASES-0751-1000.md#sd-810)<br>X · *takeoinvests1* |
@@ -1890,12 +2024,13 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 <a name="watch-engineering"></a>
 
-## Engineering and print · 12
+## Engineering and print · 13
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=engineering) · [All cases and outcomes](README.md#engineering) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
+| 6:00 | [▶ 0:28 Check shelf pin holes and a back panel groove in woodWOP](https://www.youtube.com/watch?v=oqHF3ZbxWuE&t=28s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-951)<br>YouTube · *Tomoyuki Maeda · Tanzen Makers Channel* |
 | 6:56 | [▶ 4:53 Model a blue brick with two rows of four studs by voice](https://www.youtube.com/watch?v=Jy7dAqtW1aE&t=293s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-774)<br>YouTube · *Van Did This! and Loyal Moses* |
 | 1:07 | [▶ Model a LEGO brick in Extrudo and explain each step](https://x.com/derrickcchoi/status/2132848130660196362) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-745)<br>X · *derrickcchoi* |
 | 1:33 | [▶ Double the flywheel and check clearance from another angle](https://www.bilibili.com/video/BV1JZUTz4Egn) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-637)<br>Bilibili · *胖虎遛二狗* |
@@ -1911,14 +2046,17 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 <a name="watch-desktop"></a>
 
-## Desktop and IT · 9
+## Desktop and IT · 12
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=desktop) · [All cases and outcomes](README.md#desktop) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
+| 0:59 | [▶ 0:11 Read a project code from the window beside a spreadsheet](https://www.youtube.com/watch?v=8hbzlowgfpc&t=11s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-949)<br>YouTube · *Cesar Zayas · Under the Hood* |
+| 12:59 | [▶ 6:14 Reduce a microphone mute shortcut to two keys](https://www.youtube.com/watch?v=J75A6ExlMfA&t=374s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-946)<br>YouTube · *Ryan Leonard · Lemur Marketing* |
 | 25:09 | [▶ 7:33 Fit Twitch chat beside the game and clear space for messages](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=453s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-820)<br>[▶ 7:57 Pause a session and try to change the model speed](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=477s) · 🔴 [Blocked](data/CASES-0751-1000.md#sd-826)<br>[▶ 14:22 Look for inactive T3 Code projects to archive in bulk](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=862s) · ⚪ [Unclear](data/CASES-0751-1000.md#sd-828)<br>[▶ 17:18 Switch to a harder puzzle and change the view mid-attempt](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=1038s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-830)<br>YouTube · *Theo - t3․gg* |
 | 8:08 | [▶ 1:36 Set up a one-shortcut screenshot](https://www.youtube.com/watch?v=NATGVf0tPcI&t=96s) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-627)<br>YouTube · *Orbix* |
+| 17:37 | [▶ 13:43 Try to reclaim the Raycast shortcut](https://www.youtube.com/watch?v=1tGUSXRge2k&t=823s) · 🔴 [Blocked](data/CASES-0751-1000.md#sd-984)<br>YouTube · *Melvynx* |
 | 1:30 | [▶ Which screen got the file-sorting explanation?](https://x.com/reach_vb/status/2132561200055787682) · 🟢 [Reported done](data/CASES-0251-0500.md#sd-348)<br>X · *reach\_vb* |
 | 17:06 | [▶ 10:30 Ask Skydive to look up its own CPU use](https://www.youtube.com/watch?v=o4WhkoatqiM&t=630s) · 🟢 [Reported done](data/CASES-0251-0500.md#sd-309)<br>YouTube · *Izzat Azizi* |
 | 39:20 | [▶ 25:43 Find the missing connection among four coding tools](https://www.youtube.com/watch?v=Hw-r6TkfZ0g&t=1543s) · [Account](https://ktlog.net/posts/chatgpt-skydive-guide) · 🟡 [Partial](data/CASES-0501-0750.md#sd-579)<br>[▶ 37:29 Restore Ripple Delete after a Premiere Pro update](https://www.youtube.com/watch?v=Hw-r6TkfZ0g&t=2249s) · [Account](https://ktlog.net/posts/chatgpt-skydive-guide) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-580)<br>YouTube · *KEITO【AI&WEB ch】* |
@@ -1948,7 +2086,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 <a name="watch-tabletop"></a>
 
-## Boards and puzzles · 25
+## Boards and puzzles · 26
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=tabletop) · [All cases and outcomes](README.md#tabletop) · [↑ Watch by task](#topics)
 
@@ -1967,6 +2105,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 | 0:54 | [▶ 0:22 Play one chessboard with clicks on one side and pinches on the other](https://x.com/h4nkdog/status/2132846356817485995) · 🟢 [Reported done](data/CASES-0251-0500.md#sd-418)<br>X · *h4nkdog* |
 | 6:58 | [▶ 5:11 Measure time per move in one-minute chess](https://www.youtube.com/watch?v=-YaX5E6_iJQ&t=311s) · 🟢 [Reported done](data/CASES-0251-0500.md#sd-394)<br>YouTube · *JC BuenaVentura* |
 | 12:15 | [▶ 6:41 Question a move, then ask for maximum speed](https://www.youtube.com/watch?v=h9cjkIrU-CA&t=401s) · 🔴 [Blocked](data/CASES-0251-0500.md#sd-335)<br>YouTube · *JM* |
+| 13:08 | [▶ 8:46 Start a game of 2048 and hand control to Skydive](https://www.youtube.com/watch?v=fcrek1lgrFI&t=526s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-976)<br>YouTube · *Avenox* |
 | 11:19 | [▶ Play a match of Mahjong Soul](https://www.bilibili.com/video/BV1EDUNzWEkC) · 🟢 [Reported done](data/CASES-0001-0250.md#sd-197)<br>Bilibili · *LuckyOrz轩皥* |
 | 39:35 | [▶ Clear Slay the Spire on Ascension 2](https://www.bilibili.com/video/BV1s6UNzcECN) · 🟢 [Reported done](data/CASES-0001-0250.md#sd-189)<br>Bilibili · *nnzbw* |
 | 20:43 | [▶ 9:04 Play the developer’s puzzle game by voice](https://www.youtube.com/watch?v=HsvhH4tyEyQ&t=544s) · 🟡 [Partial](data/CASES-0001-0250.md#sd-154)<br>YouTube · *Matt Johnston* |
@@ -1982,12 +2121,13 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 <a name="watch-games"></a>
 
-## Action and strategy · 37
+## Action and strategy · 38
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=games) · [All cases and outcomes](README.md#games) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
+| 12:26 | [▶ 2:46 Give Skydive the first run in an HTML racing game](https://www.youtube.com/watch?v=IJIwd4RqytY&t=166s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-969)<br>YouTube · *Justin Diaz* |
 | 25:09 | [▶ 6:16 Retry a running game until it beats the streamer’s time](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=376s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-819)<br>[▶ 23:02 Steer away from Messages during a Minecraft house build](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=1382s) · 🟡 [Partial](data/CASES-0751-1000.md#sd-825)<br>YouTube · *Theo - t3․gg* |
 | 3:34 | [▶ Play a developer’s own game and trigger its rewind ability](https://www.bilibili.com/video/BV1cYUMzYE2Q) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-735)<br>Bilibili · *BenignX* |
 | 2:52 | [▶ Negotiate peace and reload a Civilization VII save](https://www.bilibili.com/video/BV1fFmmzeEvL) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-724)<br>Bilibili · *Nuseikci* |

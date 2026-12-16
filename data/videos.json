@@ -236,7 +236,8 @@
   "SD-097": {
     "seconds": 246,
     "chapters": {
-      "SD-097": 0
+      "SD-097": 0,
+      "SD-941": 52
     },
     "poster": "https://i.ytimg.com/vi/HyCI00V-rDA/mqdefault.jpg"
   },
@@ -545,6 +546,7 @@
     "seconds": 788,
     "chapters": {
       "SD-785": 186,
+      "SD-976": 526,
       "SD-786": 578,
       "SD-208": 641
     },
@@ -892,6 +894,7 @@
     "seconds": 448,
     "chapters": {
       "SD-315": 287,
+      "SD-970": 296,
       "SD-682": 343,
       "SD-683": 406
     },
@@ -1179,7 +1182,8 @@
     "seconds": 140,
     "chapters": {
       "SD-801": 24,
-      "SD-433": 61
+      "SD-433": 61,
+      "SD-942": 91
     },
     "poster": "https://pbs.twimg.com/amplify_video_thumb/2132548944655994880/img/61J4cAP6Bx3GVPUa.jpg"
   },
@@ -1267,6 +1271,7 @@
     "seconds": 633,
     "chapters": {
       "SD-685": 87,
+      "SD-977": 304,
       "SD-461": 504
     },
     "poster": "https://i.ytimg.com/vi/oNbantrpTJs/mqdefault.jpg"
@@ -1453,6 +1458,10 @@
   "SD-569": {
     "seconds": 1032,
     "chapters": {
+      "SD-985": 190,
+      "SD-986": 291,
+      "SD-987": 489,
+      "SD-988": 571,
       "SD-569": 690
     },
     "poster": "https://i.ytimg.com/vi/LWGo6K3vrM0/mqdefault.jpg",
@@ -1461,7 +1470,13 @@
   "SD-570": {
     "seconds": 1057,
     "chapters": {
-      "SD-570": 723
+      "SD-979": 430,
+      "SD-980": 543,
+      "SD-981": 584,
+      "SD-982": 629,
+      "SD-983": 689,
+      "SD-570": 723,
+      "SD-984": 823
     },
     "poster": "https://i.ytimg.com/vi/1tGUSXRge2k/mqdefault.jpg"
   },
@@ -1908,8 +1923,13 @@
   "SD-765": {
     "seconds": 831,
     "chapters": {
+      "SD-957": 38,
+      "SD-958": 80,
+      "SD-959": 104,
       "SD-766": 138,
-      "SD-765": 340
+      "SD-960": 241,
+      "SD-765": 340,
+      "SD-961": 503
     },
     "poster": "https://i.ytimg.com/vi/AxQf3-gJwRY/mqdefault.jpg"
   },
@@ -2199,6 +2219,126 @@
       "SD-932": 417,
       "SD-930": 574,
       "SD-931": 846
+    }
+  },
+  "SD-935": {
+    "seconds": 96
+  },
+  "SD-937": {
+    "seconds": 768,
+    "chapters": {
+      "SD-937": 624
+    }
+  },
+  "SD-943": {
+    "seconds": 559,
+    "chapters": {
+      "SD-943": 230
+    }
+  },
+  "SD-944": {
+    "seconds": 897,
+    "timing": "observed",
+    "chapters": {
+      "SD-944": 605
+    }
+  },
+  "SD-945": {
+    "seconds": 779,
+    "chapters": {
+      "SD-948": 94,
+      "SD-945": 180,
+      "SD-946": 374
+    }
+  },
+  "SD-947": {
+    "seconds": 1080,
+    "timing": "transcript",
+    "chapters": {
+      "SD-947": 141
+    }
+  },
+  "SD-949": {
+    "seconds": 59,
+    "chapters": {
+      "SD-949": 11
+    }
+  },
+  "SD-950": {
+    "seconds": 10187,
+    "chapters": {
+      "SD-950": 6807
+    }
+  },
+  "SD-951": {
+    "seconds": 360,
+    "chapters": {
+      "SD-951": 28
+    }
+  },
+  "SD-955": {
+    "seconds": 566,
+    "chapters": {
+      "SD-956": 91,
+      "SD-955": 332
+    }
+  },
+  "SD-963": {
+    "seconds": 60
+  },
+  "SD-964": {
+    "seconds": 922,
+    "chapters": {
+      "SD-964": 82
+    }
+  },
+  "SD-965": {
+    "seconds": 41,
+    "chapters": {
+      "SD-965": 0
+    }
+  },
+  "SD-966": {
+    "seconds": 707,
+    "chapters": {
+      "SD-966": 350
+    }
+  },
+  "SD-967": {
+    "seconds": 645,
+    "chapters": {
+      "SD-967": 52,
+      "SD-968": 550
+    }
+  },
+  "SD-969": {
+    "seconds": 746,
+    "chapters": {
+      "SD-969": 166
+    }
+  },
+  "SD-971": {
+    "seconds": 735,
+    "chapters": {
+      "SD-974": 165,
+      "SD-971": 348
+    }
+  },
+  "SD-972": {
+    "seconds": 1227,
+    "chapters": {
+      "SD-973": 346,
+      "SD-972": 567
+    }
+  },
+  "SD-989": {
+    "seconds": 64,
+    "embedded": true
+  },
+  "SD-992": {
+    "seconds": 479,
+    "chapters": {
+      "SD-992": 75
     }
   }
 }

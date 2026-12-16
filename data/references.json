@@ -540,7 +540,13 @@
     "en": "Author’s account",
     "zh": "作者复盘",
     "cases": [
-      "SD-570"
+      "SD-570",
+      "SD-979",
+      "SD-980",
+      "SD-981",
+      "SD-982",
+      "SD-983",
+      "SD-984"
     ]
   },
   {
@@ -596,7 +602,47 @@
     "en": "Time-coded transcript",
     "zh": "带时码的文字稿",
     "cases": [
-      "SD-569"
+      "SD-569",
+      "SD-985",
+      "SD-986",
+      "SD-987",
+      "SD-988"
+    ]
+  },
+  {
+    "url": "https://moderncreator.app/2026-12-16-greg-isenberg-chatgpt-s-skydive-just-changed-how-i-ll-use-my-computer",
+    "en": "Time-coded transcript",
+    "zh": "带时码的文字稿",
+    "cases": [
+      "SD-947"
+    ]
+  },
+  {
+    "url": "https://www.launchvideo.com/directory/openai-16",
+    "en": "Time-coded transcript",
+    "zh": "带时码的文字稿",
+    "cases": [
+      "SD-941"
+    ]
+  },
+  {
+    "url": "https://www.launchvideo.com/directory/openai-15",
+    "en": "Time-coded transcript",
+    "zh": "带时码的文字稿",
+    "cases": [
+      "SD-942"
+    ]
+  },
+  {
+    "url": "https://moderncreator.app/2026-12-15-jack-roberts-openai-skydive-12-use-cases-for-fast-computer-control",
+    "en": "Time-coded transcript",
+    "zh": "带时码的文字稿",
+    "cases": [
+      "SD-957",
+      "SD-958",
+      "SD-959",
+      "SD-960",
+      "SD-961"
     ]
   },
   {
@@ -630,6 +676,31 @@
     "zh": "公开预览图",
     "cases": [
       "SD-924"
+    ]
+  },
+  {
+    "url": "https://i.ytimg.com/vi/J75A6ExlMfA/maxres2.jpg",
+    "en": "Public preview",
+    "zh": "公开预览图",
+    "cases": [
+      "SD-945",
+      "SD-948"
+    ]
+  },
+  {
+    "url": "https://pbs.twimg.com/media/HZiP3-QXoAE473P.jpg",
+    "en": "Public preview",
+    "zh": "公开预览图",
+    "cases": [
+      "SD-936"
+    ]
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=IHGdUmpeCp0",
+    "en": "Shorter edit of the same example",
+    "zh": "作者另发的短版",
+    "cases": [
+      "SD-965"
     ]
   }
 ]
