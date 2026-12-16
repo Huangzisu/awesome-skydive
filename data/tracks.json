@@ -274,6 +274,50 @@
         "Only the company holiday notice qualifies. The notice is public. The Salesforce contacts and send were tests and carry no evidence of customer delivery.",
         "只计公司营业时间公告，官网可核实。Salesforce 联系人和试发属于演示，不能据此认定触达客户。"
       ]
+    },
+    "SD-887": {
+      "role": [
+        "Staff training producer",
+        "内部培训视频制作人"
+      ],
+      "basis": "account",
+      "scope": [
+        "The author describes three videos and a register update. Neither the files nor the register are public. Distribution is unconfirmed.",
+        "本人报告完成三条视频及登记。成片和台账未公开，未核实分发。"
+      ]
+    },
+    "SD-888": {
+      "role": [
+        "Editor-in-chief",
+        "总编辑"
+      ],
+      "basis": "account",
+      "scope": [
+        "Kaynak describes work on the editorial queue. No revision history or publication of the edited piece is available.",
+        "据本人对待审稿和校改工作的描述。未见后台修订记录，无法确认稿件刊发。"
+      ]
+    },
+    "SD-889": {
+      "role": [
+        "Technology columnist",
+        "科技专栏作者"
+      ],
+      "basis": "account",
+      "scope": [
+        "The syndicated column documents the correction and the missed approval. The author received a plan upgrade from OpenAI. No independent revision log was available.",
+        "依据作者在 Yahoo Tech 同步刊载的复盘。OpenAI 为作者升级了套餐，未独立查验后台版本记录。"
+      ]
+    },
+    "SD-890": {
+      "role": [
+        "Product and technology lead",
+        "产品与技术负责人"
+      ],
+      "basis": "account",
+      "scope": [
+        "Only the Analytics editor is visible in the preview. Completion across four systems is self-reported. Publication and incoming conversion events are unverified.",
+        "预览只显示 Analytics 编辑界面。四个系统全部配好是本人自述，未核实发布或转化事件回传。"
+      ]
     }
   },
   "sample": [

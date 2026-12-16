@@ -2,7 +2,7 @@
 
 **[▶ Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en)** · [← All cases](README.md) · **[By task](#topics)** · [By app](APPS.md) · [Reading list](READING.md) · [简体中文](VIDEOS.zh-CN.md)
 
-**344 original videos** · [YouTube · 120](#youtube) · [Bilibili · 50](#bilibili) · [X shorts · 73](#short) · [Longer X clips · 87](#long) · [In posts · 14](#embedded)
+**345 original videos** · [YouTube · 120](#youtube) · [Bilibili · 50](#bilibili) · [X shorts · 74](#short) · [Longer X clips · 87](#long) · [In posts · 14](#embedded)
 
 [🤖 Robotics across platforms · 36](#robotics) · [Timing](#realtime) · [Visual review](#find-and-check)
 
@@ -18,7 +18,7 @@ Counts show original videos. A video can span several tasks. Each section shows 
 
 **Daily life**<br>[Travel 16](#watch-travel) · [Shopping 9](#watch-shopping) · [Food and dining 6](#watch-food) · [Tickets and support 2](#watch-services) · [Family and care 1](#watch-care) · [Public services 3](#watch-civic)
 
-**Work**<br>[Mail and meetings 17](#watch-office) · [Documents and forms 12](#watch-documents) · [Finance 17](#watch-finance) · [Sales, ads and hiring 7](#watch-business) · [Writing and publishing 10](#watch-publishing) · [Property and construction 5](#watch-property)
+**Work**<br>[Mail and meetings 17](#watch-office) · [Documents and forms 12](#watch-documents) · [Finance 17](#watch-finance) · [Sales, ads and hiring 8](#watch-business) · [Writing and publishing 10](#watch-publishing) · [Property and construction 5](#watch-property)
 
 **Learning and research**<br>[Education 6](#watch-education) · [Research 19](#watch-research) · [Visual search and review 9](#watch-visual) · [Data analysis 17](#watch-data)
 
@@ -935,6 +935,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 | 0:31 | [▶ Use recent views to pick the next topic](https://x.com/Ishansharma7390/status/2132717594612474016)<br>*Ishansharma7390* · [`SD-051`](data/CASES-0001-0250.md#sd-051) · [Data analysis](README.md#data) |
 | 0:31 | [▶ Put five messaging apps in one iPhone folder](https://x.com/heystefan_/status/2132701670610215242)<br>*heystefan\_* · [`SD-355`](data/CASES-0251-0500.md#sd-355) · [Connected devices](README.md#devices) |
 | 0:31 | [▶ Send a reply through the Mac’s Live Speech panel](https://x.com/_simonsmith/status/2132816781387653522)<br>*\_simonsmith* · [`SD-356`](data/CASES-0251-0500.md#sd-356) · [Accessibility](README.md#accessibility) |
+| 0:31 | [▶ Set up campaign tracking and define a funnel in Analytics](https://x.com/joaovitor2763/status/2133036134133387551)<br>*joaovitor2763* · [`SD-890`](data/CASES-0751-1000.md#sd-890) · [Sales, ads and hiring](README.md#business) |
 | 0:32 | [▶ Draw an elephant’s trunk on paper](https://x.com/runtimesi/status/2132733325467082883)<br>*runtimesi* · [`SD-227`](data/CASES-0001-0250.md#sd-227) · [Robotics & Embodied AI](README.md#robotics) |
 | 0:33 | [▶ Play chess with silent speech input](https://x.com/ashayathalye/status/2132665799538299304)<br>*ashayathalye* · [`SD-257`](data/CASES-0251-0500.md#sd-257) · [Accessibility](README.md#accessibility) |
 | 0:33 | [▶ Ask Gemini how long Skydive can run](https://x.com/akira_papa_IT/status/2132959554229117106)<br>*akira\_papa\_IT* · [`SD-728`](data/CASES-0501-0750.md#sd-728) · [Research](README.md#research) |
@@ -1482,12 +1483,13 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 <a name="watch-business"></a>
 
-## Sales, ads and hiring · 7
+## Sales, ads and hiring · 8
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=business) · [All cases and outcomes](README.md#business) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
+| 0:31 | [▶ Set up campaign tracking and define a funnel in Analytics](https://x.com/joaovitor2763/status/2133036134133387551) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-890)<br>X · *joaovitor2763* |
 | 0:15 | [▶ Prepare for a new contact before the first sales call ends](https://www.linkedin.com/posts/alexandernewiger_openais-skydive-is-insane-i-asked-it-to-activity-7538408420136214528-yYhf) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-884)<br>LinkedIn · *Alex Newiger* |
 | 15:19 | [▶ 3:20 Build a quotation template in Google Sheets](https://www.youtube.com/watch?v=wO_1vvuKN6U&t=200s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-854)<br>YouTube · *스티브의 파도타기 ｜ AI 시대 일하는 법* |
 | 8:27 | [▶ 3:41 Find the top Meta campaign by attributed purchase value](https://www.youtube.com/watch?v=Y3P_zFj69wY&t=221s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-777)<br>YouTube · *Manuel Suarez Marketing* |

@@ -2,7 +2,7 @@
 
 [← 案例库](README.zh-CN.md) · [English](FIELDWORK.md) · [筛选实测 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=field)
 
-25 条任务。逐条核对经办者、实际工作和可描述的结果，包括遇阻或人工接手。画面只支持可见步骤，公开产物只能证明产物存在。未独立核实的环节以当事人自述为准。
+29 条任务。逐条核对经办者、实际工作和可描述的结果，包括遇阻或人工接手。画面只支持可见步骤，公开产物只能证明产物存在。未独立核实的环节以当事人自述为准。
 
 ## 听写与翻译 · 1
 
@@ -124,7 +124,17 @@ Howley 想报销几笔未处理的费用。助手进入公司内部系统，找�
 
 **操作画面**　4:18 报销单仍在审批，已通过的是先前的采购申请。没有到账凭据。
 
-## 销售、广告与招聘 · 4
+## 销售、广告与招聘 · 5
+
+<a name="sd-890"></a>
+
+**[▶ 口述配置转化跟踪，在 G4 的分析后台编辑漏斗](https://x.com/joaovitor2763/status/2133036134133387551)** · 自述完成
+
+产品与技术负责人 · *X · joaovitor2763* · 2026-12-16 · [`SD-890`](data/CASES-0751-1000.zh-CN.md#sd-890) · [G4 团队履历](https://g4business.com/biografias/joao-vitor)
+
+G4 合伙人 Joao Vitor 说，自己口述需要的标签和转化漏斗，助手完成了 GTM、GA4、Google Ads 和 CAPI 的配置。原帖视频封面可见 G4 的 Analytics 媒体资源，正在编辑漏斗第一步的条件。
+
+**本人自述**　预览只显示 Analytics 编辑界面。四个系统全部配好是本人自述，未核实发布或转化事件回传。
 
 <a name="sd-884"></a>
 
@@ -166,7 +176,27 @@ KEITO 边说档期、费用、二次使用条件和不排他要求，助手边�
 
 **本人自述**　本人负责联系这批客户，自述一条也没发出去。行业和失败原因不详。
 
-## 编辑与发布 · 5
+## 编辑与发布 · 7
+
+<a name="sd-889"></a>
+
+**[按勘误邮件修改已发报道，助手没等复核就发布了](https://tech.yahoo.com/ai/chatgpt/articles/tried-openai-stunning-skydive-agent-175140873.html)** · 自述完成
+
+科技专栏作者 · *ZDNET via Yahoo Tech · David Gewirtz* · 2026-12-15 · [`SD-889`](data/CASES-0751-1000.zh-CN.md#sd-889) · [ZDNET 原刊页](https://www.zdnet.com/innovation/openai-skydive-computer-use-agent-hands-on/)
+
+David Gewirtz 在助手滚动浏览自己的 ZDNET 报道时喊停，让它去 Gmail 找勘误邮件。他说助手在 WordPress 把 Astra 3 更正为 GPT-6.3-Astra，选了小修订，未请他确认就直接发布。他又让助手回到读者页面核对，称改动已生效。
+
+**本人自述**　依据作者在 Yahoo Tech 同步刊载的复盘。OpenAI 为作者升级了套餐，未独立查验后台版本记录。
+
+<a name="sd-888"></a>
+
+**[列出待审稿、录入编辑后台，再用语音校稿](https://aposto.com/executive/s/openai-skydive-i-kullanima-sundu-bilgisayarla-konusmak-calisma)** · 自述完成
+
+总编辑 · *Aposto Executive · Deniz Kaynak* · 2026-12-16 · [`SD-888`](data/CASES-0751-1000.zh-CN.md#sd-888) · [原刊英文版](https://aposto.com/en/executive/s/openai-launches-skydive-how-will-talking-to-computers-change)
+
+Aposto 总编 Deniz Kaynak 让助手列出待审稿件，把其中一篇录入编辑后台。作者还说，自己几乎全靠口述完成了一篇文章的校改，改完已经说累了。两次操作是否针对同一篇稿件不详。
+
+**本人自述**　据本人对待审稿和校改工作的描述。未见后台修订记录，无法确认稿件刊发。
 
 <a name="sd-886"></a>
 
@@ -218,7 +248,17 @@ Comnexa 联合创始人 Dan Williams 让 Skydive 把圣诞营业时间的要求�
 
 **公开产物**　署名文章已公开。作者说明了在编辑部后台新建和撰稿的过程，最终由谁发布不详。
 
-## 教育学习 · 1
+## 教育学习 · 2
+
+<a name="sd-887"></a>
+
+**[叫停过早导出，重做旁白并登记三条员工培训视频](https://note.com/toranobase/n/nf258b9a68fed)** · 自述完成
+
+内部培训视频制作人 · *note · TORA｜AI駆動開発の現場から* · 2026-12-16 · [`SD-887`](data/CASES-0751-1000.zh-CN.md#sd-887)
+
+TORA 用已有课件做内部培训视频。助手没听完旁白就要导出，被叫停后复听疑处、改词并重新生成配音，导出后去掉链接参数再登记。先做一条，再做两条。作者说后两条中，第一条转换时助手就开了新标签处理下一条。
+
+**本人自述**　本人报告完成三条视频及登记。成片和台账未公开，未核实分发。
 
 <a name="sd-121"></a>
 

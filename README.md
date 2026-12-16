@@ -4,9 +4,9 @@
 
 Community examples of [OpenAI Skydive](https://openai.com/index/meet-skydive/). Browse original demos and firsthand accounts by app, task and outcome. See where people stepped in and what happened next.
 
-**[886 cases](#topics)** · **[344 videos](VIDEOS.md)** · **[38 reads](READING.md)** · [37 failures](#blocked) · [Latest](data/CASES-0751-1000.md) · [🤖 Robotics](#robotics) · [🔎 Visual review](#find-and-check)
+**[890 cases](#topics)** · **[345 videos](VIDEOS.md)** · **[38 reads](READING.md)** · [37 failures](#blocked) · [Latest](data/CASES-0751-1000.md) · [🤖 Robotics](#robotics) · [🔎 Visual review](#find-and-check)
 
-**[Public demos · 754](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=demo)** · **[Fieldwork · 25](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=field)** · [Evidence notes](FIELDWORK.md) · [Archive · 107](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=archive)
+**[Public demos · 754](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=demo)** · **[Fieldwork · 29](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=field)** · [Evidence notes](FIELDWORK.md) · [Archive · 107](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=archive)
 
 Demos describe operations you can try, including tests with sample data. Fieldwork requires a practitioner doing real work with a concrete outcome. Each task counts once. Incomplete evidence stays in the archive.
 
@@ -59,9 +59,9 @@ Counts show cases by main goal. Open a title for the source or a case ID for the
 
 **Daily life**<br>[Travel 22](#travel) · [Shopping 18](#shopping) · [Food and dining 11](#food) · [Tickets and support 10](#services) · [Family and care 5](#care) · [Public services 5](#civic)
 
-**Work**<br>[Mail and meetings 40](#office) · [Documents and forms 22](#documents) · [Finance 28](#finance) · [Sales, ads and hiring 11](#business) · [Writing and publishing 30](#publishing) · [Property and construction 10](#property)
+**Work**<br>[Mail and meetings 40](#office) · [Documents and forms 22](#documents) · [Finance 28](#finance) · [Sales, ads and hiring 12](#business) · [Writing and publishing 32](#publishing) · [Property and construction 10](#property)
 
-**Learning and research**<br>[Education 10](#education) · [Research 38](#research) · [Visual search and review 12](#visual) · [Data analysis 25](#data)
+**Learning and research**<br>[Education 11](#education) · [Research 38](#research) · [Visual search and review 12](#visual) · [Data analysis 25](#data)
 
 **Creative work**<br>[Drawing and design 64](#design) · [Photo editing 16](#photo) · [3D and animation 20](#modeling) · [Video production 57](#media) · [Music and audio 22](#music) · [Streaming and podcasts 11](#streaming)
 
@@ -852,9 +852,9 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 
 <a name="business"></a>
 
-## Sales, ads and hiring · 11
+## Sales, ads and hiring · 12
 
-[▶ Watch 7 videos](VIDEOS.md#watch-business) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=business) · [All categories](#topics)
+[▶ Watch 8 videos](VIDEOS.md#watch-business) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=business) · [All categories](#topics)
 
 - **[▶ Find the top Meta campaign by attributed purchase value](https://www.youtube.com/watch?v=Y3P_zFj69wY&t=221s)** · 🟢 Reported done<br>At 3:41 the campaigns table is open. At 4:40 Skydive ranks a paused campaign first by attributed purchase value, with 9,166 purchases and 3.66× reported return on ad spend. At 5:48 the figures appear in a draft email. Neither the metrics nor a send were verified.<br>Meta Ads Manager + Email · *YouTube · Manuel Suarez Marketing* · [`SD-777`](data/CASES-0751-1000.md#sd-777)
 - **[▶ Find potential clients exploring AI in Tulsa](https://www.youtube.com/watch?v=s-Gtj6s0Tb4&t=468s)** · 🟢 Reported done<br>Fleagle asked for ten prospects. At 8:59 the Google Doc lists companies, links to sources and suggests roles to approach, with a separate list of names to verify. The clip does not confirm ten qualified leads or any outreach.<br>Google Drive + Google Docs · *YouTube · Jason Fleagle · AI Tutorials · AI News* · [`SD-742`](data/CASES-0501-0750.md#sd-742)
@@ -871,8 +871,9 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 </details>
 
 <details>
-<summary><strong>Campaigns and ads · 4 more</strong></summary>
+<summary><strong>Campaigns and ads · 5 more</strong></summary>
 
+- **[▶ Set up campaign tracking and define a funnel in Analytics](https://x.com/joaovitor2763/status/2133036134133387551)** · 🟢 Reported done · *X · joaovitor2763* · [`SD-890`](data/CASES-0751-1000.md#sd-890)
 - **[▶ Set up ten LINE messages and check the send times](https://www.youtube.com/watch?v=2jK2tpd9FFw&t=34s)** · 🟢 Reported done · *YouTube · ひろすけ ｜ AI効率化ラボ* · [`SD-753`](data/CASES-0751-1000.md#sd-753)
 - **[Ask a team of agents for video titles and descriptions](https://note.com/joyous_otter67/n/n701a86f29a9f)** · 🟢 Reported done · *note · クイナ* · [`SD-596`](data/CASES-0501-0750.md#sd-596)
 - **[Set up a Google Ads campaign in under a minute](https://x.com/nasdaily/status/2132874530548826196)** · 🟢 Reported done · *X · nasdaily* · [`SD-475`](data/CASES-0251-0500.md#sd-475)
@@ -884,7 +885,7 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 
 <a name="publishing"></a>
 
-## Writing and publishing · 30
+## Writing and publishing · 32
 
 [▶ Watch 10 videos](VIDEOS.md#watch-publishing) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=publishing) · [All categories](#topics)
 
@@ -892,8 +893,10 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 - **[▶ Publish the introduction to the app built on the call](https://x.com/arsh_goyal/status/2132847106742460514)** · 🟢 Reported done<br>At 12:18 the interface asks for Tab to publish the AlgoLab introduction. At 12:37 a sent confirmation and the post appear. A later draft is a separate item.<br>X + AlgoLab · *X · arsh\_goyal* · [`SD-322`](data/CASES-0251-0500.md#sd-322)
 
 <details>
-<summary><strong>Editorial and CMS work · 10 more</strong></summary>
+<summary><strong>Editorial and CMS work · 12 more</strong></summary>
 
+- **[Correct a published story from an email, skipping review](https://tech.yahoo.com/ai/chatgpt/articles/tried-openai-stunning-skydive-agent-175140873.html)** · 🟢 Reported done · *ZDNET via Yahoo Tech · David Gewirtz* · [`SD-889`](data/CASES-0751-1000.md#sd-889)
+- **[Move a draft into the newsroom system and edit by voice](https://aposto.com/executive/s/openai-skydive-i-kullanima-sundu-bilgisayarla-konusmak-calisma)** · 🟢 Reported done · *Aposto Executive · Deniz Kaynak* · [`SD-888`](data/CASES-0751-1000.md#sd-888)
 - **[▶ Prepare a holiday notice while the Christmas email is in progress](https://www.linkedin.com/posts/danielwje_openai-skydive-salesforce-activity-7538637081728827410-Dboo)** · 🟢 Reported done · *LinkedIn · Dan Williams* · [`SD-886`](data/CASES-0751-1000.md#sd-886)
 - **[▶ Draft new pages for Netsync’s AI services website](https://www.youtube.com/watch?v=s-Gtj6s0Tb4&t=214s)** · 🟢 Reported done · *YouTube · Jason Fleagle · AI Tutorials · AI News* · [`SD-741`](data/CASES-0501-0750.md#sd-741)
 - **[Review a local page and point out paragraphs to rewrite](https://liorenyuhang.github.io/skydive-mac-research-workflow/)** · 🟡 Partial · *Blog · 刘宇杭* · [`SD-717`](data/CASES-0501-0750.md#sd-717)
@@ -966,7 +969,7 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 
 <a name="education"></a>
 
-## Education · 10
+## Education · 11
 
 [▶ Watch 6 videos](VIDEOS.md#watch-education) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=education) · [All categories](#topics)
 
@@ -974,8 +977,9 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 - **[▶ Turn a public recruitment notice into an exam study guide](https://www.youtube.com/watch?v=MscWea-9eGY)** · 🟢 Reported done<br>Quadros reports that Skydive wrote and saved a study guide with a timetable, a review of Brazilian public health legislation and true-or-false questions. It then started coding an HTML study tool. The author advises checking the guide against the notice.<br>Text editor + HTML · *YouTube · Prof. Andrey Alencar Quadros* · [`SD-843`](data/CASES-0751-1000.md#sd-843)
 
 <details>
-<summary><strong>Teaching materials · 6 more</strong></summary>
+<summary><strong>Teaching materials · 7 more</strong></summary>
 
+- **[Catch an early export and log three staff training videos](https://note.com/toranobase/n/nf258b9a68fed)** · 🟢 Reported done · *note · TORA｜AI駆動開発の現場から* · [`SD-887`](data/CASES-0751-1000.md#sd-887)
 - **[Turn a seminar into course materials](https://note.com/kousuke_nishino/n/n2535541400fe)** · [▶ Watch](https://www.youtube.com/watch?v=Yq6-ars5k9U&t=615s) · 🟡 Partial · *note · 西埜巧祐* · [`SD-595`](data/CASES-0501-0750.md#sd-595)
 - **[▶ Rewrite a seven-day course while a game builds](https://www.youtube.com/watch?v=eDxivJuAP6k&t=723s)** · 🟢 Reported done · *YouTube · Nate Herk* · [`SD-523`](data/CASES-0501-0750.md#sd-523)
 - **[Make an Apple Log tutorial and choose its narrator](https://x.com/toecheese/status/2132756788164669925)** · 🟢 Reported done · *X · toecheese* · [`SD-405`](data/CASES-0251-0500.md#sd-405)

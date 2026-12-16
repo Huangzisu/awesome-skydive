@@ -560,6 +560,30 @@
     ]
   },
   {
+    "url": "https://aposto.com/en/executive/s/openai-launches-skydive-how-will-talking-to-computers-change",
+    "en": "Publisher’s English edition",
+    "zh": "原刊英文版",
+    "cases": [
+      "SD-888"
+    ]
+  },
+  {
+    "url": "https://www.zdnet.com/innovation/openai-skydive-computer-use-agent-hands-on/",
+    "en": "Original ZDNET page",
+    "zh": "ZDNET 原刊页",
+    "cases": [
+      "SD-889"
+    ]
+  },
+  {
+    "url": "https://g4business.com/biografias/joao-vitor",
+    "en": "G4 team biography",
+    "zh": "G4 团队履历",
+    "cases": [
+      "SD-890"
+    ]
+  },
+  {
     "url": "https://www.techno-edge.net/article/2026/12/15/6014.html",
     "en": "Editor’s byline and role",
     "zh": "编辑的署名与职责",

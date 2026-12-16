@@ -2,7 +2,7 @@
 
 [← All cases](README.md) · [简体中文](FIELDWORK.zh-CN.md) · [Filter fieldwork ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=field)
 
-25 tasks with an identified practitioner, a real work assignment and a documented result. This includes failures and human handoffs. Footage supports visible steps only. A public output confirms its existence. Other claims are attributed to the practitioner.
+29 tasks with an identified practitioner, a real work assignment and a documented result. This includes failures and human handoffs. Footage supports visible steps only. A public output confirms its existence. Other claims are attributed to the practitioner.
 
 ## Dictation and translation · 1
 
@@ -124,7 +124,17 @@ The author says Skydive found the invoice and proof of payment in Feishu. At 2:0
 
 **Recorded steps**　At 4:18 the new claim is pending. The approval shown belongs to an earlier purchase request. No payment is confirmed.
 
-## Sales, ads and hiring · 4
+## Sales, ads and hiring · 5
+
+<a name="sd-890"></a>
+
+**[▶ Set up campaign tracking and define a funnel in Analytics](https://x.com/joaovitor2763/status/2133036134133387551)** · Reported done
+
+Product and technology lead · *X · joaovitor2763* · 2026-12-16 · [`SD-890`](data/CASES-0751-1000.md#sd-890) · [G4 team biography](https://g4business.com/biografias/joao-vitor)
+
+G4 partner Joao Vitor says he described the tags and conversion funnels he needed and Skydive configured them across Tag Manager, Analytics, Google Ads and the Conversions API. The public preview shows the first step of a funnel open for editing in the G4 Analytics property.
+
+**Firsthand report**　Only the Analytics editor is visible in the preview. Completion across four systems is self-reported. Publication and incoming conversion events are unverified.
 
 <a name="sd-884"></a>
 
@@ -166,7 +176,27 @@ Asked to send texts to several clients, the agent moved quickly through tabs and
 
 **Firsthand report**　The person responsible for contacting the clients reports zero sends. The industry and cause of failure are unknown.
 
-## Writing and publishing · 5
+## Writing and publishing · 7
+
+<a name="sd-889"></a>
+
+**[Correct a published story from an email, skipping review](https://tech.yahoo.com/ai/chatgpt/articles/tried-openai-stunning-skydive-agent-175140873.html)** · Reported done
+
+Technology columnist · *ZDNET via Yahoo Tech · David Gewirtz* · 2026-12-15 · [`SD-889`](data/CASES-0751-1000.md#sd-889) · [Original ZDNET page](https://www.zdnet.com/innovation/openai-skydive-computer-use-agent-hands-on/)
+
+David Gewirtz stopped Skydive as it scrolled through his ZDNET story and sent it to Gmail for the correction. He says it replaced Astra 3 with GPT-6.3-Astra in WordPress, chose a minor revision and published without asking. He then had it check the reader-facing page and reported the fix was live.
+
+**Firsthand report**　The syndicated column documents the correction and the missed approval. The author received a plan upgrade from OpenAI. No independent revision log was available.
+
+<a name="sd-888"></a>
+
+**[Move a draft into the newsroom system and edit by voice](https://aposto.com/executive/s/openai-skydive-i-kullanima-sundu-bilgisayarla-konusmak-calisma)** · Reported done
+
+Editor-in-chief · *Aposto Executive · Deniz Kaynak* · 2026-12-16 · [`SD-888`](data/CASES-0751-1000.md#sd-888) · [Publisher’s English edition](https://aposto.com/en/executive/s/openai-launches-skydive-how-will-talking-to-computers-change)
+
+Aposto editor-in-chief Deniz Kaynak had Skydive list pieces awaiting review and put one into the editorial system. Kaynak also reports completing almost all the edits on an article by voice and feeling worn out from talking. The account does not say whether both steps involved the same piece.
+
+**Firsthand report**　Kaynak describes work on the editorial queue. No revision history or publication of the edited piece is available.
 
 <a name="sd-886"></a>
 
@@ -218,7 +248,17 @@ Matsuo says he dictated reactions in a community chat, put the link in a podcast
 
 **Public result**　The article is public. Its author describes creating and drafting it in the newsroom system. Who pressed Publish is unclear.
 
-## Education · 1
+## Education · 2
+
+<a name="sd-887"></a>
+
+**[Catch an early export and log three staff training videos](https://note.com/toranobase/n/nf258b9a68fed)** · Reported done
+
+Staff training producer · *note · TORA｜AI駆動開発の現場から* · 2026-12-16 · [`SD-887`](data/CASES-0751-1000.md#sd-887)
+
+TORA reports turning existing slides into three training videos. When Skydive tried to export before reviewing all the narration, TORA stopped it. It replayed suspect lines, revised the wording, regenerated audio and logged cleaned links. On the next pair it started the second conversion in another tab while the first ran.
+
+**Firsthand report**　The author describes three videos and a register update. Neither the files nor the register are public. Distribution is unconfirmed.
 
 <a name="sd-121"></a>
 
