@@ -207,10 +207,33 @@ test("one LinkedIn recording can show real work and a sample task without mergin
   assert.ok(data.guides[demo.id].steps.every(([t]) => t >= demo.start));
 });
 
+test("a shared post labels both tasks but searches and counts the recording only once", () => {
+  const selection = {q: "7538438479849050112", track: "demo", view: "videos"};
+  const all = search(selection);
+  assert.equal(all.cards.length, 1);
+  assert.deepEqual(ids(all.rows), ["SD-1015", "SD-1016"]);
+  const [paddle] = search({...selection, category: "shopping"}).rows;
+  assert.equal(paddle.start, 62);
+  assert.equal(paddle.watch, paddle.source.url);
+  assert.ok(data.guides[paddle.id].steps.some(([second]) => second === 76));
+});
+
+test("Xiaohongshu notes can be found by their original titles without session parameters", () => {
+  const notes = data.cases.filter(row => row.searchTitle);
+  assert.ok(notes.some(row => row.id === "SD-1020"));
+  for (const note of notes) {
+    const url = new URL(note.reference[2]);
+    assert.equal(note.source.platform, "Xiaohongshu");
+    assert.equal(url.searchParams.get("keyword"), note.searchTitle);
+    assert.ok([...url.searchParams.keys()].every(k => ["source", "keyword"].includes(k)));
+    assert.ok(ids(search({view: "cases", q: note.searchTitle}).rows).includes(note.id));
+  }
+});
+
 test("all website links in both languages open existing selections", () => {
   for (const lang of ["en", "zh"]) {
     const suffix = lang === "zh" ? ".zh-CN.md" : ".md";
-    for (const stem of ["README", "VIDEOS", "APPS", "CONTRIBUTING"]) {
+    for (const stem of ["README", "VIDEOS", "APPS", "CONTRIBUTING", "FIELDWORK"]) {
       const markdown = readFileSync(join(__dirname, "..", stem + suffix), "utf8");
       const targets = markdown.match(/https:\/\/wanli-lee\.github\.io\/awesome-skydive\/\?[^)\s]+/g);
       assert.ok(targets, stem + suffix);

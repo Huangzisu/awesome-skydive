@@ -121,6 +121,22 @@
       [204, "Page ready to preview", "网页可预览"]
     ]
   },
+  "SD-1015": {
+    "title": ["Weather research in Notes", "把天气预报存进备忘录"],
+    "steps": [
+      [16, "Singapore weather", "新加坡天气"],
+      [46, "Forecast note appears", "新建天气预报笔记"],
+      [55, "Daily entries", "逐日预报"]
+    ]
+  },
+  "SD-1016": {
+    "title": ["Shopping for a paddle", "改预算挑匹克球拍"],
+    "steps": [
+      [62, "Paddle search", "搜索球拍"],
+      [76, "Sim reports changing his budget", "作者说此时改了预算"],
+      [123, "Gift research note", "送礼调研笔记"]
+    ]
+  },
   "SD-1022": {
     "title": ["Salesforce test email", "Salesforce 测试邮件"],
     "steps": [

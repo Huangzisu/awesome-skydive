@@ -32,7 +32,7 @@ const Library = (() => {
       const source = row.source.platform;
       sources.set(source, 1 + (sources.get(source) || 0));
       platforms.set(row.id, video?.platform || "post");
-      const search = [row.id, row.apps, row.source.platform, row.source.credit, row.source.url,
+      const search = [row.id, row.apps, row.source.platform, row.source.credit, row.source.url, row.searchTitle,
         row.category, row.topic, ...row.tags, ...row.tags.flatMap(t => aliases.get(t) || []),
         group.en, group.zh, category.en, category.zh, ...category.topics[row.topic],
         row.en.title, row.zh.title, row.en.summary, row.zh.summary,

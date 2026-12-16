@@ -407,6 +407,8 @@
         ${evidence(row, true)}
         <div class="tags">${row.tags.map(tag => `<button data-use-app="${txt(tag)}">${txt(tag)} ${icon("arrow")}</button>`).join("")}</div>
         <div class="case-actions">${action}${source}${ref}</div>
+        ${row.searchTitle ? `<p class="muted source-hint">${t("If the link fails, sign in to Xiaohongshu and search for", "若原帖打不开，可登录小红书后搜索")}
+          <bdi>${txt(row.searchTitle)}</bdi></p>` : ""}
         ${chapters}
         <a class="correction" ${sourceLink(repo + "/issues/new?template=correction.yml&case=" + row.id)}>
           ${t("Suggest a correction or report a broken link", "反馈勘误或失效链接")} ↗</a>

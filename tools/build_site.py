@@ -65,6 +65,9 @@ def data():
             catalog.require(code in chapters, f"Field review needs footage for {code}")
         if code in render.FOLLOWUPS:
             item["reference"] = render.FOLLOWUPS[code]
+            title = render.search_title(item["reference"][2])
+            if title:
+                item["searchTitle"] = title
         if code == "SD-113":
             # Related footage of another event, not the source of this press report.
             item["replay"] = render.launch_replay(records, videos)

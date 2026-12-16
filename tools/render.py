@@ -762,7 +762,26 @@ def original(r, records, videos, cn):
 
 def related_link(code, cn):
     item = FOLLOWUPS.get(code)
-    return f" · [{item[int(cn)]}]({item[2]})" if item else ""
+    if not item:
+        return ""
+    title = search_title(item[2])
+    label = item[int(cn)]
+    if title:
+        label = (f"原帖打不开时，可登录后搜「{md(title)}」" if cn else
+                 f"If the link fails, sign in and search for “{md(title)}”")
+    return f" · [{label}]({item[2]})"
+
+
+def search_title(url):
+    """Keep the exact title usable when a Xiaohongshu link requires a signed-in browser."""
+    parsed = urlparse(url)
+    if parsed.hostname == "www.xiaohongshu.com" and parsed.path == "/search_result":
+        params = parse_qs(parsed.query, keep_blank_values=True)
+        require(set(params) <= {"keyword", "source"} and len(params.get("keyword", [])) == 1, url)
+        title = params["keyword"][0]
+        require(catalog.plain(title), "Use a plain note title")
+        return title
+    return ""
 
 
 def case_notes(records, videos, cn):
@@ -1221,8 +1240,8 @@ def video_index(records, videos, cn, reading):
           f"[🤖 跨平台机器人演示 · {len(robots)}](#robotics) · [实时互动](#realtime) · [查图与审查](#find-and-check)"),
         "",
         p(
-            "YouTube and Bilibili links include chapter times where available. X links open the post. Use the clip number and seek manually. Durations cover the recording or the linked part of a series. Case IDs open the notes.",
-            "YouTube 和 B 站链接有章节时可直达对应操作。X 链接打开原帖，请按片段序号和时间定位。时长为整段原片或所链接分集的长度。点案例编号可读实测结果。",
+            "YouTube and Bilibili links include chapter times where available. For X and embedded videos, open the original post and seek to the listed time. Durations cover the recording or the linked part of a series. Case IDs open the notes.",
+            "YouTube 和 B 站链接有章节时可直达对应操作。X 和文内录屏请打开原帖，按标注时间手动定位。时长为整段原片或所链接分集的长度。点案例编号可读实测结果。",
         ),
         "",
     ]

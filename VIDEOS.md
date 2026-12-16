@@ -6,7 +6,7 @@
 
 [🤖 Robotics across platforms · 36](#robotics) · [Timing](#realtime) · [Visual review](#find-and-check)
 
-YouTube and Bilibili links include chapter times where available. X links open the post. Use the clip number and seek manually. Durations cover the recording or the linked part of a series. Case IDs open the notes.
+YouTube and Bilibili links include chapter times where available. For X and embedded videos, open the original post and seek to the listed time. Durations cover the recording or the linked part of a series. Case IDs open the notes.
 
 <a name="topics"></a>
 
