@@ -26,7 +26,8 @@
         "Preview",
         "Stampin",
         "Topaz Gigapixel",
-        "ウェブポ"
+        "ウェブポ",
+        "Pixelmator"
       ]
     ],
     "video": [
@@ -75,7 +76,12 @@
         "Guitoro",
         "Spotify",
         "Suno",
-        "Virtual piano"
+        "Virtual piano",
+        "FLEX",
+        "REAPER",
+        "Super8",
+        "Virtual Piano",
+        "YouTube Music"
       ]
     ],
     "work": [
@@ -109,7 +115,9 @@
         "PayPal",
         "freee",
         "Google Ads",
-        "TKC"
+        "TKC",
+        "Skool",
+        "Internal expense tools"
       ]
     ],
     "messages": [
@@ -140,7 +148,8 @@
         "FaceTime",
         "LINE",
         "Typefully",
-        "Zoom"
+        "Zoom",
+        "Xiaohongshu"
       ]
     ],
     "lookup": [
@@ -183,7 +192,10 @@
         "Wikipedia",
         "ふれんず BtoB",
         "e-Gov",
-        "USCardForum"
+        "USCardForum",
+        "The Daily AI Show archive",
+        "Chunkbase",
+        "X Pro"
       ]
     ],
     "coding": [
@@ -216,7 +228,9 @@
         "AgentMsgr",
         "Grok Bot",
         "Muse",
-        "Duet"
+        "Duet",
+        "freefall",
+        "Sparkle"
       ]
     ],
     "machines": [
@@ -243,7 +257,22 @@
         "Unitree G1",
         "Procore Drawings",
         "Takeoff Desk",
-        "Dots"
+        "Dots",
+        "OpenArmX",
+        "MuJoCo",
+        "Skydive-Humanoid",
+        "GraspDock",
+        "Pickup test simulator",
+        "BiGym 2.0",
+        "PyRUA",
+        "RUA Axis",
+        "SO-101",
+        "Dual-Arm Dexterous Piano Robot",
+        "RUA SIM",
+        "Wheeled quadruped",
+        "SkyRUA",
+        "Isaac Sim",
+        "Drone app"
       ]
     ],
     "assist": [
@@ -296,7 +325,8 @@
         "DisplayLink",
         "Sill",
         "iPhone Duo",
-        "Automator"
+        "Automator",
+        "Bluetooth keyboard"
       ]
     ],
     "play": [
@@ -354,7 +384,13 @@
         "TypeRacer",
         "Wuthering Waves",
         "Zenless Zone Zero",
-        "Tiny City"
+        "Tiny City",
+        "Agent Number One",
+        "Lumine 2",
+        "Genshin Impact",
+        "The Password Game",
+        "4399",
+        "Gold Miner"
       ]
     ]
   },

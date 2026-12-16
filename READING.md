@@ -2,7 +2,7 @@
 
 [Occupations](OCCUPATIONS.md) · [Industries](INDUSTRIES.md) · [← All cases](README.md) · [Browse by app](APPS.md) · [Videos](VIDEOS.md) · [简体中文](READING.zh-CN.md)
 
-**26 English sources.** Each link describes what to look for. Several writers attended the same briefing. Analysis and untested tutorials are excluded from the case count.
+**27 English sources.** Each link describes what to look for. Several writers attended the same briefing. Analysis and untested tutorials are excluded from the case count.
 
 [Firsthand accounts and press demos](#field) / [How the interaction changes](#analysis) / [Build notes and walkthroughs](#practice)
 
@@ -31,6 +31,8 @@
 **[A file review in WhatsApp, then a FaceTime call](https://www.learnwithmeai.com/p/skydive-and-claude-i-worked-on-a)** · Gencay · LearnAIWithMe<br>The public opening of this subscriber post covers two PDFs, a mid-task request for a reply and a way to hear responses on a phone through Live Speech.
 
 **[Two voice assistants on two computers](https://prettycreativecompany.substack.com/p/chatgpt-now-drives-your-computer)** · Shane · Pretty Creative Company<br>A 40-second desk recording. Watch for the request for a link as the camera pans between the computers. It never shows the missing file turning up.
+
+**[What happens when the post scrolls away?](https://finance.yahoo.com/technology/article/openai-goes-big-on-voice-controlled-ai-with-skydive-app-195018085.html)** · Daniel Howley · Yahoo Finance<br>Howley describes finding the missing article, retouching a portrait, replying to a meeting request and filling out expenses in an internal tool.
 
 <a name="analysis"></a>
 

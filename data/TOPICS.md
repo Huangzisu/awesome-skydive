@@ -33,6 +33,7 @@ Control a physical or simulated robot. Record the environment, demonstrated acti
 | `grasp` | Grasp and move | 抓取与搬运 |
 | `sorting` | Sort, stack and pack | 分拣、堆叠与装箱 |
 | `manipulation` | Tools and mechanisms | 工具与机构操作 |
+| `mobility` | Driving and flight | 行驶与飞行 |
 
 ## On-screen guidance · 指点与教学
 

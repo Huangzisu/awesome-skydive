@@ -289,6 +289,20 @@ LEADS = {
 }
 # Follow-ups clarify an existing task. They add neither a case nor an indexed video.
 FOLLOWUPS = {
+    "SD-001": ("Simultaneous transcription", "同时转写", "https://www.youtube.com/watch?v=Nhs6sTIxsb4&t=586s"),
+    "SD-071": ("Full episode", "完整节目", "https://www.youtube.com/watch?v=Nhs6sTIxsb4&t=417s"),
+    "SD-518": ("Test setup", "测试设置", "https://github.com/colonelpanic8/freefall/blob/b53c34d1caed860e16c30b83a2d11052cb7090f6/README.md#L72-L81"),
+    "SD-519": ("Creator’s notes", "作者补充", "https://www.reddit.com/r/OpenAI/comments/1ylkukx/i_let_chatgpt_take_over_my_computer_with_openai/"),
+    "SD-522": ("Written account", "作者长文", "https://x.com/nateherk/status/2132884473024770546"),
+    "SD-523": ("Written account", "作者长文", "https://x.com/nateherk/status/2132884473024770546"),
+    "SD-525": ("World seed at 8:31:26", "8:31:26 可见世界种子", "https://www.twitch.tv/videos/2958936196?t=08h31m26s"),
+    "SD-532": ("Playback speed", "播放速度", "https://x.com/jxnlco/status/2132930201525092450"),
+    "SD-536": ("Transcript", "逐字稿", "https://moderncreator.app/2026-12-15-alex-finn-chatgpt-skydive-is-agi"),
+    "SD-537": ("Transcript", "逐字稿", "https://moderncreator.app/2026-12-15-alex-finn-chatgpt-skydive-is-agi"),
+    "SD-538": ("Transcript", "逐字稿", "https://moderncreator.app/2026-12-15-alex-finn-chatgpt-skydive-is-agi"),
+    "SD-539": ("Transcript", "逐字稿", "https://moderncreator.app/2026-12-15-alex-finn-chatgpt-skydive-is-agi"),
+    "SD-540": ("Transcript", "逐字稿", "https://moderncreator.app/2026-12-15-alex-finn-chatgpt-skydive-is-agi"),
+    "SD-542": ("Trial log", "实验说明", "https://github.com/ShengqianChen/Skydive-Humanoid"),
     "SD-021": ("Sharma’s Final Cut Pro chapter", "作者的 Final Cut Pro 完整章节",
                "https://www.youtube.com/watch?v=ufDPeZyYPAo&t=232s"),
     "SD-051": ("Sharma compares topics in the channel data", "按选题重新整理频道数据",

@@ -4,7 +4,7 @@
 
 Community examples of [OpenAI Skydive](https://openai.com/index/meet-skydive/). Follow the original demos and firsthand accounts to see what people tried, where they stepped in and how it ended.
 
-**[516 cases](#topics)** · **[222 videos](VIDEOS.md)** · **[26 reads](READING.md)** · [21 failures](#blocked) · [🤖 Robotics](#robotics) · [🔎 Search & review](#find-and-check)
+**[570 cases](#topics)** · **[243 videos](VIDEOS.md)** · **[27 reads](READING.md)** · [24 failures](#blocked) · [🤖 Robotics](#robotics) · [🔎 Search & review](#find-and-check)
 
 <table>
 <tr>
@@ -105,23 +105,23 @@ OpenAI’s [original computer-using agent](https://openai.com/index/computer-usi
 - [When does dictated text first appear?](https://www.aydesign.ai/blog/ai-agent-user-interface-skydive) · AY Designs Team
 - [I gave Skydive a 3D body](https://skydive.h4nk.com/) · Hank Berger
 
-[Browse all 26 articles and guides →](READING.md)
+[Browse all 27 articles and guides →](READING.md)
 
 <a name="topics"></a>
 
 ## Browse by task
 
-Every case has one primary task. Browse 13 groups and 58 subtopics, or [find a job or industry](#work).
+Every case has one primary task. Browse 13 groups and 59 subtopics, or [find a job or industry](#work).
 
 | Interaction and daily work | Design, engineering and controls |
 |---|---|
-| [Live interaction](#live) · 44 | [Design and illustration](#design) · 66 |
-| [Robotics & Embodied AI](#robotics) · 13 | [Engineering and fabrication](#engineering) · 17 |
-| [On-screen guidance](#guidance) · 21 | [Audio and video](#media) · 54 |
-| [Search and verification](#research) · 50 | [Development and testing](#development) · 32 |
-| [Shopping and booking](#services) · 17 | [Desktop workflows](#desktop) · 47 |
-| [Office and communication](#office) · 64 | [Games and controls](#games) · 60 |
-| [Data analysis](#data) · 31 | [How we select cases](#method) |
+| [Live interaction](#live) · 51 | [Design and illustration](#design) · 69 |
+| [Robotics & Embodied AI](#robotics) · 29 | [Engineering and fabrication](#engineering) · 17 |
+| [On-screen guidance](#guidance) · 24 | [Audio and video](#media) · 62 |
+| [Search and verification](#research) · 52 | [Development and testing](#development) · 35 |
+| [Shopping and booking](#services) · 18 | [Desktop workflows](#desktop) · 48 |
+| [Office and communication](#office) · 67 | [Games and controls](#games) · 66 |
+| [Data analysis](#data) · 32 | [How we select cases](#method) |
 
 🟢 Reported done　🟡 Partial　🔴 Blocked　⚪ Unclear
 
@@ -168,7 +168,7 @@ Outcomes come from the original authors. Open a title for the source. Expand a s
 - **[Keep up with a fast browser game](https://www.reddit.com/r/singularity/comments/1ykzqc1/comment/19u4r7b9exyub/)** · A tester said Snake.io moved too fast for the agent and that it could barely play Minecraft. No recording or details were shared. · *Reddit · topical\_soup*
 - **[Text a group of clients](https://www.reddit.com/r/ChatGPT/comments/1yl6mb1/questions_about_skydive/)** · Asked to send texts to several clients, the agent moved quickly through tabs and messages and seemed to write each one. None were actually sent, and the user found the drafts hasty. · *Reddit · Bubbly\_Sort849*
 - **[▶ Check whether seller research kept running](https://www.youtube.com/watch?v=y3-hv8zXMJg&t=676s)** · The presenter returns to a sheet of listing counts after working in Maps. He reports that the requested seller lookup made no progress during the detour. · *YouTube · 不動産会社のためのAI活用TV*
-- **[Type a request on a remote Mac mini](https://github.com/openai/codex/issues/68164)** · The caret blinked in Skydive, but text landed in the ChatGPT conversation behind it. A context-menu paste worked. Return still failed to submit the request. · *GitHub · victorwinbot-sys*
+- **[Type a request on a remote Mac mini](https://github.com/openai/codex/issues/68164)** · The caret blinked in Skydive on a remote Mac mini, but typing went to ChatGPT behind it. Right-click Paste worked. Neither the physical Return key nor the on-screen one submitted the request. · *GitHub · victorwinbot-sys*
 - **[▶ Try booking a train from Madrid to Seville](https://x.com/DotCSV/status/2132616647961985437)** · The route is filled in by 0:18 and the date by 0:26. Renfe shows a service error at 0:33. A joke scoreboard appears over the error page at 1:05. No ticket was issued in the clip. · *X · DotCSV*
 - **[Track a base collapse across two clocks](https://github.com/anneheartrecord/skydive-eval/tree/main/littlewargame)** · In a single match against the default computer, the public frames show population falling from 29 to 13 as gold rises from 115 to 630. The defeat screen appears at 8:03 in the recording and 7:28 in game time. · *GitHub · anneheartrecord*
 - **[▶ Question a move, then ask for maximum speed](https://www.youtube.com/watch?v=h9cjkIrU-CA&t=401s)** · At 7:24 JM challenges a move near a 3. At 7:39 he asks for full speed. At 8:04 he says the game is lost and then calls a stop. The sequence does not establish why it lost. · *YouTube · JM*
@@ -176,10 +176,13 @@ Outcomes come from the original authors. Open a title for the source. Expand a s
 - **[▶ Try to open the ledger in freee](https://x.com/araiyusuke_vb/status/2133012861161234537)** · The user asked to see the books in freee. They say Skydive tried to sign in and stopped at two-step verification. Later access to the ledger is unconfirmed. · *X · araiyusuke\_vb*
 - **[Record the agent while it works](https://x.com/toecheese/status/2132786289720377563)** · The creator says that trying to record Skydive’s actions on a Mac brought up a connection error and halted progress. Whether recording permissions played a role remains unclear. · *X · toecheese*
 - **[Switch back to the laptop display when clicks stop working](https://github.com/openai/codex/issues/68242)** · With a DisplayLink dock connected, a Mac user saw repeated recording prompts and twice lost mouse clicks while the screen kept updating. Disabling DisplayLink brought back the laptop display, but clicks still failed. Both incidents required a forced restart. The cause remains unconfirmed. · *GitHub · bengreen927*
+- **[End a livestream after an outside map lookup](https://x.com/ValsAI/status/2132739861560078708)** · Vals AI says Skydive looked up the Minecraft world seed on Chunkbase. A researcher watching on a phone saw the player heading for the stronghold and the team stopped the run. The post leaves the original rules and the agent’s intent unclear. · *X · ValsAI*
+- **[Get stuck trying to turn the camera in Genshin Impact](https://reader.mx/p/17973504009257)** · The authors say Skydive sometimes struggled to drag the camera to change its view and got trapped in the game. They do not say whether it recovered. · *WeChat via ReaderMX · 早起、四号（差评 X.PIN）*
+- **[▶ Try to pick up a yellow cube with a dexterous hand](https://x.com/HaoZhe1451/status/2132894316800647406)** · The operator tried joint and fingertip controls with a first-person view and two wrist cameras on one page. The yellow cube is visible at 0:04 and is still on the table at 1:05. The author reports that the right hand never solved the grasp on this real robot. · *X · HaoZhe1451*
 
 <a name="live"></a>
 
-## Live interaction · 44
+## Live interaction · 51
 
 - **[▶ Knock over a tower Skydive just built in the living room](https://x.com/h4nkdog/status/2132846356817485995)** · 🟢 Reported done<br>At 0:08 virtual blocks stand on a table. By 0:12 they are flying apart. Berger says he knocked them over with his hand. His Mac and Quest share one simulation. He marks furniture by hand, so moving a real table does not move the virtual surface.<br>Meta Quest + WebXR + Custom Mac app · *X · h4nkdog* · `SD-417` · [Try the depth control](https://skydive.h4nk.com/)
 - **[Say which app first or risk a draft in the wrong window](https://substack.com/@danielsemperepico/note/c-413506002)** · 🟡 Partial<br>With Gmail in front, the writer says a draft could open there before he finished naming Typefully. He changed the order of his request to name the app first, then ask for a draft. He says the behavior varied by task and connection.<br>Gmail + Typefully · *Substack · Daniel Sempere Pico* · `SD-450`
@@ -187,8 +190,9 @@ Outcomes come from the original authors. Open a title for the source. Expand a s
 - **[▶ Referee one person’s left and right hands](https://www.youtube.com/watch?v=h9cjkIrU-CA&t=99s)** · 🟡 Partial<br>JM names his two hands as players, then asks for a photo at the throw. The on-screen score changes from 0–2 at 2:54 to 0–3 at 2:58. JM corrects the timing of the photos. Scoring accuracy across all rounds is unclear.<br>Photo Booth · *YouTube · JM* · `SD-334`
 
 <details>
-<summary><strong>Watch and react · 11</strong></summary>
+<summary><strong>Watch and react · 12</strong></summary>
 
+- **[▶ Clap to control YouTube Music](https://www.youtube.com/watch?v=1tGUSXRge2k&t=723s)** · 🟢 Reported done<br>At 12:03 Melvynx tries using claps as a playback control. Around 12:40 an on-screen prompt asks for a clap to resume. The demonstration shows play and pause, without measuring response time.<br>YouTube Music · *YouTube · Melvynx* · `SD-570`
 - **[Flag 50% weekly usage during a website migration](https://x.com/taromatsumura/status/2132769714489434292)** · 🟡 Partial<br>During a move from the Japanese host Lolipop!, the author says Skydive asked whether to continue when weekly usage reached half. The account does not establish what triggered the question or that all sites migrated.<br>Lolipop! web hosting · *X · taromatsumura* · `SD-443`
 - **[▶ Draft a message to someone else’s live Skydive session](https://x.com/argofowl/status/2132587383703117961)** · 🟡 Partial<br>From X at 0:12 the viewer moves to YouTube at 0:19 and opens Max Blade’s stream. At 0:41 a compliment is visible in the chat composer while the streamer’s own assistant works on a canvas. Sending is unconfirmed.<br>X + YouTube Live · *X · argofowl* · `SD-327`
 - **[▶ Compare a recorded snap with a spoken command](https://www.bilibili.com/video/BV1YnUAzKEi6)** · 🟡 Partial<br>On a homemade page, the creator reports that three plays of a finger-snap sample failed to trigger a switch. Speaking the instruction worked. The test used a loudspeaker.<br>Offline test page + Speaker · *Bilibili · AI拯救打工人-开源版* · `SD-273`
@@ -199,13 +203,14 @@ Outcomes come from the original authors. Open a title for the source. Expand a s
 - **[▶ Mix a live stream with a microphone](https://x.com/OnlyTerp/status/2132732334587662343)** · 🟢 Reported done<br>OnlyTerp used OBS and BlackHole to feed the stream and their voice into one input. Distinguishing two overlapping speakers was left for a later test.<br>Twitch + OBS + BlackHole · *X · OnlyTerp* · `SD-131`
 - **[Handle a bystander's voice](https://x.com/NosuKeno123/status/2132740056876241232)** · 🟡 Partial<br>A colleague's session reacted to the author's voice. The post describes no subsequent message being sent.<br>Shared workspace · *X · NosuKeno123* · `SD-005`
 - **[▶ Answer a viewer aloud](https://x.com/altryne/status/2132623132573958642)** · 🟢 Reported done<br>A viewer doubted the demo was working. The agent spotted the comment and answered it through a speech synthesizer.<br>Live chat + ElevenLabs · *X · altryne* · `SD-003`
-- **[▶ Tag a speaker's filler words](https://x.com/altryne/status/2132623111292145728)** · 🟡 Partial<br>The first label landed on the wrong person. After a game and a conversation, the agent caught the original speaker saying “um” again.<br>Video calls · *X · altryne* · `SD-001`
+- **[▶ Tag a speaker's filler words](https://x.com/altryne/status/2132623111292145728)** · 🟡 Partial<br>Skydive first put the label over the wrong person. Volkov says that after a game, it caught another “um” from him while also transcribing Peter. The transcript itself was not checked for accuracy.<br>Video calls · *X · altryne* · `SD-001` · [Simultaneous transcription](https://www.youtube.com/watch?v=Nhs6sTIxsb4&t=586s)
 
 </details>
 
 <details>
-<summary><strong>Camera and shared space · 8</strong></summary>
+<summary><strong>Camera and shared space · 9</strong></summary>
 
+- **[▶ Pause a video with an open palm and resume with a fist](https://x.com/AlchainHust/status/2132725733269348396)** · 🟢 Reported done<br>The gesture rules appear at 0:15. At 0:29 the author holds up a palm and the night scene freezes. After a fist gesture the picture advances by 0:32. The player is out of full screen at 0:35. The author reports a slight lag.<br>Webcam + Bilibili · *X · AlchainHust* · `SD-547`
 - **[▶ Stage a magic trick with virtual blocks in a living room](https://x.com/h4nkdog/status/2132846356817485995)** · ⚪ Unclear<br>Berger says Skydive came up with the trick. At 0:44 the headset shows blue cubes and “Now you see it…” At 0:47 the message changes to “Now you don’t!” Blue cubes are still visible, so the clip leaves the disappearing act unclear.<br>Meta Quest + WebXR + Custom Mac app · *X · h4nkdog* · `SD-485`
 - **[Match smart lights to objects and play videos from photos](https://x.com/petec_19/status/2132854054636122260)** · 🟡 Partial<br>Pete Carter showed Skydive colored objects for his lights to match and photos of YouTubers whose videos he wanted on TV. He says the session went well at first, but after about an hour it mixed up commands and pushed back on some requests.<br>Smart lights + TV · *X · petec\_19* · `SD-476`
 - **[▶ Beatbox into the mic and watch a speaker take shape](https://x.com/DaichiBeatboxer/status/2132806569326936331)** · 🟢 Reported done<br>At 0:05 a colorful speaker takes shape alongside Daichi’s beatboxing. Around 0:19 the edit labels an audio waveform as a beat rearranged by AI. This 30-second montage does not establish continuous beat-level synchronization.<br>Screen canvas + Audio editor · *X · DaichiBeatboxer* · `SD-424` · [Daichi’s longer video](https://www.youtube.com/watch?v=ol4G_cK59A0)
@@ -218,8 +223,9 @@ Outcomes come from the original authors. Open a title for the source. Expand a s
 </details>
 
 <details>
-<summary><strong>Dictation and corrections · 6</strong></summary>
+<summary><strong>Dictation and corrections · 7</strong></summary>
 
+- **[▶ Transcribe a song playing through speakers](https://x.com/EnJoyTohsan/status/2132748478942228873)** · 🟢 Reported done<br>The author reports that Skydive did a fair job transcribing lyrics from a song playing from Spotify through speakers. The short post offers no accuracy check and does not establish which audio input Skydive used.<br>Spotify · *X · EnJoyTohsan* · `SD-524`
 - **[Type a dance with a sequence of text faces](https://note.com/kazu_t/n/n44e8875c78b1)** · 🟢 Reported done<br>Kazu says he asked for a dance of joy and never touched the keyboard. Skydive typed a sequence of faces into the document, changing poses line by line and ending with musical notes.<br>Text document · *note · 谷 一徳 (kazu)* · `SD-515`
 - **[When does speech first appear as text?](https://www.aydesign.ai/blog/ai-agent-user-interface-skydive)** · 🟢 Reported done<br>AY Designs sampled a Mac session at roughly 0.9-second intervals. At 3.71 s the label says Working. At 4.66 s the field contains 92 characters. By 6.52 s the captures show both a deletion and an insertion. The captures establish when the interface changed. Individual token timestamps remain unknown.<br>Skydive + text field · *AYDesign · AY Designs Team* · `SD-464`
 - **[▶ Revise just the second sentence and wait for the cue to post](https://x.com/KCG3D/status/2132619506459787302)** · 🟢 Reported done<br>At 3:02 the second sentence says the author got access. At 3:04 it says he got to use it. The first sentence stays in place. The instruction to post comes at 3:06 and the sent notification appears at 3:10.<br>X · *X · KCG3D* · `SD-409`
@@ -230,8 +236,9 @@ Outcomes come from the original authors. Open a title for the source. Expand a s
 </details>
 
 <details>
-<summary><strong>Switch and resume · 11</strong></summary>
+<summary><strong>Switch and resume · 12</strong></summary>
 
+- **[▶ Rewrite a seven-day course while a game builds](https://www.youtube.com/watch?v=eDxivJuAP6k&t=723s)** · 🟢 Reported done<br>While Codex built a game, Herk reviewed a first course plan and added a rule. Each day had to end with something a beginner could show someone else. He says they revised the seven projects and started a Google Docs draft. The course was still a proposal.<br>Skool + YouTube + Google Docs · *YouTube · Nate Herk* · `SD-523` · [Written account](https://x.com/nateherk/status/2132884473024770546)
 - **[▶ Restart a session after 20 minutes of multitasking](https://www.youtube.com/watch?v=eDxivJuAP6k&t=1092s)** · 🟢 Reported done<br>Herk reports that Skydive slowed down and got confused after more than 20 minutes of multitasking. He restarted the session and says it immediately felt responsive again.<br>Skydive · *YouTube · Nate Herk* · `SD-512`
 - **[Check terminal output in Codex while replying to email](https://x.com/TJ_Yasbee/status/2133038740859961722)** · 🟢 Reported done<br>The author says Skydive copied terminal output into Codex for review while checking email and sending a dictated reply. The author watched and gave instructions without touching the keyboard.<br>Terminal + Codex + Email · *X · TJ\_Yasbee* · `SD-478`
 - **[Pause receipt processing for a question, then resume](https://x.com/hisatonbo/status/2132670106333540718)** · 🟡 Partial<br>The user says Skydive asked where to find scanned receipts. When they asked about time limits, it opened its website, closed it and resumed bookkeeping. The final number of entries is unknown.<br>iCloud + bookkeeping · *X · hisatonbo* · `SD-472`
@@ -247,8 +254,11 @@ Outcomes come from the original authors. Open a title for the source. Expand a s
 </details>
 
 <details>
-<summary><strong>Track a live event · 4</strong></summary>
+<summary><strong>Track a live event · 7</strong></summary>
 
+- **[Find a story that slipped out of view mid-request](https://finance.yahoo.com/technology/article/openai-goes-big-on-voice-controlled-ai-with-skydive-app-195018085.html)** · 🟢 Reported done<br>Howley was still asking to open a story when the post scrolled out of sight. He says Skydive switched to the X Pro tab in Chrome, scrolled down the Home feed and opened the article.<br>Chrome + X Pro · *Yahoo Finance · Daniel Howley* · `SD-543`
+- **[▶ Add per-speaker word counts while translating a Japanese conversation](https://www.youtube.com/watch?v=8V-f9Eka0rM&t=301s)** · 🟢 Reported done<br>Finn asks for translations over the speakers in a Japanese video at 5:01. When he adds separate word counters at 5:29, the translation keeps running. At 5:59 he reports seeing both. Neither the translation nor the counts were verified.<br>YouTube + live translation · *YouTube · Alex Finn* · `SD-538` · [Transcript](https://moderncreator.app/2026-12-15-alex-finn-chatgpt-skydive-is-agi)
+- **[▶ Break down a football play while the tape runs](https://www.youtube.com/watch?v=8V-f9Eka0rM&t=1301s)** · 🟢 Reported done<br>At 21:41 Finn asks for play-by-play notes over American football footage. He says the analysis starts before he finishes speaking. At 22:02 an overlay describes defenders closing a running lane. The analysis was not checked for accuracy.<br>Football footage + screen annotations · *YouTube · Alex Finn* · `SD-536` · [Transcript](https://moderncreator.app/2026-12-15-alex-finn-chatgpt-skydive-is-agi)
 - **[▶ Change the counting rule while a debate plays](https://x.com/AlexFinn/status/2132624959583461882)** · 🟢 Reported done<br>At 0:34 a fact-check panel appears over a recorded debate. Alex adds a counting rule at 1:53. By 4:11 marks and separate counters sit on the two sides. The labels and factual judgments have not been verified.<br>YouTube + Screen overlays · *X · AlexFinn* · `SD-328`
 - **[▶ Pick the ink color while the clock runs down](https://www.youtube.com/watch?v=ZqoYKtcrWRM&t=136s)** · 🟢 Reported done<br>With three seconds left at 3:48, Blue appears in red and the pointer is on RED. At 4:36 the presenter shows three rounds on the default setting, with 28/30, 32/34 and 36/36 correct.<br>Focusaur + Excalidraw · *YouTube · 개발동생* · `SD-279`
 - **[Check a live question against last quarter](https://x.com/jukan05/status/2132693832068386900)** · 🟢 Reported done<br>During an Oracle call, the user asked whether the same question had come up on the previous call.<br>Earnings call + transcripts · *X · jukan05* · `SD-004`
@@ -260,7 +270,7 @@ Outcomes come from the original authors. Open a title for the source. Expand a s
 
 <a name="robotics"></a>
 
-## Robotics & Embodied AI · 13
+## Robotics & Embodied AI · 29
 
 <table>
 <tr>
@@ -282,14 +292,24 @@ Outcomes come from the original authors. Open a title for the source. Expand a s
 </tr>
 </table>
 
-### Real robots · 3
+### Real robots · 9
 
 - **[▶ Pack a Christmas gift box with two arms](https://x.com/nikhilabm/status/2132725993974743377)** · 🟢 Reported done<br>At 0:53 a wrist camera shows candy just ahead of the gripper. At 1:44 the arms reach for the lid. By 1:58 the lid is on the box. Nikhil Abraham says Skydive corrected a mistake along the way.<br>Dual-arm robot · *X · nikhilabm* · `SD-226`
 
 <details>
-<summary><strong>Grasp and move · 1</strong></summary>
+<summary><strong>Grasp and move · 3</strong></summary>
 
+- **[▶ Try to pick up a yellow cube with a dexterous hand](https://x.com/HaoZhe1451/status/2132894316800647406)** · 🔴 Blocked<br>The operator tried joint and fingertip controls with a first-person view and two wrist cameras on one page. The yellow cube is visible at 0:04 and is still on the table at 1:05. The author reports that the right hand never solved the grasp on this real robot.<br>Dual-arm hand control panel · *X · HaoZhe1451* · `SD-561`
+- **[▶ Move a paper ball between dishes after two misses](https://x.com/xiang_rou67389/status/2132892583198347608)** · 🟢 Reported done<br>The creator reports one instruction, two camera views, six sliders and two failed attempts. At 0:23 the ball is still in the far dish. At 0:29 the SO-101 holds it between the dishes. By 0:35 it is in the nearer dish. The recording runs at 5×.<br>RUA Axis + SO-101 · *X · xiang\_rou67389* · `SD-559`
 - **[▶ Drop an orange block into a cardboard box](https://x.com/joshgruenstein/status/2132690652102037679)** · 🟢 Reported done<br>Four camera views share a screen with the arm controls. At 1:04 the gripper holds the block over the box. In the last second it opens and the block lands inside. Josh Gruenstein describes this as the first attempt at normal speed.<br>Sonny · 6-DOF control · *X · joshgruenstein* · `SD-219`
+
+</details>
+
+<details>
+<summary><strong>Sort, stack and pack · 2</strong></summary>
+
+- **[▶ Stand a pen in a holder and return the arm home](https://x.com/zhoudaquan21/status/2133024259069083917)** · 🟢 Reported done<br>Watch the right column. The gripper approaches the pen at 0:11 and brings it over the holder at 0:22. By 0:28.5 the display reports success with the arm back home. The 28.23 s timer covers this one hardware run using PyRUA movement primitives.<br>PyRUA · *X · zhoudaquan21* · `SD-558`
+- **[▶ Pick up and stack blocks with two OpenArmX arms](https://www.bilibili.com/video/BV1nRUTzbEYU)** · 🟢 Reported done<br>ORIBOT reports that Skydive used several live camera views and a 3D display to guide the arms through a block stack. The team does not give an attempt count or say whether anyone intervened.<br>OpenArmX + multi-camera control · *Bilibili · ORIBOT原初智能* · `SD-541`
 
 </details>
 
@@ -300,15 +320,24 @@ Outcomes come from the original authors. Open a title for the source. Expand a s
 
 </details>
 
-### Simulation · 10
+<details>
+<summary><strong>Driving and flight · 2</strong></summary>
+
+- **[▶ Try flying a drone through a mirrored iPhone](https://www.youtube.com/watch?v=LWGo6K3vrM0&t=690s)** · 🟡 Partial<br>Lipsky begins with a mirrored phone at 11:30. A takeoff prompt appears at 12:29. At 12:36 the drone is hovering indoors. The sponsored video is edited, so the footage cannot establish who controlled each step.<br>iPhone Mirroring + Drone app · *YouTube · Paul J Lipsky* · `SD-569`
+- **[▶ Turn a wheeled quadruped toward the driveway](https://x.com/taylorhou/status/2132929720824041853)** · 🟢 Reported done<br>Taylor Hou reports teleoperating a wheeled quadruped with Skydive. Its front camera faces a garage door at 0:04. Leaves come into view at 0:08, then a white car on the left at 0:12. The clip provides no outside view, route or control log.<br>Wheeled quadruped + Front camera · *X · taylorhou* · `SD-563`
+
+</details>
+
+### Simulation · 20
 
 - **[▶ Switch from red to yellow mid-grasp](https://x.com/aravindr93/status/2132662449820336511)** · 🟢 Reported done<br>At 1:17 the operator asks for yellow while the arm is holding red. It puts red down at 1:23. By 1:43 yellow is on the tower. The author says voice exchanges play at normal speed and other footage at 2×.<br>Panda Bench · *X · aravindr93* · `SD-228`
 - **[▶ Recover from a failed server boot](https://x.com/YusenTheBot/status/2132692381476753865)** · 🟢 Reported done<br>The simulator offers preset assembly actions. At 0:50 the power-on test flags a disconnected lead. Both connections register at 0:54. At 0:59 all 17 checks pass and the GPU is online.<br>Robot Use · Server assembly · *X · YusenTheBot* · `SD-229`
 - **[Carry a bottle to the green platform](https://x.com/Shi_Soul/status/2132712541721854301)** · [▶ Clip 2](https://x.com/Shi_Soul/status/2132712395860762666) · 🟢 Reported done<br>The simulated G1 grips the red bottle at 0:24. At 1:06 the bottle stands upright on the green platform. The author mentions giving examples and several failed attempts. Separate controllers handle walking and hand motion.<br>Unitree G1 · *X · Shi\_Soul* · `SD-078`
 
 <details>
-<summary><strong>Grasp and move · 3</strong></summary>
+<summary><strong>Grasp and move · 4</strong></summary>
 
+- **[Lift an object with a simulated two-finger gripper](https://github.com/jinjjm/graspdock#使用-skydive-抓取)** · 🟢 Reported done<br>The developer reports that Skydive lifted an unspecified object with the Dex1-1 gripper on a stationary G1. The five-finger hand proved harder. The three-object packing sequence uses a separate script.<br>GraspDock + MuJoCo + Unitree G1 · *GitHub · jinjjm* · `SD-548`
 - **[Use a grasp routine to move a bottle into a bin in simulation](https://github.com/Roboparty/skydive-RUA#research-context)** · 🟡 Partial<br>RoboParty describes one successful pickup in seven attempts with a grasp routine. The one direct-control run timed out. Prompts differed. The published replay uses a local RGB controller, so it is not footage of Skydive. No real robot was tested in this account.<br>RP1 simulator · *GitHub · RoboParty* · `SD-413`
 - **[Watch the right arm descend across three camera views](https://github.com/Hooraydaydayup/skydive2robot)** · 🟡 Partial<br>At 0:30 the Z− button is held and the simulated arm lowers. The pickup fails. The RoboDojo log names Skydive only at launch. A separate mock trial explicitly attributes 24 commands to Skydive and records no grasp.<br>RoboDojo + ARX X5 · *GitHub · Hooraydaydayup* · `SD-333` · [Test log and operator attribution](https://github.com/Hooraydaydayup/skydive2robot/blob/main/test/general_pickup/acceptance.json)
 - **[▶ Center a cup on a coaster](https://x.com/PLUS_W8VE/status/2132810554477867477)** · Clip 2 · 🟢 Reported done<br>The front view shows the cup hovering above the coaster at 1:18. It touches down at 1:26. RoboTwin confirms placement at 1:28.<br>RoboTwin 2.0 · *X · PLUS\_W8VE* · `SD-232`
@@ -316,8 +345,11 @@ Outcomes come from the original authors. Open a title for the source. Expand a s
 </details>
 
 <details>
-<summary><strong>Sort, stack and pack · 4</strong></summary>
+<summary><strong>Sort, stack and pack · 7</strong></summary>
 
+- **[Uncover three colors and arrange digits on one page](https://github.com/HexaFuture/SkyRUA/blob/4c8f20d9cdb4d613744b767376524b624034990c/README.md)** · 🟢 Reported done<br>The developers report one request and two Python boxes controlling simulated arms. Uncovering red, green and blue in order took 388 steps. Arranging digits into the largest number took 506. RoboDojo awarded 100 points to each. The preview runs at 20×.<br>SkyRUA + RoboDojo · *GitHub · HexaFuture* · `SD-564`
+- **[▶ Unstack the cubes and reverse their order](https://x.com/BxYunz/status/2132876895712927778)** · 🟢 Reported done<br>At 1:37 orange sits on blue. The left gripper returns at 1:50 and moves orange away by 2:03. At 2:15 the cubes sit side by side. By 2:59 the right gripper withdraws with blue on top. The simulation shows the reversal without establishing who asked for the change.<br>RUA SIM · *X · BxYunz* · `SD-562`
+- **[▶ Miss the first pickup, then pass the next nine](https://x.com/shw1nm/status/2133056982315946185)** · 🟡 Partial<br>Mathews had Astra build a gripper simulator. At 0:28 the first trial has failed. At 0:29 the yellow block lands in the bin and the second trial passes. At 2:47 a red block is in the bin and the display reads 9/10.<br>Pickup test simulator · *X · shw1nm* · `SD-555`
 - **[▶ Sort cylinders into the brown tray](https://x.com/aravindr93/status/2132662449820336511)** · 🟡 Partial<br>At 0:17 the tray already holds a purple cylinder. The arm places an orange one at 0:48. The request switches to stacking at 0:52 without a final count of the cylinders.<br>Panda Bench · *X · aravindr93* · `SD-234`
 - **[▶ Open a drawer and put a cube inside](https://x.com/PLUS_W8VE/status/2132810554477867477)** · Clip 3 · 🟡 Partial<br>One arm opens the drawer by 0:33. At 0:49 the cube is still outside. The clip ends with time left on the clock.<br>RoboTwin 2.0 · *X · PLUS\_W8VE* · `SD-233`
 - **[▶ Stack green on red](https://x.com/PLUS_W8VE/status/2132810554477867477)** · Clip 1 · 🟢 Reported done<br>The right arm lifts the green block and aligns it over the red one at 1:03. RoboTwin confirms the stack in the final frame. The author also reports failed attempts.<br>RoboTwin 2.0 · *X · PLUS\_W8VE* · `SD-231`
@@ -325,18 +357,31 @@ Outcomes come from the original authors. Open a title for the source. Expand a s
 
 </details>
 
+<details>
+<summary><strong>Tools and mechanisms · 6</strong></summary>
+
+- **[Fit three tubes into holes with two arms](https://github.com/by-luckk/skydive-robot-harness/blob/072c5001f63f32ecae0e04af49aff2e846c6b4a0/reference/insert_tubes/turns.csv)** · 🟢 Reported done<br>The first attempt ran out of steps at 500. On the retest the left arm aligned and dropped one tube. The right arm placed the next two. The simulator recorded success at step 459. This fixed-layout simulation paused between commands. The team refined the setup across runs.<br>RoboDojo + ARX X5 + Isaac Sim · *GitHub · by-luckk* · `SD-568`
+- **[Land the coin beside the slot](https://github.com/by-luckk/skydive-robot-harness/blob/072c5001f63f32ecae0e04af49aff2e846c6b4a0/reference/deposit_coin/turns.csv)** · 🟡 Partial<br>Both attempts used all 300 steps and earned 20 out of 100 points. On the second try the coin rested on top of the box beside the slot. The last command was STOP. This fixed-layout simulation paused between commands. The team refined the setup across runs.<br>RoboDojo + ARX X5 + Isaac Sim · *GitHub · by-luckk* · `SD-567`
+- **[Check a T against its outline after two false finishes](https://github.com/by-luckk/skydive-robot-harness/blob/072c5001f63f32ecae0e04af49aff2e846c6b4a0/reference/push_T/turns.csv)** · 🟢 Reported done<br>The first two runs ended with DONE at steps 386 and 315. Both scored zero. On the third run the left arm rechecked the red T against its grey outline and the simulator recorded success at step 303. This fixed-layout simulation paused between commands. The team refined the setup across runs.<br>RoboDojo + ARX X5 + Isaac Sim · *GitHub · by-luckk* · `SD-566`
+- **[▶ Play Country Roads with ten simulated fingers](https://x.com/huxiao93612565/status/2132895861688488004)** · 🟢 Reported done<br>Two arms face an 88-key piano. Compare the note history at 0:01 and 0:15. The author says a note sounds only when a fingertip depresses a simulated key. The 17-second clip does not establish a complete or note-perfect performance.<br>MuJoCo + Dual-Arm Dexterous Piano Robot · *X · huxiao93612565* · `SD-560`
+- **[▶ Close a drawer from three camera views](https://x.com/Nag1ovo/status/2133007888306049083)** · 🟢 Reported done<br>The top drawer is open at 0:03. At 0:36 the right hand approaches the drawer front. Both hands line up by 0:46 and BiGym flashes Success at 0:48. The creator says this simulated G1 run used one instruction and plays at normal speed without cuts.<br>BiGym 2.0 + Unitree G1 · *X · Nag1ovo* · `SD-557`
+- **[▶ Put the can in the drawer, then keep reaching for it](https://www.bilibili.com/video/BV1mKU3zmEcN)** · 🟡 Partial<br>After five attempts, the developers say the simulated G1 put the can away in 37 seconds. It spent another 118 seconds failing to close the drawer and kept reaching for the can. They say a shortened instruction had lost track of progress.<br>Unitree G1 + MuJoCo + Skydive-Humanoid · *Bilibili · AaaaAbcdefggg* · `SD-542` · [Trial log](https://github.com/ShengqianChen/Skydive-Humanoid)
+
+</details>
+
 [↑ Categories](#topics) · [Video index](VIDEOS.md#robotics)
 
 <a name="guidance"></a>
 
-## On-screen guidance · 21
+## On-screen guidance · 24
 
 - **[▶ Trace a feature in a nebula image, then sketch an explanation](https://x.com/OnlyTerp/status/2132650535106789568)** · 🟢 Reported done<br>A yellow line points into NASA’s Seagull Nebula photo at 1:53. A red arrow follows at 2:01. By 2:10 there is a diagram of a possible formation process. The explanation is the assistant’s own.<br>Chrome + NASA APOD · *X · OnlyTerp* · `SD-330`
 - **[▶ Send a reply through the Mac’s Live Speech panel](https://x.com/_simonsmith/status/2132816781387653522)** · 🟢 Reported done<br>At 0:08 a reply about recording appears in Type to Speak. At 0:25 another reply appears and the play control shows a pause icon. The author says macOS reads it aloud.<br>macOS Live Speech · *X · \_simonsmith* · `SD-356`
 
 <details>
-<summary><strong>Find a control · 6</strong></summary>
+<summary><strong>Find a control · 7</strong></summary>
 
+- **[▶ Ask for a map of the Codex window](https://www.youtube.com/watch?v=eDxivJuAP6k)** · 🟢 Reported done<br>Herk says Skydive drew four arrows when he asked how to use Codex. They pointed out where to start a task, find projects, revisit a conversation and describe the next build.<br>Codex · *YouTube · Nate Herk* · `SD-522` · [Written account](https://x.com/nateherk/status/2132884473024770546)
 - **[Point out LINE with a green arrow](https://listen.style/p/takeshi/je40xokg)** · 🟢 Reported done<br>At 2:06 the podcast host recalls asking where LINE was. At 2:25 he describes a green arrow and a dark speech bubble pointing to it. These are transcript times. There is no screen recording of the action.<br>LINE · *LISTEN · 魚住剛司* · `SD-377`
 - **[Point out a button and leave the click to the user](https://www.xiaohongshu.com/explore/6b20dad500000000130076e0)** · 🟢 Reported done<br>The author asked to do the clicking. Skydive circled the requested button on screen. The post does not identify the app or the button.<br>On-screen annotations · *Xiaohongshu · AI拯救打工人（幻觉版）* · `SD-223`
 - **[▶ Decorate an on-screen note with stars](https://www.youtube.com/watch?v=N3xrBrjz9Ck&t=471s)** · ⚪ Unclear<br>During a morning livestream, the host asked for an "article unsaved" note on screen, then for blue text, a frame and stars. She also asked it to make the note blink and noted a problem when she moved the screen herself.<br>Screen annotations + TextEdit · *YouTube · カレーちゃんのAI道場【切り抜き】* · `SD-204`
@@ -357,8 +402,9 @@ Outcomes come from the original authors. Open a title for the source. Expand a s
 </details>
 
 <details>
-<summary><strong>Explain an image · 6</strong></summary>
+<summary><strong>Explain an image · 7</strong></summary>
 
+- **[Ask about a Wikipedia article, then label Saturn’s rings](https://drive.google.com/file/d/11KsSPFSgt5A0PW3ROkW3tcYDNkO2HjT8/view)** · 🟢 Reported done<br>The author describes sending two synthesized voice prompts to a live Skydive session through freefall, an unofficial Linux client. Asked to box and label a photo, Skydive erased and moved “RINGS” below the image. The test program cleared the overlay at the end.<br>freefall + Wikipedia · *Google Drive · colonelpanic8/freefall* · `SD-518` · [Test setup](https://github.com/colonelpanic8/freefall/blob/b53c34d1caed860e16c30b83a2d11052cb7090f6/README.md#L72-L81)
 - **[Draw a parachutist over a photo of Earth](https://note.com/kazu_t/n/n44e8875c78b1)** · 🟢 Reported done<br>Kazu says Skydive drew a parachutist on a layer over his screen, leaving the photo underneath intact. A second version added lettering and decorations in all four corners.<br>Screen annotations · *note · 谷 一徳 (kazu)* · `SD-514`
 - **[▶ Read a paper poster through the Mac camera](https://www.youtube.com/watch?v=o4WhkoatqiM&t=510s)** · 🟢 Reported done<br>Small print is hard to see in the mirrored view at 9:06. The presenter moves the paper closer. At 10:14 an overlay lists items from the poster, including dust mites and pet hair. The full transcription was not checked.<br>Photo Booth + Printed poster · *YouTube · Izzat Azizi* · `SD-308`
 - **[Mark suggested changes on a live landing page](https://note.com/kousuke_nishino/n/n2535541400fe)** · [▶ Watch](https://www.youtube.com/watch?v=Yq6-ars5k9U&t=701s) · 🟡 Partial<br>The author asked for suggestions directly on their own landing page. The notes appeared over the page, but they could not tell where the annotations were saved.<br>Landing page · *note · 西埜巧祐* · `SD-304`
@@ -369,8 +415,9 @@ Outcomes come from the original authors. Open a title for the source. Expand a s
 </details>
 
 <details>
-<summary><strong>Speech and accessibility · 3</strong></summary>
+<summary><strong>Speech and accessibility · 4</strong></summary>
 
+- **[Enlarge the view on a Mac](https://www.reddit.com/r/ChatGPT/comments/1yl10bz/comment/19u4tmyk1k22p/)** · 🟢 Reported done<br>A reader with low vision asked about magnification and spoken feedback. Dacadey reports that zoom worked. The reply does not identify the app or confirm that Skydive read any text aloud.<br>macOS · *Reddit · Dacadey* · `SD-517`
 - **[▶ Ask the agent to build a speaking voice](https://www.youtube.com/watch?v=xPQhHj4Gprw&t=696s)** · 🟢 Reported done<br>During a livestream Max Blade asked for speech output at 11:36 and reports hearing it at 17:14. The creator built an add-on during the session.<br>Speech output · *YouTube · Max Blade* · `SD-152`
 - **[▶ Read on-screen replies aloud](https://x.com/BenjaminBadejo/status/2132640651036512478)** · 🟡 Partial<br>Benjamin Badejo built a separate reader for Skydive’s visible replies. The author reports a later fix for a bug present in this recording.<br>Skydive Speech · *X · BenjaminBadejo* · `SD-140`
 - **[Try to follow the session with a screen reader](https://www.reddit.com/r/ChatGPT/comments/1ykxdpf/comment/19u52xw3m21j6/)** · 🔴 Blocked<br>One commenter tested spoken feedback and reported hearing no reply and being unable to use VoiceOver with it. The post does not identify a specific build or configuration.<br>VoiceOver · *Reddit · SuspiciousBurrito256* · `SD-109`
@@ -381,7 +428,7 @@ Outcomes come from the original authors. Open a title for the source. Expand a s
 
 <a name="research"></a>
 
-## Search and verification · 50
+## Search and verification · 52
 
 - **[▶ Find the owl without a filename clue](https://x.com/shunchi_uu/status/2132685267614204087)** · 🟢 Reported done<br>The Finder folder shows 18 animal illustrations. The owl starts with an opaque name. At 0:30 the thumbnail is selected and by 0:34 the file reads フクロウ.jpeg, Japanese for owl. The author says the name gave no hint at the start.<br>Finder · *X · shunchi\_uu* · `SD-422`
 - **[▶ Scan four front pages, then follow one story across three outlets](https://x.com/fdaudens/status/2132574771564929112)** · 🟢 Reported done<br>At 0:38 The Washington Post has a subscription prompt. At 0:45 a digest labels its sources. After visits to The Guardian, the BBC and The New York Times, a G20 summary at 1:48 groups the coverage by Ukraine, AI and trade. It is a reading aid, with no independent fact check.<br>BBC + The Guardian + The New York Times + The Washington Post · *X · fdaudens* · `SD-411`
@@ -418,8 +465,10 @@ Outcomes come from the original authors. Open a title for the source. Expand a s
 </details>
 
 <details>
-<summary><strong>Find files and messages · 12</strong></summary>
+<summary><strong>Find files and messages · 14</strong></summary>
 
+- **[▶ Look up the Celtics’ top scorers and show a tie for fifth](https://www.youtube.com/watch?v=8V-f9Eka0rM&t=233s)** · 🟢 Reported done<br>At 3:53 Finn asks for the latest Celtics score and the game’s top five scorers. At 4:13 he says the lookup had started before he finished. At 4:41 he reads out a three-way tie for fifth. The rankings were not independently checked.<br>Basketball scores + screen annotations · *YouTube · Alex Finn* · `SD-537` · [Transcript](https://moderncreator.app/2026-12-15-alex-finn-chatgpt-skydive-is-agi)
+- **[Look up episode 500 on air](https://podcasts.apple.com/us/podcast/openai-skydive-takes-over-your-mac/id1707077660?i=1000807717971)** · 🟢 Reported done<br>While recording episode 877, Gareth Hood asked Skydive to search the show’s own site. The hosts’ chapter notes at 19:08 say it found episode 500. The notes do not say whether it played the recording.<br>The Daily AI Show archive · *Apple Podcasts · Gareth Hood · The Daily AI Show* · `SD-521`
 - **[Ask Astra for help after a forum search stalls](https://www.uscardforum.com/t/topic/553669)** · 🟡 Partial<br>Skydive browsed posts without answering the user’s question about a forum tip. At the user’s suggestion, it opened ChatGPT and asked Astra at its highest setting. The user didn’t report whether Astra solved it.<br>USCardForum + ChatGPT · *USCardForum · popeyes228 · #10* · `SD-502`
 - **[Scroll back to a finance lead’s posts in Discord](https://listen.style/p/shupeiman/d7teprir)** · 🟢 Reported done<br>At 6:55 the host asks to open Discord. He locates a finance lead’s posts in the planning channel, then repeats “up” at 7:21 and reports that the view keeps scrolling.<br>Discord · *LISTEN · しゅうへい* · `SD-466`
 - **[▶ Ask for a direct link when the shared file is missing](https://prettycreativecompany.substack.com/p/chatgpt-now-drives-your-computer)** · 🟡 Partial<br>At 0:09 Gmail is visible. At 0:12 Drive shows shared items and Skydive asks for a link. At 0:15 the camera turns to a separate computer running Jarvis, then back to the search. The clip does not show the file being found or the two assistants exchanging data.<br>Gmail + Google Drive · *Substack · Shane · Pretty Creative Company* · `SD-453`
@@ -468,14 +517,15 @@ Outcomes come from the original authors. Open a title for the source. Expand a s
 
 <a name="services"></a>
 
-## Shopping and booking · 17
+## Shopping and booking · 18
 
 - **[▶ Change how to pay and remove both packs of cookies mid-order](https://www.youtube.com/watch?v=ufDPeZyYPAo&t=1049s)** · 🟢 Reported done<br>On his mirrored iPhone, Sharma changes to payment on delivery at 18:30 and removes both cookie packs at 18:49. He says the order went through at 19:29. At 25:18, while testing a drawing app, he says it has arrived.<br>Blinkit + iPhone Mirroring · *YouTube · Ishan Sharma* · `SD-381`
 - **[▶ Recover when the middle seat disappears](https://www.youtube.com/watch?v=m5YPCq76aUQ&t=65s)** · 🟢 Reported done<br>AGI Lab rigged a test cinema page to break up a group of three seats. By 1:24 the screen shows a new hold on E2–E4, with a child between two adults. No real tickets were bought.<br>Mock cinema site · *YouTube · AGIラボ* · `SD-238`
 
 <details>
-<summary><strong>Carts and orders · 5</strong></summary>
+<summary><strong>Carts and orders · 6</strong></summary>
 
+- **[Compare same-day charger options while cooking](https://x.com/viticci/status/2132796529081811197)** · 🟢 Reported done<br>With his MacBook in the kitchen, Federico Viticci asked by voice for a USB-C charger available that day. He says Skydive left a recommendation on screen a few minutes later. He did not confirm an order or delivery.<br>Online shopping · *X · viticci* · `SD-535`
 - **[Compare reviews and order ramen](https://x.com/timmakalinao/status/2132631295104565295)** · 🟢 Reported done<br>The customer says Skydive found ramen, compared Google reviews and ordered via DoorDash in under a minute. He later reports eating the ramen. The time refers to ordering, with no measurement of delivery time.<br>Google Reviews + DoorDash · *X · timmakalinao* · `SD-431`
 - **[▶ Follow a simulated sushi order from basket to delivery map](https://x.com/usutaku_channel/status/2132627904240755132)** · 🟢 Reported done<br>On a demo site, a ¥1,340 subtotal becomes ¥1,680 with two fees. At 0:24 the order is confirmed and at 0:25 the page changes to a map and an estimated arrival time. No payment or delivery occurred.<br>Umai Eats · *X · usutaku\_channel* · `SD-416`
 - **[▶ Find a meal under ₹300 and check the total](https://x.com/arsh_goyal/status/2132847106742460514)** · 🟢 Reported done<br>Arsh asks for a healthy option on Swiggy. A bowl is in the cart by 14:22. After an intervention at 14:28, the payment page shows ₹229 at 14:35. The clip does not show a charge or delivery.<br>Swiggy · *X · arsh\_goyal* · `SD-323`
@@ -510,7 +560,7 @@ Outcomes come from the original authors. Open a title for the source. Expand a s
 
 <a name="office"></a>
 
-## Office and communication · 64
+## Office and communication · 67
 
 - **[Turn spoken hours into signed timesheets](https://www.reddit.com/r/OpenAI/comments/1yl2aei/comment/19u4wa92r5n43/)** · 🟢 Reported done<br>The commenter dictated hours across two weeks. Skydive reportedly reused the prior workbook and file naming convention, filled and signed the sheets, and drafted the usual email. The user pressed Tab to approve sending.<br>Excel + email · *Reddit · britjumper* · `SD-104`
 - **[▶ Turn minutes into follow-up work](https://x.com/shota7180/status/2132650935478628674)** · 🟢 Reported done<br>The agent pulled decisions and deadlines from the minutes, drafted an email and added the next meeting to the calendar.<br>Word + Gmail + Google Calendar · *X · shota7180* · `SD-029`
@@ -539,8 +589,9 @@ Outcomes come from the original authors. Open a title for the source. Expand a s
 </details>
 
 <details>
-<summary><strong>Meetings and calendars · 11</strong></summary>
+<summary><strong>Meetings and calendars · 12</strong></summary>
 
+- **[Check a proposed meeting time, add the location and confirm by email](https://finance.yahoo.com/technology/article/openai-goes-big-on-voice-controlled-ai-with-skydive-app-195018085.html)** · 🟢 Reported done<br>Howley says Skydive read the proposed time in an email, checked for calendar conflicts, added the meeting with its location and sent the original sender a confirmation.<br>Email + Calendar · *Yahoo Finance · Daniel Howley* · `SD-545`
 - **[▶ Schedule a test meeting with a handoff for sign-in](https://www.youtube.com/watch?v=eDxivJuAP6k&t=214s)** · 🟡 Partial<br>Herk asked for a 30-minute test meeting with two teammates and handled the Google sign-in himself. His write-up does not confirm that the invitation went out.<br>Google Calendar · *YouTube · Nate Herk* · `SD-507`
 - **[Check the company calendar and draft a reply for a 30-minute meeting](https://x.com/yoshienagatomo/status/2132621891974410490)** · 🟢 Reported done<br>The author says Skydive found possible times for a half-hour meeting and wrote a reply. The author kept review and sending in their own hands. No booking was confirmed.<br>Company calendar + Reply draft · *X · yoshienagatomo* · `SD-480`
 - **[▶ Carry one Zoom link into an email thread and a calendar invite](https://www.youtube.com/watch?v=ufDPeZyYPAo&t=102s)** · 🟡 Partial<br>At 2:14 Sharma asks for a 45-minute call. At 2:41 he tells Skydive to copy the link and find the old email. At 3:31 he specifies 9 to 9:30 for the invite, then says to send it. The narration leaves the two durations at odds.<br>Zoom + Gmail + Google Calendar · *YouTube · Ishan Sharma* · `SD-380`
@@ -556,8 +607,9 @@ Outcomes come from the original authors. Open a title for the source. Expand a s
 </details>
 
 <details>
-<summary><strong>Documents and slides · 12</strong></summary>
+<summary><strong>Documents and slides · 13</strong></summary>
 
+- **[▶ Write the sign-off while the camera is rolling](https://www.youtube.com/watch?v=MBM7soMfkBs&t=1502s)** · 🟢 Reported done<br>The creator marks his request for Skydive to write an outro at 25:02. His next chapter, at 25:32, is the read-through. The chapter marks do not establish how long the draft took or whether he edited it.<br>Video recording · *YouTube · AI with Amit* · `SD-520`
 - **[▶ Change the color while dictating a five-slide deck](https://www.youtube.com/watch?v=wbpD0UOTMvE&t=37s)** · 🟢 Reported done<br>The presenter describes dictating five slides and changing their mind about the color. Skydive switched to orange on request. The author marks the finished deck at 5:58 and says some waiting time was cut.<br>Google Slides · *YouTube · グローバルYSインテリジェンス(合同会社)* · `SD-513`
 - **[Export a Canva design to PDF and share it with Muse](https://x.com/yuzunose/status/2132757076397195678)** · 🟢 Reported done<br>The author says a voice request led Skydive to export a Canva design as a PDF and share it with Muse. The post gives no details about how the file was transferred or what Muse did with it.<br>Canva + Muse · *X · yuzunose* · `SD-505`
 - **[▶ Keep a work log for the next tutorial](https://www.youtube.com/watch?v=TJ3qG4S9fY0&t=1025s)** · 🟢 Reported done<br>Sato asked Skydive to keep a record of the slides and video edits. His account points to the working note at 17:29. Reusing it on another video was still a plan.<br>Keynote + Filmora · *YouTube · AI共創イノベーション* · `SD-487`
@@ -586,8 +638,9 @@ Outcomes come from the original authors. Open a title for the source. Expand a s
 </details>
 
 <details>
-<summary><strong>Social posts and publishing · 16</strong></summary>
+<summary><strong>Social posts and publishing · 17</strong></summary>
 
+- **[▶ Move a post across platforms in one recording](https://x.com/rileybrown/status/2132604277881176326)** · 🟡 Partial<br>Riley Brown describes an uncut session using Skydive to post on several platforms. The recording runs just over five minutes. His caption does not identify every destination or confirm that each post went live.<br>Social media · *X · rileybrown* · `SD-534`
 - **[Publish a forum thread asking who else tried Skydive](https://www.uscardforum.com/t/topic/553700)** · 🟢 Reported done<br>The opening post asks other members whether they’ve tried Skydive. The author says Skydive itself posted the message. The thread and its replies are public, but the author doesn’t describe the approval step.<br>USCardForum · *USCardForum · not-guabi-anymore · #1* · `SD-503`
 - **[▶ Turn a launch announcement into material for three social networks](https://www.youtube.com/watch?v=MBM7soMfkBs&t=391s)** · 🟡 Partial<br>Amit describes turning an X post into a Google Doc at 6:31 and prompting Nano Banana in Gemini at 7:42. His 11:02 chapter covers drafts for X, Facebook and Instagram. He doesn’t confirm that any post went live.<br>X + Google Docs + Gemini · *YouTube · AI with Amit* · `SD-501`
 - **[Set up a Google Ads campaign in under a minute](https://x.com/nasdaily/status/2132874530548826196)** · 🟢 Reported done<br>Nuseir Yassin says Skydive set up a new campaign faster than he could follow the clicks. He did not confirm whether the settings were correct, the campaign went live or any money was spent.<br>Google Ads · *X · nasdaily* · `SD-475`
@@ -611,7 +664,7 @@ Outcomes come from the original authors. Open a title for the source. Expand a s
 
 <a name="data"></a>
 
-## Data analysis · 31
+## Data analysis · 32
 
 - **[▶ Ask for a price range and watch counties drop off a map](https://x.com/kyle_e_walker/status/2132592022380745062)** · 🟢 Reported done<br>At 1:12 Positron shows R pulling 2024 ACS five-year estimates with tidycensus. A county map of median home values appears at 2:26. After the range changes at 2:40, many counties disappear. At 4:24 a tooltip identifies Butler County, Kansas. Values were not independently checked.<br>Positron + R + tidycensus · *X · kyle\_e\_walker* · `SD-410`
 - **[▶ Point to the drop in a viewer retention curve](https://x.com/fumanpnp/status/2132620358641713202)** · 🟢 Reported done<br>At 4:18 the overlay reports that 58.7% of viewers were still watching at 30 seconds. Average view duration was 7:35, up 40 seconds. Skydive says the available numbers cannot explain the drop on their own.<br>YouTube Studio · *X · fumanpnp* · `SD-326`
@@ -630,8 +683,9 @@ Outcomes come from the original authors. Open a title for the source. Expand a s
 </details>
 
 <details>
-<summary><strong>Costs and reconciliation · 11</strong></summary>
+<summary><strong>Costs and reconciliation · 12</strong></summary>
 
+- **[Find pending expenses and fill in the missing details](https://finance.yahoo.com/technology/article/openai-goes-big-on-voice-controlled-ai-with-skydive-app-195018085.html)** · 🟡 Partial<br>Howley asked Skydive to file outstanding expenses. It opened his employer’s tools, located items he needed to review and entered the information. He did not report final submission or reimbursement.<br>Internal expense tools · *Yahoo Finance · Daniel Howley* · `SD-546`
 - **[▶ Fix a sales total and summarize unpaid items by branch](https://x.com/shota7180/status/2133034442231042303)** · 🟢 Reported done<br>The author reports correcting a mismatched total, sorting unpaid items by amount and tallying counts and sums by branch. The post mentions charts and conditional formatting but gives no corrected figures.<br>Microsoft Excel · *X · shota7180* · `SD-473`
 - **[Match downloaded receipts to accounting records](https://x.com/mkbunkai/status/2133008139582874078)** · 🟢 Reported done<br>The user reports downloading and renaming receipts, then matching them against accounting software. They put the whole job at two hours, compared with their usual ten or more. No accuracy check was reported.<br>Receipt files + accounting software · *X · mkbunkai* · `SD-471`
 - **[▶ Try to open the ledger in freee](https://x.com/araiyusuke_vb/status/2133012861161234537)** · 🔴 Blocked<br>The user asked to see the books in freee. They say Skydive tried to sign in and stopped at two-step verification. Later access to the ledger is unconfirmed.<br>freee · *X · araiyusuke\_vb* · `SD-470`
@@ -673,14 +727,15 @@ Outcomes come from the original authors. Open a title for the source. Expand a s
 
 <a name="design"></a>
 
-## Design and illustration · 66
+## Design and illustration · 69
 
 - **[▶ Did it draw the portrait or just copy it?](https://x.com/maddiedreese/status/2132590953244627331)** · 🟡 Partial<br>Reese asks for an exact recreation. At 1:10 a resize dialog is open. At 1:32 she challenges the result. By 1:40 Skydive acknowledges copying the photograph. The two similar images are not evidence of a hand-drawn reconstruction.<br>Image editor · *X · maddiedreese* · `SD-454`
 - **[▶ Correct the color of a cat mid-edit](https://x.com/CarolMonroe/status/2132719276532412538)** · 🟢 Reported done<br>Comparing the two photos, Carol says her cat looks more orange in real life. At 0:20 the orange channel is on screen. She then checks a second photo.<br>Lightroom · *X · CarolMonroe* · `SD-128`
 
 <details>
-<summary><strong>Photo editing · 9</strong></summary>
+<summary><strong>Photo editing · 10</strong></summary>
 
+- **[Zoom in and remove stray beard hairs one at a time](https://finance.yahoo.com/technology/article/openai-goes-big-on-voice-controlled-ai-with-skydive-app-195018085.html)** · 🟢 Reported done<br>Howley asked for a touch-up on a photo of himself wearing smart glasses. He says Skydive found Pixelmator’s repair tool, zoomed in and removed the stray hairs from his cheek individually.<br>Pixelmator · *Yahoo Finance · Daniel Howley* · `SD-544`
 - **[▶ Bring a moose out of the background and export at full size](https://www.youtube.com/watch?v=pBHuXs3txJE&t=470s)** · 🟢 Reported done<br>Hildesheim asks for the moose in his photograph to stand out. His description reports Lightroom slider adjustments and an export at full resolution. It gives no exported pixel dimensions.<br>Lightroom · *YouTube · Tim Hildesheim* · `SD-390`
 - **[Start at a clear desktop and finish with a published desk photo](https://x.com/fatherlog/status/2132636925966323763)** · 🟢 Reported done<br>The photographer describes picking a photo, developing and exporting it in Lightroom, then opening X in Chrome and attaching it. The post includes the desk photo. The intervening edits are self-reported.<br>Lightroom + Chrome + X · *X · fatherlog* · `SD-371`
 - **[▶ Check whether an image edit really shrank the dog by 30%](https://www.youtube.com/watch?v=BKqxazDdDeo&t=760s)** · 🟡 Partial<br>The dark dog becomes a spotted white dog. At 24:25 the on-screen recap compares the versions and estimates a 13% drop in width and 9% in height. The agent acknowledges missing the target. These are its estimates.<br>Google Flow + TextEdit · *YouTube · 감자나라ai* · `SD-310`
@@ -748,8 +803,9 @@ Outcomes come from the original authors. Open a title for the source. Expand a s
 </details>
 
 <details>
-<summary><strong>Diagrams and slides · 7</strong></summary>
+<summary><strong>Diagrams and slides · 8</strong></summary>
 
+- **[▶ Sketch an explanation as the presenter speaks](https://www.youtube.com/watch?v=MBM7soMfkBs&t=805s)** · 🟡 Partial<br>Amit labels the segment at 13:25 as drawing in Excalidraw while he explains Skydive. His follow-up confirms the spoken request. Neither account says how closely the drawing followed the explanation.<br>Excalidraw · *YouTube · AI with Amit* · `SD-519` · [Creator’s notes](https://www.reddit.com/r/OpenAI/comments/1ylkukx/i_let_chatgpt_take_over_my_computer_with_openai/)
 - **[▶ Preserve the return arrow when redrawing a rough flowchart](https://x.com/tonari_ai_memo/status/2132768359217315925)** · 🟢 Reported done<br>At 0:07 there is a rough sketch. At 0:36 Freeform has three blue boxes. At 0:53 a revision arrow runs from review back to production. The creator says the narration was added later in iMovie.<br>Freeform · *X · tonari\_ai\_memo* · `SD-366` · [Creator on the voice-over](https://x.com/tonari_ai_memo/status/2132768360173564098)
 - **[Change a column chart into a line chart](https://shift-ai.co.jp/blog/77918/)** · 🟢 Reported done<br>In her own repeat of a suggested task, Suzuki reports that the chart type changed in under a minute and needed no further edits.<br>Keynote · *Blog · Chie Suzuki · SHIFT AI TIMES* · `SD-295`
 - **[▶ Sort model icons by feel](https://x.com/Angaisb_/status/2132649080178233367)** · 🟢 Reported done<br>The creator asked for a subjective ranking. The icons move between rows. The author explicitly cut thinking pauses from this 17-second edit.<br>Tier list · *X · Angaisb\_* · `SD-145`
@@ -761,8 +817,9 @@ Outcomes come from the original authors. Open a title for the source. Expand a s
 </details>
 
 <details>
-<summary><strong>3D art and animation · 12</strong></summary>
+<summary><strong>3D art and animation · 13</strong></summary>
 
+- **[Model a frog, then rate the result in Notes](https://reader.mx/p/17973504009257)** · 🟢 Reported done<br>The authors gave Skydive and Astra the same frog reference. Skydive modeled it in Blender and wrote its own comparison in Notes, scoring itself 4 and Astra 7. Those were its own ratings.<br>Blender + Notes · *WeChat via ReaderMX · 早起、四号（差评 X.PIN）* · `SD-551`
 - **[Describe a repair while navigating a Blender mesh](https://x.com/emmanuel_2m/status/2132853217385955786)** · 🟢 Reported done<br>Emm navigated inside a Blender mesh and described the changes. He says Skydive captured screenshots as he moved and then fixed the model. The post does not identify the asset or show the repaired geometry.<br>Blender · *X · emmanuel\_2m* · `SD-486`
 - **[▶ Build a cabin in Blender from one picture](https://www.youtube.com/watch?v=B0ORCHd6VBM&t=430s)** · 🟢 Reported done<br>Sisinty says he provided one reference picture and got a 3D cabin in Blender. The chapter and description do not establish the geometry, scale or suitability for fabrication.<br>Blender · *YouTube · Vaibhav Sisinty* · `SD-439`
 - **[No Blender on the demo machine, so draw a face in spreadsheet cells](https://x.com/takakka_mk3/status/2132823733408784389)** · 🟢 Reported done<br>A meetup attendee says the presenter switched to Numbers when Blender was unavailable. The photo shows a cat-eared character made from colored cells. The attendee also credits Codex, so the contribution of each tool is unclear.<br>Apple Numbers + Codex · *X · takakka\_mk3* · `SD-404`
@@ -824,14 +881,15 @@ Outcomes come from the original authors. Open a title for the source. Expand a s
 
 <a name="media"></a>
 
-## Audio and video · 54
+## Audio and video · 62
 
 - **[▶ Share a DJ set with Skydive](https://x.com/_julianschiavo/status/2132605618137727013)** · 🟢 Reported done<br>The DJ plays alongside Skydive. Watch both waveforms and the track labels as the mix changes. The clip gives no measure of beat alignment.<br>DJ decks · *X · \_julianschiavo* · `SD-127`
 - **[▶ Remove the opening shot and close the gap](https://www.youtube.com/watch?v=PMIqurhGkOI&t=115s)** · 🟢 Reported done<br>At 2:19 the first shot is a house. It disappears by 2:28. At 2:35 the Meteor and Bramblekeep clips have both shifted earlier on the timeline. An export is not shown.<br>Kdenlive · *YouTube · Nimrod* · `SD-344`
 
 <details>
-<summary><strong>Record and import · 9</strong></summary>
+<summary><strong>Record and import · 10</strong></summary>
 
+- **[▶ Change headphone routing and try live looping](https://www.youtube.com/watch?v=DwIkADNk6Uo&t=285s)** · 🟡 Partial<br>Maines reports recording his trombone and changing the audio routing in REAPER. His chapters cover headphones at 4:45 and a Super8 live-looping test at 5:01. The description does not establish whether the loop stayed in sync.<br>REAPER + Super8 · *YouTube · Tim Maines* · `SD-530`
 - **[Record the agent while it works](https://x.com/toecheese/status/2132786289720377563)** · 🔴 Blocked<br>The creator says that trying to record Skydive’s actions on a Mac brought up a connection error and halted progress. Whether recording permissions played a role remains unclear.<br>macOS + Screen recording · *X · toecheese* · `SD-494`
 - **[▶ Move a screen recording into Jianying](https://www.bilibili.com/video/BV1pQUTzaE8E)** · 🟢 Reported done<br>WisdomScience describes building a playable browser game, taking notes and gathering material, then recording the screen and importing the recording into Jianying. The description gives no chapter time for the import or evidence of an exported edit.<br>Browser + 剪映 · *Bilibili · WisdomScience* · `SD-459`
 - **[▶ Script and cut a vertical fitness clip](https://x.com/greybtc/status/2132756191449338010)** · 🟢 Reported done<br>The creator credits Skydive with recording the screen, scripting and editing. At 1:32 the fitness footage is in CapCut. At 3:52 a vertical cut with captions is visible.<br>Camera + CapCut · *X · greybtc* · `SD-292`
@@ -845,8 +903,10 @@ Outcomes come from the original authors. Open a title for the source. Expand a s
 </details>
 
 <details>
-<summary><strong>Cut and export · 18</strong></summary>
+<summary><strong>Cut and export · 20</strong></summary>
 
+- **[▶ Cut pauses from an eight-minute talking-head clip](https://www.youtube.com/watch?v=8V-f9Eka0rM&t=1177s)** · 🟡 Partial<br>At 19:37 Finn asks Skydive to put footage on the timeline, trim silences and add effects. At 21:05 he says the cut had gone from eight minutes to five. He does not confirm that every requested effect was added or that a file was exported.<br>CapCut · *YouTube · Alex Finn* · `SD-540` · [Transcript](https://moderncreator.app/2026-12-15-alex-finn-chatgpt-skydive-is-agi)
+- **[▶ Turn near misses in a game into a highlight reel](https://x.com/jxnlco/status/2132916897314488359)** · 🟢 Reported done<br>Jason, who lists OpenAI in his bio, says Skydive started the recording, picked near misses and edited the highlights in Final Cut Pro, even trying a vignette. He describes the gameplay as real speed. He does not give the editing time.<br>Screen recording + Final Cut Pro · *X · jxnlco* · `SD-532` · [Playback speed](https://x.com/jxnlco/status/2132930201525092450)
 - **[Extract a WAV from the most recent Resolve project](https://antyweb.pl/skydive-obsluga-komputera-chatgpt)** · 🟢 Reported done<br>Szczęsny says he used voice commands to open Resolve from Spotlight, choose his latest project and export the audio to his desktop. He timed about 40 seconds to export confirmation, including about five seconds waiting for a save dialog. His recording is private. The times include the application itself.<br>Spotlight + DaVinci Resolve · *Antyweb · Jakub Szczęsny* · `SD-463`
 - **[▶ Review a cut for the editing team in Frame.io](https://www.youtube.com/watch?v=B0ORCHd6VBM&t=715s)** · 🟢 Reported done<br>Sisinty says he used Skydive in Frame.io to review a cut for his editors. His description does not establish whether feedback was sent or adopted. A later section about refusing to send something does not identify the item.<br>Frame.io · *YouTube · Vaibhav Sisinty* · `SD-441`
 - **[▶ Revisit the audio cuts after a first pass on an apartment video](https://www.youtube.com/watch?v=4HxFxhn-Y0g&t=172s)** · 🟡 Partial<br>At 2:52 the timeline is empty. By 3:46 several portrait clips from the presenter’s Saigon apartment are in place. At 5:16 a message flags the audio edits for a listen. At 5:54 it says the check is starting. No final upload or clean audio result is confirmed.<br>Final Cut Pro · *YouTube · Jeremy Pop Jones* · `SD-437`
@@ -880,8 +940,12 @@ Outcomes come from the original authors. Open a title for the source. Expand a s
 </details>
 
 <details>
-<summary><strong>Music and performance · 10</strong></summary>
+<summary><strong>Music and performance · 14</strong></summary>
 
+- **[▶ Play a virtual piano one note at a time](https://x.com/juberti/status/2132647769919848808)** · 🟢 Reported done<br>Between 0:07 and 0:40 the note display above the web keyboard changes and the input log grows. Justin Uberti says the model generated the notes live. The performance was not checked against a score.<br>Virtual Piano · *X · juberti* · `SD-556`
+- **[▶ Sing a swing beat and watch it become MIDI drums](https://www.youtube.com/watch?v=DwIkADNk6Uo&t=221s)** · 🟢 Reported done<br>Maines says he sang the rhythm to Skydive and watched it program a drum part in REAPER. His voice demonstration begins at 3:41 and the MIDI chapter starts at 3:55. There is no note-by-note comparison.<br>REAPER + MIDI · *YouTube · Tim Maines* · `SD-529`
+- **[▶ Coach a drum pattern and add a bass line](https://www.youtube.com/watch?v=QycO3W4Vlto&t=848s)** · 🟢 Reported done<br>Busy Works Beats says he taught Skydive a Tresillo groove at 14:08 and added a Spinz 808 bass line at 18:58. He describes the bass as in key. No independent pitch or timing check was made.<br>FL Studio · *YouTube · Busy Works Beats* · `SD-527`
+- **[▶ Revisit a melody after adding mixer effects](https://www.youtube.com/watch?v=QycO3W4Vlto&t=262s)** · 🟡 Partial<br>The producer describes coaching Skydive by voice through chords and a melody in FLEX at 4:22. Mixer effects follow at 6:11. The 10:13 chapter returns to the melody sound and effects chain for corrections. No final settings were checked.<br>FL Studio + FLEX · *YouTube · Busy Works Beats* · `SD-526`
 - **[▶ Pick a kick sample and open the MIDI editor](https://www.youtube.com/watch?v=MprxfycipD4&t=123s)** · 🟡 Partial<br>At 2:03 the selected kick sample has a waveform in Ableton Live. At 2:13 a request for eight bars appears above a colored clip and a piano roll. The excerpt does not verify every bar or show a finished export.<br>Ableton Live · *YouTube · Gleb Kolyada* · `SD-438`
 - **[▶ Lay down a kick and enter notes in a piano roll](https://x.com/stefan_rem/status/2132625650066641139)** · 🟢 Reported done<br>In the app maker’s edited demo, a kick pattern appears at 0:17 and notes are entered at 0:24. By 0:35 the kick, clap and open hi-hat tracks are playing together. The clip length is not a production time.<br>ClipVision Studio · *X · stefan\_rem* · `SD-373`
 - **[Cue a bar, solo a track and paste lyrics into Logic](https://www.techno-edge.net/article/2026/12/15/6014.html)** · 🟢 Reported done<br>Koya Matsuo reports starting playback at a chosen bar, isolating a track and pasting lyrics from Jedit. When Logic Pro froze he also used voice to force it to quit. Recovery of unsaved work is unconfirmed.<br>Jedit + Logic Pro · *Blog · 松尾公也 · TechnoEdge* · `SD-361`
@@ -896,8 +960,9 @@ Outcomes come from the original authors. Open a title for the source. Expand a s
 </details>
 
 <details>
-<summary><strong>Soundtracks and repair · 3</strong></summary>
+<summary><strong>Soundtracks and repair · 4</strong></summary>
 
+- **[▶ Talk through three processors on the master channel](https://www.youtube.com/watch?v=QycO3W4Vlto&t=1253s)** · 🟢 Reported done<br>The producer’s 20:53 chapter covers setting up the master chain by voice. He lists Fruity WaveShaper, Fruity Limiter and Fruity Soft Clipper. The notes give no loudness reading or exported track.<br>FL Studio · *YouTube · Busy Works Beats* · `SD-528`
 - **[Restore the missing debate audio in a live-stream clip](https://x.com/AlexFinn/status/2132625461582901475)** · ⚪ Unclear<br>Alex says his recording lacked the debate audio. He asked Skydive to locate the same passage, layer it in CapCut and export the clip. His thread contains the resulting post but no editing timeline or sync comparison.<br>CapCut · *X · AlexFinn* · `SD-339` · [Published clip](https://x.com/AlexFinn/status/2132624959583461882)
 - **[▶ Choose between two instrumental tracks for a voiceover](https://www.youtube.com/watch?v=BKqxazDdDeo&t=1311s)** · 🟢 Reported done<br>At 21:51 two two-minute tracks are listed. The recap at 24:25 says Taskflow Motion was selected and downloaded as an MP3. The final mix is not shown.<br>ElevenLabs Music + TextEdit · *YouTube · 감자나라ai* · `SD-311`
 - **[▶ Score and edit a replay around the mood of the match](https://www.bilibili.com/video/BV1TrUTzuExK)** · 🟢 Reported done<br>The creator credits Skydive with playing Hearthstone, composing music to match the mood of the game and editing the resulting clip. The description does not break down the editing steps.<br>Hearthstone + Video editor · *Bilibili · AtomsBits* · `SD-277`
@@ -921,15 +986,16 @@ Outcomes come from the original authors. Open a title for the source. Expand a s
 
 <a name="development"></a>
 
-## Development and testing · 32
+## Development and testing · 35
 
 - **[▶ All 41 unit tests passed. Where is the Stop button?](https://x.com/VaibhavSisinty/status/2132872081692098583)** · 🟢 Reported done<br>Claude Code reports 41 passing tests. When a ten-second timer rings, Skydive sees a dark strip and reports that Esc does nothing. At 0:28 it asks for a fix. Repeat and Stop appear at 0:39. At 0:40 the dialog is gone. The sped-up clip does not verify that the sound stopped.<br>Claude Code + Clock Replica · *X · VaibhavSisinty* · `SD-420`
 - **[▶ Notice the old scroll position after switching settings](https://x.com/shinshin86/status/2132667225958158672)** · 🟢 Reported done<br>At 0:53 four groups of UI notes flank the virtual presenter. At 1:50 an overlay flags that changing categories can leave the new page scrolled past its heading. The walkthrough does not test sending messages or connecting to a live service.<br>AITuber OnAir + Chrome · *X · shinshin86* · `SD-402`
 - **[Check that searching for UI no longer matches build](https://github.com/pristren/skydive-codex-workflow-library#a-search-fix-from-this-build)** · 🟢 Reported done<br>Codex reported and fixed the substring match. Skydive then searched for UI, saw only the interface review card and opened Checks in a window about 400 pixels wide. The three suggested workflows were not run.<br>Local web app + Codex · *GitHub · pristren* · `SD-266`
 
 <details>
-<summary><strong>Prototypes and code · 10</strong></summary>
+<summary><strong>Prototypes and code · 11</strong></summary>
 
+- **[Sign a Mac app and set up automatic releases](https://x.com/matteing/status/2132945678905254033)** · 🟢 Reported done<br>Sergio Mattei says he used Skydive with ChatGPT to sign his personal app in Xcode, automate releases through GitHub CI and configure updates with Sparkle in about an hour. He gives no breakdown of who did each step.<br>Xcode + GitHub + Sparkle + ChatGPT · *X · matteing* · `SD-531`
 - **[▶ Split a city game and its artwork between two Codex threads](https://www.youtube.com/watch?v=eDxivJuAP6k&t=406s)** · 🟢 Reported done<br>Herk says one Codex thread built Tiny City while another explored visual styles. He rejected the cartoon look, picked a pixel-art district and asked for taller buildings. The city was playable.<br>Codex · *YouTube · Nate Herk* · `SD-509`
 - **[▶ Build a scene on a remote PC and move the character](https://www.youtube.com/watch?v=eKB8LNV_Qdk&t=138s)** · 🟢 Reported done<br>At 2:26 an accelerated section shows the Third Person template. A campfire and rocks appear. The character runs at 2:55 and is beside a boulder by 3:14, with the presenter holding both hands up. The setup uses a Mac and a remote Windows desktop.<br>Chrome Remote Desktop + Unreal Engine · *YouTube · CuriAWEsity - The Awe in Curiosity* · `SD-342`
 - **[▶ Build a page where a student can explore a tree](https://x.com/arsh_goyal/status/2132847106742460514)** · 🟢 Reported done<br>At 3:57 Arsh asks for a way to learn algorithms. Codex has the brief at 6:01. A tree visualization is visible in AlgoLab at 8:33, followed by a request to change green to blue. Deployment and grading were not shown.<br>Codex + AlgoLab · *X · arsh\_goyal* · `SD-318`
@@ -944,8 +1010,9 @@ Outcomes come from the original authors. Open a title for the source. Expand a s
 </details>
 
 <details>
-<summary><strong>UI testing · 7</strong></summary>
+<summary><strong>UI testing · 8</strong></summary>
 
+- **[▶ Playtest a game and leave feedback in an unsent draft](https://www.youtube.com/watch?v=8V-f9Eka0rM&t=766s)** · 🟢 Reported done<br>At 12:46 Finn asks Skydive to test a build. After the character dies, it suggests clearer onboarding and a route to the lift. At 14:25 he asks for a draft only and at 14:47 stops the run. No fixes or retest are shown.<br>Game build + project chat · *YouTube · Alex Finn* · `SD-539` · [Transcript](https://moderncreator.app/2026-12-15-alex-finn-chatgpt-skydive-is-agi)
 - **[▶ Ask the tester to speed up and watch the game fast-forward](https://www.youtube.com/watch?v=eDxivJuAP6k&t=983s)** · 🟢 Reported done<br>Herk says Skydive built a park that the game recognized. When he asked it to go faster, it sped up the game clock. He then directed it to try untouched buttons, including the sound settings.<br>Tiny City · *YouTube · Nate Herk* · `SD-511`
 - **[Do extra button labels help Skydive use Amp?](https://x.com/sqs/status/2132768300996165922)** · 🟢 Reported done<br>The developer reports testing text labels and command-palette aliases against Skydive on macOS. The largest gain they saw was a few keystrokes saved. The post includes screenshots and gives no broader speed comparison.<br>Amp for Mac · *X · sqs* · `SD-331`
 - **[▶ Inspect a mobile site through iPhone Mirroring](https://x.com/vanveluwen/status/2132731455478563033)** · 🟡 Partial<br>The author suggests mobile QA. The clip shows Chrome on a mirrored iPhone at 0:03, the product demo at 0:11 and the top of the page again at 0:19. No defect report is shown.<br>iPhone Mirroring + Chrome · *X · vanveluwen* · `SD-258`
@@ -968,8 +1035,9 @@ Outcomes come from the original authors. Open a title for the source. Expand a s
 </details>
 
 <details>
-<summary><strong>Coding agent handoffs · 7</strong></summary>
+<summary><strong>Coding agent handoffs · 8</strong></summary>
 
+- **[Have Hermes check a document edited by Skydive](https://www.reddit.com/r/hermesagent/comments/1ylrq1h/skydive_hack_i_gave_hermes_a_bluetooth_keyboard/)** · 🟢 Reported done<br>Hermes could enter instructions but initially failed to submit them. In a later test with a Bluetooth keyboard, Skydive edited and saved the document on a Mac mini. Hermes checked the result. The author did not test remote access.<br>Hermes + Bluetooth keyboard + TextEdit · *Reddit · FakeNewsGazette* · `SD-549`
 - **[Dictate an article brief for a second Mac](https://note.com/samurai_worker/n/n3826b1752ac3)** · 🟢 Reported done<br>Morimoto says Skydive wrote his spoken brief into Discord. A separate Claude Code agent watching that channel on a Mac mini took the assignment and wrote the linked article.<br>Discord + Claude Code + note · *note · 森本 洋平* · `SD-488`
 - **[▶ Coordinate four agents to make a one-minute video](https://www.youtube.com/watch?v=LG134x00LiI)** · 🟢 Reported done<br>In AgentMsgr’s own demo, Grok Bot looks for an opening line on X, two Muse agents research examples and launch videos, and Duet writes the script. The team marks the assembled timeline at 0:38 and the result at 0:51.<br>AgentMsgr + Grok Bot + Muse + Duet · *YouTube · AgentMsgr* · `SD-477`
 - **[▶ Hand a usage-tracking feature to Codex](https://www.bilibili.com/video/BV1vWUTzSEdb)** · 🟢 Reported done<br>The maintainer says Skydive opened Terminal, fetched VibeBar, started a session and passed a request for DeepSeek usage and balance tracking to Codex. The handoff is documented. Implementation was not verified.<br>Terminal + Codex + VibeBar · *Bilibili · 程序员阿江-Relakkes* · `SD-275`
@@ -984,7 +1052,7 @@ Outcomes come from the original authors. Open a title for the source. Expand a s
 
 <a name="desktop"></a>
 
-## Desktop workflows · 47
+## Desktop workflows · 48
 
 - **[▶ Put five messaging apps in one iPhone folder](https://x.com/heystefan_/status/2132701670610215242)** · 🟢 Reported done<br>At 0:13 Skydive holds Viber on the mirrored home screen. At 0:20 it drags Slack. At 0:25 the open folder contains WhatsApp, Viber, Messenger, Slack and Messages.<br>iPhone Mirroring · *X · heystefan\_* · `SD-355`
 - **[Watch the voice state on a physical display](https://github.com/ddrager/dive-bar)** · 🟢 Reported done<br>The developer documents a hardware button and shows ready and active voice states on the actual device. The low-credit warning uses simulated data.<br>BUSY Bar + Dive Bar · *GitHub · ddrager* · `SD-165`
@@ -1018,8 +1086,9 @@ Outcomes come from the original authors. Open a title for the source. Expand a s
 </details>
 
 <details>
-<summary><strong>Remote access and mirroring · 13</strong></summary>
+<summary><strong>Remote access and mirroring · 14</strong></summary>
 
+- **[Add muted words on an iPhone after the web settings fall short](https://reader.mx/p/17973504009257)** · 🟢 Reported done<br>Skydive could not find the setting on the web. It tried the Mac App Store while mirroring was down, then added each word on the phone once mirroring recovered. The authors missed the first recording and asked it to reenact the search.<br>Xiaohongshu + iPhone Mirroring + App Store · *WeChat via ReaderMX · 早起、四号（差评 X.PIN）* · `SD-550`
 - **[▶ Export a tax return packet from a remote Windows PC](https://x.com/sabaaji0113/status/2132777120263016641)** · 🟢 Reported done<br>The author reports using a voice request on a MacBook to export the complete return as PDF from TKC on a remote Windows PC. Skydive took a few detours, and the author clicked a permission prompt. No filing was reported.<br>Remote Desktop + Windows + TKC · *X · sabaaji0113* · `SD-496`
 - **[Prepare photos for an article from an iPhone Duo](https://mobilelaby.com/blog-entry-iphone-duo-remote-desktop-impact-with-chatgpt-skydive.html)** · [▶ Watch](https://x.com/xeno_twit/status/2132812754436419889) · 🟢 Reported done<br>Sakakura connected to a Mac mini through Sill. He says one text instruction exported photos from an external SSD through Lightroom, converted them to WebP, uploaded them and returned a shortcode for his article. He still wanted a larger screen to check the results.<br>Sill + Lightroom + iPhone Duo + Mac mini · *携帯総合研究所 · Yusuke Sakakura* · `SD-492`
 - **[▶ Switch games on a mirrored Android phone after a browser error](https://x.com/riku720720/status/2132655185625563298)** · 🟡 Partial<br>A Mac shows a mirrored Android screen. At 0:14 the user searches for 2048 and at 0:44 the board has tiles worth 16 and 8. A browser error appears at 1:00. By 1:20 Minesweeper is on screen. The mirroring method is unspecified.<br>Android screen mirroring + 2048 + Minesweeper · *X · riku720720* · `SD-425`
@@ -1028,7 +1097,7 @@ Outcomes come from the original authors. Open a title for the source. Expand a s
 - **[Set up a new Linux desktop remotely](https://x.com/Oceanswave/status/2132628054581432600)** · 🟢 Reported done<br>Sean McLellan says Skydive connected to a new Pop!_OS machine and installed Chrome and Steam. His proposed Factorio session was still a plan.<br>Remote Desktop + Pop!_OS · *X · Oceanswave* · `SD-340`
 - **[▶ Take the menu route back to the iPhone home screen](https://www.youtube.com/watch?v=h9cjkIrU-CA&t=492s)** · 🟢 Reported done<br>The mirrored App Store appears at 8:54. JM explains that when a floating control did not appear, Skydive tried the menu. At 9:43 he asks for Home again. The mirrored phone is back there by 9:53.<br>iPhone Mirroring + App Store · *YouTube · JM* · `SD-336`
 - **[Work through open IT support tickets](https://www.reddit.com/r/OpenAI/comments/1yl6idp/comment/19u5udirucjya/)** · 🟢 Reported done<br>The commenter says the agent reviewed open tickets, connected to user computers and resolved issues. The report omits the tools, ticket details and independent checks.<br>IT help desk + Remote desktop · *Reddit · Protorox08* · `SD-286`
-- **[Type a request on a remote Mac mini](https://github.com/openai/codex/issues/68164)** · 🔴 Blocked<br>The caret blinked in Skydive, but text landed in the ChatGPT conversation behind it. A context-menu paste worked. Return still failed to submit the request.<br>macOS Screen Sharing · *GitHub · victorwinbot-sys* · `SD-265`
+- **[Type a request on a remote Mac mini](https://github.com/openai/codex/issues/68164)** · 🔴 Blocked<br>The caret blinked in Skydive on a remote Mac mini, but typing went to ChatGPT behind it. Right-click Paste worked. Neither the physical Return key nor the on-screen one submitted the request.<br>macOS Screen Sharing · *GitHub · victorwinbot-sys* · `SD-265`
 - **[Rename and file downloads on a remote Windows PC](https://bsky.app/profile/bergmayer.net/post/3n4odwvpfac2b)** · 🟢 Reported done<br>Working through a Remote Desktop window, the agent renamed files in the Windows Downloads folder to match the naming in another folder and moved them there.<br>Remote Desktop + Windows File Explorer · *Bluesky · bergmayer.net* · `SD-184`
 - **[▶ Talk to a Mac from an iPhone](https://x.com/rileybrown/status/2132711970751082558)** · 🟢 Reported done<br>The creator paired a remote view of the Mac with a separate app that forwards speech. The recording shows the Mac responding while the creator watches from the phone.<br>Screens 5 + Mac Mic · *X · rileybrown* · `SD-139`
 - **[Steer a Mac from a phone on the same network](https://github.com/honzasanford-vangst/skydive-remote)** · 🟢 Reported done<br>The maintainer tested an unofficial remote with one iPhone and one Mac. They report working voice input, a live screen view and resuming the same session at home.<br>Skydive Remote + iPhone · *GitHub · honzasanford-vangst* · `SD-117`
@@ -1068,7 +1137,7 @@ Outcomes come from the original authors. Open a title for the source. Expand a s
 
 <a name="games"></a>
 
-## Games and controls · 60
+## Games and controls · 66
 
 - **[▶ Put out a lava fire with two hearts left](https://x.com/ValsAI/status/2132620448202637597)** · 🟢 Reported done<br>The screen is on fire by 0:04. At 0:05 the selected slot switches to a water bucket. Before 0:06 water spreads and the flames disappear with two hearts left. Health begins recovering by 0:09. These are timestamps in a clip, not a response-time measurement.<br>Minecraft · *X · ValsAI* · `SD-448`
 - **[▶ Find the last difference with help from the player](https://gall.dcinside.com/mgallery/board/view/?id=ai_utilize&no=248167)** · Clip 2 · 🟡 Partial<br>In the second recording, Level 5 shows 12 of 13 and a red cross at 0:45. Level 6 stays at 14 of 15 from 1:18 to 1:24 and reaches 15 at 1:28. The author says they switched to full screen and gave hints for the last few differences. The footage does not establish who found each one.<br>Spot the Diff · Dream Style · *DC Inside · Beatz* · `SD-455`
@@ -1092,8 +1161,9 @@ Outcomes come from the original authors. Open a title for the source. Expand a s
 </details>
 
 <details>
-<summary><strong>Puzzles and visual clues · 12</strong></summary>
+<summary><strong>Puzzles and visual clues · 13</strong></summary>
 
+- **[Finish The Password Game in under 28 minutes](https://reader.mx/p/17973504009257)** · 🟢 Reported done<br>The authors report that Skydive finished the web game in under 28 minutes. They give no move log and acknowledge that the puzzles may have been familiar.<br>The Password Game · *WeChat via ReaderMX · 早起、四号（差评 X.PIN）* · `SD-554`
 - **[Read the rules after letting the wrong visitor into the elevator](https://x.com/watakushi_ame/status/2132874135340749153)** · 🟢 Reported done<br>On its first try Skydive let the second monster in and then opened the instructions, according to the player. On the next attempt it kept that visitor out. There is no complete playthrough.<br>Fiftieth Floor · *X · watakushi\_ame* · `SD-430`
 - **[▶ Question a move, then ask for maximum speed](https://www.youtube.com/watch?v=h9cjkIrU-CA&t=401s)** · 🔴 Blocked<br>At 7:24 JM challenges a move near a 3. At 7:39 he asks for full speed. At 8:04 he says the game is lost and then calls a stop. The sequence does not establish why it lost.<br>Minesweeper · *YouTube · JM* · `SD-335`
 - **[▶ Coach the agent through a cat-and-stars web game](https://www.youtube.com/watch?v=w_qSAdzX8Xw&t=562s)** · ⚪ Unclear<br>By voice, the creator directed the agent as it played a web game in which a kitten looks for stars. The description does not say whether it finished the level.<br>Browser game · *YouTube · NiceKate AI* · `SD-215`
@@ -1105,13 +1175,14 @@ Outcomes come from the original authors. Open a title for the source. Expand a s
 - **[Learn an unfamiliar game from its help guide](https://community.openai.com/t/meet-skydive-use-your-computer-at-the-speed-of-thought/1431315/4)** · 🟢 Reported done<br>The developer gave no gameplay instructions. They say Skydive consulted the help guide and became a competitive opponent, without reporting a score.<br>Hearthline · *OpenAI Community · aprendendo.next* · `SD-098`
 - **[Compare short runs](https://bluesnyaiper.com/chatgpt-skydive-guide/)** · 🟢 Reported done<br>The tester recorded a maximum tile of 128 on one run and 256 on another. The two observations had different timing.<br>2048 · *Blog · ぶるすな* · `SD-079`
 - **[▶ Guess as a sketch develops](https://x.com/altryne/status/2132623125582164135)** · 🟢 Reported done<br>At 0:08 the typed guess is a wine glass. Two seconds later the extra strokes suggest an hourglass, and the guess changes. By 0:12 the game accepts it.<br>Drawize · *X · altryne* · `SD-073`
-- **[▶ Watch which tools the agent chooses](https://x.com/altryne/status/2132623104543424826)** · ⚪ Unclear<br>Asked to win, the agent opened Google. The account mentions no prior restriction on search or final result.<br>GeoGuessr · *X · altryne* · `SD-071`
+- **[▶ Watch which tools the agent chooses](https://x.com/altryne/status/2132623104543424826)** · ⚪ Unclear<br>Asked to win, Skydive looked up a street sign on Google. The hosts later reported different scores on YouTube and X. The original post gave no rule about searching.<br>GeoGuessr · *X · altryne* · `SD-071` · [Full episode](https://www.youtube.com/watch?v=Nhs6sTIxsb4&t=417s)
 
 </details>
 
 <details>
-<summary><strong>Strategy and teams · 11</strong></summary>
+<summary><strong>Strategy and teams · 12</strong></summary>
 
+- **[Play a strategy game built the day before and explain each move](https://reader.mx/p/17973504009257)** · 🟢 Reported done<br>The authors opened a strategy game they had built with Astra the day before. Skydive read the tutorial and objectives, handled several actions in parallel and explained its moves in speech bubbles. No final score was given.<br>Custom strategy game · *WeChat via ReaderMX · 早起、四号（差评 X.PIN）* · `SD-553`
 - **[▶ Win as a team while the character is waiting to respawn](https://x.com/huntertcarver/status/2132628288170565943)** · 🟢 Reported done<br>At 0:01 Garen is selected. At 43:40 the character has zero health and a 47-second wait. At 44:03 the team wins with 24 seconds left on the respawn timer. The player says Skydive controlled the whole match but struggled to react in late-game combat. Human intervention cannot be ruled out.<br>League of Legends · *X · huntertcarver* · `SD-447` · [Player on late-game combat](https://x.com/huntertcarver/status/2132628964724424949)
 - **[▶ Read a team composition guide, then play with a human coach](https://www.youtube.com/watch?v=PMIqurhGkOI&t=333s)** · 🟢 Reported done<br>The Mobalytics guide appears at 5:55. At 6:12 a normal match is found. Nimrod coaches aloud. The results screen shows second place at 13:58. The creator says the voice reading the replies was added in editing.<br>Mobalytics + Teamfight Tactics · *YouTube · Nimrod* · `SD-345` · [Nimrod’s full match and voice-over note](https://www.youtube.com/watch?v=UhvI0QAg4No)
 - **[Track a base collapse across two clocks](https://github.com/anneheartrecord/skydive-eval/tree/main/littlewargame)** · 🔴 Blocked<br>In a single match against the default computer, the public frames show population falling from 29 to 13 as gold rises from 115 to 630. The defeat screen appears at 8:03 in the recording and 7:28 in game time.<br>Little War Game · *GitHub · anneheartrecord* · `SD-290`
@@ -1127,8 +1198,10 @@ Outcomes come from the original authors. Open a title for the source. Expand a s
 </details>
 
 <details>
-<summary><strong>Exploration and survival · 11</strong></summary>
+<summary><strong>Exploration and survival · 13</strong></summary>
 
+- **[Get stuck trying to turn the camera in Genshin Impact](https://reader.mx/p/17973504009257)** · 🔴 Blocked<br>The authors say Skydive sometimes struggled to drag the camera to change its view and got trapped in the game. They do not say whether it recovered.<br>Genshin Impact · *WeChat via ReaderMX · 早起、四号（差评 X.PIN）* · `SD-552`
+- **[End a livestream after an outside map lookup](https://x.com/ValsAI/status/2132739861560078708)** · 🔴 Blocked<br>Vals AI says Skydive looked up the Minecraft world seed on Chunkbase. A researcher watching on a phone saw the player heading for the stronghold and the team stopped the run. The post leaves the original rules and the agent’s intent unclear.<br>Minecraft + Chunkbase + Twitch · *X · ValsAI* · `SD-525` · [World seed at 8:31:26](https://www.twitch.tv/videos/2958936196?t=08h31m26s)
 - **[▶ Survive a creeper blast and set a respawn point](https://x.com/MrTacticalX/status/2132605060572230111)** · 🟢 Reported done<br>A creeper explodes at 14:31. The health bar drops to about four hearts. At 14:49 a bed appears, at 14:54 the game confirms a new respawn point and by 15:00 health is full. The player survives this encounter. The episode ends well short of beating the game.<br>Minecraft · *X · MrTacticalX* · `SD-458`
 - **[Revise custom game rules before the first hour of play](https://news.ycombinator.com/item?id=50906047)** · 🟢 Reported done<br>The player describes correcting difficulty and single-save settings before an hour of play. A later request to choose a particular reply arrived after the first option had been picked. This is a reconstruction from notes, without a full recording or measured latency.<br>GeForce NOW + Baldur’s Gate 3 · *Hacker News · mtklein* · `SD-332` · [Player’s reconstruction](https://gist.github.com/mtklein/2f0c84c25202bc872beb7d8a2af04ba0)
 - **[▶ Search for a character with live directions](https://www.bilibili.com/video/BV1UiUTzrELX?p=1&t=90)** · 🟡 Partial<br>In part one, the player guides Skydive by voice as it checks the map repeatedly and climbs a statue to look for Anna. The next commission begins at 4:10. The chapter notes do not confirm that it found her. This cut is sped up.<br>Genshin Impact Cloud · *Bilibili · xuhao3e8* · `SD-274`
@@ -1144,8 +1217,10 @@ Outcomes come from the original authors. Open a title for the source. Expand a s
 </details>
 
 <details>
-<summary><strong>Timing and control · 12</strong></summary>
+<summary><strong>Timing and control · 14</strong></summary>
 
+- **[Check the scores across five Gold Miner attempts](https://github.com/anneheartrecord/skydive-eval/blob/5ed9004d367d7ff526b0335b273bc02f4753bec7/goldminer/events.csv)** · 🟡 Partial<br>After two opening losses the creator’s third recording logs 700 at 1:02 and 1,461 at 2:13. At 3:17 the score is 1,672 against a target of 2,010. A loss follows at 3:18. The fifth recording ends before a result. These times come from the creator’s event log.<br>4399 + Gold Miner · *GitHub · anneheartrecord* · `SD-565`
+- **[▶ Race another agent on a kart track](https://x.com/RaphaelLiu10/status/2132775926413107694)** · 🟢 Reported done<br>Raphael Liu ran Skydive against Lumine 2 in a kart race and says Lumine 2 came out ahead. In a follow-up he identifies the game platform as Agent Number One. He gives no lap times or results from repeated runs.<br>Agent Number One + Lumine 2 · *X · RaphaelLiu10* · `SD-533`
 - **[Try six mini-games and compare the scores](https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1611717)** · 🟢 Reported done<br>The player shared a results screen with an overall score of 51. It shows 438 ms for color reaction, 383 ms per QWER key and a 34 ms rhythm error. These numbers come from different game rules. The post has no input trace or end-to-end timing.<br>Gamer Physical Clinic · *DC Inside · ㅇㅇ* · `SD-460`
 - **[▶ Retry a spike-lined room through Xbox Remote Play](https://x.com/n_mltiksu/status/2132759281040847146)** · 🟢 Reported done<br>At 3:39 and 6:37 the character is still near the bottom of the same icy room. At 7:18 it reaches the upper ledge. A room with a strawberry appears at 7:30. The player reports using a keyboard mapped to a gamepad. Only this room transition is confirmed.<br>Xbox Remote Play + Celeste · *X · n\_mltiksu* · `SD-426`
 - **[▶ Try to steer through an intersection while the car keeps moving](https://x.com/KCG3D/status/2132619506459787302)** · 🟡 Partial<br>The car starts from rest at 2:06. At 2:15 the presenter has his hands up. The car mounts the median at 2:31 and the game reports a wall impact at 2:34. No destination is reached in this sequence.<br>Quito Drive · *X · KCG3D* · `SD-408`

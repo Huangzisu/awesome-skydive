@@ -16,21 +16,21 @@
 | [23 · 建筑施工](#industry-23) | **0** | 0 / 5 |
 | [31 · 制造业](#industry-31) | **1** | 0 / 6 |
 | [42 · 批发](#industry-42) | **0** | 0 / 0 |
-| [44 · 零售](#industry-44) | **1** | 6 / 0 |
+| [44 · 零售](#industry-44) | **1** | 7 / 0 |
 | [48 · 运输与仓储](#industry-48) | **0** | 6 / 0 |
-| [51 · 信息与传媒](#industry-51) | **18** | 2 / 1 |
+| [51 · 信息与传媒](#industry-51) | **22** | 2 / 1 |
 | [52 · 金融与保险](#industry-52) | **0** | 0 / 6 |
 | [53 · 房地产与租赁](#industry-53) | **3** | 1 / 2 |
 | [54 · 专业、科学与技术服务](#industry-54) | **1** | 0 / 5 |
 | [55 · 公司与企业管理](#industry-55) | **0** | 0 / 0 |
 | [56 · 行政与支持服务](#industry-56) | **0** | 0 / 1 |
-| [61 · 教育服务](#industry-61) | **2** | 0 / 1 |
+| [61 · 教育服务](#industry-61) | **3** | 0 / 1 |
 | [62 · 医疗与社会援助](#industry-62) | **0** | 2 / 0 |
-| [71 · 艺术、娱乐与休闲](#industry-71) | **1** | 1 / 1 |
+| [71 · 艺术、娱乐与休闲](#industry-71) | **1** | 1 / 2 |
 | [72 · 住宿与餐饮](#industry-72) | **0** | 3 / 1 |
 | [81 · 其他服务（公共管理除外）](#industry-81) | **1** | 0 / 0 |
 | [93 · 政府](#industry-93) | **0** | 5 / 0 |
-| **合计** | **28** | 26 / 29 |
+| **合计** | **33** | 27 / 30 |
 
 <a name="gaps"></a>
 
@@ -138,8 +138,9 @@
 
 - [▶ 给视频草稿补上对应带货链接](https://www.youtube.com/watch?v=dRMOgEB-HiA&t=222s) · 自述完成 · YouTube · WhatAboutSaaS · `SD-207`
 
-**用户侧 · 6**
+**用户侧 · 7**
 
+- [在厨房腾不开手，口述找当天能送到的充电器](https://x.com/viticci/status/2132796529081811197) · 自述完成 · X · viticci · `SD-535`
 - [▶ 临近下单改成货到付款，再把两包饼干都删掉](https://www.youtube.com/watch?v=ufDPeZyYPAo&t=1049s) · 自述完成 · YouTube · Ishan Sharma · `SD-381`
 - [根据刚买的空气净化器，找配套加湿滤芯](https://x.com/xengt/status/2132853400631181766) · 自述完成 · X · xengt · `SD-369`
 - [▶ 照订单卡填退货表，哪一项还空着？](https://www.youtube.com/watch?v=PMIqurhGkOI&t=96s) · 部分完成 · YouTube · Nimrod · `SD-343`
@@ -172,8 +173,12 @@
 
 ## 51 · 信息与传媒
 
-**从业侧 · 18**
+**从业侧 · 22**
 
+- [▶ 删掉口播停顿，八分钟素材剪到五分钟](https://www.youtube.com/watch?v=8V-f9Eka0rM&t=1177s) · 部分完成 · YouTube · Alex Finn · `SD-540`
+- [录到第 877 期，现场让助手找出第 500 期](https://podcasts.apple.com/us/podcast/openai-skydive-takes-over-your-mac/id1707077660?i=1000807717971) · 自述完成 · Apple Podcasts · Gareth Hood · The Daily AI Show · `SD-521`
+- [▶ 还在录节目，现场请助手写结束语](https://www.youtube.com/watch?v=MBM7soMfkBs&t=1502s) · 自述完成 · YouTube · AI with Amit · `SD-520`
+- [▶ 边讲 Skydive 的原理，边让它在白板上画](https://www.youtube.com/watch?v=MBM7soMfkBs&t=805s) · 部分完成 · YouTube · AI with Amit · `SD-519`
 - [把初次体验发给 Slack 里的同事](https://www.axios.com/2026/12/15/openai-skydive-review-future-computing) · 自述完成 · Axios · Ina Fried · `SD-516`
 - [▶ 比较五条长视频的表现，决定下一步测哪种封面](https://www.youtube.com/watch?v=eDxivJuAP6k&t=249s) · 自述完成 · YouTube · Nate Herk · `SD-508`
 - [在 iPhone Duo 上远程处理文章配图](https://mobilelaby.com/blog-entry-iphone-duo-remote-desktop-impact-with-chatgpt-skydive.html) · 自述完成 · 携帯総合研究所 · Yusuke Sakakura · `SD-492`
@@ -292,8 +297,9 @@
 
 ## 61 · 教育服务
 
-**从业侧 · 2**
+**从业侧 · 3**
 
+- [▶ 游戏还在开发，临时给七天课程加一条要求](https://www.youtube.com/watch?v=eDxivJuAP6k&t=723s) · 自述完成 · YouTube · Nate Herk · `SD-523`
 - [▶ 把同一个通学主题做成低、中、高年级三版教材](https://x.com/lnest_p/status/2132653494448631857) · 自述完成 · X · lnest\_p · `SD-412`
 - [核对教材压缩包，校订姓名后发送](https://note.com/samurai_worker/n/n3826b1752ac3) · 自述完成 · note · 森本 洋平 · `SD-121`
 
@@ -330,8 +336,9 @@
 
 - [在纽伦堡歌剧院网站操作座位图](https://x.com/FlorianGallwitz/status/2132606146938913227) · 自述完成 · X · FlorianGallwitz · `SD-291`
 
-**练习与模拟 · 1**
+**练习与模拟 · 2**
 
+- [▶ 边放美式橄榄球录像，边标注阵型和攻防](https://www.youtube.com/watch?v=8V-f9Eka0rM&t=1301s) · 自述完成 · YouTube · Alex Finn · `SD-536`
 - [▶ 三连座中间被抢，换排重选](https://www.youtube.com/watch?v=m5YPCq76aUQ&t=65s) · 自述完成 · YouTube · AGIラボ · `SD-238`
 
 征集 · [在场馆售票后台调座](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+71+%C2%B7+%E8%89%BA%E6%9C%AF%E3%80%81%E5%A8%B1%E4%B9%90%E4%B8%8E%E4%BC%91%E9%97%B2)

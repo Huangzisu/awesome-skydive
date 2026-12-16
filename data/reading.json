@@ -336,5 +336,18 @@
       "title": "从日志看仿真柜门打开的角度",
       "summary": "这份 MuJoCo 指南介绍如何在日志里读取微波炉门的角度。示例图来自脚本测试，尚无证据说明 Skydive 能独立完成。"
     }
+  },
+  {
+    "section": "field",
+    "url": "https://finance.yahoo.com/technology/article/openai-goes-big-on-voice-controlled-ai-with-skydive-app-195018085.html",
+    "credit": "Daniel Howley · Yahoo Finance",
+    "en": {
+      "title": "What happens when the post scrolls away?",
+      "summary": "Howley describes finding the missing article, retouching a portrait, replying to a meeting request and filling out expenses in an internal tool."
+    },
+    "zh": {
+      "title": "话没说完，帖子已经滚出屏幕",
+      "summary": "Howley 亲测找回滚出视野的文章、修掉脸颊胡茬、确认会议时间和在内部系统填报费用。"
+    }
   }
 ]

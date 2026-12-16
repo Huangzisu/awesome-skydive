@@ -2,7 +2,7 @@
 
 [按职业](OCCUPATIONS.zh-CN.md) · [按行业](INDUSTRIES.zh-CN.md) · [← 案例库](README.zh-CN.md) · [按应用查找](APPS.zh-CN.md) · [视频](VIDEOS.zh-CN.md) · [English](READING.md)
 
-**26 篇英文原文**。下方标题概括各篇看点。多家媒体可能报道了同一场演示，分析文章和未实测的教程不计入案例数。
+**27 篇英文原文**。下方标题概括各篇看点。多家媒体可能报道了同一场演示，分析文章和未实测的教程不计入案例数。
 
 [亲历记录与媒体演示](#field) / [交互方式与技术分析](#analysis) / [开发记录与使用指南](#practice)
 
@@ -31,6 +31,8 @@
 **[会前审文件，出门用 FaceTime 继续对话](https://www.learnwithmeai.com/p/skydive-and-claude-i-worked-on-a)** · Gencay · LearnAIWithMe<br>订阅文章的公开部分记录了两份 PDF 的审阅、中途追加回信要求，以及如何通过系统朗读从手机听到助手的回复。
 
 **[一张桌子，两台电脑，两个语音助手](https://prettycreativecompany.substack.com/p/chatgpt-now-drives-your-computer)** · Shane · Pretty Creative Company<br>40 秒实拍里，镜头在两台电脑间切换。留意助手什么时候开口要链接，原片没有拍到最终找到文件。
+
+**[话没说完，帖子已经滚出屏幕](https://finance.yahoo.com/technology/article/openai-goes-big-on-voice-controlled-ai-with-skydive-app-195018085.html)** · Daniel Howley · Yahoo Finance<br>Howley 亲测找回滚出视野的文章、修掉脸颊胡茬、确认会议时间和在内部系统填报费用。
 
 <a name="analysis"></a>
 

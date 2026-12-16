@@ -16,21 +16,21 @@ Each case with a clear industry context appears once here. Work means a task on 
 | [23 · Construction](#industry-23) | **0** | 0 / 5 |
 | [31 · Manufacturing](#industry-31) | **1** | 0 / 6 |
 | [42 · Wholesale Trade](#industry-42) | **0** | 0 / 0 |
-| [44 · Retail Trade](#industry-44) | **1** | 6 / 0 |
+| [44 · Retail Trade](#industry-44) | **1** | 7 / 0 |
 | [48 · Transportation and Warehousing](#industry-48) | **0** | 6 / 0 |
-| [51 · Information](#industry-51) | **18** | 2 / 1 |
+| [51 · Information](#industry-51) | **22** | 2 / 1 |
 | [52 · Finance and Insurance](#industry-52) | **0** | 0 / 6 |
 | [53 · Real Estate and Rental and Leasing](#industry-53) | **3** | 1 / 2 |
 | [54 · Professional, Scientific, and Technical Services](#industry-54) | **1** | 0 / 5 |
 | [55 · Management of Companies and Enterprises](#industry-55) | **0** | 0 / 0 |
 | [56 · Administrative and Support Services](#industry-56) | **0** | 0 / 1 |
-| [61 · Educational Services](#industry-61) | **2** | 0 / 1 |
+| [61 · Educational Services](#industry-61) | **3** | 0 / 1 |
 | [62 · Health Care and Social Assistance](#industry-62) | **0** | 2 / 0 |
-| [71 · Arts, Entertainment, and Recreation](#industry-71) | **1** | 1 / 1 |
+| [71 · Arts, Entertainment, and Recreation](#industry-71) | **1** | 1 / 2 |
 | [72 · Accommodation and Food Services](#industry-72) | **0** | 3 / 1 |
 | [81 · Other Services (Except Public Administration)](#industry-81) | **1** | 0 / 0 |
 | [93 · Government](#industry-93) | **0** | 5 / 0 |
-| **Total** | **28** | 26 / 29 |
+| **Total** | **33** | 27 / 30 |
 
 <a name="gaps"></a>
 
@@ -138,8 +138,9 @@ Wanted · [Compare a bulk order with the supplier’s packing list](https://gith
 
 - [▶ Add matching affiliate links to video drafts](https://www.youtube.com/watch?v=dRMOgEB-HiA&t=222s) · Reported done · YouTube · WhatAboutSaaS · `SD-207`
 
-**Customer or public side · 6**
+**Customer or public side · 7**
 
+- [Compare same-day charger options while cooking](https://x.com/viticci/status/2132796529081811197) · Reported done · X · viticci · `SD-535`
 - [▶ Change how to pay and remove both packs of cookies mid-order](https://www.youtube.com/watch?v=ufDPeZyYPAo&t=1049s) · Reported done · YouTube · Ishan Sharma · `SD-381`
 - [Find a replacement filter for a just-purchased purifier](https://x.com/xengt/status/2132853400631181766) · Reported done · X · xengt · `SD-369`
 - [▶ Read an order card and fill a mock return form](https://www.youtube.com/watch?v=PMIqurhGkOI&t=96s) · Partial · YouTube · Nimrod · `SD-343`
@@ -172,8 +173,12 @@ Wanted · [Reschedule a delivery after a route change](https://github.com/Wanli-
 
 ## 51 · Information
 
-**Work or provider side · 18**
+**Work or provider side · 22**
 
+- [▶ Cut pauses from an eight-minute talking-head clip](https://www.youtube.com/watch?v=8V-f9Eka0rM&t=1177s) · Partial · YouTube · Alex Finn · `SD-540`
+- [Look up episode 500 on air](https://podcasts.apple.com/us/podcast/openai-skydive-takes-over-your-mac/id1707077660?i=1000807717971) · Reported done · Apple Podcasts · Gareth Hood · The Daily AI Show · `SD-521`
+- [▶ Write the sign-off while the camera is rolling](https://www.youtube.com/watch?v=MBM7soMfkBs&t=1502s) · Reported done · YouTube · AI with Amit · `SD-520`
+- [▶ Sketch an explanation as the presenter speaks](https://www.youtube.com/watch?v=MBM7soMfkBs&t=805s) · Partial · YouTube · AI with Amit · `SD-519`
 - [Share a first impression with colleagues in Slack](https://www.axios.com/2026/12/15/openai-skydive-review-future-computing) · Reported done · Axios · Ina Fried · `SD-516`
 - [▶ Compare five videos before choosing the next thumbnail test](https://www.youtube.com/watch?v=eDxivJuAP6k&t=249s) · Reported done · YouTube · Nate Herk · `SD-508`
 - [Prepare photos for an article from an iPhone Duo](https://mobilelaby.com/blog-entry-iphone-duo-remote-desktop-impact-with-chatgpt-skydive.html) · Reported done · 携帯総合研究所 · Yusuke Sakakura · `SD-492`
@@ -292,8 +297,9 @@ Wanted · [Resolve a support ticket and log the outcome](https://github.com/Wanl
 
 ## 61 · Educational Services
 
-**Work or provider side · 2**
+**Work or provider side · 3**
 
+- [▶ Rewrite a seven-day course while a game builds](https://www.youtube.com/watch?v=eDxivJuAP6k&t=723s) · Reported done · YouTube · Nate Herk · `SD-523`
 - [▶ Adapt a school commute lesson for three age groups](https://x.com/lnest_p/status/2132653494448631857) · Reported done · X · lnest\_p · `SD-412`
 - [Check a course archive before sending it](https://note.com/samurai_worker/n/n3826b1752ac3) · Reported done · note · 森本 洋平 · `SD-121`
 
@@ -330,8 +336,9 @@ Wanted · [Reschedule a clinic appointment from the staff side](https://github.c
 
 - [Navigate an opera house seating plan](https://x.com/FlorianGallwitz/status/2132606146938913227) · Reported done · X · FlorianGallwitz · `SD-291`
 
-**Practice or simulation · 1**
+**Practice or simulation · 2**
 
+- [▶ Break down a football play while the tape runs](https://www.youtube.com/watch?v=8V-f9Eka0rM&t=1301s) · Reported done · YouTube · Alex Finn · `SD-536`
 - [▶ Recover when the middle seat disappears](https://www.youtube.com/watch?v=m5YPCq76aUQ&t=65s) · Reported done · YouTube · AGIラボ · `SD-238`
 
 Wanted · [Reassign seats from the venue’s box office](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+71+%C2%B7+Arts%2C+Entertainment%2C+and+Recreation)
