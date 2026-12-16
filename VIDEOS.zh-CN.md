@@ -2,7 +2,7 @@
 
 [← 返回案例库](README.zh-CN.md) · **[按场景](#topics)** · [按应用](APPS.zh-CN.md) · [延伸阅读](READING.zh-CN.md) · [English](VIDEOS.md)
 
-**327 条原片** · [YouTube · 117](#youtube) · [B 站 · 47](#bilibili) · [X 短片 · 71](#short) · [X 长视频 · 86](#long) · [文内录屏 · 6](#embedded)
+**326 条原片** · [YouTube · 117](#youtube) · [B 站 · 47](#bilibili) · [X 短片 · 71](#short) · [X 长视频 · 85](#long) · [文内录屏 · 6](#embedded)
 
 [🤖 跨平台机器人演示 · 24](#robotics) · [实时互动](#realtime) · [查图与审查](#find-and-check)
 
@@ -22,7 +22,7 @@ YouTube 和 B 站链接有章节时可直达对应操作。X 链接打开原帖�
 
 **学习与研究**<br>[教育学习 6](#watch-education) · [检索与核实 19](#watch-research) · [查图与审片 9](#watch-visual) · [数据分析 16](#watch-data)
 
-**内容创作**<br>[绘图与设计 43](#watch-design) · [照片处理 7](#watch-photo) · [三维与动画 11](#watch-modeling) · [视频制作 42](#watch-media) · [音乐与音频 15](#watch-music) · [直播与播客 9](#watch-streaming)
+**内容创作**<br>[绘图与设计 43](#watch-design) · [照片处理 7](#watch-photo) · [三维与动画 11](#watch-modeling) · [视频制作 41](#watch-media) · [音乐与音频 15](#watch-music) · [直播与播客 9](#watch-streaming)
 
 **技术与设备**<br>[软件开发 6](#watch-development) · [测试与排错 9](#watch-testing) · [多助手协作 14](#watch-agents) · [工程设计与印前 12](#watch-engineering) · [桌面与运维 9](#watch-desktop) · [跨设备与智能家居 10](#watch-devices) · [机器人与具身智能 24](#robotics)
 
@@ -1061,7 +1061,6 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 | 时长 | 视频与作者 |
 |---:|---|
-| 1:04 | [▶ 去掉口头填充词，给视频加上日文字幕](https://x.com/kenyu0501_/status/2132842678039847175)<br>*kenyu0501\_* · [`SD-368`](data/CASES-0251-0500.zh-CN.md#sd-368) |
 | 1:15 | [▶ 查完 Premiere Pro 手册，给检索录屏加字幕和音效](https://x.com/akira_papa_IT/status/2132960288781766717)<br>*akira\_papa\_IT* · [`SD-729`](data/CASES-0501-0750.zh-CN.md#sd-729) |
 | 2:20 | [▶ 上传视频并配标题、简介与封面](https://x.com/danielvoTech/status/2132723418479067563)<br>*danielvoTech* · [`SD-023`](data/CASES-0001-0250.zh-CN.md#sd-023) |
 | 3:11 | [▶ 从录屏到成片](https://x.com/KCG3D/status/2132619506459787302) · [`SD-024`](data/CASES-0001-0250.zh-CN.md#sd-024)<br>[▶ 2:01 车还在往前开，口头纠偏来得及吗？](https://x.com/KCG3D/status/2132619506459787302) · [`SD-408`](data/CASES-0251-0500.zh-CN.md#sd-408)<br>[▶ 2:53 只改第二句，听到发布口令后再发出去](https://x.com/KCG3D/status/2132619506459787302) · [`SD-409`](data/CASES-0251-0500.zh-CN.md#sd-409)<br>*KCG3D* |
@@ -1651,7 +1650,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 <a name="watch-media"></a>
 
-## 视频制作 · 42
+## 视频制作 · 41
 
 [本类全部案例和结果](README.zh-CN.md#media) · [↑ 按场景看视频](#topics)
 
@@ -1678,7 +1677,6 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 | 34:08 | [▶ 做网页小游戏，再把录屏导进剪映](https://www.bilibili.com/video/BV1pQUTzaE8E) · 🟢 [自述完成](data/CASES-0251-0500.zh-CN.md#sd-459)<br>Bilibili · *WisdomScience* |
 | 7:33 | [▶ 2:52 公寓短片粗剪好，回头试听音频剪点](https://www.youtube.com/watch?v=4HxFxhn-Y0g&t=172s) · 🟡 [部分完成](data/CASES-0251-0500.zh-CN.md#sd-437)<br>YouTube · *Jeremy Pop Jones* |
 | 0:30 | [▶ 把 iPhone 拍的 Apple Log 素材剪成旅行短片](https://x.com/toecheese/status/2132756397737853277) · 🟢 [自述完成](data/CASES-0251-0500.zh-CN.md#sd-429)<br>X · *toecheese* |
-| 1:04 | [▶ 去掉口头填充词，给视频加上日文字幕](https://x.com/kenyu0501_/status/2132842678039847175) · 🟢 [自述完成](data/CASES-0251-0500.zh-CN.md#sd-368)<br>X · *kenyu0501\_* |
 | 14:23 | [▶ 1:55 删掉第一个镜头，看后面两段有没有一起前移](https://www.youtube.com/watch?v=PMIqurhGkOI&t=115s) · 🟢 [自述完成](data/CASES-0251-0500.zh-CN.md#sd-344)<br>YouTube · *Nimrod* |
 | 12:15 | [▶ 3:00 找到自己的视频，跳过广告再调成两倍速](https://www.youtube.com/watch?v=h9cjkIrU-CA&t=180s) · 🟢 [自述完成](data/CASES-0251-0500.zh-CN.md#sd-435)<br>YouTube · *JM* |
 | 15:22 | [▶ 7:02 拍完自拍才发现原服务不可用，换个工具接着做](https://x.com/arsh_goyal/status/2132847106742460514) · 🟡 [部分完成](data/CASES-0251-0500.zh-CN.md#sd-321)<br>X · *arsh\_goyal* |

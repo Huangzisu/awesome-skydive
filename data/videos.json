@@ -1,19 +1,23 @@
 {
   "SD-001": {
-    "seconds": 45
+    "seconds": 45,
+    "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2132622022396231680/pu/img/sNatjCVPG8YwKDwS.jpg"
   },
   "SD-002": {
     "seconds": 38,
     "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2132622048921026560/pu/img/vdVWsGBtkX-8BGKU.jpg"
   },
   "SD-003": {
-    "seconds": 35
+    "seconds": 35,
+    "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2132622046631010304/pu/img/Pf0nkSfnrWccR66H.jpg"
   },
   "SD-008": {
-    "seconds": 49
+    "seconds": 49,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132560515457277952/img/F4nY-5-cndO0gGZK.jpg"
   },
   "SD-010": {
-    "seconds": 102
+    "seconds": 102,
+    "poster": "https://pbs.twimg.com/media/HZjP8RgbsAAIqdg.jpg"
   },
   "SD-012": {
     "seconds": 999,
@@ -26,7 +30,8 @@
       "SD-215": 562,
       "SD-213": 711,
       "SD-214": 845
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/w_qSAdzX8Xw/mqdefault.jpg"
   },
   "SD-015": {
     "seconds": 767,
@@ -35,26 +40,32 @@
     "chapters": {
       "SD-015": 87,
       "SD-490": 526
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/yBtDKj2aCD0/mqdefault.jpg"
   },
   "SD-017": {
     "seconds": 40,
     "poster": "https://pbs.twimg.com/amplify_video_thumb/2132738255384686592/img/DAYxz53zILh0NygO.jpg"
   },
   "SD-018": {
-    "seconds": 263
+    "seconds": 263,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132665390551703552/img/0wLqMKTNIH4XRNCg.jpg"
   },
   "SD-019": {
-    "seconds": 30
+    "seconds": 30,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132724685410623488/img/FsfUlNlu0o6X519D.jpg"
   },
   "SD-021": {
-    "seconds": 53
+    "seconds": 53,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132717380052852736/img/LNZ6xGNAT6DJRvyc.jpg"
   },
   "SD-022": {
-    "seconds": 199
+    "seconds": 199,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132603894505119746/img/ghZMNVUwDs7aJzwo.jpg"
   },
   "SD-023": {
-    "seconds": 140
+    "seconds": 140,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132723147220942848/img/8DegqRsedtrVhwtL.jpg"
   },
   "SD-024": {
     "seconds": 191,
@@ -62,7 +73,8 @@
       "SD-024": 0,
       "SD-408": 121,
       "SD-409": 173
-    }
+    },
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132618942221033472/img/1wyhGYwa69nDCB1J.jpg"
   },
   "SD-025": {
     "seconds": 300,
@@ -71,7 +83,8 @@
     "chapters": {
       "SD-025": 87,
       "SD-212": 10
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/SHD-oLTA5EY/mqdefault.jpg"
   },
   "SD-026": {
     "seconds": 84,
@@ -86,48 +99,60 @@
     "poster": "https://pbs.twimg.com/amplify_video_thumb/2132637483217334272/img/7kHdWcgMRc6ms0a6.jpg"
   },
   "SD-029": {
-    "seconds": 48
+    "seconds": 48,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132649401629970432/img/DrAjFb2exlJdYhCf.jpg"
   },
   "SD-035": {
-    "seconds": 55
+    "seconds": 55,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132683851537477632/img/P5pr30XBG5bqO4rJ.jpg"
   },
   "SD-036": {
-    "seconds": 46
+    "seconds": 46,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132740204926808064/img/AxJ99zTBAUn-Tsiz.jpg"
   },
   "SD-042": {
-    "seconds": 30
+    "seconds": 30,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132654625409093632/img/2Q9GJ3wwu_dhDy_A.jpg"
   },
   "SD-044": {
-    "seconds": 15
+    "seconds": 15,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132737302623580160/img/kL0MA6O0Nc1PP-Nx.jpg"
   },
   "SD-048": {
-    "seconds": 59
+    "seconds": 59,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132697953894584320/img/FhC2GN3rxwy9WgXk.jpg"
   },
   "SD-049": {
     "seconds": 282,
     "poster": "https://pbs.twimg.com/amplify_video_thumb/2132675188391354368/img/cG_IrdN2SdcbZzQq.jpg"
   },
   "SD-050": {
-    "seconds": 432
+    "seconds": 432,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132695916322623488/img/5qG3kxXfnQN_t-eq.jpg"
   },
   "SD-051": {
-    "seconds": 31
+    "seconds": 31,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132717318895808512/img/GwkqIMhaPyKa5FDw.jpg"
   },
   "SD-054": {
     "seconds": 19,
     "poster": "https://pbs.twimg.com/amplify_video_thumb/2132693020596162560/img/jfn1vkxY49pqtKL1.jpg"
   },
   "SD-056": {
-    "seconds": 214
+    "seconds": 214,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132688666891862016/img/F7MXP7ZT5HNnVgvx.jpg"
   },
   "SD-057": {
-    "seconds": 52
+    "seconds": 52,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132714865185681408/img/Bwes2r_7KlTpCAei.jpg"
   },
   "SD-059": {
-    "seconds": 67
+    "seconds": 67,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132703847370121216/img/78W5rj66s7fYaShQ.jpg"
   },
   "SD-071": {
-    "seconds": 59
+    "seconds": 59,
+    "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2132622000107765761/pu/img/hfeTKCp6LvkHigP-.jpg"
   },
   "SD-073": {
     "seconds": 21,
@@ -151,7 +176,8 @@
   "SD-078": {
     "seconds": 67,
     "url": "https://x.com/Shi_Soul/status/2132712395860762666",
-    "attachment": 2
+    "attachment": 2,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132712363149418496/img/zymwPF5k5aE9NCTE.jpg"
   },
   "SD-081": {
     "seconds": 551,
@@ -204,32 +230,38 @@
     "seconds": 62,
     "chapters": {
       "SD-096": 0
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/SOpxGGVA0h4/mqdefault.jpg"
   },
   "SD-097": {
     "seconds": 246,
     "chapters": {
       "SD-097": 0
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/HyCI00V-rDA/mqdefault.jpg"
   },
   "SD-118": {
     "seconds": 460,
     "chapters": {
       "SD-118": 0
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/aaMg-DCegBI/mqdefault.jpg"
   },
   "SD-119": {
     "seconds": 858,
     "chapters": {
       "SD-119": 464,
       "SD-358": 716
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/2o0pDll1Z3U/mqdefault.jpg"
   },
   "SD-123": {
-    "seconds": 73
+    "seconds": 73,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132713932850909184/img/7qS7CHgIqrfh3umK.jpg"
   },
   "SD-124": {
-    "seconds": 44
+    "seconds": 44,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132627914701348864/img/hKUEI-SmiyfH1wPK.jpg"
   },
   "SD-127": {
     "seconds": 170,
@@ -248,50 +280,64 @@
     "poster": "https://pbs.twimg.com/amplify_video_thumb/2132727834171105280/img/ttGMEwoEVvu5Oqbj.jpg"
   },
   "SD-131": {
-    "seconds": 48
+    "seconds": 48,
+    "poster": "https://pbs.twimg.com/media/HZj7UYQWcAA-vH-.jpg"
   },
   "SD-132": {
-    "seconds": 196
+    "seconds": 196,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132622683489673216/img/mNVmSvgMC5zrSBC7.jpg"
   },
   "SD-133": {
-    "seconds": 50
+    "seconds": 50,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132675299741671424/img/YWdHQnUJe4nJeSaB.jpg"
   },
   "SD-134": {
-    "seconds": 42
+    "seconds": 42,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132631206894223360/img/Ul8t6PCiRI7u0JZ4.jpg"
   },
   "SD-135": {
-    "seconds": 102
+    "seconds": 102,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132606734304706560/img/BVVPqRU2Wwfis-7Z.jpg"
   },
   "SD-136": {
-    "seconds": 839
+    "seconds": 839,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132614663565348864/img/0SzOgj90h6VPKt44.jpg"
   },
   "SD-137": {
-    "seconds": 28
+    "seconds": 28,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132726667667742720/img/gWE1GGn-XW4tT5Z4.jpg"
   },
   "SD-139": {
-    "seconds": 157
+    "seconds": 157,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132710519421149184/img/L6EWd0sFsIFd29vI.jpg"
   },
   "SD-140": {
-    "seconds": 58
+    "seconds": 58,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132626074068561920/img/MKclkcSbdQHfNIJK.jpg"
   },
   "SD-141": {
-    "seconds": 67
+    "seconds": 67,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132601081486036992/img/9MMJpSl9jtvDkBCJ.jpg"
   },
   "SD-142": {
-    "seconds": 141
+    "seconds": 141,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132662706016509952/img/WBMzEyXjmmhdEMH5.jpg"
   },
   "SD-143": {
-    "seconds": 36
+    "seconds": 36,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132625613186084864/img/D_CULEpQEV-g1uAy.jpg"
   },
   "SD-144": {
     "seconds": 60,
     "poster": "https://pbs.twimg.com/amplify_video_thumb/2132613603245359104/img/vj723uoH9dEhhKsa.jpg"
   },
   "SD-145": {
-    "seconds": 17
+    "seconds": 17,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132648956387557376/img/Wo4g00HbJavN3Liu.jpg"
   },
   "SD-146": {
-    "seconds": 27
+    "seconds": 27,
+    "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2132622000128724992/pu/img/AmfbbUReH2S_XOJQ.jpg"
   },
   "SD-147": {
     "seconds": 3795,
@@ -313,7 +359,8 @@
     "chapters": {
       "SD-150": 32,
       "SD-151": 121
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/KmiMBQhGaac/mqdefault.jpg"
   },
   "SD-152": {
     "seconds": 1706,
@@ -340,7 +387,8 @@
     "chapters": {
       "SD-157": 239,
       "SD-158": 300
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/XiEGjUuuzh8/mqdefault.jpg"
   },
   "SD-159": {
     "seconds": 23418,
@@ -355,13 +403,15 @@
     "seconds": 316,
     "chapters": {
       "SD-162": 0
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/u8V8nS4QzQs/mqdefault.jpg"
   },
   "SD-188": {
     "seconds": 910,
     "chapters": {
       "SD-188": 0
-    }
+    },
+    "poster": "https://i2.hdslb.com/bfs/archive/adfef6358bb0ec3a49bdc62e230232f7140e87a4.jpg"
   },
   "SD-189": {
     "seconds": 2375,
@@ -374,32 +424,37 @@
     "chapters": {
       "SD-190": 0,
       "SD-837": 0
-    }
+    },
+    "poster": "https://i0.hdslb.com/bfs/archive/7bb5b5b68fe55e3fddf21ca0a6bdf88844e57275.jpg"
   },
   "SD-191": {
     "seconds": 229,
     "chapters": {
       "SD-191": 0
-    }
+    },
+    "poster": "https://i1.hdslb.com/bfs/archive/15d2ace272d3d166579d24e8397843f1a302897b.jpg"
   },
   "SD-192": {
     "seconds": 631,
     "chapters": {
       "SD-192": 0
-    }
+    },
+    "poster": "https://i1.hdslb.com/bfs/archive/cf97f5cf3f5ba4e2ecb2aa89f679cbfed327daa0.jpg"
   },
   "SD-193": {
     "seconds": 990,
     "chapters": {
       "SD-193": 0,
       "SD-838": 0
-    }
+    },
+    "poster": "https://i2.hdslb.com/bfs/archive/37c5bdf7b9129a801d1354186494bd027b1f956c.jpg"
   },
   "SD-194": {
     "seconds": 157,
     "chapters": {
       "SD-194": 0
-    }
+    },
+    "poster": "https://i1.hdslb.com/bfs/archive/38f2791ac62560742780a729584de8c349038aa9.jpg"
   },
   "SD-195": {
     "seconds": 233,
@@ -411,19 +466,22 @@
     "seconds": 323,
     "chapters": {
       "SD-196": 0
-    }
+    },
+    "poster": "https://i2.hdslb.com/bfs/archive/d253942660d6c7bf9a62172b3939b6cb133da099.jpg"
   },
   "SD-197": {
     "seconds": 679,
     "chapters": {
       "SD-197": 0
-    }
+    },
+    "poster": "https://i2.hdslb.com/bfs/archive/f684b88f608e88da3e7d9e524f978779ef6fee6f.jpg"
   },
   "SD-198": {
     "seconds": 74,
     "chapters": {
       "SD-198": 0
-    }
+    },
+    "poster": "https://i0.hdslb.com/bfs/archive/cf935ff328b6b258f7ea47bd4ea4678e3c2cb6e1.jpg"
   },
   "SD-199": {
     "seconds": 1108,
@@ -509,14 +567,16 @@
     "poster": "https://i.ytimg.com/vi/0Wa6txiaHvY/mqdefault.jpg"
   },
   "SD-219": {
-    "seconds": 66
+    "seconds": 66,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132676558582116352/img/0Tr7mO2FeR2t56J2.jpg"
   },
   "SD-226": {
     "seconds": 120,
     "poster": "https://pbs.twimg.com/amplify_video_thumb/2132725800466280448/img/_cQFP7l9UsDveGau.jpg"
   },
   "SD-227": {
-    "seconds": 32
+    "seconds": 32,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132731319142735872/img/n33RFLjB46QrVC5b.jpg"
   },
   "SD-228": {
     "seconds": 116,
@@ -531,19 +591,23 @@
     "poster": "https://pbs.twimg.com/amplify_video_thumb/2132691009842941952/img/klsT4dNJxVJTxLGY.jpg"
   },
   "SD-230": {
-    "seconds": 162
+    "seconds": 162,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132759539787198464/img/aTEavoZ9WHuS-8U5.jpg"
   },
   "SD-231": {
     "seconds": 70,
-    "attachment": 1
+    "attachment": 1,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132807337429868544/img/lJK7b4WdjuHsi7tm.jpg"
   },
   "SD-232": {
     "seconds": 88,
-    "attachment": 2
+    "attachment": 2,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132807337442414593/img/rODRZxeGu3JDJAe2.jpg"
   },
   "SD-233": {
     "seconds": 50,
-    "attachment": 3
+    "attachment": 3,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132807337459302400/img/9XE-b6TKnqDKJnGR.jpg"
   },
   "SD-235": {
     "seconds": 2360,
@@ -556,7 +620,8 @@
       "SD-579": 1543,
       "SD-236": 1725,
       "SD-580": 2249
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/Hw-r6TkfZ0g/mqdefault.jpg"
   },
   "SD-237": {
     "seconds": 233,
@@ -565,7 +630,8 @@
       "SD-238": 65,
       "SD-239": 120,
       "SD-240": 139
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/m5YPCq76aUQ/mqdefault.jpg"
   },
   "SD-241": {
     "seconds": 787,
@@ -574,26 +640,31 @@
       "SD-241": 331,
       "SD-242": 491,
       "SD-243": 676
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/y3-hv8zXMJg/mqdefault.jpg"
   },
   "SD-244": {
     "seconds": 361,
     "chapters": {
       "SD-764": 9,
       "SD-244": 86
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/JoQ96MHe6tA/mqdefault.jpg"
   },
   "SD-245": {
-    "seconds": 173
+    "seconds": 173,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132551885932363776/img/S8jc97Dd2CA52qeU.jpg"
   },
   "SD-246": {
-    "seconds": 181
+    "seconds": 181,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132632750243098624/img/duRvgV6WsheQdPaC.jpg"
   },
   "SD-247": {
     "seconds": 327,
     "chapters": {
       "SD-247": 0
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/mbeRalPfjo8/mqdefault.jpg"
   },
   "SD-248": {
     "seconds": 461,
@@ -602,57 +673,71 @@
       "SD-613": 129,
       "SD-248": 224,
       "SD-611": 361
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/YLgachxBf2Q/mqdefault.jpg"
   },
   "SD-249": {
     "seconds": 687,
     "chapters": {
       "SD-249": 446
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/_AuKt0fi4e0/mqdefault.jpg"
   },
   "SD-250": {
-    "seconds": 37
+    "seconds": 37,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132587807759601666/img/2NqQ9M0lB9UsCkQt.jpg"
   },
   "SD-253": {
     "seconds": 1156,
     "chapters": {
       "SD-253": 321,
       "SD-254": 796
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/nZ7w6HxRoNU/mqdefault.jpg"
   },
   "SD-255": {
-    "seconds": 15
+    "seconds": 15,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132669846705836032/img/RJmGqXoZTQMBDOqy.jpg"
   },
   "SD-256": {
-    "seconds": 59
+    "seconds": 59,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132631508946915328/img/Nk2IKxl8o8u1klLX.jpg"
   },
   "SD-257": {
-    "seconds": 33
+    "seconds": 33,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132664968692846592/img/f-nUTTYvztVnH_iz.jpg"
   },
   "SD-258": {
-    "seconds": 22
+    "seconds": 22,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132731094541971456/img/VDxd22QeXFHP28jS.jpg"
   },
   "SD-259": {
-    "seconds": 255
+    "seconds": 255,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132552833602052096/img/5LhM7KoaX0HsjN74.jpg"
   },
   "SD-260": {
-    "seconds": 144
+    "seconds": 144,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132675776248270848/img/segvudkU9bJa_7f3.jpg"
   },
   "SD-261": {
-    "seconds": 323
+    "seconds": 323,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132698770811023360/img/onjPnPoHUwbdyBh_.jpg"
   },
   "SD-262": {
-    "seconds": 140
+    "seconds": 140,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132614688181764096/img/GkCDgsuS_zu8uqZ6.jpg"
   },
   "SD-263": {
-    "seconds": 60
+    "seconds": 60,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132622267205271552/img/UGC3IrZSKcQloVnt.jpg"
   },
   "SD-268": {
     "seconds": 113,
     "poster": "https://pbs.twimg.com/amplify_video_thumb/2132561099006636032/img/tYueIok7L9CnHwwA.jpg"
   },
   "SD-269": {
-    "seconds": 70
+    "seconds": 70,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132616431732768768/img/y-9JQLg4f6IyT5rm.jpg"
   },
   "SD-270": {
     "seconds": 278,
@@ -677,7 +762,8 @@
     "seconds": 587,
     "chapters": {
       "SD-274": 90
-    }
+    },
+    "poster": "https://i2.hdslb.com/bfs/archive/5cb4ee1090cce672bdd56c93c24a589b8162a5ee.jpg"
   },
   "SD-275": {
     "seconds": 151,
@@ -689,7 +775,8 @@
     "seconds": 209,
     "chapters": {
       "SD-276": 0
-    }
+    },
+    "poster": "https://i1.hdslb.com/bfs/archive/59c5d48995ba8b3745188d9d862d45becb4d2aa7.jpg"
   },
   "SD-277": {
     "seconds": 121,
@@ -708,25 +795,30 @@
     "chapters": {
       "SD-279": 136,
       "SD-280": 935
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/ZqoYKtcrWRM/mqdefault.jpg"
   },
   "SD-281": {
     "seconds": 746,
     "chapters": {
       "SD-281": 408
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/Dv8FYXFturk/mqdefault.jpg"
   },
   "SD-282": {
     "seconds": 763,
     "chapters": {
       "SD-282": 330
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/9_LY4imfYVg/mqdefault.jpg"
   },
   "SD-292": {
-    "seconds": 248
+    "seconds": 248,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132755092281720832/img/egI64NTFLRHM3B5l.jpg"
   },
   "SD-293": {
-    "seconds": 61
+    "seconds": 61,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132590555041263616/img/89cwXH8r-o0sA36W.jpg"
   },
   "SD-294": {
     "seconds": 172,
@@ -740,7 +832,8 @@
       "SD-298": 139,
       "SD-299": 276,
       "SD-300": 368
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/Kd6LNibZPwg/mqdefault.jpg"
   },
   "SD-303": {
     "seconds": 892,
@@ -750,7 +843,8 @@
       "SD-303": 443,
       "SD-595": 615,
       "SD-304": 701
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/Yq6-ars5k9U/mqdefault.jpg"
   },
   "SD-307": {
     "seconds": 1026,
@@ -759,7 +853,8 @@
       "SD-308": 510,
       "SD-309": 630,
       "SD-353": 885
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/o4WhkoatqiM/mqdefault.jpg"
   },
   "SD-310": {
     "seconds": 1548,
@@ -767,7 +862,8 @@
       "SD-310": 760,
       "SD-311": 1311
     },
-    "timing": "observed"
+    "timing": "observed",
+    "poster": "https://i.ytimg.com/vi/BKqxazDdDeo/mqdefault.jpg"
   },
   "SD-312": {
     "seconds": 1572,
@@ -780,7 +876,8 @@
       "SD-467": 1396,
       "SD-354": 1421,
       "SD-520": 1502
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/MBM7soMfkBs/mqdefault.jpg"
   },
   "SD-315": {
     "seconds": 448,
@@ -788,16 +885,19 @@
       "SD-315": 287,
       "SD-682": 343,
       "SD-683": 406
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/nWUYQGX5QF8/mqdefault.jpg"
   },
   "SD-316": {
     "seconds": 318,
     "chapters": {
       "SD-316": 112
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/GFub9hY_0Uo/mqdefault.jpg"
   },
   "SD-317": {
-    "seconds": 110
+    "seconds": 110,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132729979301695488/img/RDbjiqZv8Vy8czLL.jpg"
   },
   "SD-318": {
     "seconds": 922,
@@ -808,30 +908,36 @@
       "SD-321": 422,
       "SD-322": 738,
       "SD-323": 833
-    }
+    },
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132846297627660288/img/hwUMz_xqpv282ZiD.jpg"
   },
   "SD-324": {
-    "seconds": 36
+    "seconds": 36,
+    "poster": "https://pbs.twimg.com/media/HZitwgkXEAE3Nyf.jpg"
   },
   "SD-325": {
     "seconds": 299,
     "chapters": {
       "SD-325": 76,
       "SD-326": 230
-    }
+    },
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132620067447963648/img/T_RrbW2IcGEuQI0j.jpg"
   },
   "SD-327": {
-    "seconds": 42
+    "seconds": 42,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132586606750289920/img/rtg1LfClsTXWlH4W.jpg"
   },
   "SD-328": {
-    "seconds": 306
+    "seconds": 306,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132624642959646720/img/sh1DsNmmMcBUiBMl.jpg"
   },
   "SD-329": {
     "seconds": 165,
     "chapters": {
       "SD-329": 79,
       "SD-330": 108
-    }
+    },
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132644081926815744/img/Chkdyf5Rstf0rG1V.jpg"
   },
   "SD-334": {
     "seconds": 735,
@@ -842,14 +948,16 @@
       "SD-436": 228,
       "SD-335": 401,
       "SD-336": 492
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/h9cjkIrU-CA/mqdefault.jpg"
   },
   "SD-341": {
     "seconds": 252,
     "chapters": {
       "SD-341": 0,
       "SD-342": 138
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/eKB8LNV_Qdk/mqdefault.jpg"
   },
   "SD-343": {
     "seconds": 863,
@@ -857,7 +965,8 @@
       "SD-343": 96,
       "SD-344": 115,
       "SD-345": 333
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/PMIqurhGkOI/mqdefault.jpg"
   },
   "SD-346": {
     "seconds": 58,
@@ -865,53 +974,62 @@
       "SD-415": 9,
       "SD-416": 20,
       "SD-346": 50
-    }
+    },
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132627852680110081/img/KjhfCKqXfjIoT9p_.jpg"
   },
   "SD-347": {
-    "seconds": 59
+    "seconds": 59,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132649875242393600/img/KFmtdBFuExicY6rH.jpg"
   },
   "SD-348": {
-    "seconds": 90
+    "seconds": 90,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132560857104019456/img/tXYMhx3WFSJ1ntRp.jpg"
   },
   "SD-351": {
     "seconds": 566,
     "chapters": {
       "SD-351": 217
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/4nPTr3YXRB8/mqdefault.jpg"
   },
   "SD-352": {
     "seconds": 299,
     "chapters": {
       "SD-352": 0
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/RrUdGA1XVZA/mqdefault.jpg"
   },
   "SD-355": {
-    "seconds": 31
+    "seconds": 31,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132700880537534464/img/4m-JVdl1i726QG-B.jpg"
   },
   "SD-356": {
-    "seconds": 31
+    "seconds": 31,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132816515963469824/img/GkXPpmmXAtS2EkA5.jpg"
   },
   "SD-360": {
     "seconds": 19,
     "embedded": true
   },
   "SD-365": {
-    "seconds": 292
+    "seconds": 292,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132773833455337472/img/Nz0pF-_3BYi9imyX.jpg"
   },
   "SD-366": {
-    "seconds": 58
+    "seconds": 58,
+    "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2132768326581403648/pu/img/J95_SkhC_jDiZ24h.jpg"
   },
   "SD-367": {
-    "seconds": 120
-  },
-  "SD-368": {
-    "seconds": 64
+    "seconds": 120,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132835673279471617/img/O0jEV4lzZDZyGa1Q.jpg"
   },
   "SD-373": {
-    "seconds": 52
+    "seconds": 52,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132625590083534848/img/PC6vScoJ5MaL7o9G.jpg"
   },
   "SD-374": {
-    "seconds": 11
+    "seconds": 11,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132684721893281792/img/LfG5hWEdXwwQjShB.jpg"
   },
   "SD-380": {
     "seconds": 1890,
@@ -923,14 +1041,16 @@
       "SD-383": 1492,
       "SD-384": 1704,
       "SD-834": 1768
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/ufDPeZyYPAo/mqdefault.jpg"
   },
   "SD-386": {
     "seconds": 386,
     "chapters": {
       "SD-386": 85,
       "SD-387": 113
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/yHxK3k6es6Y/mqdefault.jpg"
   },
   "SD-388": {
     "seconds": 1451,
@@ -938,20 +1058,23 @@
       "SD-388": 158,
       "SD-389": 1245
     },
-    "timing": "observed"
+    "timing": "observed",
+    "poster": "https://i.ytimg.com/vi/Xq9wCSB9Mf8/mqdefault.jpg"
   },
   "SD-390": {
     "seconds": 906,
     "chapters": {
       "SD-684": 385,
       "SD-390": 470
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/pBHuXs3txJE/mqdefault.jpg"
   },
   "SD-391": {
     "seconds": 496,
     "chapters": {
       "SD-391": 78
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/J9_6NLCjITQ/mqdefault.jpg"
   },
   "SD-392": {
     "seconds": 418,
@@ -960,33 +1083,41 @@
       "SD-393": 255,
       "SD-394": 311,
       "SD-395": 346
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/-YaX5E6_iJQ/mqdefault.jpg"
   },
   "SD-396": {
-    "seconds": 26
+    "seconds": 26,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132819675818106882/img/tLmU5KdjQCDQ_KCZ.jpg"
   },
   "SD-398": {
     "seconds": 386,
     "chapters": {
       "SD-398": 6,
       "SD-399": 35
-    }
+    },
+    "poster": "https://i0.hdslb.com/bfs/archive/8361094f07479bfdebabeac85d1078cec557366f.jpg"
   },
   "SD-402": {
-    "seconds": 124
+    "seconds": 124,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132666773728358400/img/vye1nChLUoTEaVgo.jpg"
   },
   "SD-410": {
-    "seconds": 270
+    "seconds": 270,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132591988385939456/img/qq2Hgk4HYcHIg4lL.jpg"
   },
   "SD-411": {
-    "seconds": 114
+    "seconds": 114,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132574713285148672/img/voituTB-KmIGxcrf.jpg"
   },
   "SD-412": {
     "seconds": 53,
-    "attachment": 1
+    "attachment": 1,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132653381068189696/img/UkaVs7xkUADJJtDI.jpg"
   },
   "SD-414": {
-    "seconds": 48
+    "seconds": 48,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132843122447294464/img/oByRJnJf220ikA7h.jpg"
   },
   "SD-417": {
     "seconds": 54,
@@ -999,53 +1130,64 @@
     "poster": "https://pbs.twimg.com/amplify_video_thumb/2132845880151535616/img/j02Occ2MLiBr9pum.jpg"
   },
   "SD-420": {
-    "seconds": 59
+    "seconds": 59,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132872065984385024/img/oQIRIH6bgqMNOvol.jpg"
   },
   "SD-421": {
-    "seconds": 64
+    "seconds": 64,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132882574460473344/img/ieq9W9BrOcma9cOp.jpg"
   },
   "SD-422": {
-    "seconds": 34
+    "seconds": 34,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132683863067693056/img/Tgs7rwvXKk-_bO4n.jpg"
   },
   "SD-423": {
-    "seconds": 35
+    "seconds": 35,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132686073717460993/img/vK3DZQARFnNUTZM_.jpg"
   },
   "SD-424": {
     "seconds": 30,
     "poster": "https://pbs.twimg.com/amplify_video_thumb/2132806519083429888/img/1Hw1mnWlk8lsoXOY.jpg"
   },
   "SD-425": {
-    "seconds": 92
+    "seconds": 92,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132655088057688064/img/qwpd3-Rf6wmwHdN4.jpg"
   },
   "SD-426": {
-    "seconds": 457
+    "seconds": 457,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132758787123802113/img/3HhYOgZYXnPZhJv7.jpg"
   },
   "SD-427": {
-    "seconds": 88
+    "seconds": 88,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132805146136752128/img/aLITAR28H3LXmXQy.jpg"
   },
   "SD-429": {
-    "seconds": 30
+    "seconds": 30,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132756206309793792/img/HyOH6QYVxrW_iI5a.jpg"
   },
   "SD-433": {
     "seconds": 140,
     "chapters": {
       "SD-801": 24,
       "SD-433": 61
-    }
+    },
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132548944655994880/img/61J4cAP6Bx3GVPUa.jpg"
   },
   "SD-437": {
     "seconds": 453,
     "chapters": {
       "SD-437": 172
     },
-    "timing": "observed"
+    "timing": "observed",
+    "poster": "https://i.ytimg.com/vi/4HxFxhn-Y0g/mqdefault.jpg"
   },
   "SD-438": {
     "seconds": 225,
     "chapters": {
       "SD-438": 123
     },
-    "timing": "observed"
+    "timing": "observed",
+    "poster": "https://i.ytimg.com/vi/MprxfycipD4/mqdefault.jpg"
   },
   "SD-439": {
     "seconds": 1064,
@@ -1053,19 +1195,23 @@
       "SD-439": 430,
       "SD-440": 552,
       "SD-441": 715
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/B0ORCHd6VBM/mqdefault.jpg"
   },
   "SD-442": {
     "seconds": 586,
     "chapters": {
       "SD-442": 118
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/Sp0hJxc1OcQ/mqdefault.jpg"
   },
   "SD-444": {
-    "seconds": 79
+    "seconds": 79,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132846305735266304/img/JAhjnXcjzRrRGome.jpg"
   },
   "SD-447": {
-    "seconds": 2645
+    "seconds": 2645,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132627682416295936/img/Dnu9UXtUwGGm3gKz.jpg"
   },
   "SD-448": {
     "seconds": 30,
@@ -1076,7 +1222,8 @@
     "embedded": true
   },
   "SD-454": {
-    "seconds": 101
+    "seconds": 101,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132590455137419265/img/7rVj0VmfLLaXuzrt.jpg"
   },
   "SD-455": {
     "seconds": 90,
@@ -1084,71 +1231,85 @@
     "attachment": 2
   },
   "SD-456": {
-    "seconds": 1156
+    "seconds": 1156,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132810663932121088/img/HRsSSW3oOfjYcgQt.jpg"
   },
   "SD-457": {
     "seconds": 288,
     "chapters": {
       "SD-457": 92
     },
-    "timing": "observed"
+    "timing": "observed",
+    "poster": "https://i.ytimg.com/vi/cfagCgoDsCE/mqdefault.jpg"
   },
   "SD-458": {
-    "seconds": 934
+    "seconds": 934,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132604151351713792/img/-ugns6Zxn_vNxTl9.jpg"
   },
   "SD-459": {
     "seconds": 2048,
     "chapters": {
       "SD-459": 0
-    }
+    },
+    "poster": "https://i0.hdslb.com/bfs/archive/e153a86da7a649a9b56afe3ebd43e7778cff30f9.jpg"
   },
   "SD-461": {
     "seconds": 633,
     "chapters": {
       "SD-685": 87,
       "SD-461": 504
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/oNbantrpTJs/mqdefault.jpg"
   },
   "SD-462": {
-    "seconds": 356
+    "seconds": 356,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132593792385515520/img/W2NVIpN82zmCgtYf.jpg"
   },
   "SD-468": {
     "seconds": 234,
     "chapters": {
       "SD-468": 60
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/JPbP1Cq4r1A/mqdefault.jpg"
   },
   "SD-469": {
     "seconds": 175,
     "chapters": {
       "SD-469": 0
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/IgT3b2vZ-0U/mqdefault.jpg"
   },
   "SD-473": {
-    "seconds": 213
+    "seconds": 213,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2133029282436059136/img/e9sz939JBAJepzKM.jpg"
   },
   "SD-477": {
     "seconds": 61,
     "chapters": {
       "SD-477": 0
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/LG134x00LiI/mqdefault.jpg"
   },
   "SD-491": {
-    "seconds": 20
+    "seconds": 20,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132999683861839872/img/-ZPu8QWTVprN6MmJ.jpg"
   },
   "SD-492": {
     "seconds": 130,
     "url": "https://x.com/xeno_twit/status/2132812754436419889",
-    "credit": "@xeno_twit"
+    "credit": "@xeno_twit",
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132812510206279680/img/uS0fzoPz6dTump_-.jpg"
   },
   "SD-493": {
     "seconds": 282,
     "chapters": {
       "SD-493": 0
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/L64Ecj1BIdM/mqdefault.jpg"
   },
   "SD-496": {
-    "seconds": 66
+    "seconds": 66,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132777065346949120/img/F8FvzhbuwC6lVG9Y.jpg"
   },
   "SD-507": {
     "seconds": 1358,
@@ -1161,16 +1322,19 @@
       "SD-523": 723,
       "SD-511": 983,
       "SD-512": 1092
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/eDxivJuAP6k/mqdefault.jpg"
   },
   "SD-513": {
     "seconds": 386,
     "chapters": {
       "SD-513": 37
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/wbpD0UOTMvE/mqdefault.jpg"
   },
   "SD-524": {
-    "seconds": 26
+    "seconds": 26,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132748437343117312/img/OTQOa8NBMu-_G1uF.jpg"
   },
   "SD-526": {
     "seconds": 1478,
@@ -1178,23 +1342,28 @@
       "SD-526": 262,
       "SD-527": 848,
       "SD-528": 1253
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/QycO3W4Vlto/mqdefault.jpg"
   },
   "SD-529": {
     "seconds": 835,
     "chapters": {
       "SD-529": 221,
       "SD-530": 285
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/DwIkADNk6Uo/mqdefault.jpg"
   },
   "SD-532": {
-    "seconds": 45
+    "seconds": 45,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132916392991318016/img/SNwrpp4IWaAxqTfg.jpg"
   },
   "SD-533": {
-    "seconds": 201
+    "seconds": 201,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132775540176396288/img/PJ8UHO1lO7J2qOVa.jpg"
   },
   "SD-534": {
-    "seconds": 320
+    "seconds": 320,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132603175681040385/img/JCKYG_MVSdahsgoW.jpg"
   },
   "SD-536": {
     "seconds": 1620,
@@ -1218,7 +1387,8 @@
     "seconds": 373,
     "chapters": {
       "SD-542": 0
-    }
+    },
+    "poster": "https://i2.hdslb.com/bfs/archive/e86b9c3741cb43390472d8dfa1a88608e92b0595.jpg"
   },
   "SD-547": {
     "seconds": 40,
@@ -1231,16 +1401,19 @@
     "seconds": 169,
     "chapters": {
       "SD-555": 28
-    }
+    },
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2133056508783194112/img/ndXBnMQz3Qk-M4_a.jpg"
   },
   "SD-556": {
     "seconds": 68,
     "chapters": {
       "SD-556": 7
-    }
+    },
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132647579108413440/img/xfuGnN6SZh77jD48.jpg"
   },
   "SD-557": {
-    "seconds": 49
+    "seconds": 49,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2133007781686874112/img/578MAHSe1EpIgedj.jpg"
   },
   "SD-558": {
     "seconds": 71,
@@ -1251,40 +1424,48 @@
     "poster": "https://pbs.twimg.com/amplify_video_thumb/2132892406282661888/img/4IqfF_MSiRu4Qwou.jpg"
   },
   "SD-560": {
-    "seconds": 17
+    "seconds": 17,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132895786207744000/img/yAGnX31-EJpHQpy5.jpg"
   },
   "SD-561": {
-    "seconds": 67
+    "seconds": 67,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132893851153244160/img/-Lp0rjjZsNdvGlI3.jpg"
   },
   "SD-562": {
-    "seconds": 180
+    "seconds": 180,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132876573523271681/img/SssSN4KaF1gZiVeE.jpg"
   },
   "SD-563": {
-    "seconds": 16
+    "seconds": 16,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132929400169504768/img/K9iORIg-v8i66fK5.jpg"
   },
   "SD-569": {
     "seconds": 1032,
     "chapters": {
       "SD-569": 690
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/LWGo6K3vrM0/mqdefault.jpg"
   },
   "SD-570": {
     "seconds": 1057,
     "chapters": {
       "SD-570": 723
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/1tGUSXRge2k/mqdefault.jpg"
   },
   "SD-582": {
     "seconds": 408,
     "chapters": {
       "SD-582": 74
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/MO4bKTw0JUo/mqdefault.jpg"
   },
   "SD-583": {
     "seconds": 548,
     "chapters": {
       "SD-583": 152
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/XX6StAhqFjg/mqdefault.jpg"
   },
   "SD-584": {
     "seconds": 609,
@@ -1293,19 +1474,22 @@
     "chapters": {
       "SD-584": 0,
       "SD-585": 0
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/Ny5PicSTNOs/mqdefault.jpg"
   },
   "SD-587": {
     "seconds": 215,
     "chapters": {
       "SD-587": 0
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/J4BQbeN6U7k/mqdefault.jpg"
   },
   "SD-588": {
     "seconds": 7193,
     "chapters": {
       "SD-588": 1775
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/kZaRPOocdck/mqdefault.jpg"
   },
   "SD-589": {
     "seconds": 448,
@@ -1321,7 +1505,8 @@
       "SD-602": 891,
       "SD-603": 936,
       "SD-604": 1023
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/uEAsMPyqwBk/mqdefault.jpg"
   },
   "SD-615": {
     "seconds": 1182,
@@ -1335,66 +1520,77 @@
       "SD-617": 463,
       "SD-620": 731,
       "SD-615": 845
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/iwrjSkTQ2-w/mqdefault.jpg"
   },
   "SD-624": {
     "seconds": 161,
     "chapters": {
       "SD-624": 69,
       "SD-625": 84
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/5unvoKLTTHA/mqdefault.jpg"
   },
   "SD-626": {
     "seconds": 488,
     "chapters": {
       "SD-627": 96,
       "SD-626": 110
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/NATGVf0tPcI/mqdefault.jpg"
   },
   "SD-628": {
     "seconds": 360,
     "chapters": {
       "SD-628": 196
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/9FVsNFxLh-E/mqdefault.jpg"
   },
   "SD-629": {
-    "seconds": 61
+    "seconds": 61,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132641123885891584/img/0s2O6O7pNEAwzYAr.jpg"
   },
   "SD-630": {
     "seconds": 1156,
     "chapters": {
       "SD-630": 537
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/bz5M6_j4hdk/mqdefault.jpg"
   },
   "SD-631": {
     "seconds": 43,
     "chapters": {
       "SD-631": 0
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/jB8fcxVpEc0/mqdefault.jpg"
   },
   "SD-632": {
     "seconds": 769,
     "chapters": {
       "SD-632": 547
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/tV4o_U_132I/mqdefault.jpg"
   },
   "SD-636": {
     "seconds": 551,
     "chapters": {
       "SD-636": 478
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/bdaJIZwkqR8/mqdefault.jpg"
   },
   "SD-637": {
     "seconds": 93,
     "chapters": {
       "SD-637": 0
-    }
+    },
+    "poster": "https://i0.hdslb.com/bfs/archive/5fd1923e44da26f8b26faac2de680cf314686959.jpg"
   },
   "SD-638": {
     "seconds": 122,
     "chapters": {
       "SD-638": 0
-    }
+    },
+    "poster": "https://i0.hdslb.com/bfs/archive/39990ce40ff7f88be71fa7c3c8240313e4dc8cea.jpg"
   },
   "SD-639": {
     "seconds": 40,
@@ -1418,7 +1614,8 @@
     "seconds": 334,
     "chapters": {
       "SD-642": 0
-    }
+    },
+    "poster": "https://i1.hdslb.com/bfs/archive/9430bd13e26d6e4461a3c009bee57430f9b82d17.jpg"
   },
   "SD-643": {
     "seconds": 329,
@@ -1430,7 +1627,8 @@
     "seconds": 1971,
     "chapters": {
       "SD-645": 0
-    }
+    },
+    "poster": "https://i2.hdslb.com/bfs/archive/b44cd845b3972549181987aea3af39eeb089a7ce.jpg"
   },
   "SD-646": {
     "seconds": 1846,
@@ -1452,7 +1650,8 @@
     "seconds": 632,
     "chapters": {
       "SD-651": 43
-    }
+    },
+    "poster": "https://i0.hdslb.com/bfs/archive/18441036f16bc307306f6491a4b483b7a0452c13.jpg"
   },
   "SD-655": {
     "seconds": 910,
@@ -1460,13 +1659,15 @@
       "SD-655": 73,
       "SD-677": 323,
       "SD-678": 698
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/OjzyWGZms_0/mqdefault.jpg"
   },
   "SD-656": {
     "seconds": 228,
     "chapters": {
       "SD-656": 0
-    }
+    },
+    "poster": "https://i1.hdslb.com/bfs/archive/7962741f7d65405f7ca2a6e8f32bc19813c986b3.jpg"
   },
   "SD-657": {
     "seconds": 267,
@@ -1490,13 +1691,15 @@
     "seconds": 298,
     "chapters": {
       "SD-660": 0
-    }
+    },
+    "poster": "https://i0.hdslb.com/bfs/archive/5c708b5ba853d8d1197eeb81c46e37d7d479a30c.jpg"
   },
   "SD-664": {
     "seconds": 102,
     "chapters": {
       "SD-664": 0
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/IFKAdIEoC4A/mqdefault.jpg"
   },
   "SD-665": {
     "seconds": 774,
@@ -1505,13 +1708,15 @@
       "SD-667": 176,
       "SD-665": 269,
       "SD-668": 495
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/FOan91D-_eg/mqdefault.jpg"
   },
   "SD-669": {
     "seconds": 839,
     "chapters": {
       "SD-669": 370
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/BQhqmQjxQ48/mqdefault.jpg"
   },
   "SD-670": {
     "seconds": 593,
@@ -1519,13 +1724,15 @@
       "SD-670": 118,
       "SD-671": 311,
       "SD-672": 510
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/aJzVxkvcfiM/mqdefault.jpg"
   },
   "SD-673": {
     "seconds": 531,
     "chapters": {
       "SD-673": 0
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/sGB_RwM2-mY/mqdefault.jpg"
   },
   "SD-674": {
     "seconds": 931,
@@ -1533,25 +1740,29 @@
       "SD-674": 297,
       "SD-675": 408,
       "SD-676": 851
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/NA3fpe_JQAU/mqdefault.jpg"
   },
   "SD-679": {
     "seconds": 1275,
     "chapters": {
       "SD-679": 165
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/yNlvLy2K76o/mqdefault.jpg"
   },
   "SD-680": {
     "seconds": 8676,
     "chapters": {
       "SD-680": 64
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/AQF18LX_Nts/mqdefault.jpg"
   },
   "SD-681": {
     "seconds": 41,
     "chapters": {
       "SD-681": 0
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/OeQrJNZ80RE/mqdefault.jpg"
   },
   "SD-693": {
     "seconds": 4348,
@@ -1559,10 +1770,12 @@
       "SD-693": 621,
       "SD-811": 724,
       "SD-694": 1444
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/DE0oYPelM3U/mqdefault.jpg"
   },
   "SD-695": {
-    "seconds": 37
+    "seconds": 37,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2133012458122121216/img/G6PgnFQiNb1K9Pyi.jpg"
   },
   "SD-696": {
     "seconds": 198,
@@ -1574,40 +1787,48 @@
     "credit": "凍番薯",
     "chapters": {
       "SD-718": 297
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/YE8aZ78_hPM/mqdefault.jpg"
   },
   "SD-723": {
     "seconds": 151,
     "chapters": {
       "SD-723": 0
-    }
+    },
+    "poster": "https://i0.hdslb.com/bfs/archive/2e3d7ff74a256c43a40c225118217af12e17c14f.jpg"
   },
   "SD-724": {
     "seconds": 172,
     "chapters": {
       "SD-724": 0
-    }
+    },
+    "poster": "https://i1.hdslb.com/bfs/archive/3edf3e787f85fd794f469ccd7831f9838c926e78.jpg"
   },
   "SD-725": {
     "seconds": 1828,
     "chapters": {
       "SD-725": 0
-    }
+    },
+    "poster": "https://i1.hdslb.com/bfs/archive/c2a0820eacc6ced3cadafa51000139c7a6dec71b.jpg"
   },
   "SD-726": {
     "seconds": 1268,
     "chapters": {
       "SD-726": 147
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/5lp-J5XDZ9w/mqdefault.jpg"
   },
   "SD-728": {
-    "seconds": 33
+    "seconds": 33,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132959522281193472/img/dZP4Pe50Z5A4UtG-.jpg"
   },
   "SD-729": {
-    "seconds": 75
+    "seconds": 75,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132959790603407360/img/aS8QMs2mW_2arq0e.jpg"
   },
   "SD-730": {
-    "seconds": 95
+    "seconds": 95,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132655111310823424/img/iBL1N4gKDh42cX8x.jpg"
   },
   "SD-734": {
     "seconds": 61,
@@ -1619,7 +1840,8 @@
     "seconds": 214,
     "chapters": {
       "SD-735": 0
-    }
+    },
+    "poster": "https://i0.hdslb.com/bfs/archive/75ec35145f8eb5da9597aa5f8405c371c4b1645a.jpg"
   },
   "SD-741": {
     "seconds": 776,
@@ -1628,47 +1850,55 @@
       "SD-741": 214,
       "SD-762": 355,
       "SD-742": 468
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/s-Gtj6s0Tb4/mqdefault.jpg"
   },
   "SD-745": {
-    "seconds": 67
+    "seconds": 67,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132846624443674624/img/6uehRif_n0z8PzS7.jpg"
   },
   "SD-746": {
     "seconds": 75,
     "embedded": true
   },
   "SD-750": {
-    "seconds": 9
+    "seconds": 9,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132683528454524928/img/86zJmSKG3wBQ1GFZ.jpg"
   },
   "SD-751": {
     "seconds": 45,
     "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2133023861595922432/pu/img/zWa3Y76NQrFN-yjF.jpg"
   },
   "SD-752": {
-    "seconds": 70
+    "seconds": 70,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132793418954973184/img/6URknQHpslHkHtVq.jpg"
   },
   "SD-753": {
     "seconds": 893,
     "chapters": {
       "SD-753": 34,
       "SD-754": 244
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/2jK2tpd9FFw/mqdefault.jpg"
   },
   "SD-765": {
     "seconds": 831,
     "chapters": {
       "SD-766": 138,
       "SD-765": 340
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/AxQf3-gJwRY/mqdefault.jpg"
   },
   "SD-770": {
-    "seconds": 28
+    "seconds": 28,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132976622097817601/img/IciBAGyzE7QYtNZd.jpg"
   },
   "SD-774": {
     "seconds": 416,
     "chapters": {
       "SD-774": 293
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/Jy7dAqtW1aE/mqdefault.jpg"
   },
   "SD-777": {
     "seconds": 507,
@@ -1682,21 +1912,24 @@
     "seconds": 302,
     "chapters": {
       "SD-778": 57
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/IHfHkJvXhY8/mqdefault.jpg"
   },
   "SD-779": {
     "seconds": 713,
     "chapters": {
       "SD-779": 545,
       "SD-780": 628
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/xAqJqvHyglI/mqdefault.jpg"
   },
   "SD-787": {
     "seconds": 1627,
     "chapters": {
       "SD-788": 1117,
       "SD-787": 1345
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/m33aKci70LI/mqdefault.jpg"
   },
   "SD-789": {
     "seconds": 189,
@@ -1719,7 +1952,8 @@
     "chapters": {
       "SD-791": 291,
       "SD-792": 504
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/RVffp6RyYsY/mqdefault.jpg"
   },
   "SD-793": {
     "seconds": 82,
@@ -1741,14 +1975,16 @@
     "seconds": 140,
     "chapters": {
       "SD-804": 23
-    }
+    },
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132890840523853824/img/_a6n-3fuLseSy3J7.jpg"
   },
   "SD-806": {
     "seconds": 37,
     "poster": "https://pbs.twimg.com/amplify_video_thumb/2132871517906100224/img/H2uvN45EDVZDqkk-.jpg"
   },
   "SD-810": {
-    "seconds": 23
+    "seconds": 23,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132718668819873792/img/m7JPM7YLltt-SuNT.jpg"
   },
   "SD-813": {
     "seconds": 2071,
@@ -1757,7 +1993,8 @@
       "SD-814": 495,
       "SD-815": 534
     },
-    "timing": "transcript"
+    "timing": "transcript",
+    "poster": "https://i.ytimg.com/vi/hi9qzouwN4s/mqdefault.jpg"
   },
   "SD-816": {
     "seconds": 1509,
@@ -1781,21 +2018,24 @@
       "SD-831": 1302,
       "SD-825": 1382
     },
-    "timing": "transcript"
+    "timing": "transcript",
+    "poster": "https://i.ytimg.com/vi/UJMrCTgJi0I/mqdefault.jpg"
   },
   "SD-842": {
     "seconds": 395,
     "chapters": {
       "SD-842": 0,
       "SD-843": 0
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/MscWea-9eGY/mqdefault.jpg"
   },
   "SD-844": {
     "seconds": 494,
     "chapters": {
       "SD-844": 116,
       "SD-845": 150
-    }
+    },
+    "poster": "https://i.ytimg.com/vi/j7pXJoDDG88/mqdefault.jpg"
   },
   "SD-848": {
     "seconds": 471,

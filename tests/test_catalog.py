@@ -180,6 +180,26 @@ class CatalogTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 render.validate_records([{**record, **change}])
 
+    def test_unavailable_sources_stay_in_notes_without_a_play_button(self):
+        records = deepcopy(self.rows)
+        code = "SD-001"
+        records[code]["source"]["unavailable"] = records[code]["source"]["date"]
+        render.validate_records(records.values())
+        with self.assertRaisesRegex(ValueError, "Unavailable source"):
+            render.validate_videos(records, self.media)
+        for cn in (True, False):
+            text = render.original(records[code], records, {}, cn)
+            self.assertNotIn("▶", text)
+            self.assertNotIn("https://", text)
+            self.assertIn(records[code]["source"]["unavailable"], text)
+
+    def test_covers_only_use_the_recording_platform(self):
+        videos = deepcopy(self.media)
+        code = next(k for k in videos if self.rows[k]["source"]["platform"] == "Bilibili")
+        videos[code]["poster"] = "https://unrelated.invalid/image.jpg"
+        with self.assertRaises(ValueError):
+            render.validate_videos(self.rows, videos)
+
     def test_native_source_keys(self):
         key = render.source_key
         self.assertEqual(key("https://youtu.be/YLgachxBf2Q?t=33"),

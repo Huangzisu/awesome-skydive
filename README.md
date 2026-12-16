@@ -4,7 +4,7 @@
 
 Community examples of [OpenAI Skydive](https://openai.com/index/meet-skydive/). Follow the original demos and firsthand accounts to see what people tried, where they stepped in and how it ended.
 
-**[852 cases](#topics)** · **[327 videos](VIDEOS.md)** · **[38 reads](READING.md)** · [33 failures](#blocked) · [Latest](data/CASES-0751-1000.md) · [🤖 Robotics](#robotics) · [🔎 Visual review](#find-and-check)
+**[852 cases](#topics)** · **[326 videos](VIDEOS.md)** · **[38 reads](READING.md)** · [33 failures](#blocked) · [Latest](data/CASES-0751-1000.md) · [🤖 Robotics](#robotics) · [🔎 Visual review](#find-and-check)
 
 <table>
 <tr>
@@ -1265,7 +1265,7 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 
 ## Video production · 57
 
-[▶ Watch 42 videos](VIDEOS.md#watch-media) · [Browse all categories](#topics)
+[▶ Watch 41 videos](VIDEOS.md#watch-media) · [Browse all categories](#topics)
 
 - **[▶ Remove the opening shot and close the gap](https://www.youtube.com/watch?v=PMIqurhGkOI&t=115s)** · 🟢 Reported done<br>At 2:19 the first shot is a house. It disappears by 2:28. At 2:35 the Meteor and Bramblekeep clips have both shifted earlier on the timeline. An export is not shown.<br>Kdenlive · *YouTube · Nimrod* · [`SD-344`](data/CASES-0251-0500.md#sd-344)
 - **[▶ Demonstrate an edit and ask Skydive to repeat it elsewhere](https://www.youtube.com/watch?v=MBM7soMfkBs&t=1421s)** · 🟡 Partial<br>The presenter says he demonstrated a repetitive edit in Descript and asked Skydive to apply it to another section. At 24:20 a transcript and a selected screen capture are visible. The footage we checked does not establish how closely the second edit matched.<br>Descript · *YouTube · AI with Amit* · [`SD-354`](data/CASES-0251-0500.md#sd-354) · [Creator on demonstrating an edit](https://www.reddit.com/r/ChatGPT/comments/1ylku3a/i_let_chatgpt_take_over_my_computer_with_openai/)
@@ -1320,7 +1320,7 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 - **[▶ Retime and zoom in on the creator’s own footage](https://www.bilibili.com/video/BV1JAUGzzEnG?t=351)** · 🟡 Partial · *Bilibili · Mike\_AI* · [`SD-590`](data/CASES-0501-0750.md#sd-590)
 - **[Extract a WAV from the most recent Resolve project](https://antyweb.pl/skydive-obsluga-komputera-chatgpt)** · 🟢 Reported done · *Antyweb · Jakub Szczęsny* · [`SD-463`](data/CASES-0251-0500.md#sd-463)
 - **[▶ Make a travel montage from iPhone log footage](https://x.com/toecheese/status/2132756397737853277)** · 🟢 Reported done · *X · toecheese* · [`SD-429`](data/CASES-0251-0500.md#sd-429)
-- **[▶ Remove filler words and add Japanese captions](https://x.com/kenyu0501_/status/2132842678039847175)** · 🟢 Reported done · *X · kenyu0501\_* · [`SD-368`](data/CASES-0251-0500.md#sd-368)
+- **Remove filler words and add Japanese captions** · Source unavailable (2026-12-16) · 🟢 Reported done · *X · kenyu0501\_* · [`SD-368`](data/CASES-0251-0500.md#sd-368)
 - **[▶ Resize a shot after seeing the preview](https://www.youtube.com/watch?v=_AuKt0fi4e0&t=446s)** · 🟡 Partial · *YouTube · 丹妮tech* · [`SD-249`](data/CASES-0001-0250.md#sd-249)
 - **[▶ Time an arrow to a specific scene](https://www.youtube.com/watch?v=TJ3qG4S9fY0&t=1074s)** · 🟢 Reported done · *YouTube · AI共創イノベーション* · [`SD-095`](data/CASES-0001-0250.md#sd-095)
 - **[▶ Turn a phone recording into a tutorial](https://x.com/jkubicki/status/2132604862269378727)** · 🟢 Reported done · *X · jkubicki* · [`SD-022`](data/CASES-0001-0250.md#sd-022)

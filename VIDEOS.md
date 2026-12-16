@@ -2,7 +2,7 @@
 
 [← All cases](README.md) · **[By task](#topics)** · [By app](APPS.md) · [Reading list](READING.md) · [简体中文](VIDEOS.zh-CN.md)
 
-**327 original videos** · [YouTube · 117](#youtube) · [Bilibili · 47](#bilibili) · [X shorts · 71](#short) · [Longer X clips · 86](#long) · [In posts · 6](#embedded)
+**326 original videos** · [YouTube · 117](#youtube) · [Bilibili · 47](#bilibili) · [X shorts · 71](#short) · [Longer X clips · 85](#long) · [In posts · 6](#embedded)
 
 [🤖 Robotics across platforms · 24](#robotics) · [Timing](#realtime) · [Visual review](#find-and-check)
 
@@ -22,7 +22,7 @@ Counts show original videos. A video can span several tasks. Each section shows 
 
 **Learning and research**<br>[Education 6](#watch-education) · [Research 19](#watch-research) · [Visual search and review 9](#watch-visual) · [Data analysis 16](#watch-data)
 
-**Creative work**<br>[Drawing and design 43](#watch-design) · [Photo editing 7](#watch-photo) · [3D and animation 11](#watch-modeling) · [Video production 42](#watch-media) · [Music and audio 15](#watch-music) · [Streaming and podcasts 9](#watch-streaming)
+**Creative work**<br>[Drawing and design 43](#watch-design) · [Photo editing 7](#watch-photo) · [3D and animation 11](#watch-modeling) · [Video production 41](#watch-media) · [Music and audio 15](#watch-music) · [Streaming and podcasts 9](#watch-streaming)
 
 **Tech**<br>[Development 6](#watch-development) · [Testing and debugging 9](#watch-testing) · [AI collaboration 14](#watch-agents) · [Engineering and print 12](#watch-engineering) · [Desktop and IT 9](#watch-desktop) · [Connected devices 10](#watch-devices) · [Robotics & Embodied AI 24](#robotics)
 
@@ -1061,7 +1061,6 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 | Length | Video and creator |
 |---:|---|
-| 1:04 | [▶ Remove filler words and add Japanese captions](https://x.com/kenyu0501_/status/2132842678039847175)<br>*kenyu0501\_* · [`SD-368`](data/CASES-0251-0500.md#sd-368) |
 | 1:15 | [▶ Edit the screen recording after consulting the Premiere manual](https://x.com/akira_papa_IT/status/2132960288781766717)<br>*akira\_papa\_IT* · [`SD-729`](data/CASES-0501-0750.md#sd-729) |
 | 2:20 | [▶ Prepare a video upload](https://x.com/danielvoTech/status/2132723418479067563)<br>*danielvoTech* · [`SD-023`](data/CASES-0001-0250.md#sd-023) |
 | 3:11 | [▶ Edit a screen recording by voice](https://x.com/KCG3D/status/2132619506459787302) · [`SD-024`](data/CASES-0001-0250.md#sd-024)<br>[▶ 2:01 Try to steer through an intersection while the car keeps moving](https://x.com/KCG3D/status/2132619506459787302) · [`SD-408`](data/CASES-0251-0500.md#sd-408)<br>[▶ 2:53 Revise just the second sentence and wait for the cue to post](https://x.com/KCG3D/status/2132619506459787302) · [`SD-409`](data/CASES-0251-0500.md#sd-409)<br>*KCG3D* |
@@ -1651,7 +1650,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 <a name="watch-media"></a>
 
-## Video production · 42
+## Video production · 41
 
 [All cases and outcomes](README.md#media) · [↑ Watch by task](#topics)
 
@@ -1678,7 +1677,6 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 | 34:08 | [▶ Move a screen recording into Jianying](https://www.bilibili.com/video/BV1pQUTzaE8E) · 🟢 [Reported done](data/CASES-0251-0500.md#sd-459)<br>Bilibili · *WisdomScience* |
 | 7:33 | [▶ 2:52 Revisit the audio cuts after a first pass on an apartment video](https://www.youtube.com/watch?v=4HxFxhn-Y0g&t=172s) · 🟡 [Partial](data/CASES-0251-0500.md#sd-437)<br>YouTube · *Jeremy Pop Jones* |
 | 0:30 | [▶ Make a travel montage from iPhone log footage](https://x.com/toecheese/status/2132756397737853277) · 🟢 [Reported done](data/CASES-0251-0500.md#sd-429)<br>X · *toecheese* |
-| 1:04 | [▶ Remove filler words and add Japanese captions](https://x.com/kenyu0501_/status/2132842678039847175) · 🟢 [Reported done](data/CASES-0251-0500.md#sd-368)<br>X · *kenyu0501\_* |
 | 14:23 | [▶ 1:55 Remove the opening shot and close the gap](https://www.youtube.com/watch?v=PMIqurhGkOI&t=115s) · 🟢 [Reported done](data/CASES-0251-0500.md#sd-344)<br>YouTube · *Nimrod* |
 | 12:15 | [▶ 3:00 Find the presenter’s own video and play it at double speed](https://www.youtube.com/watch?v=h9cjkIrU-CA&t=180s) · 🟢 [Reported done](data/CASES-0251-0500.md#sd-435)<br>YouTube · *JM* |
 | 15:22 | [▶ 7:02 Switch services when the first one only offers exports](https://x.com/arsh_goyal/status/2132847106742460514) · 🟡 [Partial](data/CASES-0251-0500.md#sd-321)<br>X · *arsh\_goyal* |

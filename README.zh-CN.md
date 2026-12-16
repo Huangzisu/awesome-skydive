@@ -4,7 +4,7 @@
 
 [OpenAI Skydive](https://openai.com/index/meet-skydive/) 社区案例库。跟着原始演示和一手记录，看大家尝试了什么、何时接手、最后发生了什么。
 
-**[案例 852](#topics)** · **[视频 327](VIDEOS.zh-CN.md)** · **[文章 38](READING.zh-CN.md)** · [遇阻 33](#blocked) · [最新收录](data/CASES-0751-1000.zh-CN.md) · [🤖 具身](#robotics) · [🔎 查图与审查](#find-and-check)
+**[案例 852](#topics)** · **[视频 326](VIDEOS.zh-CN.md)** · **[文章 38](READING.zh-CN.md)** · [遇阻 33](#blocked) · [最新收录](data/CASES-0751-1000.zh-CN.md) · [🤖 具身](#robotics) · [🔎 查图与审查](#find-and-check)
 
 <table>
 <tr>
@@ -1265,7 +1265,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 ## 视频制作 · 57
 
-[▶ 看本类的 42 条原片](VIDEOS.zh-CN.md#watch-media) · [返回分类](#topics)
+[▶ 看本类的 41 条原片](VIDEOS.zh-CN.md#watch-media) · [返回分类](#topics)
 
 - **[▶ 删掉第一个镜头，看后面两段有没有一起前移](https://www.youtube.com/watch?v=PMIqurhGkOI&t=115s)** · 🟢 自述完成<br>2:19 开头还是房屋镜头，2:28 已经消失。到 2:35，Meteor 和 Bramblekeep 两段都在时间线上往前挪了。未见导出。<br>Kdenlive · *YouTube · Nimrod* · [`SD-344`](data/CASES-0251-0500.zh-CN.md#sd-344)
 - **[▶ 先示范一段剪法，让助手在另一段照做](https://www.youtube.com/watch?v=MBM7soMfkBs&t=1421s)** · 🟡 部分完成<br>作者在补充帖里说，他先在 Descript 示范一段重复剪辑，再让助手到另一段复做。24:20 画面中有逐字稿和选中的录屏片段。未能核实两处剪法是否一致。<br>Descript · *YouTube · AI with Amit* · [`SD-354`](data/CASES-0251-0500.zh-CN.md#sd-354) · [作者说明如何先做示范](https://www.reddit.com/r/ChatGPT/comments/1ylku3a/i_let_chatgpt_take_over_my_computer_with_openai/)
@@ -1320,7 +1320,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 - **[▶ 给自己的视频改字幕、调速度、放大画面](https://www.bilibili.com/video/BV1JAUGzzEnG?t=351)** · 🟡 部分完成 · *Bilibili · Mike\_AI* · [`SD-590`](data/CASES-0501-0750.zh-CN.md#sd-590)
 - **[打开最近一次剪辑的项目，只把 WAV 导到桌面](https://antyweb.pl/skydive-obsluga-komputera-chatgpt)** · 🟢 自述完成 · *Antyweb · Jakub Szczęsny* · [`SD-463`](data/CASES-0251-0500.zh-CN.md#sd-463)
 - **[▶ 把 iPhone 拍的 Apple Log 素材剪成旅行短片](https://x.com/toecheese/status/2132756397737853277)** · 🟢 自述完成 · *X · toecheese* · [`SD-429`](data/CASES-0251-0500.zh-CN.md#sd-429)
-- **[▶ 去掉口头填充词，给视频加上日文字幕](https://x.com/kenyu0501_/status/2132842678039847175)** · 🟢 自述完成 · *X · kenyu0501\_* · [`SD-368`](data/CASES-0251-0500.zh-CN.md#sd-368)
+- **去掉口头填充词，给视频加上日文字幕** · 原帖暂不可用 (2026-12-16) · 🟢 自述完成 · *X · kenyu0501\_* · [`SD-368`](data/CASES-0251-0500.zh-CN.md#sd-368)
 - **[▶ 预览觉得太小，从 70% 改口要 85%](https://www.youtube.com/watch?v=_AuKt0fi4e0&t=446s)** · 🟡 部分完成 · *YouTube · 丹妮tech* · [`SD-249`](data/CASES-0001-0250.zh-CN.md#sd-249)
 - **[▶ 让提示箭头只在需要时出现](https://www.youtube.com/watch?v=TJ3qG4S9fY0&t=1074s)** · 🟢 自述完成 · *YouTube · AI共創イノベーション* · [`SD-095`](data/CASES-0001-0250.zh-CN.md#sd-095)
 - **[▶ 为手机拍屏录像补截图和说明](https://x.com/jkubicki/status/2132604862269378727)** · 🟢 自述完成 · *X · jkubicki* · [`SD-022`](data/CASES-0001-0250.zh-CN.md#sd-022)

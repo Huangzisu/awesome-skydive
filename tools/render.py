@@ -86,8 +86,12 @@ def validate_records(items):
         require(item["topic"] in CATEGORIES[item["category"]]["topics"],
                 f"Unknown topic {item['topic']} in {item['category']} for {code}")
         s = item["source"]
-        require(set(s) - {"session"} == {"url", "date", "platform", "credit"}, code)
+        require(set(s) - {"session", "unavailable"} == {"url", "date", "platform", "credit"}, code)
         require(datetime.date.fromisoformat(s["date"]).isoformat() == s["date"], f"Use YYYY-MM-DD for {code}")
+        if "unavailable" in s:
+            checked = datetime.date.fromisoformat(s["unavailable"])
+            require(checked.isoformat() == s["unavailable"] and s["date"] <= s["unavailable"],
+                    f"Invalid date of source check for {code}")
         u = urlparse(s["url"])
         require(u.scheme == "https" and u.hostname and not u.username and not u.password, code)
         require(
@@ -425,7 +429,6 @@ def validate_videos(records, videos):
         elif yt or bili:
             require("chapters" in media and "attachment" not in media, code)
             require(("url" in media) == ("credit" in media), code)
-            require(not bili or "poster" not in media, code)
             if "url" in media:
                 require(records[code]["source"]["platform"] != video_platform(url) and bool(media["credit"]), code)
             else:
@@ -444,6 +447,7 @@ def validate_videos(records, videos):
             require(child in records and child not in covered, child)
             require(source_group(records[code]) == source_group(records[child]), child)
             child_source = records[child]["source"]
+            require("unavailable" not in child_source, f"Unavailable source in video index: {child}")
             if child_source["platform"] in {"X", "YouTube", "Bilibili"}:
                 require(child == code or child_source["url"] == url, f"Unrelated recording for {child}")
             require(type(start) is int and 0 <= start < media["seconds"], child)
@@ -455,10 +459,13 @@ def validate_videos(records, videos):
         if "poster" in media:
             if yt:
                 require(media["poster"] == f"https://i.ytimg.com/vi/{yt[1]}/mqdefault.jpg", code)
+            elif bili:
+                require(re.fullmatch(r"https://i[0-2]\.hdslb\.com/bfs/archive/[a-f0-9]+\.(jpg|png|webp)",
+                                     media["poster"]), code)
             else:
                 require(re.fullmatch(r"https://pbs\.twimg\.com/[\w./-]+\.jpg", media["poster"]), code)
     for code, r in records.items():
-        if r["source"]["platform"] in ("YouTube", "Bilibili"):
+        if r["source"]["platform"] in ("YouTube", "Bilibili") and "unavailable" not in r["source"]:
             require(code in covered, f"Unindexed video case {code}")
     featured = set()
     for code, (t, _, _) in MOMENTS.items():
@@ -651,6 +658,9 @@ def original(r, records, videos, cn):
     code = r["id"]
     title = r["zh" if cn else "en"]["title"]
     link = r["source"]["url"]
+    if "unavailable" in r["source"]:
+        label = "原帖暂不可用" if cn else "Source unavailable"
+        return f"**{title}** · {label} ({r['source']['unavailable']})"
     clip, t = clip_for(code, videos)
     if clip not in videos:
         return f"**[{title}]({link})**"
@@ -749,7 +759,9 @@ def app_index(records, videos, cn, reading):
             tag = "▶ " + (cue + " " if cue else "")
         status = r["status"]
         cat = r["category"]
-        return (f"[{tag}{r[lang]['title']}]({link}){extra}<br>"
+        title = (original(r, records, videos, cn) if "unavailable" in r["source"]
+                 else f"[{tag}{r[lang]['title']}]({link}){extra}")
+        return (f"{title}<br>"
                 f"{MEDIUM[status]} {OUTCOMES[status][n]} · [{TOPICS[cat][n]}]({readme}#{cat})"
                 f" · {author} · {note_link(code, cn)}")
 
