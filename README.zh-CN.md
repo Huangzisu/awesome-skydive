@@ -49,23 +49,26 @@
 
 ## 按职业或行业找演示
 
-**[O*NET® 职业目录](OCCUPATIONS.zh-CN.md)** · 356 条案例直接对应 61 个职业的任务，覆盖有任务说明的 22 个大类中的 10 类。[查看还缺哪些实测](OCCUPATIONS.zh-CN.md#gaps)。
+**[O*NET® 职业目录](OCCUPATIONS.zh-CN.md)** · 361 条案例直接对应 71 个职业的任务，覆盖有任务说明的 22 个大类中的 13 类。[查看还缺哪些实测](OCCUPATIONS.zh-CN.md#gaps)。
 
 | O*NET | 原始案例 |
 |---|---|
-| [广告投放](OCCUPATIONS.zh-CN.md#soc-11) | **[▶ YouTube · 4:40](https://www.youtube.com/watch?v=Y3P_zFj69wY&t=280s)**　Meta 广告按购买金额排名，第一名已停投。数字随后进入邮件草稿。 |
-| [建筑制图](OCCUPATIONS.zh-CN.md#soc-17) | **[▶ X · 0:43](https://x.com/akionionio/status/2133023877047767311)**　FreeCAD 里先改窗宽，再给住宅模型的入口加雨棚。 |
-| [地理分析](OCCUPATIONS.zh-CN.md#soc-19) | **[▶ X · 2:26](https://x.com/kyle_e_walker/status/2132592022380745062)**　用 R 按县绘制住房价值地图。2:40 调整筛选范围，大片县被筛掉。 |
-| [销售拓客](OCCUPATIONS.zh-CN.md#soc-41) | **[▶ YouTube · 8:59](https://www.youtube.com/watch?v=s-Gtj6s0Tb4&t=539s)**　Google 文档列出潜在客户，单列待核实的联系人。未展示实际联络。 |
+| [广告](OCCUPATIONS.zh-CN.md#soc-11) | **[▶ YouTube · 4:40](https://www.youtube.com/watch?v=Y3P_zFj69wY&t=280s)**　Meta 广告按购买金额排名，第一名已停投。数字随后进入邮件草稿。 |
+| [建筑](OCCUPATIONS.zh-CN.md#soc-17) | **[▶ X · 0:43](https://x.com/akionionio/status/2133023877047767311)**　FreeCAD 里先改窗宽，再给住宅模型的入口加雨棚。 |
+| [印前](OCCUPATIONS.zh-CN.md#soc-51) | **[▶ X · 0:33](https://x.com/cybrgalaxy/status/2132882874785251557)**　店主把方图改成圆形水晶挂饰的印刷文件。未展示实物。 |
+| [地理](OCCUPATIONS.zh-CN.md#soc-19) | **[▶ X · 2:26](https://x.com/kyle_e_walker/status/2132592022380745062)**　用 R 按县绘制住房价值地图。2:40 调整筛选范围，大片县被筛掉。 |
+| [销售](OCCUPATIONS.zh-CN.md#soc-41) | **[▶ YouTube · 8:59](https://www.youtube.com/watch?v=s-Gtj6s0Tb4&t=539s)**　Google 文档列出潜在客户，单列待核实的联系人。未展示实际联络。 |
 | [招聘](OCCUPATIONS.zh-CN.md#soc-43) | **[LinkedIn](https://kr.linkedin.com/posts/yongwoo-kevin-kim-3875836a_manager-applied-ai-architects-activity-7538579728664870912-K2bj)**　Kim 称自己全程用语音发布了这条带申请入口的领英招聘帖。 |
-| [单据录入](OCCUPATIONS.zh-CN.md#soc-43) | **[Naver Blog](https://m.blog.naver.com/namjoop2/224516903043)**　三张收据填进测试表的 15 栏，合计 57,200 韩元。 |
+| [录单](OCCUPATIONS.zh-CN.md#soc-43) | **[Naver Blog](https://m.blog.naver.com/namjoop2/224516903043)**　三张收据填进测试表的 15 栏，合计 57,200 韩元。 |
+| [导游](OCCUPATIONS.zh-CN.md#soc-39) | **[▶ YouTube · 7:23](https://www.youtube.com/watch?v=Yq6-ars5k9U&t=443s)**　地图移动时，助手给镰仓一日游的四站编号。建议的车程未核实。 |
+| [维修](OCCUPATIONS.zh-CN.md#soc-49) | **[X](https://x.com/watakushi_ame/status/2132630721961578642)**　排查打印机连接时，助手关掉 Wi-Fi，自己也断线了。用户动手重连。 |
 
 - **商业与公共服务**　[管理](OCCUPATIONS.zh-CN.md#soc-11) · [商业与财务](OCCUPATIONS.zh-CN.md#soc-13) · [社区与社会服务](OCCUPATIONS.zh-CN.md#soc-21) · [法律](OCCUPATIONS.zh-CN.md#soc-23) · [公共安全](OCCUPATIONS.zh-CN.md#soc-33) · [销售](OCCUPATIONS.zh-CN.md#soc-41) · [办公室与行政支持](OCCUPATIONS.zh-CN.md#soc-43)
 - **科学、工程与教育**　[计算机与数学](OCCUPATIONS.zh-CN.md#soc-15) · [建筑与工程](OCCUPATIONS.zh-CN.md#soc-17) · [自然与社会科学](OCCUPATIONS.zh-CN.md#soc-19) · [教育与图书馆](OCCUPATIONS.zh-CN.md#soc-25) · [艺术、设计、娱乐、体育与媒体](OCCUPATIONS.zh-CN.md#soc-27)
 - **医疗与生活服务**　[医疗专业与技术](OCCUPATIONS.zh-CN.md#soc-29) · [医疗支持](OCCUPATIONS.zh-CN.md#soc-31) · [餐饮制作与服务](OCCUPATIONS.zh-CN.md#soc-35) · [建筑清洁与场地维护](OCCUPATIONS.zh-CN.md#soc-37) · [个人照护与服务](OCCUPATIONS.zh-CN.md#soc-39)
 - **现场与生产**　[农林渔业](OCCUPATIONS.zh-CN.md#soc-45) · [施工与采掘](OCCUPATIONS.zh-CN.md#soc-47) · [安装、维护与维修](OCCUPATIONS.zh-CN.md#soc-49) · [生产](OCCUPATIONS.zh-CN.md#soc-51) · [运输与物料搬运](OCCUPATIONS.zh-CN.md#soc-53)
 
-**[全部 20 个行业](INDUSTRIES.zh-CN.md)** · 8 个有从业侧记录。[为其他行业补充实测](INDUSTRIES.zh-CN.md#gaps)。
+**[全部 20 个行业](INDUSTRIES.zh-CN.md)** · 6 个有从业侧记录。[为其他行业补充实测](INDUSTRIES.zh-CN.md#gaps)。
 
 - [农林渔猎](INDUSTRIES.zh-CN.md#industry-11) · [采矿、采石与油气开采](INDUSTRIES.zh-CN.md#industry-21) · [公用事业](INDUSTRIES.zh-CN.md#industry-22) · [建筑施工](INDUSTRIES.zh-CN.md#industry-23) · [制造业](INDUSTRIES.zh-CN.md#industry-31)
 - [批发](INDUSTRIES.zh-CN.md#industry-42) · [零售](INDUSTRIES.zh-CN.md#industry-44) · [运输与仓储](INDUSTRIES.zh-CN.md#industry-48) · [信息与传媒](INDUSTRIES.zh-CN.md#industry-51) · [金融与保险](INDUSTRIES.zh-CN.md#industry-52)
@@ -133,7 +136,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 ## 按任务浏览
 
-每个案例只归入一个主要任务。共 13 组、59 个细分主题。也可[按职业或行业找](#work)。
+每个案例只归入一个主要任务。共 13 组、60 个细分主题。也可[按职业或行业找](#work)。
 
 | 互动与日常任务 | 创作、工程与操作 |
 |---|---|
@@ -859,7 +862,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 - **[▶ 在审计底稿里追问黄色单元格](https://x.com/lindenxma/status/2132727866882466001)** · 🟢 自述完成 · *X · lindenxma* · [`SD-130`](data/CASES-0001-0250.zh-CN.md#sd-130)
 - **[▶ 算清 80 杯咖啡的账](https://www.youtube.com/watch?v=91J8-553lLk&t=88s)** · 🟡 部分完成 · *YouTube · Beau Johnson* · [`SD-081`](data/CASES-0001-0250.zh-CN.md#sd-081)
 - **[▶ 做模拟收购估值并制作演示](https://x.com/murphy_rj/status/2132701306456285299)** · 🟢 自述完成 · *X · murphy\_rj* · [`SD-050`](data/CASES-0001-0250.zh-CN.md#sd-050)
-- **[▶ 把四项成本相加，再核一遍看板毛利](https://x.com/shotaro_hara/status/2132676220924154015)** · 🟢 自述完成 · *X · shotaro\_hara* · [`SD-049`](data/CASES-0001-0250.zh-CN.md#sd-049)
+- **[▶ 给虚构建筑公司做毛利看板](https://x.com/shotaro_hara/status/2132676220924154015)** · 🟢 自述完成 · *X · shotaro\_hara* · [`SD-049`](data/CASES-0001-0250.zh-CN.md#sd-049)
 
 </details>
 
@@ -924,7 +927,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 </details>
 
 <details>
-<summary><strong>手绘与插图 · 23</strong></summary>
+<summary><strong>手绘与插图 · 24</strong></summary>
 
 - **[▶ 查看项目时临时改口，先画自画像再用画笔画狗](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=305s)** · 🟢 自述完成 · *YouTube · Theo - t3․gg* · [`SD-818`](data/CASES-0751-1000.zh-CN.md#sd-818)
 - **[用鼠标换四种颜色，画出屋顶、门把手和太阳](https://m.blog.naver.com/namjoop2/224516903043)** · 🟢 自述完成 · *Naver Blog · 랜슬롯 (namjoop2)* · [`SD-757`](data/CASES-0751-1000.zh-CN.md#sd-757)
@@ -934,6 +937,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 - **[把东京当天的天气画在桌面上](https://x.com/Mileson07/status/2132704898563371235)** · 🟢 自述完成 · *X · Mileson07* · [`SD-597`](data/CASES-0501-0750.zh-CN.md#sd-597)
 - **[▶ 在 Canva 照着照片画头像，挂到游戏广告牌上](https://www.youtube.com/watch?v=eDxivJuAP6k&t=607s)** · 🟢 自述完成 · *YouTube · Nate Herk* · [`SD-510`](data/CASES-0501-0750.zh-CN.md#sd-510)
 - **[▶ 把聊天里的常用回复做成一套表情贴纸](https://x.com/take_pla/status/2132846611525247461)** · 🟢 自述完成 · *X · take\_pla* · [`SD-444`](data/CASES-0251-0500.zh-CN.md#sd-444)
+- **[▶ 让 AutoCAD 画自行车，画完两只轮子就催它快点](https://www.bilibili.com/video/BV167UuzaEHN?t=35)** · 🟢 自述完成 · *Bilibili · Token杰-自然智群* · [`SD-399`](data/CASES-0251-0500.zh-CN.md#sd-399)
 - **[▶ 在 Kleki 空白画布上只用光标画蒙娜丽莎](https://www.youtube.com/watch?v=-YaX5E6_iJQ&t=255s)** · 🟢 自述完成 · *YouTube · JC BuenaVentura* · [`SD-393`](data/CASES-0251-0500.zh-CN.md#sd-393)
 - **[▶ 从网页画板切到 Pixelmator Pro，重画一版蒙娜丽莎](https://www.youtube.com/watch?v=ufDPeZyYPAo&t=1492s)** · 🟢 自述完成 · *YouTube · Ishan Sharma* · [`SD-383`](data/CASES-0251-0500.zh-CN.md#sd-383)
 - **[▶ 把摄像头里的自己当模特，边看边改肖像](https://www.youtube.com/watch?v=RrUdGA1XVZA)** · 🟢 自述完成 · *YouTube · Nikhil Malankar* · [`SD-352`](data/CASES-0251-0500.zh-CN.md#sd-352)
@@ -953,11 +957,10 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 </details>
 
 <details>
-<summary><strong>排版与字体 · 14</strong></summary>
+<summary><strong>排版与字体 · 13</strong></summary>
 
 - **[在团队的内容后台口述设计调整](https://x.com/mweinbach/status/2132558210552791353)** · 🟢 自述完成 · *X · mweinbach* · [`SD-781`](data/CASES-0751-1000.zh-CN.md#sd-781)
 - **[对着本地预览改文案，边看插图排版边指着段落改](https://liorenyuhang.github.io/skydive-mac-research-workflow/)** · 🟡 部分完成 · *Blog · 刘宇杭* · [`SD-717`](data/CASES-0501-0750.zh-CN.md#sd-717)
-- **[把旧汽车插画排成错位印花，改底色时保留车身](https://www.clien.net/service/board/park/19308953)** · 🟢 自述完成 · *Clien · Lenzing* · [`SD-711`](data/CASES-0501-0750.zh-CN.md#sd-711)
 - **[只说想做名片，助手自己选了 Pages 并保存文件](https://es.wired.com/articulos/probamos-skydive-asi-puedes-usar-la-herramienta-de-chatgpt-que-te-permite-trabajar-en-tu-computadora-con-tu-voz)** · 🟢 自述完成 · *WIRED en Español · Jorge Garay* · [`SD-686`](data/CASES-0501-0750.zh-CN.md#sd-686)
 - **[▶ 用语音改 Canva 对比页的颜色和字体](https://www.youtube.com/watch?v=y3-hv8zXMJg&t=155s)** · 🟢 自述完成 · *YouTube · 不動産会社のためのAI活用TV* · [`SD-484`](data/CASES-0251-0500.zh-CN.md#sd-484)
 - **[在日本印刷网站设计贺年卡，放进购物车就停了](https://x.com/TaKaMaSa_33/status/2132836774871523416)** · 🟡 部分完成 · *X · TaKaMaSa\_33* · [`SD-432`](data/CASES-0251-0500.zh-CN.md#sd-432)
@@ -1050,14 +1053,13 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 - **[▶ 把顾客的方图做成圆形水晶挂饰的印刷文件](https://x.com/cybrgalaxy/status/2132882874785251557)** · 🟡 部分完成<br>0:03 是一张顶端有金色蝴蝶结的方图。0:33 蝴蝶结已移除，圆形主体四周变成透明棋盘格。0:47 搜索 Topaz Gigapixel，随后进入导出设置。没有展示印出的实物。<br>Photoshop + Topaz Gigapixel · *X · cybrgalaxy* · [`SD-421`](data/CASES-0251-0500.zh-CN.md#sd-421)
 
 <details>
-<summary><strong>CAD 与加工文件 · 10</strong></summary>
+<summary><strong>CAD 与加工文件 · 9</strong></summary>
 
 - **[▶ 口述建模，做出两排各四个凸点的蓝色积木](https://www.youtube.com/watch?v=Jy7dAqtW1aE&t=293s)** · 🟢 自述完成 · *YouTube · Van Did This! and Loyal Moses* · [`SD-774`](data/CASES-0751-1000.zh-CN.md#sd-774)
 - **[▶ 在 Extrudo 中为一块乐高积木建模并讲解步骤](https://x.com/derrickcchoi/status/2132848130660196362)** · 🟢 自述完成 · *X · derrickcchoi* · [`SD-745`](data/CASES-0501-0750.zh-CN.md#sd-745)
 - **[▶ 飞轮放大一倍，红箭头标出下缘与底座的重叠](https://www.bilibili.com/video/BV1JZUTz4Egn)** · 🟢 自述完成 · *Bilibili · 胖虎遛二狗* · [`SD-637`](data/CASES-0501-0750.zh-CN.md#sd-637)
 - **[▶ 用语音给底板加两排共六个凸点](https://www.youtube.com/watch?v=L64Ecj1BIdM)** · 🟢 自述完成 · *YouTube · Loyal Moses* · [`SD-493`](data/CASES-0251-0500.zh-CN.md#sd-493)
 - **[▶ 通过 Dots 试用 3D 打印机](https://x.com/tomiyasu16/status/2133000147122712967)** · 🟡 部分完成 · *X · tomiyasu16* · [`SD-491`](data/CASES-0251-0500.zh-CN.md#sd-491)
-- **[▶ 让 AutoCAD 画自行车，画完两只轮子就催它快点](https://www.bilibili.com/video/BV167UuzaEHN?t=35)** · 🟢 自述完成 · *Bilibili · Token杰-自然智群* · [`SD-399`](data/CASES-0251-0500.zh-CN.md#sd-399)
 - **[从口述建模到打开 Bambu Studio，启动家里的打印机](https://x.com/GOROman/status/2132682968225460295)** · 🟢 自述完成 · *X · GOROman* · [`SD-397`](data/CASES-0251-0500.zh-CN.md#sd-397)
 - **[▶ 在两页机械图上，用三种颜色圈出不同标注](https://x.com/shin1_0308/status/2132829740931449000)** · 🟢 自述完成 · *X · shin1\_0308* · [`SD-396`](data/CASES-0251-0500.zh-CN.md#sd-396)
 - **[▶ 通话中一起画双足机器人的 CAD 模型](https://x.com/kevinjosethomas/status/2132670350932545668)** · 🟡 部分完成 · *X · kevinjosethomas* · [`SD-255`](data/CASES-0251-0500.zh-CN.md#sd-255)
@@ -1082,6 +1084,13 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 - **[▶ 施工日志里有 8 小时常规工时，另 1 小时怎么算？](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=264s)** · 🟢 自述完成 · *YouTube · Rahul Vaishnav* · [`SD-481`](data/CASES-0251-0500.zh-CN.md#sd-481)
 - **[▶ 量完房间，转到 Canva 挑投标方案模板](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=880s)** · 🟢 自述完成 · *YouTube · Rahul Vaishnav* · [`SD-200`](data/CASES-0001-0250.zh-CN.md#sd-200)
 - **[▶ 在 Procore 练习项目里给图纸没标的管线写询问单](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=130s)** · 🟢 自述完成 · *YouTube · Rahul Vaishnav* · [`SD-199`](data/CASES-0001-0250.zh-CN.md#sd-199)
+
+</details>
+
+<details>
+<summary><strong>印前文件调整 · 1</strong></summary>
+
+- **[把旧汽车插画排成错位印花，改底色时保留车身](https://www.clien.net/service/board/park/19308953)** · 🟢 自述完成 · *Clien · Lenzing* · [`SD-711`](data/CASES-0501-0750.zh-CN.md#sd-711)
 
 </details>
 

@@ -767,7 +767,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 | 时长 | 视频与作者 |
 |---:|---|
 | 7:28 | [▶ 1:52 遮住窗口十秒，切回来没再说话，它从 4 接着点](https://www.bilibili.com/video/BV1JAUGzzEnG?t=112) · [`SD-713`](data/CASES-0501-0750.zh-CN.md#sd-713)<br>[▶ 4:36 幻灯片做到一半喊停，改做网页并加上折线图](https://www.bilibili.com/video/BV1JAUGzzEnG?t=276) · [`SD-589`](data/CASES-0501-0750.zh-CN.md#sd-589)<br>[▶ 5:51 给自己的视频改字幕、调速度、放大画面](https://www.bilibili.com/video/BV1JAUGzzEnG?t=351) · [`SD-590`](data/CASES-0501-0750.zh-CN.md#sd-590)<br>*Mike\_AI* · [实时互动](README.zh-CN.md#live) · [音视频制作](README.zh-CN.md#media) |
-| 6:26 | [▶ 0:06 手势没看清，直接在桌面写字请人重比](https://www.bilibili.com/video/BV167UuzaEHN?t=6) · [`SD-398`](data/CASES-0251-0500.zh-CN.md#sd-398)<br>[▶ 0:35 让 AutoCAD 画自行车，画完两只轮子就催它快点](https://www.bilibili.com/video/BV167UuzaEHN?t=35) · [`SD-399`](data/CASES-0251-0500.zh-CN.md#sd-399)<br>*Token杰-自然智群* · [实时互动](README.zh-CN.md#live) · [工程与制造](README.zh-CN.md#engineering) |
+| 6:26 | [▶ 0:06 手势没看清，直接在桌面写字请人重比](https://www.bilibili.com/video/BV167UuzaEHN?t=6) · [`SD-398`](data/CASES-0251-0500.zh-CN.md#sd-398)<br>[▶ 0:35 让 AutoCAD 画自行车，画完两只轮子就催它快点](https://www.bilibili.com/video/BV167UuzaEHN?t=35) · [`SD-399`](data/CASES-0251-0500.zh-CN.md#sd-399)<br>*Token杰-自然智群* · [实时互动](README.zh-CN.md#live) · [设计与制图](README.zh-CN.md#design) |
 | 7:46 | [▶ 1:32 把网页上的产品截图放进邮件](https://www.bilibili.com/video/BV1HDUTzwE7p?t=92) · [`SD-271`](data/CASES-0251-0500.zh-CN.md#sd-271)<br>[▶ 4:17 查一周天气，做图导出 PDF，再标出指定日期](https://www.bilibili.com/video/BV1HDUTzwE7p?t=257) · [`SD-272`](data/CASES-0251-0500.zh-CN.md#sd-272)<br>*Rico的AI搞钱指南* · [办公与通信](README.zh-CN.md#office) · [数据与分析](README.zh-CN.md#data) |
 | 16:30 | [▶ 通过 iPhone 镜像玩金铲铲](https://www.bilibili.com/video/BV15FUKz7EZs) · [`SD-193`](data/CASES-0001-0250.zh-CN.md#sd-193)<br>[▶ 从制作封面、整理素材到上传视频并填标题与简介](https://www.bilibili.com/video/BV15FUKz7EZs) · [`SD-838`](data/CASES-0751-1000.zh-CN.md#sd-838)<br>*DK弥彦* · [游戏与操控](README.zh-CN.md#games) · [音视频制作](README.zh-CN.md#media) |
 | 16:15 | [▶ 代刷《蔚蓝档案》日常](https://www.bilibili.com/video/BV1xqUNzAEUB) · [`SD-190`](data/CASES-0001-0250.zh-CN.md#sd-190)<br>[▶ 游戏录屏没开声音，改用小框显示口令](https://www.bilibili.com/video/BV1xqUNzAEUB) · [`SD-837`](data/CASES-0751-1000.zh-CN.md#sd-837)<br>*超绝最可爱白蓝酱* · [游戏与操控](README.zh-CN.md#games) · [实时互动](README.zh-CN.md#live) |
@@ -978,7 +978,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 | 1:10 | [▶ 把播放量和点击率抄进 Numbers，半途追加平均观看时长](https://x.com/chatgpt_kazlily/status/2132793712828981249)<br>*chatgpt\_kazlily* · [`SD-752`](data/CASES-0751-1000.zh-CN.md#sd-752) |
 | 3:33 | [▶ 查销售合计差错，按分店汇总未收款项](https://x.com/shota7180/status/2133034442231042303)<br>*shota7180* · [`SD-473`](data/CASES-0251-0500.zh-CN.md#sd-473) |
 | 4:30 | [▶ 口头改房价区间，地图上成片的县随之消失](https://x.com/kyle_e_walker/status/2132592022380745062)<br>*kyle\_e\_walker* · [`SD-410`](data/CASES-0251-0500.zh-CN.md#sd-410) |
-| 4:42 | [▶ 把四项成本相加，再核一遍看板毛利](https://x.com/shotaro_hara/status/2132676220924154015)<br>*shotaro\_hara* · [`SD-049`](data/CASES-0001-0250.zh-CN.md#sd-049) |
+| 4:42 | [▶ 给虚构建筑公司做毛利看板](https://x.com/shotaro_hara/status/2132676220924154015)<br>*shotaro\_hara* · [`SD-049`](data/CASES-0001-0250.zh-CN.md#sd-049) |
 | 7:12 | [▶ 做模拟收购估值并制作演示](https://x.com/murphy_rj/status/2132701306456285299)<br>*murphy\_rj* · [`SD-050`](data/CASES-0001-0250.zh-CN.md#sd-050) |
 
 ### [设计与制图](README.zh-CN.md#design)

@@ -4,7 +4,7 @@
 
 [← All cases](README.md) · [Industries](INDUSTRIES.md) · [Apps](APPS.md) · [Open calls](#gaps) · [简体中文](OCCUPATIONS.zh-CN.md)
 
-**10 of 22 families** with task descriptions have direct matches. **356 distinct cases** match 113 tasks in 61 occupations.
+**13 of 22 families** with task descriptions have direct matches. **361 distinct cases** match 124 tasks in 71 occupations.
 
 [O*NET® 31.1](data/onet/README.md) covers 923 occupations with 18,838 task descriptions. The [official directory](https://www.onetonline.org/find/family) also includes family 55, which has no task descriptions in this release.
 
@@ -13,27 +13,27 @@
 | Job family | Direct | Related only |
 |---|---:|---:|
 | [11 · Management](#soc-11)<br>1 of 56 roles matched | **1** | 4 |
-| [13 · Business and Financial Operations](#soc-13)<br>7 of 48 roles matched | **20** | 9 |
-| [15 · Computer and Mathematical](#soc-15)<br>9 of 36 roles matched | **44** | 14 |
-| [17 · Architecture and Engineering](#soc-17)<br>5 of 56 roles matched | **22** | 30 |
+| [13 · Business and Financial Operations](#soc-13)<br>7 of 48 roles matched | **21** | 9 |
+| [15 · Computer and Mathematical](#soc-15)<br>9 of 36 roles matched | **45** | 14 |
+| [17 · Architecture and Engineering](#soc-17)<br>6 of 56 roles matched | **22** | 30 |
 | [19 · Life, Physical, and Social Science](#soc-19)<br>2 of 60 roles matched | **2** | 3 |
 | [21 · Community and Social Service](#soc-21)<br>0 of 14 roles matched | **0** | 0 |
 | [23 · Legal](#soc-23)<br>0 of 7 roles matched | **0** | 1 |
 | [25 · Educational Instruction and Library](#soc-25)<br>3 of 62 roles matched | **6** | 8 |
-| [27 · Arts, Design, Entertainment, Sports, and Media](#soc-27)<br>19 of 40 roles matched | **185** | 33 |
+| [27 · Arts, Design, Entertainment, Sports, and Media](#soc-27)<br>20 of 40 roles matched | **186** | 33 |
 | [29 · Healthcare Practitioners and Technical](#soc-29)<br>0 of 89 roles matched | **0** | 0 |
 | [31 · Healthcare Support](#soc-31)<br>0 of 19 roles matched | **0** | 0 |
 | [33 · Protective Service](#soc-33)<br>0 of 26 roles matched | **0** | 0 |
-| [35 · Food Preparation and Serving Related](#soc-35)<br>0 of 16 roles matched | **0** | 0 |
+| [35 · Food Preparation and Serving Related](#soc-35)<br>0 of 16 roles matched | **0** | 3 |
 | [37 · Building and Grounds Cleaning and Maintenance](#soc-37)<br>0 of 8 roles matched | **0** | 1 |
-| [39 · Personal Care and Service](#soc-39)<br>0 of 31 roles matched | **0** | 6 |
-| [41 · Sales and Related](#soc-41)<br>3 of 22 roles matched | **6** | 12 |
-| [43 · Office and Administrative Support](#soc-43)<br>11 of 51 roles matched | **81** | 12 |
+| [39 · Personal Care and Service](#soc-39)<br>1 of 31 roles matched | **1** | 9 |
+| [41 · Sales and Related](#soc-41)<br>3 of 22 roles matched | **6** | 6 |
+| [43 · Office and Administrative Support](#soc-43)<br>11 of 51 roles matched | **82** | 11 |
 | [45 · Farming, Fishing, and Forestry](#soc-45)<br>0 of 12 roles matched | **0** | 0 |
-| [47 · Construction and Extraction](#soc-47)<br>1 of 61 roles matched | **3** | 2 |
-| [49 · Installation, Maintenance, and Repair](#soc-49)<br>0 of 50 roles matched | **0** | 2 |
-| [51 · Production](#soc-51)<br>0 of 107 roles matched | **0** | 5 |
-| [53 · Transportation and Material Moving](#soc-53)<br>0 of 52 roles matched | **0** | 3 |
+| [47 · Construction and Extraction](#soc-47)<br>1 of 61 roles matched | **2** | 3 |
+| [49 · Installation, Maintenance, and Repair](#soc-49)<br>1 of 50 roles matched | **1** | 1 |
+| [51 · Production](#soc-51)<br>6 of 107 roles matched | **9** | 1 |
+| [53 · Transportation and Material Moving](#soc-53)<br>0 of 52 roles matched | **0** | 7 |
 | [55 · Military Specific](#soc-55) | — | — |
 
 <a name="gaps"></a>
@@ -49,10 +49,7 @@ These are requests for firsthand reports. Follow a link to share a public source
 - [33 · Protective Service](#soc-33)　[Write a fire inspection report](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=O%2ANET-SOC+33-2021.00+%C2%B7+Task+23002+%C2%B7+Write+a+fire+inspection+report)
 - [35 · Food Preparation and Serving Related](#soc-35)　[Calculate menu prices from recipe costs](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=O%2ANET-SOC+35-1011.00+%C2%B7+Task+11138+%C2%B7+Calculate+menu+prices+from+recipe+costs)
 - [37 · Building and Grounds Cleaning and Maintenance](#soc-37)　[Schedule a cleaning crew](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=O%2ANET-SOC+37-1011.00+%C2%B7+Task+9514+%C2%B7+Schedule+a+cleaning+crew)
-- [39 · Personal Care and Service](#soc-39)　[Arrange guest transport](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=O%2ANET-SOC+39-6012.00+%C2%B7+Task+24009+%C2%B7+Arrange+guest+transport)
 - [45 · Farming, Fishing, and Forestry](#soc-45)　[Record crop growth](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=O%2ANET-SOC+45-2092.00+%C2%B7+Task+23390+%C2%B7+Record+crop+growth)
-- [49 · Installation, Maintenance, and Repair](#soc-49)　[Maintain equipment repair records](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=O%2ANET-SOC+49-2011.00+%C2%B7+Task+11631+%C2%B7+Maintain+equipment+repair+records)
-- [51 · Production](#soc-51)　[Prepare a proof for print](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=O%2ANET-SOC+51-5111.00+%C2%B7+Task+20927+%C2%B7+Prepare+a+proof+for+print)
 - [53 · Transportation and Material Moving](#soc-53)　[Count and record incoming stock](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=O%2ANET-SOC+53-7065.00+%C2%B7+Task+23878+%C2%B7+Count+and+record+incoming+stock)
 
 Titles open the original source. ▶ marks video. Follow the case ID for the full notes.
@@ -69,7 +66,7 @@ Titles open the original source. ▶ marks video. Follow the case ID for the ful
 
 - Related · [▶ Review revenue in Sheets, then draft a business plan](https://www.youtube.com/watch?v=5lp-J5XDZ9w&t=147s) · Partial · YouTube · 코드팩토리 · [`SD-726`](data/CASES-0501-0750.md#sd-726)
 - Related · [▶ Use recent views to pick the next topic](https://x.com/Ishansharma7390/status/2132717594612474016) · Unclear · X · Ishansharma7390 · [`SD-051`](data/CASES-0001-0250.md#sd-051)
-- Related · [▶ Check the gross profit on a construction dashboard](https://x.com/shotaro_hara/status/2132676220924154015) · Reported done · X · shotaro\_hara · [`SD-049`](data/CASES-0001-0250.md#sd-049)
+- Related · [▶ Build a gross profit dashboard for a fictional builder](https://x.com/shotaro_hara/status/2132676220924154015) · Reported done · X · shotaro\_hara · [`SD-049`](data/CASES-0001-0250.md#sd-049)
 
 ### [Advertising and Promotions Managers](https://www.onetonline.org/link/summary/11-2011.00) · `11-2011.00`
 
@@ -148,9 +145,10 @@ Wanted · [Construction Managers](https://www.onetonline.org/link/summary/11-902
 
 <a name="task-16191"></a>
 
-**Set up an online advertising campaign** · Task 16191
+**Run an online promotion or affiliate campaign** · Task 16191
 
 - [Set up a Google Ads campaign in under a minute](https://x.com/nasdaily/status/2132874530548826196) · Reported done · X · nasdaily · [`SD-475`](data/CASES-0251-0500.md#sd-475)
+- [▶ Add matching affiliate links to video drafts](https://www.youtube.com/watch?v=dRMOgEB-HiA&t=222s) · Reported done · YouTube · WhatAboutSaaS · [`SD-207`](data/CASES-0001-0250.md#sd-207)
 - Related · [▶ Set up ten LINE messages and check the send times](https://www.youtube.com/watch?v=2jK2tpd9FFw&t=34s) · Reported done · YouTube · ひろすけ ｜ AI効率化ラボ · [`SD-753`](data/CASES-0751-1000.md#sd-753)
 
 <a name="task-16192"></a>
@@ -305,6 +303,12 @@ Wanted · [Claims Adjusters, Examiners, and Investigators](https://www.onetonlin
 - Related · [Find controls in a web app built by the tester](https://www.mactechnews.de/news/article/OpenAI-zeigt-Skydive-Den-ganzen-Mac-per-KI-steuern-schneller-als-jeder-Mensch-190774.html#newscomment1661569) · Reported done · MacTechNews · JeDI · [`SD-784`](data/CASES-0751-1000.md#sd-784)
 - Related · [▶ Test a setting and check that it was restored](https://x.com/EnviousLabs/status/2132688899231437136) · Reported done · X · EnviousLabs · [`SD-056`](data/CASES-0001-0250.md#sd-056)
 
+<a name="task-14655"></a>
+
+**Test software compatibility** · Task 14655
+
+- [Try to follow the session with a screen reader](https://www.reddit.com/r/ChatGPT/comments/1ykxdpf/comment/19u52xw3m21j6/) · Blocked · Reddit · SuspiciousBurrito256 · [`SD-109`](data/CASES-0001-0250.md#sd-109)
+
 ### [Web Developers](https://www.onetonline.org/link/summary/15-1254.00) · `15-1254.00`
 
 <a name="task-14707"></a>
@@ -368,7 +372,7 @@ Wanted · [Claims Adjusters, Examiners, and Investigators](https://www.onetonlin
 - [▶ Fix a sales total and summarize unpaid items by branch](https://x.com/shota7180/status/2133034442231042303) · Reported done · X · shota7180 · [`SD-473`](data/CASES-0251-0500.md#sd-473)
 - [▶ Ask for a price range and watch counties drop off a map](https://x.com/kyle_e_walker/status/2132592022380745062) · Reported done · X · kyle\_e\_walker · [`SD-410`](data/CASES-0251-0500.md#sd-410)
 - [▶ Turn a week of weather into an annotated PDF](https://www.bilibili.com/video/BV1HDUTzwE7p?t=257) · Reported done · Bilibili · Rico的AI搞钱指南 · [`SD-272`](data/CASES-0251-0500.md#sd-272)
-- [▶ Check the gross profit on a construction dashboard](https://x.com/shotaro_hara/status/2132676220924154015) · Reported done · X · shotaro\_hara · [`SD-049`](data/CASES-0001-0250.md#sd-049)
+- [▶ Build a gross profit dashboard for a fictional builder](https://x.com/shotaro_hara/status/2132676220924154015) · Reported done · X · shotaro\_hara · [`SD-049`](data/CASES-0001-0250.md#sd-049)
 - Related · [Change a column chart into a line chart](https://shift-ai.co.jp/blog/77918/) · Reported done · Blog · Chie Suzuki · SHIFT AI TIMES · [`SD-295`](data/CASES-0251-0500.md#sd-295)
 - Related · [▶ Request a chart during a live conversation](https://www.youtube.com/watch?v=2YJkQ2wXHXE&t=79s) · Unclear · YouTube · Every · [`SD-087`](data/CASES-0001-0250.md#sd-087)
 
@@ -386,6 +390,14 @@ Wanted · [Video Game Designers](https://www.onetonline.org/link/summary/15-1255
 
 ## 17 · Architecture and Engineering
 
+### [Architects, Except Landscape and Naval](https://www.onetonline.org/link/summary/17-1011.00) · `17-1011.00`
+
+<a name="task-20479"></a>
+
+**Prepare a scaled architectural design in CAD** · Task 20479
+
+- [▶ Widen a window and add a canopy to a FreeCAD house model](https://x.com/akionionio/status/2133023877047767311) · Reported done · X · akionionio · [`SD-751`](data/CASES-0751-1000.md#sd-751)
+
 ### [Electronics Engineers, Except Computer](https://www.onetonline.org/link/summary/17-2072.00) · `17-2072.00`
 
 <a name="task-20497"></a>
@@ -398,9 +410,15 @@ Wanted · [Video Game Designers](https://www.onetonline.org/link/summary/15-1255
 
 ### [Mechanical Engineers](https://www.onetonline.org/link/summary/17-2141.00) · `17-2141.00`
 
-<a name="task-1420"></a>
+<a name="task-1411"></a>
 
-**Test a mechanical design for interference** · Task 1420
+**Read and interpret a technical drawing** · Task 1411
+
+- [▶ Mark three types of callout on a two-page engineering drawing](https://x.com/shin1_0308/status/2132829740931449000) · Reported done · X · shin1\_0308 · [`SD-396`](data/CASES-0251-0500.md#sd-396)
+
+<a name="task-20735"></a>
+
+**Test a design alternative in a model** · Task 20735
 
 - [▶ Double the flywheel and check clearance from another angle](https://www.bilibili.com/video/BV1JZUTz4Egn) · Reported done · Bilibili · 胖虎遛二狗 · [`SD-637`](data/CASES-0501-0750.md#sd-637)
 
@@ -467,13 +485,13 @@ Wanted · [Video Game Designers](https://www.onetonline.org/link/summary/15-1255
 - Related · Simulation · [▶ Switch from red to yellow mid-grasp](https://x.com/aravindr93/status/2132662449820336511) · Reported done · X · aravindr93 · [`SD-228`](data/CASES-0001-0250.md#sd-228)
 - Related · Simulation · [▶ Clip 2 Carry a bottle to the green platform](https://x.com/Shi_Soul/status/2132712395860762666) · [Account](https://x.com/Shi_Soul/status/2132712541721854301) · Reported done · X · Shi\_Soul · [`SD-078`](data/CASES-0001-0250.md#sd-078)
 
-### [Architectural and Civil Drafters](https://www.onetonline.org/link/summary/17-3011.00) · `17-3011.00`
+### [Electrical and Electronics Drafters](https://www.onetonline.org/link/summary/17-3012.00) · `17-3012.00`
 
-<a name="task-21917"></a>
+<a name="task-21951"></a>
 
-**Draw or revise an architectural plan in CAD** · Task 21917
+**Draft a circuit layout** · Task 21951
 
-- [▶ Widen a window and add a canopy to a FreeCAD house model](https://x.com/akionionio/status/2133023877047767311) · Reported done · X · akionionio · [`SD-751`](data/CASES-0751-1000.md#sd-751)
+- [Draw a NAND2 layout](https://x.com/Dr_happymouse/status/2132723675443171469) · Reported done · X · Dr\_happymouse · [`SD-016`](data/CASES-0001-0250.md#sd-016)
 
 ### [Mechanical Drafters](https://www.onetonline.org/link/summary/17-3013.00) · `17-3013.00`
 
@@ -481,8 +499,7 @@ Wanted · [Video Game Designers](https://www.onetonline.org/link/summary/15-1255
 
 **Draft a mechanical component** · Task 1447
 
-- [▶ Ask for a bicycle, then hurry the drawing along](https://www.bilibili.com/video/BV167UuzaEHN?t=35) · Reported done · Bilibili · Token杰-自然智群 · [`SD-399`](data/CASES-0251-0500.md#sd-399)
-- Related · [▶ Mark three types of callout on a two-page engineering drawing](https://x.com/shin1_0308/status/2132829740931449000) · Reported done · X · shin1\_0308 · [`SD-396`](data/CASES-0251-0500.md#sd-396)
+- Related · [▶ Ask for a bicycle, then hurry the drawing along](https://www.bilibili.com/video/BV167UuzaEHN?t=35) · Reported done · Bilibili · Token杰-自然智群 · [`SD-399`](data/CASES-0251-0500.md#sd-399)
 
 <a name="task-20964"></a>
 
@@ -699,6 +716,20 @@ Wanted · [Librarians and Media Collections Specialists](https://www.onetonline.
 
 - [▶ Paint a 3D character’s chest plate and fit the armor](https://www.youtube.com/watch?v=OjzyWGZms_0&t=323s) · Partial · YouTube · Stefan 3D AI · [`SD-677`](data/CASES-0501-0750.md#sd-677)
 
+### [Commercial and Industrial Designers](https://www.onetonline.org/link/summary/27-1021.00) · `27-1021.00`
+
+<a name="task-6896"></a>
+
+**Draw a product sketch in drafting software** · Task 6896
+
+- [▶ Ask for a bicycle, then hurry the drawing along](https://www.bilibili.com/video/BV167UuzaEHN?t=35) · Reported done · Bilibili · Token杰-自然智群 · [`SD-399`](data/CASES-0251-0500.md#sd-399)
+
+<a name="task-6905"></a>
+
+**Design decorative graphics for manufactured goods** · Task 6905
+
+- [Stagger two rows of cars for a merchandise print](https://www.clien.net/service/board/park/19308953) · Reported done · Clien · Lenzing · [`SD-711`](data/CASES-0501-0750.md#sd-711)
+
 ### [Graphic Designers](https://www.onetonline.org/link/summary/27-1024.00) · `27-1024.00`
 
 <a name="task-300"></a>
@@ -744,7 +775,6 @@ Wanted · [Librarians and Media Collections Specialists](https://www.onetonline.
 - [Review a local page and point out paragraphs to rewrite](https://liorenyuhang.github.io/skydive-mac-research-workflow/) · Partial · Blog · 刘宇杭 · [`SD-717`](data/CASES-0501-0750.md#sd-717)
 - [▶ Catch a clipped letter after enlarging only part of a headline](https://x.com/shinoko0000/status/2132775461696811310) · Reported done · X · shinoko0000 · [`SD-365`](data/CASES-0251-0500.md#sd-365)
 - [▶ Does the thumbnail explain the demo?](https://x.com/arsh_goyal/status/2132847106742460514) · Reported done · X · arsh\_goyal · [`SD-319`](data/CASES-0251-0500.md#sd-319)
-- Related · [▶ Check whether an image edit really shrank the dog by 30%](https://www.youtube.com/watch?v=BKqxazDdDeo&t=760s) · Partial · YouTube · 감자나라ai · [`SD-310`](data/CASES-0251-0500.md#sd-310)
 
 <a name="task-306"></a>
 
@@ -1148,7 +1178,15 @@ Wanted · [Fire Inspectors and Investigators](https://www.onetonline.org/link/su
 
 ## 35 · Food Preparation and Serving Related
 
-No direct or related cases yet.
+### [Cooks, Private Household](https://www.onetonline.org/link/summary/35-2013.00) · `35-2013.00`
+
+<a name="task-9502"></a>
+
+**Shop for food and kitchen supplies** · Task 9502
+
+- Related · [Add vegetables from the fridge and check off the Alexa list](https://note.com/mana2518/n/n8589554efe5d) · Reported done · note · マナミ｜LINEスタンプ×AIで月100万 · [`SD-710`](data/CASES-0501-0750.md#sd-710)
+- Related · [▶ Show a family rice recipe to the camera and build a grocery basket](https://www.youtube.com/watch?v=FOan91D-_eg&t=269s) · Partial · YouTube · Raúl Ordóñez · [`SD-665`](data/CASES-0501-0750.md#sd-665)
+- Related · [▶ Pick a high-protein dish, then shop for its ingredients](https://www.youtube.com/watch?v=iwrjSkTQ2-w&t=845s) · Reported done · YouTube · Muratcan Safyürek · [`SD-615`](data/CASES-0501-0750.md#sd-615)
 
 Wanted · [Chefs and Head Cooks](https://www.onetonline.org/link/summary/35-1011.00) · `35-1011.00` · [Calculate menu prices from recipe costs](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=O%2ANET-SOC+35-1011.00+%C2%B7+Task+11138+%C2%B7+Calculate+menu+prices+from+recipe+costs) · Task 11138
 
@@ -1176,21 +1214,42 @@ Wanted · [First-Line Supervisors of Housekeeping and Janitorial Workers](https:
 
 ### [Concierges](https://www.onetonline.org/link/summary/39-6012.00) · `39-6012.00`
 
+<a name="task-4529"></a>
+
+**Advise on local restaurants or attractions** · Task 4529
+
+- Related · [▶ Look for an Italian restaurant with a table for four in Lugo](https://www.youtube.com/watch?v=FOan91D-_eg&t=495s) · Partial · YouTube · Raúl Ordóñez · [`SD-668`](data/CASES-0501-0750.md#sd-668)
+
 <a name="task-4530"></a>
 
 **Arrange a sightseeing itinerary** · Task 4530
 
 - Related · [▶ Turn a five-day hike into an elevation chart inside a reply](https://x.com/OpenAI/status/2132557293476823050) · Reported done · X · OpenAI · [`SD-433`](data/CASES-0251-0500.md#sd-433)
-- Related · [▶ Number a day trip directly on the map](https://www.youtube.com/watch?v=Yq6-ars5k9U&t=443s) · [Account](https://note.com/kousuke_nishino/n/n2535541400fe) · Reported done · note · 西埜巧祐 · [`SD-303`](data/CASES-0251-0500.md#sd-303)
+
+<a name="task-20259"></a>
+
+**Book events or make reservations for a guest** · Task 20259
+
+- Related · [Ask Skydive to make a Vaundy presale reservation](https://x.com/dobbythelaughm/status/2132980271972753482) · Reported done · X · dobbythelaughm · [`SD-768`](data/CASES-0751-1000.md#sd-768)
+- Related · [▶ Ask for show tickets for a family trip](https://www.youtube.com/watch?v=YLgachxBf2Q&t=20s) · Unclear · YouTube · 晓辉博士 · [`SD-612`](data/CASES-0501-0750.md#sd-612)
 
 <a name="task-24009"></a>
 
 **Arrange guest transport** · Task 24009
 
 - Related · [Book a work trip with a handoff for verification](https://x.com/yusukeohtaki/status/2132853398462681137) · Reported done · X · yusukeohtaki · [`SD-428`](data/CASES-0251-0500.md#sd-428)
-- Related · [▶ Check the departure point for a train to Mysuru](https://x.com/arsh_goyal/status/2132847106742460514) · Partial · X · arsh\_goyal · [`SD-320`](data/CASES-0251-0500.md#sd-320)
 - Related · [▶ Compare a rental quote with the checkout total](https://www.youtube.com/watch?v=MBM7soMfkBs&t=1251s) · Reported done · YouTube · AI with Amit · [`SD-314`](data/CASES-0251-0500.md#sd-314)
 - Related · [▶ Try booking a train from Madrid to Seville](https://x.com/DotCSV/status/2132616647961985437) · Blocked · X · DotCSV · [`SD-269`](data/CASES-0251-0500.md#sd-269)
+
+### [Travel Guides](https://www.onetonline.org/link/summary/39-7012.00) · `39-7012.00`
+
+<a name="task-13155"></a>
+
+**Plan sightseeing stops and routes** · Task 13155
+
+- [▶ Number a day trip directly on the map](https://www.youtube.com/watch?v=Yq6-ars5k9U&t=443s) · [Account](https://note.com/kousuke_nishino/n/n2535541400fe) · Reported done · note · 西埜巧祐 · [`SD-303`](data/CASES-0251-0500.md#sd-303)
+- Related · [▶ Map a route to see Christmas lights](https://www.youtube.com/watch?v=bz5M6_j4hdk&t=537s) · Reported done · YouTube · Teku AI · [`SD-630`](data/CASES-0501-0750.md#sd-630)
+- Related · [▶ Build an illustrated family itinerary for Okinawa](https://www.youtube.com/watch?v=kZaRPOocdck&t=1775s) · Reported done · YouTube · neco.🐈‍⬛　焚き火をみながらAIの話 · [`SD-588`](data/CASES-0501-0750.md#sd-588)
 
 Wanted · [Concierges](https://www.onetonline.org/link/summary/39-6012.00) · `39-6012.00` · [Arrange guest transport](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=O%2ANET-SOC+39-6012.00+%C2%B7+Task+24009+%C2%B7+Arrange+guest+transport) · Task 24009
 
@@ -1222,21 +1281,9 @@ Wanted · [Concierges](https://www.onetonline.org/link/summary/39-6012.00) · `3
 **Book transport and lodging for a traveler** · Task 740
 
 - Related · [Book a Shinkansen ticket through Eki-net](https://x.com/satococoa/status/2132757934803468428) · Reported done · X · satococoa · [`SD-771`](data/CASES-0751-1000.md#sd-771)
-- Related · [▶ Look up Shinkansen times for a mock Osaka trip](https://www.youtube.com/watch?v=tV4o_U_132I&t=547s) · Reported done · YouTube · fussa AI ch · [`SD-632`](data/CASES-0501-0750.md#sd-632)
-- Related · [▶ Ask by voice for an afternoon flight and a short Istanbul layover](https://www.youtube.com/watch?v=jB8fcxVpEc0) · Reported done · YouTube · AI Tool Drop · [`SD-631`](data/CASES-0501-0750.md#sd-631)
 - Related · [▶ Go from a year-end list to a flight search without speaking aloud](https://x.com/TacitAI/status/2132642356461756795) · Partial · X · TacitAI · [`SD-629`](data/CASES-0501-0750.md#sd-629)
-- Related · [▶ Compare two airlines on the same one-way route](https://www.youtube.com/watch?v=h9cjkIrU-CA) · Reported done · YouTube · JM · [`SD-434`](data/CASES-0251-0500.md#sd-434)
 - Related · [Book a work trip with a handoff for verification](https://x.com/yusukeohtaki/status/2132853398462681137) · Reported done · X · yusukeohtaki · [`SD-428`](data/CASES-0251-0500.md#sd-428)
 - Related · [▶ Compare hotel and flight confirmations on a mock site](https://x.com/usutaku_channel/status/2132627904240755132) · Reported done · X · usutaku\_channel · [`SD-415`](data/CASES-0251-0500.md#sd-415)
-
-<a name="task-741"></a>
-
-**Plan a travel itinerary for a client** · Task 741
-
-- Related · [▶ Map a route to see Christmas lights](https://www.youtube.com/watch?v=bz5M6_j4hdk&t=537s) · Reported done · YouTube · Teku AI · [`SD-630`](data/CASES-0501-0750.md#sd-630)
-- Related · [▶ Check neighborhoods before picking a San Francisco hotel](https://www.youtube.com/watch?v=YLgachxBf2Q&t=361s) · Partial · YouTube · 晓辉博士 · [`SD-611`](data/CASES-0501-0750.md#sd-611)
-- Related · [▶ Build an illustrated family itinerary for Okinawa](https://www.youtube.com/watch?v=kZaRPOocdck&t=1775s) · Reported done · YouTube · neco.🐈‍⬛　焚き火をみながらAIの話 · [`SD-588`](data/CASES-0501-0750.md#sd-588)
-- Related · [▶ Can six people visit Okinawa for ¥300,000?](https://www.youtube.com/watch?v=Hw-r6TkfZ0g&t=769s) · [Account](https://ktlog.net/posts/chatgpt-skydive-guide) · Reported done · Blog · KEITO（三浦圭人） · [`SD-576`](data/CASES-0501-0750.md#sd-576)
 
 ### [Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel](https://www.onetonline.org/link/summary/41-3091.00) · `41-3091.00`
 
@@ -1258,7 +1305,6 @@ Wanted · [Concierges](https://www.onetonline.org/link/summary/39-6012.00) · `3
 
 **Find properties matching a buyer’s criteria** · Task 2449
 
-- [▶ Filter three days of new listings in Hakata](https://www.youtube.com/watch?v=y3-hv8zXMJg&t=331s) · Partial · YouTube · 不動産会社のためのAI活用TV · [`SD-241`](data/CASES-0001-0250.md#sd-241)
 - Related · [▶ Find a home for sale near the sea in İzmir](https://www.youtube.com/watch?v=iwrjSkTQ2-w&t=731s) · Reported done · YouTube · Muratcan Safyürek · [`SD-620`](data/CASES-0501-0750.md#sd-620)
 
 <a name="task-2460"></a>
@@ -1266,6 +1312,7 @@ Wanted · [Concierges](https://www.onetonline.org/link/summary/39-6012.00) · `3
 **Review listings to track a property market** · Task 2460
 
 - [▶ Check whether seller research kept running](https://www.youtube.com/watch?v=y3-hv8zXMJg&t=676s) · Blocked · YouTube · 不動産会社のためのAI活用TV · [`SD-243`](data/CASES-0001-0250.md#sd-243)
+- [▶ Filter three days of new listings in Hakata](https://www.youtube.com/watch?v=y3-hv8zXMJg&t=331s) · Partial · YouTube · 不動産会社のためのAI活用TV · [`SD-241`](data/CASES-0001-0250.md#sd-241)
 
 Wanted · [Retail Salespersons](https://www.onetonline.org/link/summary/41-2031.00) · `41-2031.00` · [Find products that match a customer’s needs](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=O%2ANET-SOC+41-2031.00+%C2%B7+Task+700+%C2%B7+Find+products+that+match+a+customer%E2%80%99s+needs) · Task 700
 
@@ -1299,7 +1346,6 @@ Wanted · [Retail Salespersons](https://www.onetonline.org/link/summary/41-2031.
 - [▶ Match a payment screenshot to an invoice](https://www.bilibili.com/video/BV1cVUuzKEjZ) · Reported done · Bilibili · 问问黑哥 · [`SD-270`](data/CASES-0251-0500.md#sd-270)
 - [▶ Find an ADP bill and check the four entries against $782](https://www.youtube.com/watch?v=mbeRalPfjo8) · Reported done · YouTube · Hector Garcia CPA · [`SD-247`](data/CASES-0001-0250.md#sd-247)
 - [▶ Catch a duplicate without dropping a valid expense](https://www.youtube.com/watch?v=m5YPCq76aUQ&t=87s) · Reported done · YouTube · AGIラボ · [`SD-237`](data/CASES-0001-0250.md#sd-237)
-- [▶ Check the gross profit on a construction dashboard](https://x.com/shotaro_hara/status/2132676220924154015) · Reported done · X · shotaro\_hara · [`SD-049`](data/CASES-0001-0250.md#sd-049)
 - Related · [Transfer three receipts into fifteen expense fields](https://m.blog.naver.com/namjoop2/224516903043) · Reported done · Naver Blog · 랜슬롯 (namjoop2) · [`SD-755`](data/CASES-0751-1000.md#sd-755)
 
 <a name="task-2487"></a>
@@ -1317,9 +1363,10 @@ Wanted · [Retail Salespersons](https://www.onetonline.org/link/summary/41-2031.
 
 <a name="task-2492"></a>
 
-**Prepare an accounting report** · Task 2492
+**Compile financial reports or tables** · Task 2492
 
 - [▶ Fix a sales total and summarize unpaid items by branch](https://x.com/shota7180/status/2133034442231042303) · Reported done · X · shota7180 · [`SD-473`](data/CASES-0251-0500.md#sd-473)
+- [▶ Build a gross profit dashboard for a fictional builder](https://x.com/shotaro_hara/status/2132676220924154015) · Reported done · X · shotaro\_hara · [`SD-049`](data/CASES-0001-0250.md#sd-049)
 - Related · [▶ Export a tax return packet from a remote Windows PC](https://x.com/sabaaji0113/status/2132777120263016641) · Reported done · X · sabaaji0113 · [`SD-496`](data/CASES-0251-0500.md#sd-496)
 
 <a name="task-2494"></a>
@@ -1493,6 +1540,7 @@ Wanted · [Retail Salespersons](https://www.onetonline.org/link/summary/41-2031.
 
 - [Transfer three receipts into fifteen expense fields](https://m.blog.naver.com/namjoop2/224516903043) · Reported done · Naver Blog · 랜슬롯 (namjoop2) · [`SD-755`](data/CASES-0751-1000.md#sd-755)
 - [▶ Add average view duration halfway through copying YouTube metrics](https://x.com/chatgpt_kazlily/status/2132793712828981249) · Reported done · X · chatgpt\_kazlily · [`SD-752`](data/CASES-0751-1000.md#sd-752)
+- [▶ Read an order card and fill a mock return form](https://www.youtube.com/watch?v=PMIqurhGkOI&t=96s) · Partial · YouTube · Nimrod · [`SD-343`](data/CASES-0251-0500.md#sd-343)
 
 ### [Word Processors and Typists](https://www.onetonline.org/link/summary/43-9022.00) · `43-9022.00`
 
@@ -1586,8 +1634,8 @@ Wanted · [Farmworkers and Laborers, Crop, Nursery, and Greenhouse](https://www.
 
 **Coordinate with project staff on a construction issue** · Task 11427
 
-- [▶ Draft an RFI about an unmarked utility in a Procore sandbox](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=130s) · Reported done · YouTube · Rahul Vaishnav · [`SD-199`](data/CASES-0001-0250.md#sd-199)
 - Related · [▶ Link a request for information to a panel schedule row](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=493s) · Reported done · YouTube · Rahul Vaishnav · [`SD-482`](data/CASES-0251-0500.md#sd-482)
+- Related · [▶ Draft an RFI about an unmarked utility in a Procore sandbox](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=130s) · Reported done · YouTube · Rahul Vaishnav · [`SD-199`](data/CASES-0001-0250.md#sd-199)
 
 <a name="task-11431"></a>
 
@@ -1605,11 +1653,16 @@ Wanted · [First-Line Supervisors of Construction Trades and Extraction Workers]
 
 ### [Computer, Automated Teller, and Office Machine Repairers](https://www.onetonline.org/link/summary/49-2011.00) · `49-2011.00`
 
+<a name="task-11626"></a>
+
+**Adjust settings to troubleshoot an office machine** · Task 11626
+
+- [Lose the connection while troubleshooting a printer](https://x.com/watakushi_ame/status/2132630721961578642) · Partial · X · watakushi\_ame · [`SD-400`](data/CASES-0251-0500.md#sd-400)
+
 <a name="task-11630"></a>
 
 **Test office equipment after service** · Task 11630
 
-- Related · [Lose the connection while troubleshooting a printer](https://x.com/watakushi_ame/status/2132630721961578642) · Partial · X · watakushi\_ame · [`SD-400`](data/CASES-0251-0500.md#sd-400)
 - Related · Simulation · [▶ Recover from a failed server boot](https://x.com/YusenTheBot/status/2132692381476753865) · Reported done · X · YusenTheBot · [`SD-229`](data/CASES-0001-0250.md#sd-229)
 
 Wanted · [Computer, Automated Teller, and Office Machine Repairers](https://www.onetonline.org/link/summary/49-2011.00) · `49-2011.00` · [Maintain equipment repair records](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=O%2ANET-SOC+49-2011.00+%C2%B7+Task+11631+%C2%B7+Maintain+equipment+repair+records) · Task 11631
@@ -1620,14 +1673,54 @@ Wanted · [Computer, Automated Teller, and Office Machine Repairers](https://www
 
 ## 51 · Production
 
-### [Prepress Technicians and Workers](https://www.onetonline.org/link/summary/51-5111.00) · `51-5111.00`
+### [Machinists](https://www.onetonline.org/link/summary/51-4041.00) · `51-4041.00`
 
-<a name="task-20928"></a>
+<a name="task-3123"></a>
 
-**Check text and images before printing** · Task 20928
+**Test a model under simulated operating conditions** · Task 3123
 
-- Related · [Design a New Year card and stop at the print cart](https://x.com/TaKaMaSa_33/status/2132836774871523416) · Partial · X · TaKaMaSa\_33 · [`SD-432`](data/CASES-0251-0500.md#sd-432)
-- Related · [▶ Prepare a customer’s image for a round crystal ornament](https://x.com/cybrgalaxy/status/2132882874785251557) · Partial · X · cybrgalaxy · [`SD-421`](data/CASES-0251-0500.md#sd-421)
+- [▶ Double the flywheel and check clearance from another angle](https://www.bilibili.com/video/BV1JZUTz4Egn) · Reported done · Bilibili · 胖虎遛二狗 · [`SD-637`](data/CASES-0501-0750.md#sd-637)
+
+### [Model Makers, Metal and Plastic](https://www.onetonline.org/link/summary/51-4061.00) · `51-4061.00`
+
+<a name="task-20925"></a>
+
+**Use CAD and fabrication tools to make a model part** · Task 20925
+
+- [Take a voice-directed model into Bambu Studio and start a print](https://x.com/GOROman/status/2132682968225460295) · Reported done · X · GOROman · [`SD-397`](data/CASES-0251-0500.md#sd-397)
+
+### [Patternmakers, Metal and Plastic](https://www.onetonline.org/link/summary/51-4062.00) · `51-4062.00`
+
+<a name="task-21025"></a>
+
+**Model a pattern or a part in software** · Task 21025
+
+- [▶ Model a blue brick with two rows of four studs by voice](https://www.youtube.com/watch?v=Jy7dAqtW1aE&t=293s) · Reported done · YouTube · Van Did This! and Loyal Moses · [`SD-774`](data/CASES-0751-1000.md#sd-774)
+- [▶ Model a LEGO brick in Extrudo and explain each step](https://x.com/derrickcchoi/status/2132848130660196362) · Reported done · X · derrickcchoi · [`SD-745`](data/CASES-0501-0750.md#sd-745)
+- [▶ Model a six-stud part by voice](https://www.youtube.com/watch?v=L64Ecj1BIdM) · Reported done · YouTube · Loyal Moses · [`SD-493`](data/CASES-0251-0500.md#sd-493)
+
+### [Printing Press Operators](https://www.onetonline.org/link/summary/51-5112.00) · `51-5112.00`
+
+<a name="task-19416"></a>
+
+**Adjust the artwork in a digital print file** · Task 19416
+
+- [Stagger two rows of cars for a merchandise print](https://www.clien.net/service/board/park/19308953) · Reported done · Clien · Lenzing · [`SD-711`](data/CASES-0501-0750.md#sd-711)
+- [▶ Prepare a customer’s image for a round crystal ornament](https://x.com/cybrgalaxy/status/2132882874785251557) · Partial · X · cybrgalaxy · [`SD-421`](data/CASES-0251-0500.md#sd-421)
+
+### [Cabinetmakers and Bench Carpenters](https://www.onetonline.org/link/summary/51-7011.00) · `51-7011.00`
+
+<a name="task-12222"></a>
+
+**Estimate materials needed for cabinetry** · Task 12222
+
+- [Design a pantry drawer](https://x.com/phorne96/status/2132700324087603483) · Reported done · X · phorne96 · [`SD-013`](data/CASES-0001-0250.md#sd-013)
+
+<a name="task-12228"></a>
+
+**Design furniture in CAD** · Task 12228
+
+- [Design a pantry drawer](https://x.com/phorne96/status/2132700324087603483) · Reported done · X · phorne96 · [`SD-013`](data/CASES-0001-0250.md#sd-013)
 
 ### [Inspectors, Testers, Sorters, Samplers, and Weighers](https://www.onetonline.org/link/summary/51-9061.00) · `51-9061.00`
 
@@ -1635,9 +1728,15 @@ Wanted · [Computer, Automated Teller, and Office Machine Repairers](https://www
 
 **Inspect a product against its specification** · Task 12474
 
-- Related · [▶ Mark three types of callout on a two-page engineering drawing](https://x.com/shin1_0308/status/2132829740931449000) · Reported done · X · shin1\_0308 · [`SD-396`](data/CASES-0251-0500.md#sd-396)
-- Related · [▶ Watch a toothbrush being measured and model its shape in CAD](https://www.youtube.com/watch?v=-YaX5E6_iJQ&t=346s) · Partial · YouTube · JC BuenaVentura · [`SD-395`](data/CASES-0251-0500.md#sd-395)
 - Related · [▶ Review a PCB and share the findings](https://www.bilibili.com/video/BV1pzUczLEYN) · Partial · Bilibili · CY-CHENYUE · [`SD-194`](data/CASES-0001-0250.md#sd-194)
+
+### [Photographic Process Workers and Processing Machine Operators](https://www.onetonline.org/link/summary/51-9151.00) · `51-9151.00`
+
+<a name="task-19483"></a>
+
+**Review a processed image for quality** · Task 19483
+
+- [▶ Check whether an image edit really shrank the dog by 30%](https://www.youtube.com/watch?v=BKqxazDdDeo&t=760s) · Partial · YouTube · 감자나라ai · [`SD-310`](data/CASES-0251-0500.md#sd-310)
 
 Wanted · [Prepress Technicians and Workers](https://www.onetonline.org/link/summary/51-5111.00) · `51-5111.00` · [Prepare a proof for print](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=O%2ANET-SOC+51-5111.00+%C2%B7+Task+20927+%C2%B7+Prepare+a+proof+for+print) · Task 20927
 
@@ -1646,6 +1745,17 @@ Wanted · [Prepress Technicians and Workers](https://www.onetonline.org/link/sum
 <a name="soc-53"></a>
 
 ## 53 · Transportation and Material Moving
+
+### [Passenger Attendants](https://www.onetonline.org/link/summary/53-6061.00) · `53-6061.00`
+
+<a name="task-13182"></a>
+
+**Explain routes, fares or timetables to travelers** · Task 13182
+
+- Related · [▶ Look up Shinkansen times for a mock Osaka trip](https://www.youtube.com/watch?v=tV4o_U_132I&t=547s) · Reported done · YouTube · fussa AI ch · [`SD-632`](data/CASES-0501-0750.md#sd-632)
+- Related · [▶ Ask by voice for an afternoon flight and a short Istanbul layover](https://www.youtube.com/watch?v=jB8fcxVpEc0) · Reported done · YouTube · AI Tool Drop · [`SD-631`](data/CASES-0501-0750.md#sd-631)
+- Related · [▶ Compare two airlines on the same one-way route](https://www.youtube.com/watch?v=h9cjkIrU-CA) · Reported done · YouTube · JM · [`SD-434`](data/CASES-0251-0500.md#sd-434)
+- Related · [▶ Check the departure point for a train to Mysuru](https://x.com/arsh_goyal/status/2132847106742460514) · Partial · X · arsh\_goyal · [`SD-320`](data/CASES-0251-0500.md#sd-320)
 
 ### [Packers and Packagers, Hand](https://www.onetonline.org/link/summary/53-7064.00) · `53-7064.00`
 

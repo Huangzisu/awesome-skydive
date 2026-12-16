@@ -4,7 +4,7 @@
 
 [← 全部案例](README.zh-CN.md) · [职业大类](OCCUPATIONS.zh-CN.md) · [应用](APPS.zh-CN.md) · [征集方向](#gaps) · [English](INDUSTRIES.md)
 
-按 [O*NET® OnLine 行业目录](https://www.onetonline.org/find/industry)列出 **20 个行业**。其中 8 个有从业侧记录。
+按 [O*NET® OnLine 行业目录](https://www.onetonline.org/find/industry)列出 **20 个行业**。其中 6 个有从业侧记录。
 
 只有行业背景明确的案例才进本页，每条只列一次。从业侧指提供服务或制作产品，用户侧指使用服务，练习与模拟包括教学项目、测试站和仿真。标签不推断雇主或实际部署情况。
 
@@ -13,24 +13,24 @@
 | [11 · 农林渔猎](#industry-11) | **0** | 0 / 0 |
 | [21 · 采矿、采石与油气开采](#industry-21) | **0** | 0 / 0 |
 | [22 · 公用事业](#industry-22) | **0** | 0 / 0 |
-| [23 · 建筑施工](#industry-23) | **0** | 0 / 6 |
-| [31 · 制造业](#industry-31) | **1** | 0 / 10 |
+| [23 · 建筑施工](#industry-23) | **0** | 0 / 7 |
+| [31 · 制造业](#industry-31) | **1** | 1 / 10 |
 | [42 · 批发](#industry-42) | **0** | 0 / 0 |
-| [44 · 零售](#industry-44) | **1** | 18 / 1 |
-| [48 · 运输与仓储](#industry-48) | **0** | 9 / 2 |
-| [51 · 信息与传媒](#industry-51) | **61** | 3 / 2 |
+| [44 · 零售](#industry-44) | **0** | 17 / 2 |
+| [48 · 运输与仓储](#industry-48) | **0** | 10 / 2 |
+| [51 · 信息与传媒](#industry-51) | **61** | 3 / 3 |
 | [52 · 金融与保险](#industry-52) | **0** | 1 / 6 |
 | [53 · 房地产与租赁](#industry-53) | **3** | 2 / 2 |
-| [54 · 专业、科学与技术服务](#industry-54) | **2** | 0 / 7 |
+| [54 · 专业、科学与技术服务](#industry-54) | **1** | 0 / 7 |
 | [55 · 公司与企业管理](#industry-55) | **0** | 0 / 0 |
 | [56 · 行政与支持服务](#industry-56) | **0** | 0 / 1 |
 | [61 · 教育服务](#industry-61) | **5** | 0 / 2 |
 | [62 · 医疗与社会援助](#industry-62) | **0** | 2 / 0 |
-| [71 · 艺术、娱乐与休闲](#industry-71) | **1** | 3 / 3 |
-| [72 · 住宿与餐饮](#industry-72) | **0** | 7 / 1 |
+| [71 · 艺术、娱乐与休闲](#industry-71) | **0** | 3 / 4 |
+| [72 · 住宿与餐饮](#industry-72) | **0** | 7 / 3 |
 | [81 · 其他服务（公共管理除外）](#industry-81) | **1** | 0 / 0 |
 | [93 · 政府](#industry-93) | **0** | 5 / 0 |
-| **合计** | **75** | 50 / 43 |
+| **合计** | **72** | 51 / 49 |
 
 <a name="gaps"></a>
 
@@ -43,11 +43,13 @@
 - [22 · 公用事业](#industry-22)　[登记抄表异常和复核结果](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+22+%C2%B7+%E5%85%AC%E7%94%A8%E4%BA%8B%E4%B8%9A)
 - [23 · 建筑施工](#industry-23)　[将工程变更单与原有预算对照](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+23+%C2%B7+%E5%BB%BA%E7%AD%91%E6%96%BD%E5%B7%A5)
 - [42 · 批发](#industry-42)　[按供货方装箱单核对批量订单](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+42+%C2%B7+%E6%89%B9%E5%8F%91)
+- [44 · 零售](#industry-44)　[在商家后台核对退货和库存变动](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+44+%C2%B7+%E9%9B%B6%E5%94%AE)
 - [48 · 运输与仓储](#industry-48)　[路线变化后重新安排配送](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+48+%C2%B7+%E8%BF%90%E8%BE%93%E4%B8%8E%E4%BB%93%E5%82%A8)
 - [52 · 金融与保险](#industry-52)　[登记理赔申请并标出材料缺项](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+52+%C2%B7+%E9%87%91%E8%9E%8D%E4%B8%8E%E4%BF%9D%E9%99%A9)
 - [55 · 公司与企业管理](#industry-55)　[对照不同子公司的经营报表](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+55+%C2%B7+%E5%85%AC%E5%8F%B8%E4%B8%8E%E4%BC%81%E4%B8%9A%E7%AE%A1%E7%90%86)
 - [56 · 行政与支持服务](#industry-56)　[处理客服工单并登记结果](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+56+%C2%B7+%E8%A1%8C%E6%94%BF%E4%B8%8E%E6%94%AF%E6%8C%81%E6%9C%8D%E5%8A%A1)
 - [62 · 医疗与社会援助](#industry-62)　[从诊所工作台调整预约](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+62+%C2%B7+%E5%8C%BB%E7%96%97%E4%B8%8E%E7%A4%BE%E4%BC%9A%E6%8F%B4%E5%8A%A9)
+- [71 · 艺术、娱乐与休闲](#industry-71)　[在场馆售票后台调座](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+71+%C2%B7+%E8%89%BA%E6%9C%AF%E3%80%81%E5%A8%B1%E4%B9%90%E4%B8%8E%E4%BC%91%E9%97%B2)
 - [72 · 住宿与餐饮](#industry-72)　[顾客改口后更新后厨订单](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+72+%C2%B7+%E4%BD%8F%E5%AE%BF%E4%B8%8E%E9%A4%90%E9%A5%AE)
 - [93 · 政府](#industry-93)　[在受理端检查申请表的缺漏](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+93+%C2%B7+%E6%94%BF%E5%BA%9C)
 
@@ -87,7 +89,7 @@
 
 ## 23 · 建筑施工
 
-**练习与模拟 · 6**
+**练习与模拟 · 7**
 
 - [▶ 用 Mac 合成语音改住宅模型，重开文件再量尺寸](https://x.com/akionionio/status/2133023877047767311) · 自述完成 · X · akionionio · [`SD-751`](data/CASES-0751-1000.zh-CN.md#sd-751)
 - [▶ 根据平面图的开门弧线清点房门](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=693s) · 部分完成 · YouTube · Rahul Vaishnav · [`SD-483`](data/CASES-0251-0500.zh-CN.md#sd-483)
@@ -95,6 +97,7 @@
 - [▶ 施工日志里有 8 小时常规工时，另 1 小时怎么算？](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=264s) · 自述完成 · YouTube · Rahul Vaishnav · [`SD-481`](data/CASES-0251-0500.zh-CN.md#sd-481)
 - [▶ 量完房间，转到 Canva 挑投标方案模板](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=880s) · 自述完成 · YouTube · Rahul Vaishnav · [`SD-200`](data/CASES-0001-0250.zh-CN.md#sd-200)
 - [▶ 在 Procore 练习项目里给图纸没标的管线写询问单](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=130s) · 自述完成 · YouTube · Rahul Vaishnav · [`SD-199`](data/CASES-0001-0250.zh-CN.md#sd-199)
+- [▶ 给虚构建筑公司做毛利看板](https://x.com/shotaro_hara/status/2132676220924154015) · 自述完成 · X · shotaro\_hara · [`SD-049`](data/CASES-0001-0250.zh-CN.md#sd-049)
 
 征集 · [将工程变更单与原有预算对照](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+23+%C2%B7+%E5%BB%BA%E7%AD%91%E6%96%BD%E5%B7%A5)
 
@@ -107,6 +110,10 @@
 **从业侧 · 1**
 
 - [▶ 把顾客的方图做成圆形水晶挂饰的印刷文件](https://x.com/cybrgalaxy/status/2132882874785251557) · 部分完成 · X · cybrgalaxy · [`SD-421`](data/CASES-0251-0500.zh-CN.md#sd-421)
+
+**用户侧 · 1**
+
+- [在日本印刷网站设计贺年卡，放进购物车就停了](https://x.com/TaKaMaSa_33/status/2132836774871523416) · 部分完成 · X · TaKaMaSa\_33 · [`SD-432`](data/CASES-0251-0500.zh-CN.md#sd-432)
 
 **练习与模拟 · 10**
 
@@ -139,11 +146,7 @@
 
 ## 44 · 零售
 
-**从业侧 · 1**
-
-- [▶ 给视频草稿补上对应带货链接](https://www.youtube.com/watch?v=dRMOgEB-HiA&t=222s) · 自述完成 · YouTube · WhatAboutSaaS · [`SD-207`](data/CASES-0001-0250.zh-CN.md#sd-207)
-
-**用户侧 · 18**
+**用户侧 · 17**
 
 - [▶ 在 iPhone 上给 OLX 的皮划艇卖家出价](https://www.youtube.com/watch?v=xAqJqvHyglI&t=545s) · 自述完成 · YouTube · Copfy (Lucas Bernardes) · [`SD-779`](data/CASES-0751-1000.zh-CN.md#sd-779)
 - [让助手买一件优衣库卫衣](https://x.com/mdaisuke/status/2133032437504671812) · 自述完成 · X · mdaisuke · [`SD-769`](data/CASES-0751-1000.zh-CN.md#sd-769)
@@ -159,14 +162,14 @@
 - [在厨房腾不开手，口述找当天能送到的充电器](https://x.com/viticci/status/2132796529081811197) · 自述完成 · X · viticci · [`SD-535`](data/CASES-0501-0750.zh-CN.md#sd-535)
 - [▶ 临近下单改成货到付款，再把两包饼干都删掉](https://www.youtube.com/watch?v=ufDPeZyYPAo&t=1049s) · 自述完成 · YouTube · Ishan Sharma · [`SD-381`](data/CASES-0251-0500.zh-CN.md#sd-381)
 - [根据刚买的空气净化器，找配套加湿滤芯](https://x.com/xengt/status/2132853400631181766) · 自述完成 · X · xengt · [`SD-369`](data/CASES-0251-0500.zh-CN.md#sd-369)
-- [▶ 照订单卡填退货表，哪一项还空着？](https://www.youtube.com/watch?v=PMIqurhGkOI&t=96s) · 部分完成 · YouTube · Nimrod · [`SD-343`](data/CASES-0251-0500.zh-CN.md#sd-343)
 - [十分钟内代下几笔网购订单](https://www.reddit.com/r/OpenAI/comments/1ykv9x8/comment/19u4r8qe2v82p/) · 自述完成 · Reddit · betahost · [`SD-182`](data/CASES-0001-0250.zh-CN.md#sd-182)
 - [按口述要求准备购物车](https://www.macstories.net/stories/openais-skydive-redefines-computer-use-again/) · 自述完成 · MacStories · Federico Viticci · [`SD-115`](data/CASES-0001-0250.zh-CN.md#sd-115)
 - [▶ 边查笔记本报价边补充制表要求](https://www.youtube.com/watch?v=8J3sla7ouzI&t=359s) · 结果未明 · YouTube · 喵懂 AI · [`SD-089`](data/CASES-0001-0250.zh-CN.md#sd-089)
 
-**练习与模拟 · 1**
+**练习与模拟 · 2**
 
 - [▶ 在一组手机上切换服装购物应用](https://x.com/nielsmdt99/status/2132671132281303453) · 部分完成 · X · nielsmdt99 · [`SD-794`](data/CASES-0751-1000.zh-CN.md#sd-794)
+- [▶ 照订单卡填退货表，哪一项还空着？](https://www.youtube.com/watch?v=PMIqurhGkOI&t=96s) · 部分完成 · YouTube · Nimrod · [`SD-343`](data/CASES-0251-0500.zh-CN.md#sd-343)
 
 征集 · [在商家后台核对退货和库存变动](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+44+%C2%B7+%E9%9B%B6%E5%94%AE)
 
@@ -176,13 +179,14 @@
 
 ## 48 · 运输与仓储
 
-**用户侧 · 9**
+**用户侧 · 10**
 
 - [用 Eki-net 订新干线车票](https://x.com/satococoa/status/2132757934803468428) · 自述完成 · X · satococoa · [`SD-771`](data/CASES-0751-1000.zh-CN.md#sd-771)
 - [▶ 查去曼谷的机票，临时加上下午起飞和伊斯坦布尔短转机](https://www.youtube.com/watch?v=jB8fcxVpEc0) · 自述完成 · YouTube · AI Tool Drop · [`SD-631`](data/CASES-0501-0750.zh-CN.md#sd-631)
 - [▶ 六口人去冲绳，30 万日元够吗？](https://www.youtube.com/watch?v=Hw-r6TkfZ0g&t=769s) · [原文](https://ktlog.net/posts/chatgpt-skydive-guide) · 自述完成 · Blog · KEITO（三浦圭人） · [`SD-576`](data/CASES-0501-0750.zh-CN.md#sd-576)
 - [▶ 同一天从仁川到成田，大韩航空和济州航空差多少？](https://www.youtube.com/watch?v=h9cjkIrU-CA) · 自述完成 · YouTube · JM · [`SD-434`](data/CASES-0251-0500.zh-CN.md#sd-434)
 - [给一次出差订交通、住宿和租车，验证码由本人填](https://x.com/yusukeohtaki/status/2132853398462681137) · 自述完成 · X · yusukeohtaki · [`SD-428`](data/CASES-0251-0500.zh-CN.md#sd-428)
+- [▶ 左边写井字棋，右边查航班，打开棋盘后又切回来](https://www.youtube.com/watch?v=Xq9wCSB9Mf8&t=158s) · 自述完成 · YouTube · Akshay Saini · [`SD-388`](data/CASES-0251-0500.zh-CN.md#sd-388)
 - [▶ 从壁纸认城市，再把航班目的地从奥克兰纠正到旧金山](https://www.youtube.com/watch?v=ufDPeZyYPAo&t=1704s) · 部分完成 · YouTube · Ishan Sharma · [`SD-384`](data/CASES-0251-0500.zh-CN.md#sd-384)
 - [▶ 查去迈索尔的火车，出发地是车站还是机场？](https://x.com/arsh_goyal/status/2132847106742460514) · 部分完成 · X · arsh\_goyal · [`SD-320`](data/CASES-0251-0500.zh-CN.md#sd-320)
 - [▶ 从马德里订火车去塞维利亚](https://x.com/DotCSV/status/2132616647961985437) · 遇阻 · X · DotCSV · [`SD-269`](data/CASES-0251-0500.zh-CN.md#sd-269)
@@ -250,7 +254,6 @@
 - [▶ 比较五条长视频的表现，决定下一步测哪种封面](https://www.youtube.com/watch?v=eDxivJuAP6k&t=249s) · 自述完成 · YouTube · Nate Herk · [`SD-508`](data/CASES-0501-0750.zh-CN.md#sd-508)
 - [▶ 在 iPhone Duo 上远程处理文章配图](https://x.com/xeno_twit/status/2132812754436419889) · [原文](https://mobilelaby.com/blog-entry-iphone-duo-remote-desktop-impact-with-chatgpt-skydive.html) · 自述完成 · 携帯総合研究所 · Yusuke Sakakura · [`SD-492`](data/CASES-0251-0500.zh-CN.md#sd-492)
 - [▶ 在 Frame.io 里替剪辑团队看一遍版本](https://www.youtube.com/watch?v=B0ORCHd6VBM&t=715s) · 自述完成 · YouTube · Vaibhav Sisinty · [`SD-441`](data/CASES-0251-0500.zh-CN.md#sd-441)
-- [▶ 41 个单测都过了，倒计时响了却找不到停止键](https://x.com/VaibhavSisinty/status/2132872081692098583) · 自述完成 · X · VaibhavSisinty · [`SD-420`](data/CASES-0251-0500.zh-CN.md#sd-420)
 - [▶ 切换设置分类，怎么还停在上一页的滚动位置？](https://x.com/shinshin86/status/2132667225958158672) · 自述完成 · X · shinshin86 · [`SD-402`](data/CASES-0251-0500.zh-CN.md#sd-402)
 - [同事刚发出合写的报道，就取回链接拟几条推广帖](https://www.axios.com/2026/12/15/openai-skydive-review-future-computing) · 自述完成 · Axios · Ina Fried · [`SD-379`](data/CASES-0251-0500.zh-CN.md#sd-379)
 - [校对外稿时先对照连载风格，再录入后台发布](https://x.com/mazzo/status/2132640484355096682) · 自述完成 · X · mazzo · [`SD-363`](data/CASES-0251-0500.zh-CN.md#sd-363)
@@ -259,6 +262,7 @@
 - [给 Amp 多加按钮文字和命令别名，会更好用吗？](https://x.com/sqs/status/2132768300996165922) · 自述完成 · X · sqs · [`SD-331`](data/CASES-0251-0500.zh-CN.md#sd-331)
 - [▶ 在留存曲线上指出观众在哪里离开](https://x.com/fumanpnp/status/2132620358641713202) · 自述完成 · X · fumanpnp · [`SD-326`](data/CASES-0251-0500.zh-CN.md#sd-326)
 - [口述专栏时，分清正文、指令和身边的闲聊](https://www.axios.com/2026/12/15/openai-skydive-review-future-computing) · 自述完成 · Axios · Ina Fried · [`SD-251`](data/CASES-0251-0500.zh-CN.md#sd-251)
+- [▶ 给视频草稿补上对应带货链接](https://www.youtube.com/watch?v=dRMOgEB-HiA&t=222s) · 自述完成 · YouTube · WhatAboutSaaS · [`SD-207`](data/CASES-0001-0250.zh-CN.md#sd-207)
 - [▶ 把播放量写进文档，再换数据源](https://www.youtube.com/watch?v=XiEGjUuuzh8&t=300s) · 结果未明 · YouTube · Brock Mesarich · [`SD-158`](data/CASES-0001-0250.zh-CN.md#sd-158)
 - [▶ 按曝光量整理近 14 天的帖子](https://www.youtube.com/watch?v=2lDQHLyMngI&t=444s) · 自述完成 · YouTube · Peter Yang · [`SD-125`](data/CASES-0001-0250.zh-CN.md#sd-125)
 - [▶ 把最新视频的数据搬到表格](https://www.youtube.com/watch?v=2YJkQ2wXHXE) · 结果未明 · YouTube · Every · [`SD-085`](data/CASES-0001-0250.zh-CN.md#sd-085)
@@ -271,10 +275,11 @@
 - [把在 X 上看到的 Gemini API 优惠领到账户里](https://x.com/shupeiman/status/2133039648956154236) · 自述完成 · X · shupeiman · [`SD-500`](data/CASES-0251-0500.zh-CN.md#sd-500)
 - [迁移节目并终止旧订阅](https://x.com/MSFMorahan/status/2132712850993131785) · 自述完成 · X · MSFMorahan · [`SD-070`](data/CASES-0001-0250.zh-CN.md#sd-070)
 
-**练习与模拟 · 2**
+**练习与模拟 · 3**
 
 - [▶ 从制作封面、整理素材到上传视频并填标题与简介](https://www.bilibili.com/video/BV15FUKz7EZs) · 自述完成 · Bilibili · DK弥彦 · [`SD-838`](data/CASES-0751-1000.zh-CN.md#sd-838)
 - [▶ 用群聊给四个助手分工，做一条一分钟的短片](https://www.youtube.com/watch?v=LG134x00LiI) · 自述完成 · YouTube · AgentMsgr · [`SD-477`](data/CASES-0251-0500.zh-CN.md#sd-477)
+- [▶ 41 个单测都过了，倒计时响了却找不到停止键](https://x.com/VaibhavSisinty/status/2132872081692098583) · 自述完成 · X · VaibhavSisinty · [`SD-420`](data/CASES-0251-0500.zh-CN.md#sd-420)
 
 征集 · [在出版后台核验勘误是否生效](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+51+%C2%B7+%E4%BF%A1%E6%81%AF%E4%B8%8E%E4%BC%A0%E5%AA%92)
 
@@ -329,10 +334,9 @@
 
 ## 54 · 专业、科学与技术服务
 
-**从业侧 · 2**
+**从业侧 · 1**
 
 - [▶ 按归因购买金额找出排名第一的 Meta 广告活动](https://www.youtube.com/watch?v=Y3P_zFj69wY&t=221s) · 自述完成 · YouTube · Manuel Suarez Marketing · [`SD-777`](data/CASES-0751-1000.zh-CN.md#sd-777)
-- [▶ 审阅 PCB 并把结论发到群里](https://www.bilibili.com/video/BV1pzUczLEYN) · 部分完成 · Bilibili · CY-CHENYUE · [`SD-194`](data/CASES-0001-0250.zh-CN.md#sd-194)
 
 **练习与模拟 · 7**
 
@@ -408,21 +412,18 @@
 
 ## 71 · 艺术、娱乐与休闲
 
-**从业侧 · 1**
-
-- [▶ 和 Skydive 一起打碟](https://x.com/_julianschiavo/status/2132605618137727013) · 自述完成 · X · \_julianschiavo · [`SD-127`](data/CASES-0001-0250.zh-CN.md#sd-127)
-
 **用户侧 · 3**
 
 - [让助手代办 Vaundy 演唱会预售预约](https://x.com/dobbythelaughm/status/2132980271972753482) · 自述完成 · X · dobbythelaughm · [`SD-768`](data/CASES-0751-1000.zh-CN.md#sd-768)
 - [▶ 带孩子看演出，边选票边说清需求](https://www.youtube.com/watch?v=YLgachxBf2Q&t=20s) · 结果未明 · YouTube · 晓辉博士 · [`SD-612`](data/CASES-0501-0750.zh-CN.md#sd-612)
 - [在纽伦堡歌剧院网站操作座位图](https://x.com/FlorianGallwitz/status/2132606146938913227) · 自述完成 · X · FlorianGallwitz · [`SD-291`](data/CASES-0251-0500.zh-CN.md#sd-291)
 
-**练习与模拟 · 3**
+**练习与模拟 · 4**
 
 - [▶ 看着迷你高尔夫比赛，给画面配现场音效](https://x.com/TheMoustafa_/status/2132682993068016069) · 部分完成 · X · TheMoustafa\_ · [`SD-790`](data/CASES-0751-1000.zh-CN.md#sd-790)
 - [▶ 边放美式橄榄球录像，边标注阵型和攻防](https://www.youtube.com/watch?v=8V-f9Eka0rM&t=1301s) · 自述完成 · YouTube · Alex Finn · [`SD-536`](data/CASES-0501-0750.zh-CN.md#sd-536)
 - [▶ 三连座中间被抢，换排重选](https://www.youtube.com/watch?v=m5YPCq76aUQ&t=65s) · 自述完成 · YouTube · AGIラボ · [`SD-238`](data/CASES-0001-0250.zh-CN.md#sd-238)
+- [▶ 和 Skydive 一起打碟](https://x.com/_julianschiavo/status/2132605618137727013) · 自述完成 · X · \_julianschiavo · [`SD-127`](data/CASES-0001-0250.zh-CN.md#sd-127)
 
 征集 · [在场馆售票后台调座](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+71+%C2%B7+%E8%89%BA%E6%9C%AF%E3%80%81%E5%A8%B1%E4%B9%90%E4%B8%8E%E4%BC%91%E9%97%B2)
 
@@ -442,9 +443,11 @@
 - [▶ 在 Swiggy 找 300 卢比以内的一餐，核到付款页](https://x.com/arsh_goyal/status/2132847106742460514) · 自述完成 · X · arsh\_goyal · [`SD-323`](data/CASES-0251-0500.zh-CN.md#sd-323)
 - [外卖送错了，让助手接着和人工客服沟通](https://www.reddit.com/r/OpenAI/comments/1yl6idp/comment/19u5mn5o59on5/) · 自述完成 · Reddit · britjumper · [`SD-287`](data/CASES-0251-0500.zh-CN.md#sd-287)
 
-**练习与模拟 · 1**
+**练习与模拟 · 3**
 
 - [▶ 在演示站点寿司，看购物车变成配送地图](https://x.com/usutaku_channel/status/2132627904240755132) · 自述完成 · X · usutaku\_channel · [`SD-416`](data/CASES-0251-0500.zh-CN.md#sd-416)
+- [▶ 改价后核对页面和源文件](https://www.youtube.com/watch?v=91J8-553lLk&t=165s) · 部分完成 · YouTube · Beau Johnson · [`SD-082`](data/CASES-0001-0250.zh-CN.md#sd-082)
+- [▶ 算清 80 杯咖啡的账](https://www.youtube.com/watch?v=91J8-553lLk&t=88s) · 部分完成 · YouTube · Beau Johnson · [`SD-081`](data/CASES-0001-0250.zh-CN.md#sd-081)
 
 征集 · [顾客改口后更新后厨订单](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+72+%C2%B7+%E4%BD%8F%E5%AE%BF%E4%B8%8E%E9%A4%90%E9%A5%AE)
 

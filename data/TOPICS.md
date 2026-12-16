@@ -141,6 +141,7 @@ Produce or inspect a technical design, circuit, simulation, construction documen
 | `cad` | CAD and fabrication | CAD 与加工文件 |
 | `electronics` | Circuits and simulation | 电路与工程仿真 |
 | `construction` | Construction documents | 施工与造价 |
+| `prepress` | Print preparation | 印前文件调整 |
 
 ## Audio and video · 音视频制作
 

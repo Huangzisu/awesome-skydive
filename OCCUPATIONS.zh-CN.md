@@ -4,7 +4,7 @@
 
 [← 全部案例](README.zh-CN.md) · [行业](INDUSTRIES.zh-CN.md) · [应用](APPS.zh-CN.md) · [征集方向](#gaps) · [English](OCCUPATIONS.md)
 
-有任务说明的 22 个职业大类里，**10 类有直接案例**。去重后共 **356 条案例**，对应 61 个职业的 113 项任务。
+有任务说明的 22 个职业大类里，**13 类有直接案例**。去重后共 **361 条案例**，对应 71 个职业的 124 项任务。
 
 [O*NET® 31.1](data/onet/README.md) 中 923 个职业有任务说明，共 18,838 项。[官方目录](https://www.onetonline.org/find/family)另列 55 类，该版无对应任务说明。
 
@@ -13,27 +13,27 @@
 | 职业大类 | 直接 | 仅相近 |
 |---|---:|---:|
 | [11 · 管理](#soc-11)<br>直接覆盖 1 / 56 个职业 | **1** | 4 |
-| [13 · 商业与财务](#soc-13)<br>直接覆盖 7 / 48 个职业 | **20** | 9 |
-| [15 · 计算机与数学](#soc-15)<br>直接覆盖 9 / 36 个职业 | **44** | 14 |
-| [17 · 建筑与工程](#soc-17)<br>直接覆盖 5 / 56 个职业 | **22** | 30 |
+| [13 · 商业与财务](#soc-13)<br>直接覆盖 7 / 48 个职业 | **21** | 9 |
+| [15 · 计算机与数学](#soc-15)<br>直接覆盖 9 / 36 个职业 | **45** | 14 |
+| [17 · 建筑与工程](#soc-17)<br>直接覆盖 6 / 56 个职业 | **22** | 30 |
 | [19 · 自然与社会科学](#soc-19)<br>直接覆盖 2 / 60 个职业 | **2** | 3 |
 | [21 · 社区与社会服务](#soc-21)<br>直接覆盖 0 / 14 个职业 | **0** | 0 |
 | [23 · 法律](#soc-23)<br>直接覆盖 0 / 7 个职业 | **0** | 1 |
 | [25 · 教育与图书馆](#soc-25)<br>直接覆盖 3 / 62 个职业 | **6** | 8 |
-| [27 · 艺术、设计、娱乐、体育与媒体](#soc-27)<br>直接覆盖 19 / 40 个职业 | **185** | 33 |
+| [27 · 艺术、设计、娱乐、体育与媒体](#soc-27)<br>直接覆盖 20 / 40 个职业 | **186** | 33 |
 | [29 · 医疗专业与技术](#soc-29)<br>直接覆盖 0 / 89 个职业 | **0** | 0 |
 | [31 · 医疗支持](#soc-31)<br>直接覆盖 0 / 19 个职业 | **0** | 0 |
 | [33 · 公共安全](#soc-33)<br>直接覆盖 0 / 26 个职业 | **0** | 0 |
-| [35 · 餐饮制作与服务](#soc-35)<br>直接覆盖 0 / 16 个职业 | **0** | 0 |
+| [35 · 餐饮制作与服务](#soc-35)<br>直接覆盖 0 / 16 个职业 | **0** | 3 |
 | [37 · 建筑清洁与场地维护](#soc-37)<br>直接覆盖 0 / 8 个职业 | **0** | 1 |
-| [39 · 个人照护与服务](#soc-39)<br>直接覆盖 0 / 31 个职业 | **0** | 6 |
-| [41 · 销售](#soc-41)<br>直接覆盖 3 / 22 个职业 | **6** | 12 |
-| [43 · 办公室与行政支持](#soc-43)<br>直接覆盖 11 / 51 个职业 | **81** | 12 |
+| [39 · 个人照护与服务](#soc-39)<br>直接覆盖 1 / 31 个职业 | **1** | 9 |
+| [41 · 销售](#soc-41)<br>直接覆盖 3 / 22 个职业 | **6** | 6 |
+| [43 · 办公室与行政支持](#soc-43)<br>直接覆盖 11 / 51 个职业 | **82** | 11 |
 | [45 · 农林渔业](#soc-45)<br>直接覆盖 0 / 12 个职业 | **0** | 0 |
-| [47 · 施工与采掘](#soc-47)<br>直接覆盖 1 / 61 个职业 | **3** | 2 |
-| [49 · 安装、维护与维修](#soc-49)<br>直接覆盖 0 / 50 个职业 | **0** | 2 |
-| [51 · 生产](#soc-51)<br>直接覆盖 0 / 107 个职业 | **0** | 5 |
-| [53 · 运输与物料搬运](#soc-53)<br>直接覆盖 0 / 52 个职业 | **0** | 3 |
+| [47 · 施工与采掘](#soc-47)<br>直接覆盖 1 / 61 个职业 | **2** | 3 |
+| [49 · 安装、维护与维修](#soc-49)<br>直接覆盖 1 / 50 个职业 | **1** | 1 |
+| [51 · 生产](#soc-51)<br>直接覆盖 6 / 107 个职业 | **9** | 1 |
+| [53 · 运输与物料搬运](#soc-53)<br>直接覆盖 0 / 52 个职业 | **0** | 7 |
 | [55 · 军事特有职业](#soc-55) | — | — |
 
 <a name="gaps"></a>
@@ -49,10 +49,7 @@
 - [33 · 公共安全](#soc-33)　[整理消防检查报告](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=O%2ANET-SOC+33-2021.00+%C2%B7+Task+23002+%C2%B7+%E6%95%B4%E7%90%86%E6%B6%88%E9%98%B2%E6%A3%80%E6%9F%A5%E6%8A%A5%E5%91%8A)
 - [35 · 餐饮制作与服务](#soc-35)　[按菜谱成本核算菜单价格](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=O%2ANET-SOC+35-1011.00+%C2%B7+Task+11138+%C2%B7+%E6%8C%89%E8%8F%9C%E8%B0%B1%E6%88%90%E6%9C%AC%E6%A0%B8%E7%AE%97%E8%8F%9C%E5%8D%95%E4%BB%B7%E6%A0%BC)
 - [37 · 建筑清洁与场地维护](#soc-37)　[编排保洁班次](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=O%2ANET-SOC+37-1011.00+%C2%B7+Task+9514+%C2%B7+%E7%BC%96%E6%8E%92%E4%BF%9D%E6%B4%81%E7%8F%AD%E6%AC%A1)
-- [39 · 个人照护与服务](#soc-39)　[替住客安排交通](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=O%2ANET-SOC+39-6012.00+%C2%B7+Task+24009+%C2%B7+%E6%9B%BF%E4%BD%8F%E5%AE%A2%E5%AE%89%E6%8E%92%E4%BA%A4%E9%80%9A)
 - [45 · 农林渔业](#soc-45)　[记录作物生长情况](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=O%2ANET-SOC+45-2092.00+%C2%B7+Task+23390+%C2%B7+%E8%AE%B0%E5%BD%95%E4%BD%9C%E7%89%A9%E7%94%9F%E9%95%BF%E6%83%85%E5%86%B5)
-- [49 · 安装、维护与维修](#soc-49)　[维护设备检修记录](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=O%2ANET-SOC+49-2011.00+%C2%B7+Task+11631+%C2%B7+%E7%BB%B4%E6%8A%A4%E8%AE%BE%E5%A4%87%E6%A3%80%E4%BF%AE%E8%AE%B0%E5%BD%95)
-- [51 · 生产](#soc-51)　[制作印刷校样](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=O%2ANET-SOC+51-5111.00+%C2%B7+Task+20927+%C2%B7+%E5%88%B6%E4%BD%9C%E5%8D%B0%E5%88%B7%E6%A0%A1%E6%A0%B7)
 - [53 · 运输与物料搬运](#soc-53)　[清点并登记入库物料](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=O%2ANET-SOC+53-7065.00+%C2%B7+Task+23878+%C2%B7+%E6%B8%85%E7%82%B9%E5%B9%B6%E7%99%BB%E8%AE%B0%E5%85%A5%E5%BA%93%E7%89%A9%E6%96%99)
 
 点击标题打开原始来源。▶ 表示视频。点案例编号可读完整记录。
@@ -69,7 +66,7 @@
 
 - 相近 · [▶ 在 Sheets 分析营收，再到 Docs 写经营计划](https://www.youtube.com/watch?v=5lp-J5XDZ9w&t=147s) · 部分完成 · YouTube · 코드팩토리 · [`SD-726`](data/CASES-0501-0750.zh-CN.md#sd-726)
 - 相近 · [▶ 复盘频道播放量推荐选题](https://x.com/Ishansharma7390/status/2132717594612474016) · 结果未明 · X · Ishansharma7390 · [`SD-051`](data/CASES-0001-0250.zh-CN.md#sd-051)
-- 相近 · [▶ 把四项成本相加，再核一遍看板毛利](https://x.com/shotaro_hara/status/2132676220924154015) · 自述完成 · X · shotaro\_hara · [`SD-049`](data/CASES-0001-0250.zh-CN.md#sd-049)
+- 相近 · [▶ 给虚构建筑公司做毛利看板](https://x.com/shotaro_hara/status/2132676220924154015) · 自述完成 · X · shotaro\_hara · [`SD-049`](data/CASES-0001-0250.zh-CN.md#sd-049)
 
 ### [广告与推广经理](https://www.onetonline.org/link/summary/11-2011.00) · `11-2011.00`
 
@@ -148,9 +145,10 @@
 
 <a name="task-16191"></a>
 
-**配置在线广告活动** · Task 16191
+**开展线上推广或联盟营销** · Task 16191
 
 - [不到一分钟配好一个 Google Ads 广告系列](https://x.com/nasdaily/status/2132874530548826196) · 自述完成 · X · nasdaily · [`SD-475`](data/CASES-0251-0500.zh-CN.md#sd-475)
+- [▶ 给视频草稿补上对应带货链接](https://www.youtube.com/watch?v=dRMOgEB-HiA&t=222s) · 自述完成 · YouTube · WhatAboutSaaS · [`SD-207`](data/CASES-0001-0250.zh-CN.md#sd-207)
 - 相近 · [▶ 设置 10 条 LINE 消息，回头核对推送时间](https://www.youtube.com/watch?v=2jK2tpd9FFw&t=34s) · 自述完成 · YouTube · ひろすけ ｜ AI効率化ラボ · [`SD-753`](data/CASES-0751-1000.zh-CN.md#sd-753)
 
 <a name="task-16192"></a>
@@ -305,6 +303,12 @@
 - 相近 · [在用户自建的网页应用里找到功能入口](https://www.mactechnews.de/news/article/OpenAI-zeigt-Skydive-Den-ganzen-Mac-per-KI-steuern-schneller-als-jeder-Mensch-190774.html#newscomment1661569) · 自述完成 · MacTechNews · JeDI · [`SD-784`](data/CASES-0751-1000.zh-CN.md#sd-784)
 - 相近 · [▶ 测完润色开关，回到 Claude Code 核对设置是否还原](https://x.com/EnviousLabs/status/2132688899231437136) · 自述完成 · X · EnviousLabs · [`SD-056`](data/CASES-0001-0250.zh-CN.md#sd-056)
 
+<a name="task-14655"></a>
+
+**测试软件兼容性** · Task 14655
+
+- [用屏幕阅读器跟进操作](https://www.reddit.com/r/ChatGPT/comments/1ykxdpf/comment/19u52xw3m21j6/) · 遇阻 · Reddit · SuspiciousBurrito256 · [`SD-109`](data/CASES-0001-0250.zh-CN.md#sd-109)
+
 ### [网站开发人员](https://www.onetonline.org/link/summary/15-1254.00) · `15-1254.00`
 
 <a name="task-14707"></a>
@@ -368,7 +372,7 @@
 - [▶ 查销售合计差错，按分店汇总未收款项](https://x.com/shota7180/status/2133034442231042303) · 自述完成 · X · shota7180 · [`SD-473`](data/CASES-0251-0500.zh-CN.md#sd-473)
 - [▶ 口头改房价区间，地图上成片的县随之消失](https://x.com/kyle_e_walker/status/2132592022380745062) · 自述完成 · X · kyle\_e\_walker · [`SD-410`](data/CASES-0251-0500.zh-CN.md#sd-410)
 - [▶ 查一周天气，做图导出 PDF，再标出指定日期](https://www.bilibili.com/video/BV1HDUTzwE7p?t=257) · 自述完成 · Bilibili · Rico的AI搞钱指南 · [`SD-272`](data/CASES-0251-0500.zh-CN.md#sd-272)
-- [▶ 把四项成本相加，再核一遍看板毛利](https://x.com/shotaro_hara/status/2132676220924154015) · 自述完成 · X · shotaro\_hara · [`SD-049`](data/CASES-0001-0250.zh-CN.md#sd-049)
+- [▶ 给虚构建筑公司做毛利看板](https://x.com/shotaro_hara/status/2132676220924154015) · 自述完成 · X · shotaro\_hara · [`SD-049`](data/CASES-0001-0250.zh-CN.md#sd-049)
 - 相近 · [把幻灯片上的柱状图换成折线图](https://shift-ai.co.jp/blog/77918/) · 自述完成 · Blog · Chie Suzuki · SHIFT AI TIMES · [`SD-295`](data/CASES-0251-0500.zh-CN.md#sd-295)
 - 相近 · [▶ 对话中临时要求画指数图](https://www.youtube.com/watch?v=2YJkQ2wXHXE&t=79s) · 结果未明 · YouTube · Every · [`SD-087`](data/CASES-0001-0250.zh-CN.md#sd-087)
 
@@ -386,6 +390,14 @@
 
 ## 17 · 建筑与工程
 
+### [建筑师（景观与船舶除外）](https://www.onetonline.org/link/summary/17-1011.00) · `17-1011.00`
+
+<a name="task-20479"></a>
+
+**用 CAD 按尺寸绘制建筑设计图** · Task 20479
+
+- [▶ 用 Mac 合成语音改住宅模型，重开文件再量尺寸](https://x.com/akionionio/status/2133023877047767311) · 自述完成 · X · akionionio · [`SD-751`](data/CASES-0751-1000.zh-CN.md#sd-751)
+
 ### [电子工程师](https://www.onetonline.org/link/summary/17-2072.00) · `17-2072.00`
 
 <a name="task-20497"></a>
@@ -398,9 +410,15 @@
 
 ### [机械工程师](https://www.onetonline.org/link/summary/17-2141.00) · `17-2141.00`
 
-<a name="task-1420"></a>
+<a name="task-1411"></a>
 
-**检查机械设计中的干涉** · Task 1420
+**识读技术图纸** · Task 1411
+
+- [▶ 在两页机械图上，用三种颜色圈出不同标注](https://x.com/shin1_0308/status/2132829740931449000) · 自述完成 · X · shin1\_0308 · [`SD-396`](data/CASES-0251-0500.zh-CN.md#sd-396)
+
+<a name="task-20735"></a>
+
+**用模型测试备选设计** · Task 20735
 
 - [▶ 飞轮放大一倍，红箭头标出下缘与底座的重叠](https://www.bilibili.com/video/BV1JZUTz4Egn) · 自述完成 · Bilibili · 胖虎遛二狗 · [`SD-637`](data/CASES-0501-0750.zh-CN.md#sd-637)
 
@@ -467,13 +485,13 @@
 - 相近 · 仿真 · [▶ 红块已经夹起来了，临时改口要黄色](https://x.com/aravindr93/status/2132662449820336511) · 自述完成 · X · aravindr93 · [`SD-228`](data/CASES-0001-0250.zh-CN.md#sd-228)
 - 相近 · 仿真 · [▶ 第 2 段 让 G1 把红瓶搬到绿色平台](https://x.com/Shi_Soul/status/2132712395860762666) · [原文](https://x.com/Shi_Soul/status/2132712541721854301) · 自述完成 · X · Shi\_Soul · [`SD-078`](data/CASES-0001-0250.zh-CN.md#sd-078)
 
-### [建筑与土木制图员](https://www.onetonline.org/link/summary/17-3011.00) · `17-3011.00`
+### [电气与电子制图员](https://www.onetonline.org/link/summary/17-3012.00) · `17-3012.00`
 
-<a name="task-21917"></a>
+<a name="task-21951"></a>
 
-**用 CAD 绘制或修改建筑图** · Task 21917
+**绘制电路布局图** · Task 21951
 
-- [▶ 用 Mac 合成语音改住宅模型，重开文件再量尺寸](https://x.com/akionionio/status/2133023877047767311) · 自述完成 · X · akionionio · [`SD-751`](data/CASES-0751-1000.zh-CN.md#sd-751)
+- [绘制 NAND2 版图](https://x.com/Dr_happymouse/status/2132723675443171469) · 自述完成 · X · Dr\_happymouse · [`SD-016`](data/CASES-0001-0250.zh-CN.md#sd-016)
 
 ### [机械制图员](https://www.onetonline.org/link/summary/17-3013.00) · `17-3013.00`
 
@@ -481,8 +499,7 @@
 
 **绘制机械部件图** · Task 1447
 
-- [▶ 让 AutoCAD 画自行车，画完两只轮子就催它快点](https://www.bilibili.com/video/BV167UuzaEHN?t=35) · 自述完成 · Bilibili · Token杰-自然智群 · [`SD-399`](data/CASES-0251-0500.zh-CN.md#sd-399)
-- 相近 · [▶ 在两页机械图上，用三种颜色圈出不同标注](https://x.com/shin1_0308/status/2132829740931449000) · 自述完成 · X · shin1\_0308 · [`SD-396`](data/CASES-0251-0500.zh-CN.md#sd-396)
+- 相近 · [▶ 让 AutoCAD 画自行车，画完两只轮子就催它快点](https://www.bilibili.com/video/BV167UuzaEHN?t=35) · 自述完成 · Bilibili · Token杰-自然智群 · [`SD-399`](data/CASES-0251-0500.zh-CN.md#sd-399)
 
 <a name="task-20964"></a>
 
@@ -699,6 +716,20 @@
 
 - [▶ 给三维角色的胸甲上色，再调到合身](https://www.youtube.com/watch?v=OjzyWGZms_0&t=323s) · 部分完成 · YouTube · Stefan 3D AI · [`SD-677`](data/CASES-0501-0750.zh-CN.md#sd-677)
 
+### [商业与工业设计师](https://www.onetonline.org/link/summary/27-1021.00) · `27-1021.00`
+
+<a name="task-6896"></a>
+
+**用制图软件画产品草图** · Task 6896
+
+- [▶ 让 AutoCAD 画自行车，画完两只轮子就催它快点](https://www.bilibili.com/video/BV167UuzaEHN?t=35) · 自述完成 · Bilibili · Token杰-自然智群 · [`SD-399`](data/CASES-0251-0500.zh-CN.md#sd-399)
+
+<a name="task-6905"></a>
+
+**为产品设计装饰图案** · Task 6905
+
+- [把旧汽车插画排成错位印花，改底色时保留车身](https://www.clien.net/service/board/park/19308953) · 自述完成 · Clien · Lenzing · [`SD-711`](data/CASES-0501-0750.zh-CN.md#sd-711)
+
 ### [平面设计师](https://www.onetonline.org/link/summary/27-1024.00) · `27-1024.00`
 
 <a name="task-300"></a>
@@ -744,7 +775,6 @@
 - [对着本地预览改文案，边看插图排版边指着段落改](https://liorenyuhang.github.io/skydive-mac-research-workflow/) · 部分完成 · Blog · 刘宇杭 · [`SD-717`](data/CASES-0501-0750.zh-CN.md#sd-717)
 - [▶ 只放大 AI 两个字母，A 出界以后谁提了修改？](https://x.com/shinoko0000/status/2132775461696811310) · 自述完成 · X · shinoko0000 · [`SD-365`](data/CASES-0251-0500.zh-CN.md#sd-365)
 - [▶ 封面够醒目，能看出产品做什么吗？](https://x.com/arsh_goyal/status/2132847106742460514) · 自述完成 · X · arsh\_goyal · [`SD-319`](data/CASES-0251-0500.zh-CN.md#sd-319)
-- 相近 · [▶ 让狗缩小 30%，对照改前改后检查是否达标](https://www.youtube.com/watch?v=BKqxazDdDeo&t=760s) · 部分完成 · YouTube · 감자나라ai · [`SD-310`](data/CASES-0251-0500.zh-CN.md#sd-310)
 
 <a name="task-306"></a>
 
@@ -1148,7 +1178,15 @@
 
 ## 35 · 餐饮制作与服务
 
-暂无直接或相近案例。
+### [家庭厨师](https://www.onetonline.org/link/summary/35-2013.00) · `35-2013.00`
+
+<a name="task-9502"></a>
+
+**采购食材和厨房用品** · Task 9502
+
+- 相近 · [走到冰箱前临时加菜，还要勾掉 Alexa 购物清单](https://note.com/mana2518/n/n8589554efe5d) · 自述完成 · note · マナミ｜LINEスタンプ×AIで月100万 · [`SD-710`](data/CASES-0501-0750.zh-CN.md#sd-710)
+- 相近 · [▶ 把妈妈的米饭食谱对准摄像头，再按清单装购物篮](https://www.youtube.com/watch?v=FOan91D-_eg&t=269s) · 部分完成 · YouTube · Raúl Ordóñez · [`SD-665`](data/CASES-0501-0750.zh-CN.md#sd-665)
+- 相近 · [▶ 在外卖平台选好高蛋白菜肴，再去超市凑食材](https://www.youtube.com/watch?v=iwrjSkTQ2-w&t=845s) · 自述完成 · YouTube · Muratcan Safyürek · [`SD-615`](data/CASES-0501-0750.zh-CN.md#sd-615)
 
 征集 · [主厨](https://www.onetonline.org/link/summary/35-1011.00) · `35-1011.00` · [按菜谱成本核算菜单价格](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=O%2ANET-SOC+35-1011.00+%C2%B7+Task+11138+%C2%B7+%E6%8C%89%E8%8F%9C%E8%B0%B1%E6%88%90%E6%9C%AC%E6%A0%B8%E7%AE%97%E8%8F%9C%E5%8D%95%E4%BB%B7%E6%A0%BC) · Task 11138
 
@@ -1176,21 +1214,42 @@
 
 ### [礼宾员](https://www.onetonline.org/link/summary/39-6012.00) · `39-6012.00`
 
+<a name="task-4529"></a>
+
+**介绍本地餐饮或景点** · Task 4529
+
+- 相近 · [▶ 在西班牙卢戈找能坐四人的意大利餐厅](https://www.youtube.com/watch?v=FOan91D-_eg&t=495s) · 部分完成 · YouTube · Raúl Ordóñez · [`SD-668`](data/CASES-0501-0750.zh-CN.md#sd-668)
+
 <a name="task-4530"></a>
 
 **安排游客的观光行程** · Task 4530
 
 - 相近 · [▶ 把五天徒步行程画在海拔曲线上，再放进回信](https://x.com/OpenAI/status/2132557293476823050) · 自述完成 · X · OpenAI · [`SD-433`](data/CASES-0251-0500.zh-CN.md#sd-433)
-- 相近 · [▶ 在移动的地图上给镰仓一日游编号](https://www.youtube.com/watch?v=Yq6-ars5k9U&t=443s) · [原文](https://note.com/kousuke_nishino/n/n2535541400fe) · 自述完成 · note · 西埜巧祐 · [`SD-303`](data/CASES-0251-0500.zh-CN.md#sd-303)
+
+<a name="task-20259"></a>
+
+**代客预约或订演出票** · Task 20259
+
+- 相近 · [让助手代办 Vaundy 演唱会预售预约](https://x.com/dobbythelaughm/status/2132980271972753482) · 自述完成 · X · dobbythelaughm · [`SD-768`](data/CASES-0751-1000.zh-CN.md#sd-768)
+- 相近 · [▶ 带孩子看演出，边选票边说清需求](https://www.youtube.com/watch?v=YLgachxBf2Q&t=20s) · 结果未明 · YouTube · 晓辉博士 · [`SD-612`](data/CASES-0501-0750.zh-CN.md#sd-612)
 
 <a name="task-24009"></a>
 
 **替住客安排交通** · Task 24009
 
 - 相近 · [给一次出差订交通、住宿和租车，验证码由本人填](https://x.com/yusukeohtaki/status/2132853398462681137) · 自述完成 · X · yusukeohtaki · [`SD-428`](data/CASES-0251-0500.zh-CN.md#sd-428)
-- 相近 · [▶ 查去迈索尔的火车，出发地是车站还是机场？](https://x.com/arsh_goyal/status/2132847106742460514) · 部分完成 · X · arsh\_goyal · [`SD-320`](data/CASES-0251-0500.zh-CN.md#sd-320)
 - 相近 · [▶ 租车比价时查到结算页的含税总价](https://www.youtube.com/watch?v=MBM7soMfkBs&t=1251s) · 自述完成 · YouTube · AI with Amit · [`SD-314`](data/CASES-0251-0500.zh-CN.md#sd-314)
 - 相近 · [▶ 从马德里订火车去塞维利亚](https://x.com/DotCSV/status/2132616647961985437) · 遇阻 · X · DotCSV · [`SD-269`](data/CASES-0251-0500.zh-CN.md#sd-269)
+
+### [旅行向导](https://www.onetonline.org/link/summary/39-7012.00) · `39-7012.00`
+
+<a name="task-13155"></a>
+
+**规划游览站点和路线** · Task 13155
+
+- [▶ 在移动的地图上给镰仓一日游编号](https://www.youtube.com/watch?v=Yq6-ars5k9U&t=443s) · [原文](https://note.com/kousuke_nishino/n/n2535541400fe) · 自述完成 · note · 西埜巧祐 · [`SD-303`](data/CASES-0251-0500.zh-CN.md#sd-303)
+- 相近 · [▶ 在地图上规划看圣诞灯饰的路线](https://www.youtube.com/watch?v=bz5M6_j4hdk&t=537s) · 自述完成 · YouTube · Teku AI · [`SD-630`](data/CASES-0501-0750.zh-CN.md#sd-630)
+- 相近 · [▶ 带孩子去冲绳，把亲子活动排成图文行程](https://www.youtube.com/watch?v=kZaRPOocdck&t=1775s) · 自述完成 · YouTube · neco.🐈‍⬛　焚き火をみながらAIの話 · [`SD-588`](data/CASES-0501-0750.zh-CN.md#sd-588)
 
 征集 · [礼宾员](https://www.onetonline.org/link/summary/39-6012.00) · `39-6012.00` · [替住客安排交通](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=O%2ANET-SOC+39-6012.00+%C2%B7+Task+24009+%C2%B7+%E6%9B%BF%E4%BD%8F%E5%AE%A2%E5%AE%89%E6%8E%92%E4%BA%A4%E9%80%9A) · Task 24009
 
@@ -1222,21 +1281,9 @@
 **替旅客预订交通和住宿** · Task 740
 
 - 相近 · [用 Eki-net 订新干线车票](https://x.com/satococoa/status/2132757934803468428) · 自述完成 · X · satococoa · [`SD-771`](data/CASES-0751-1000.zh-CN.md#sd-771)
-- 相近 · [▶ 用虚构的大阪出差安排查新干线时刻](https://www.youtube.com/watch?v=tV4o_U_132I&t=547s) · 自述完成 · YouTube · fussa AI ch · [`SD-632`](data/CASES-0501-0750.zh-CN.md#sd-632)
-- 相近 · [▶ 查去曼谷的机票，临时加上下午起飞和伊斯坦布尔短转机](https://www.youtube.com/watch?v=jB8fcxVpEc0) · 自述完成 · YouTube · AI Tool Drop · [`SD-631`](data/CASES-0501-0750.zh-CN.md#sd-631)
 - 相近 · [▶ 用无声输入列完年末清单，再开始订机票](https://x.com/TacitAI/status/2132642356461756795) · 部分完成 · X · TacitAI · [`SD-629`](data/CASES-0501-0750.zh-CN.md#sd-629)
-- 相近 · [▶ 同一天从仁川到成田，大韩航空和济州航空差多少？](https://www.youtube.com/watch?v=h9cjkIrU-CA) · 自述完成 · YouTube · JM · [`SD-434`](data/CASES-0251-0500.zh-CN.md#sd-434)
 - 相近 · [给一次出差订交通、住宿和租车，验证码由本人填](https://x.com/yusukeohtaki/status/2132853398462681137) · 自述完成 · X · yusukeohtaki · [`SD-428`](data/CASES-0251-0500.zh-CN.md#sd-428)
 - 相近 · [▶ 模拟订房和订机票，两个确认页用了同一编号](https://x.com/usutaku_channel/status/2132627904240755132) · 自述完成 · X · usutaku\_channel · [`SD-415`](data/CASES-0251-0500.zh-CN.md#sd-415)
-
-<a name="task-741"></a>
-
-**为客户规划旅行行程** · Task 741
-
-- 相近 · [▶ 在地图上规划看圣诞灯饰的路线](https://www.youtube.com/watch?v=bz5M6_j4hdk&t=537s) · 自述完成 · YouTube · Teku AI · [`SD-630`](data/CASES-0501-0750.zh-CN.md#sd-630)
-- 相近 · [▶ 挑旧金山酒店前，先看街区情况](https://www.youtube.com/watch?v=YLgachxBf2Q&t=361s) · 部分完成 · YouTube · 晓辉博士 · [`SD-611`](data/CASES-0501-0750.zh-CN.md#sd-611)
-- 相近 · [▶ 带孩子去冲绳，把亲子活动排成图文行程](https://www.youtube.com/watch?v=kZaRPOocdck&t=1775s) · 自述完成 · YouTube · neco.🐈‍⬛　焚き火をみながらAIの話 · [`SD-588`](data/CASES-0501-0750.zh-CN.md#sd-588)
-- 相近 · [▶ 六口人去冲绳，30 万日元够吗？](https://www.youtube.com/watch?v=Hw-r6TkfZ0g&t=769s) · [原文](https://ktlog.net/posts/chatgpt-skydive-guide) · 自述完成 · Blog · KEITO（三浦圭人） · [`SD-576`](data/CASES-0501-0750.zh-CN.md#sd-576)
 
 ### [服务销售代表](https://www.onetonline.org/link/summary/41-3091.00) · `41-3091.00`
 
@@ -1258,7 +1305,6 @@
 
 **按买方需求筛选房源** · Task 2449
 
-- [▶ 筛出博多区近三天新上的二手公寓](https://www.youtube.com/watch?v=y3-hv8zXMJg&t=331s) · 部分完成 · YouTube · 不動産会社のためのAI活用TV · [`SD-241`](data/CASES-0001-0250.zh-CN.md#sd-241)
 - 相近 · [▶ 在伊兹密尔找离海边约 300 米的在售房源](https://www.youtube.com/watch?v=iwrjSkTQ2-w&t=731s) · 自述完成 · YouTube · Muratcan Safyürek · [`SD-620`](data/CASES-0501-0750.zh-CN.md#sd-620)
 
 <a name="task-2460"></a>
@@ -1266,6 +1312,7 @@
 **查阅房源以跟踪当地市场** · Task 2460
 
 - [▶ 地图查完，回头看卖方调查有没有进展](https://www.youtube.com/watch?v=y3-hv8zXMJg&t=676s) · 遇阻 · YouTube · 不動産会社のためのAI活用TV · [`SD-243`](data/CASES-0001-0250.zh-CN.md#sd-243)
+- [▶ 筛出博多区近三天新上的二手公寓](https://www.youtube.com/watch?v=y3-hv8zXMJg&t=331s) · 部分完成 · YouTube · 不動産会社のためのAI活用TV · [`SD-241`](data/CASES-0001-0250.zh-CN.md#sd-241)
 
 征集 · [零售店员](https://www.onetonline.org/link/summary/41-2031.00) · `41-2031.00` · [按顾客需要挑选商品](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=O%2ANET-SOC+41-2031.00+%C2%B7+Task+700+%C2%B7+%E6%8C%89%E9%A1%BE%E5%AE%A2%E9%9C%80%E8%A6%81%E6%8C%91%E9%80%89%E5%95%86%E5%93%81) · Task 700
 
@@ -1299,7 +1346,6 @@
 - [▶ 找发票和付款截图，照旧单填报销](https://www.bilibili.com/video/BV1cVUuzKEjZ) · 自述完成 · Bilibili · 问问黑哥 · [`SD-270`](data/CASES-0251-0500.zh-CN.md#sd-270)
 - [▶ 查 ADP 单号，核对四笔费用是否合计 782 美元](https://www.youtube.com/watch?v=mbeRalPfjo8) · 自述完成 · YouTube · Hector Garcia CPA · [`SD-247`](data/CASES-0001-0250.zh-CN.md#sd-247)
 - [▶ 两笔车费一样，靠票号辨重复](https://www.youtube.com/watch?v=m5YPCq76aUQ&t=87s) · 自述完成 · YouTube · AGIラボ · [`SD-237`](data/CASES-0001-0250.zh-CN.md#sd-237)
-- [▶ 把四项成本相加，再核一遍看板毛利](https://x.com/shotaro_hara/status/2132676220924154015) · 自述完成 · X · shotaro\_hara · [`SD-049`](data/CASES-0001-0250.zh-CN.md#sd-049)
 - 相近 · [看左边三张收据，填完右边 15 个报销栏位](https://m.blog.naver.com/namjoop2/224516903043) · 自述完成 · Naver Blog · 랜슬롯 (namjoop2) · [`SD-755`](data/CASES-0751-1000.zh-CN.md#sd-755)
 
 <a name="task-2487"></a>
@@ -1317,9 +1363,10 @@
 
 <a name="task-2492"></a>
 
-**编制财务报表** · Task 2492
+**汇编财务报表** · Task 2492
 
 - [▶ 查销售合计差错，按分店汇总未收款项](https://x.com/shota7180/status/2133034442231042303) · 自述完成 · X · shota7180 · [`SD-473`](data/CASES-0251-0500.zh-CN.md#sd-473)
+- [▶ 给虚构建筑公司做毛利看板](https://x.com/shotaro_hara/status/2132676220924154015) · 自述完成 · X · shotaro\_hara · [`SD-049`](data/CASES-0001-0250.zh-CN.md#sd-049)
 - 相近 · [▶ 远程操作 Windows 上的 TKC，导出整套申报表](https://x.com/sabaaji0113/status/2132777120263016641) · 自述完成 · X · sabaaji0113 · [`SD-496`](data/CASES-0251-0500.zh-CN.md#sd-496)
 
 <a name="task-2494"></a>
@@ -1493,6 +1540,7 @@
 
 - [看左边三张收据，填完右边 15 个报销栏位](https://m.blog.naver.com/namjoop2/224516903043) · 自述完成 · Naver Blog · 랜슬롯 (namjoop2) · [`SD-755`](data/CASES-0751-1000.zh-CN.md#sd-755)
 - [▶ 把播放量和点击率抄进 Numbers，半途追加平均观看时长](https://x.com/chatgpt_kazlily/status/2132793712828981249) · 自述完成 · X · chatgpt\_kazlily · [`SD-752`](data/CASES-0751-1000.zh-CN.md#sd-752)
+- [▶ 照订单卡填退货表，哪一项还空着？](https://www.youtube.com/watch?v=PMIqurhGkOI&t=96s) · 部分完成 · YouTube · Nimrod · [`SD-343`](data/CASES-0251-0500.zh-CN.md#sd-343)
 
 ### [文字处理员](https://www.onetonline.org/link/summary/43-9022.00) · `43-9022.00`
 
@@ -1586,8 +1634,8 @@
 
 **就施工问题向项目相关人员询问** · Task 11427
 
-- [▶ 在 Procore 练习项目里给图纸没标的管线写询问单](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=130s) · 自述完成 · YouTube · Rahul Vaishnav · [`SD-199`](data/CASES-0001-0250.zh-CN.md#sd-199)
 - 相近 · [▶ 在配电盘明细表上圈出一行，关联工程询问单](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=493s) · 自述完成 · YouTube · Rahul Vaishnav · [`SD-482`](data/CASES-0251-0500.zh-CN.md#sd-482)
+- 相近 · [▶ 在 Procore 练习项目里给图纸没标的管线写询问单](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=130s) · 自述完成 · YouTube · Rahul Vaishnav · [`SD-199`](data/CASES-0001-0250.zh-CN.md#sd-199)
 
 <a name="task-11431"></a>
 
@@ -1605,11 +1653,16 @@
 
 ### [计算机与办公设备维修人员](https://www.onetonline.org/link/summary/49-2011.00) · `49-2011.00`
 
+<a name="task-11626"></a>
+
+**调整软件设置，排查办公设备故障** · Task 11626
+
+- [给打印机排障，关掉 Wi-Fi 却把自己断开了](https://x.com/watakushi_ame/status/2132630721961578642) · 部分完成 · X · watakushi\_ame · [`SD-400`](data/CASES-0251-0500.zh-CN.md#sd-400)
+
 <a name="task-11630"></a>
 
 **测试办公设备功能** · Task 11630
 
-- 相近 · [给打印机排障，关掉 Wi-Fi 却把自己断开了](https://x.com/watakushi_ame/status/2132630721961578642) · 部分完成 · X · watakushi\_ame · [`SD-400`](data/CASES-0251-0500.zh-CN.md#sd-400)
 - 相近 · 仿真 · [▶ 装好服务器后，自检报错再重试](https://x.com/YusenTheBot/status/2132692381476753865) · 自述完成 · X · YusenTheBot · [`SD-229`](data/CASES-0001-0250.zh-CN.md#sd-229)
 
 征集 · [计算机与办公设备维修人员](https://www.onetonline.org/link/summary/49-2011.00) · `49-2011.00` · [维护设备检修记录](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=O%2ANET-SOC+49-2011.00+%C2%B7+Task+11631+%C2%B7+%E7%BB%B4%E6%8A%A4%E8%AE%BE%E5%A4%87%E6%A3%80%E4%BF%AE%E8%AE%B0%E5%BD%95) · Task 11631
@@ -1620,14 +1673,54 @@
 
 ## 51 · 生产
 
-### [印前技术员](https://www.onetonline.org/link/summary/51-5111.00) · `51-5111.00`
+### [机械加工技工](https://www.onetonline.org/link/summary/51-4041.00) · `51-4041.00`
 
-<a name="task-20928"></a>
+<a name="task-3123"></a>
 
-**印刷前核对文字和图像** · Task 20928
+**在模拟工况下测试模型** · Task 3123
 
-- 相近 · [在日本印刷网站设计贺年卡，放进购物车就停了](https://x.com/TaKaMaSa_33/status/2132836774871523416) · 部分完成 · X · TaKaMaSa\_33 · [`SD-432`](data/CASES-0251-0500.zh-CN.md#sd-432)
-- 相近 · [▶ 把顾客的方图做成圆形水晶挂饰的印刷文件](https://x.com/cybrgalaxy/status/2132882874785251557) · 部分完成 · X · cybrgalaxy · [`SD-421`](data/CASES-0251-0500.zh-CN.md#sd-421)
+- [▶ 飞轮放大一倍，红箭头标出下缘与底座的重叠](https://www.bilibili.com/video/BV1JZUTz4Egn) · 自述完成 · Bilibili · 胖虎遛二狗 · [`SD-637`](data/CASES-0501-0750.zh-CN.md#sd-637)
+
+### [金属与塑料模型制作工](https://www.onetonline.org/link/summary/51-4061.00) · `51-4061.00`
+
+<a name="task-20925"></a>
+
+**用 CAD 与加工设备制作模型零件** · Task 20925
+
+- [从口述建模到打开 Bambu Studio，启动家里的打印机](https://x.com/GOROman/status/2132682968225460295) · 自述完成 · X · GOROman · [`SD-397`](data/CASES-0251-0500.zh-CN.md#sd-397)
+
+### [金属与塑料模样制作工](https://www.onetonline.org/link/summary/51-4062.00) · `51-4062.00`
+
+<a name="task-21025"></a>
+
+**用软件建立样板或零件模型** · Task 21025
+
+- [▶ 口述建模，做出两排各四个凸点的蓝色积木](https://www.youtube.com/watch?v=Jy7dAqtW1aE&t=293s) · 自述完成 · YouTube · Van Did This! and Loyal Moses · [`SD-774`](data/CASES-0751-1000.zh-CN.md#sd-774)
+- [▶ 在 Extrudo 中为一块乐高积木建模并讲解步骤](https://x.com/derrickcchoi/status/2132848130660196362) · 自述完成 · X · derrickcchoi · [`SD-745`](data/CASES-0501-0750.zh-CN.md#sd-745)
+- [▶ 用语音给底板加两排共六个凸点](https://www.youtube.com/watch?v=L64Ecj1BIdM) · 自述完成 · YouTube · Loyal Moses · [`SD-493`](data/CASES-0251-0500.zh-CN.md#sd-493)
+
+### [印刷机操作员](https://www.onetonline.org/link/summary/51-5112.00) · `51-5112.00`
+
+<a name="task-19416"></a>
+
+**调整印刷文件中的图形** · Task 19416
+
+- [把旧汽车插画排成错位印花，改底色时保留车身](https://www.clien.net/service/board/park/19308953) · 自述完成 · Clien · Lenzing · [`SD-711`](data/CASES-0501-0750.zh-CN.md#sd-711)
+- [▶ 把顾客的方图做成圆形水晶挂饰的印刷文件](https://x.com/cybrgalaxy/status/2132882874785251557) · 部分完成 · X · cybrgalaxy · [`SD-421`](data/CASES-0251-0500.zh-CN.md#sd-421)
+
+### [细木工与家具制作工](https://www.onetonline.org/link/summary/51-7011.00) · `51-7011.00`
+
+<a name="task-12222"></a>
+
+**估算所需木工材料** · Task 12222
+
+- [按厨房实测尺寸设计抽屉](https://x.com/phorne96/status/2132700324087603483) · 自述完成 · X · phorne96 · [`SD-013`](data/CASES-0001-0250.zh-CN.md#sd-013)
+
+<a name="task-12228"></a>
+
+**用 CAD 设计家具** · Task 12228
+
+- [按厨房实测尺寸设计抽屉](https://x.com/phorne96/status/2132700324087603483) · 自述完成 · X · phorne96 · [`SD-013`](data/CASES-0001-0250.zh-CN.md#sd-013)
 
 ### [质检与测量人员](https://www.onetonline.org/link/summary/51-9061.00) · `51-9061.00`
 
@@ -1635,9 +1728,15 @@
 
 **对照规格检查成品** · Task 12474
 
-- 相近 · [▶ 在两页机械图上，用三种颜色圈出不同标注](https://x.com/shin1_0308/status/2132829740931449000) · 自述完成 · X · shin1\_0308 · [`SD-396`](data/CASES-0251-0500.zh-CN.md#sd-396)
-- 相近 · [▶ 边看真人量牙刷，边在 SolidCraft 里复刻外形](https://www.youtube.com/watch?v=-YaX5E6_iJQ&t=346s) · 部分完成 · YouTube · JC BuenaVentura · [`SD-395`](data/CASES-0251-0500.zh-CN.md#sd-395)
 - 相近 · [▶ 审阅 PCB 并把结论发到群里](https://www.bilibili.com/video/BV1pzUczLEYN) · 部分完成 · Bilibili · CY-CHENYUE · [`SD-194`](data/CASES-0001-0250.zh-CN.md#sd-194)
+
+### [照片冲印及处理设备操作员](https://www.onetonline.org/link/summary/51-9151.00) · `51-9151.00`
+
+<a name="task-19483"></a>
+
+**检查处理后图像的质量** · Task 19483
+
+- [▶ 让狗缩小 30%，对照改前改后检查是否达标](https://www.youtube.com/watch?v=BKqxazDdDeo&t=760s) · 部分完成 · YouTube · 감자나라ai · [`SD-310`](data/CASES-0251-0500.zh-CN.md#sd-310)
 
 征集 · [印前技术员](https://www.onetonline.org/link/summary/51-5111.00) · `51-5111.00` · [制作印刷校样](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=O%2ANET-SOC+51-5111.00+%C2%B7+Task+20927+%C2%B7+%E5%88%B6%E4%BD%9C%E5%8D%B0%E5%88%B7%E6%A0%A1%E6%A0%B7) · Task 20927
 
@@ -1646,6 +1745,17 @@
 <a name="soc-53"></a>
 
 ## 53 · 运输与物料搬运
+
+### [客运服务员](https://www.onetonline.org/link/summary/53-6061.00) · `53-6061.00`
+
+<a name="task-13182"></a>
+
+**为旅客说明路线、票价或时刻表** · Task 13182
+
+- 相近 · [▶ 用虚构的大阪出差安排查新干线时刻](https://www.youtube.com/watch?v=tV4o_U_132I&t=547s) · 自述完成 · YouTube · fussa AI ch · [`SD-632`](data/CASES-0501-0750.zh-CN.md#sd-632)
+- 相近 · [▶ 查去曼谷的机票，临时加上下午起飞和伊斯坦布尔短转机](https://www.youtube.com/watch?v=jB8fcxVpEc0) · 自述完成 · YouTube · AI Tool Drop · [`SD-631`](data/CASES-0501-0750.zh-CN.md#sd-631)
+- 相近 · [▶ 同一天从仁川到成田，大韩航空和济州航空差多少？](https://www.youtube.com/watch?v=h9cjkIrU-CA) · 自述完成 · YouTube · JM · [`SD-434`](data/CASES-0251-0500.zh-CN.md#sd-434)
+- 相近 · [▶ 查去迈索尔的火车，出发地是车站还是机场？](https://x.com/arsh_goyal/status/2132847106742460514) · 部分完成 · X · arsh\_goyal · [`SD-320`](data/CASES-0251-0500.zh-CN.md#sd-320)
 
 ### [手工包装人员](https://www.onetonline.org/link/summary/53-7064.00) · `53-7064.00`
 

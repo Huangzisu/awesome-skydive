@@ -4,7 +4,7 @@
 
 [← All cases](README.md) · [Job families](OCCUPATIONS.md) · [Apps](APPS.md) · [Open calls](#gaps) · [简体中文](INDUSTRIES.zh-CN.md)
 
-**20 industries** in the [O*NET® OnLine directory](https://www.onetonline.org/find/industry). 8 have a provider-side example.
+**20 industries** in the [O*NET® OnLine directory](https://www.onetonline.org/find/industry). 6 have a provider-side example.
 
 Each case with a clear industry context appears once here. Work means a task on the service or production side. A customer uses that service. Practice covers training projects, mock sites and simulations. The setting does not establish anyone’s employer or a production deployment.
 
@@ -13,24 +13,24 @@ Each case with a clear industry context appears once here. Work means a task on 
 | [11 · Agriculture, Forestry, Fishing, and Hunting](#industry-11) | **0** | 0 / 0 |
 | [21 · Mining, Quarrying, and Oil and Gas Extraction](#industry-21) | **0** | 0 / 0 |
 | [22 · Utilities](#industry-22) | **0** | 0 / 0 |
-| [23 · Construction](#industry-23) | **0** | 0 / 6 |
-| [31 · Manufacturing](#industry-31) | **1** | 0 / 10 |
+| [23 · Construction](#industry-23) | **0** | 0 / 7 |
+| [31 · Manufacturing](#industry-31) | **1** | 1 / 10 |
 | [42 · Wholesale Trade](#industry-42) | **0** | 0 / 0 |
-| [44 · Retail Trade](#industry-44) | **1** | 18 / 1 |
-| [48 · Transportation and Warehousing](#industry-48) | **0** | 9 / 2 |
-| [51 · Information](#industry-51) | **61** | 3 / 2 |
+| [44 · Retail Trade](#industry-44) | **0** | 17 / 2 |
+| [48 · Transportation and Warehousing](#industry-48) | **0** | 10 / 2 |
+| [51 · Information](#industry-51) | **61** | 3 / 3 |
 | [52 · Finance and Insurance](#industry-52) | **0** | 1 / 6 |
 | [53 · Real Estate and Rental and Leasing](#industry-53) | **3** | 2 / 2 |
-| [54 · Professional, Scientific, and Technical Services](#industry-54) | **2** | 0 / 7 |
+| [54 · Professional, Scientific, and Technical Services](#industry-54) | **1** | 0 / 7 |
 | [55 · Management of Companies and Enterprises](#industry-55) | **0** | 0 / 0 |
 | [56 · Administrative and Support Services](#industry-56) | **0** | 0 / 1 |
 | [61 · Educational Services](#industry-61) | **5** | 0 / 2 |
 | [62 · Health Care and Social Assistance](#industry-62) | **0** | 2 / 0 |
-| [71 · Arts, Entertainment, and Recreation](#industry-71) | **1** | 3 / 3 |
-| [72 · Accommodation and Food Services](#industry-72) | **0** | 7 / 1 |
+| [71 · Arts, Entertainment, and Recreation](#industry-71) | **0** | 3 / 4 |
+| [72 · Accommodation and Food Services](#industry-72) | **0** | 7 / 3 |
 | [81 · Other Services (Except Public Administration)](#industry-81) | **1** | 0 / 0 |
 | [93 · Government](#industry-93) | **0** | 5 / 0 |
-| **Total** | **75** | 50 / 43 |
+| **Total** | **72** | 51 / 49 |
 
 <a name="gaps"></a>
 
@@ -43,11 +43,13 @@ These are requests for firsthand reports. Follow a link to share a public source
 - [22 · Utilities](#industry-22)　[Update a meter-reading exception log](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+22+%C2%B7+Utilities)
 - [23 · Construction](#industry-23)　[Compare a change order with an estimate](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+23+%C2%B7+Construction)
 - [42 · Wholesale Trade](#industry-42)　[Compare a bulk order with the supplier’s packing list](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+42+%C2%B7+Wholesale+Trade)
+- [44 · Retail Trade](#industry-44)　[Reconcile a return with a store’s inventory](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+44+%C2%B7+Retail+Trade)
 - [48 · Transportation and Warehousing](#industry-48)　[Reschedule a delivery after a route change](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+48+%C2%B7+Transportation+and+Warehousing)
 - [52 · Finance and Insurance](#industry-52)　[Register a claim and flag missing documents](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+52+%C2%B7+Finance+and+Insurance)
 - [55 · Management of Companies and Enterprises](#industry-55)　[Compare reports across subsidiary companies](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+55+%C2%B7+Management+of+Companies+and+Enterprises)
 - [56 · Administrative and Support Services](#industry-56)　[Resolve a support ticket and log the outcome](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+56+%C2%B7+Administrative+and+Support+Services)
 - [62 · Health Care and Social Assistance](#industry-62)　[Reschedule a clinic appointment from the staff side](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+62+%C2%B7+Health+Care+and+Social+Assistance)
+- [71 · Arts, Entertainment, and Recreation](#industry-71)　[Reassign seats from the venue’s box office](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+71+%C2%B7+Arts%2C+Entertainment%2C+and+Recreation)
 - [72 · Accommodation and Food Services](#industry-72)　[Update a kitchen ticket after a diner changes an order](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+72+%C2%B7+Accommodation+and+Food+Services)
 - [93 · Government](#industry-93)　[Check a public application for missing fields](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+93+%C2%B7+Government)
 
@@ -87,7 +89,7 @@ Wanted · [Update a meter-reading exception log](https://github.com/Wanli-Lee/aw
 
 ## 23 · Construction
 
-**Practice or simulation · 6**
+**Practice or simulation · 7**
 
 - [▶ Widen a window and add a canopy to a FreeCAD house model](https://x.com/akionionio/status/2133023877047767311) · Reported done · X · akionionio · [`SD-751`](data/CASES-0751-1000.md#sd-751)
 - [▶ Count door symbols on a floor plan](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=693s) · Partial · YouTube · Rahul Vaishnav · [`SD-483`](data/CASES-0251-0500.md#sd-483)
@@ -95,6 +97,7 @@ Wanted · [Update a meter-reading exception log](https://github.com/Wanli-Lee/aw
 - [▶ Check regular and overtime hours in a Procore daily log](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=264s) · Reported done · YouTube · Rahul Vaishnav · [`SD-481`](data/CASES-0251-0500.md#sd-481)
 - [▶ Measure a room and start a bid proposal](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=880s) · Reported done · YouTube · Rahul Vaishnav · [`SD-200`](data/CASES-0001-0250.md#sd-200)
 - [▶ Draft an RFI about an unmarked utility in a Procore sandbox](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=130s) · Reported done · YouTube · Rahul Vaishnav · [`SD-199`](data/CASES-0001-0250.md#sd-199)
+- [▶ Build a gross profit dashboard for a fictional builder](https://x.com/shotaro_hara/status/2132676220924154015) · Reported done · X · shotaro\_hara · [`SD-049`](data/CASES-0001-0250.md#sd-049)
 
 Wanted · [Compare a change order with an estimate](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+23+%C2%B7+Construction)
 
@@ -107,6 +110,10 @@ Wanted · [Compare a change order with an estimate](https://github.com/Wanli-Lee
 **Work or provider side · 1**
 
 - [▶ Prepare a customer’s image for a round crystal ornament](https://x.com/cybrgalaxy/status/2132882874785251557) · Partial · X · cybrgalaxy · [`SD-421`](data/CASES-0251-0500.md#sd-421)
+
+**Customer or public side · 1**
+
+- [Design a New Year card and stop at the print cart](https://x.com/TaKaMaSa_33/status/2132836774871523416) · Partial · X · TaKaMaSa\_33 · [`SD-432`](data/CASES-0251-0500.md#sd-432)
 
 **Practice or simulation · 10**
 
@@ -139,11 +146,7 @@ Wanted · [Compare a bulk order with the supplier’s packing list](https://gith
 
 ## 44 · Retail Trade
 
-**Work or provider side · 1**
-
-- [▶ Add matching affiliate links to video drafts](https://www.youtube.com/watch?v=dRMOgEB-HiA&t=222s) · Reported done · YouTube · WhatAboutSaaS · [`SD-207`](data/CASES-0001-0250.md#sd-207)
-
-**Customer or public side · 18**
+**Customer or public side · 17**
 
 - [▶ Make a lower offer for a kayak on OLX](https://www.youtube.com/watch?v=xAqJqvHyglI&t=545s) · Reported done · YouTube · Copfy (Lucas Bernardes) · [`SD-779`](data/CASES-0751-1000.md#sd-779)
 - [Buy a Uniqlo sweatshirt](https://x.com/mdaisuke/status/2133032437504671812) · Reported done · X · mdaisuke · [`SD-769`](data/CASES-0751-1000.md#sd-769)
@@ -159,14 +162,14 @@ Wanted · [Compare a bulk order with the supplier’s packing list](https://gith
 - [Compare same-day charger options while cooking](https://x.com/viticci/status/2132796529081811197) · Reported done · X · viticci · [`SD-535`](data/CASES-0501-0750.md#sd-535)
 - [▶ Change how to pay and remove both packs of cookies mid-order](https://www.youtube.com/watch?v=ufDPeZyYPAo&t=1049s) · Reported done · YouTube · Ishan Sharma · [`SD-381`](data/CASES-0251-0500.md#sd-381)
 - [Find a replacement filter for a just-purchased purifier](https://x.com/xengt/status/2132853400631181766) · Reported done · X · xengt · [`SD-369`](data/CASES-0251-0500.md#sd-369)
-- [▶ Read an order card and fill a mock return form](https://www.youtube.com/watch?v=PMIqurhGkOI&t=96s) · Partial · YouTube · Nimrod · [`SD-343`](data/CASES-0251-0500.md#sd-343)
 - [Place a few online orders](https://www.reddit.com/r/OpenAI/comments/1ykv9x8/comment/19u4r8qe2v82p/) · Reported done · Reddit · betahost · [`SD-182`](data/CASES-0001-0250.md#sd-182)
 - [Build a cart without checking out](https://www.macstories.net/stories/openais-skydive-redefines-computer-use-again/) · Reported done · MacStories · Federico Viticci · [`SD-115`](data/CASES-0001-0250.md#sd-115)
 - [▶ Compare MacBook Air prices in Numbers](https://www.youtube.com/watch?v=8J3sla7ouzI&t=359s) · Unclear · YouTube · 喵懂 AI · [`SD-089`](data/CASES-0001-0250.md#sd-089)
 
-**Practice or simulation · 1**
+**Practice or simulation · 2**
 
 - [▶ Open shopping apps across a grid of phone screens](https://x.com/nielsmdt99/status/2132671132281303453) · Partial · X · nielsmdt99 · [`SD-794`](data/CASES-0751-1000.md#sd-794)
+- [▶ Read an order card and fill a mock return form](https://www.youtube.com/watch?v=PMIqurhGkOI&t=96s) · Partial · YouTube · Nimrod · [`SD-343`](data/CASES-0251-0500.md#sd-343)
 
 Wanted · [Reconcile a return with a store’s inventory](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+44+%C2%B7+Retail+Trade)
 
@@ -176,13 +179,14 @@ Wanted · [Reconcile a return with a store’s inventory](https://github.com/Wan
 
 ## 48 · Transportation and Warehousing
 
-**Customer or public side · 9**
+**Customer or public side · 10**
 
 - [Book a Shinkansen ticket through Eki-net](https://x.com/satococoa/status/2132757934803468428) · Reported done · X · satococoa · [`SD-771`](data/CASES-0751-1000.md#sd-771)
 - [▶ Ask by voice for an afternoon flight and a short Istanbul layover](https://www.youtube.com/watch?v=jB8fcxVpEc0) · Reported done · YouTube · AI Tool Drop · [`SD-631`](data/CASES-0501-0750.md#sd-631)
 - [▶ Can six people visit Okinawa for ¥300,000?](https://www.youtube.com/watch?v=Hw-r6TkfZ0g&t=769s) · [Account](https://ktlog.net/posts/chatgpt-skydive-guide) · Reported done · Blog · KEITO（三浦圭人） · [`SD-576`](data/CASES-0501-0750.md#sd-576)
 - [▶ Compare two airlines on the same one-way route](https://www.youtube.com/watch?v=h9cjkIrU-CA) · Reported done · YouTube · JM · [`SD-434`](data/CASES-0251-0500.md#sd-434)
 - [Book a work trip with a handoff for verification](https://x.com/yusukeohtaki/status/2132853398462681137) · Reported done · X · yusukeohtaki · [`SD-428`](data/CASES-0251-0500.md#sd-428)
+- [▶ Switch from a fare search to a game in the editor and back](https://www.youtube.com/watch?v=Xq9wCSB9Mf8&t=158s) · Reported done · YouTube · Akshay Saini · [`SD-388`](data/CASES-0251-0500.md#sd-388)
 - [▶ Start with a wallpaper and correct the destination airport](https://www.youtube.com/watch?v=ufDPeZyYPAo&t=1704s) · Partial · YouTube · Ishan Sharma · [`SD-384`](data/CASES-0251-0500.md#sd-384)
 - [▶ Check the departure point for a train to Mysuru](https://x.com/arsh_goyal/status/2132847106742460514) · Partial · X · arsh\_goyal · [`SD-320`](data/CASES-0251-0500.md#sd-320)
 - [▶ Try booking a train from Madrid to Seville](https://x.com/DotCSV/status/2132616647961985437) · Blocked · X · DotCSV · [`SD-269`](data/CASES-0251-0500.md#sd-269)
@@ -250,7 +254,6 @@ Wanted · [Reschedule a delivery after a route change](https://github.com/Wanli-
 - [▶ Compare five videos before choosing the next thumbnail test](https://www.youtube.com/watch?v=eDxivJuAP6k&t=249s) · Reported done · YouTube · Nate Herk · [`SD-508`](data/CASES-0501-0750.md#sd-508)
 - [▶ Prepare photos for an article from an iPhone Duo](https://x.com/xeno_twit/status/2132812754436419889) · [Account](https://mobilelaby.com/blog-entry-iphone-duo-remote-desktop-impact-with-chatgpt-skydive.html) · Reported done · 携帯総合研究所 · Yusuke Sakakura · [`SD-492`](data/CASES-0251-0500.md#sd-492)
 - [▶ Review a cut for the editing team in Frame.io](https://www.youtube.com/watch?v=B0ORCHd6VBM&t=715s) · Reported done · YouTube · Vaibhav Sisinty · [`SD-441`](data/CASES-0251-0500.md#sd-441)
-- [▶ All 41 unit tests passed. Where is the Stop button?](https://x.com/VaibhavSisinty/status/2132872081692098583) · Reported done · X · VaibhavSisinty · [`SD-420`](data/CASES-0251-0500.md#sd-420)
 - [▶ Notice the old scroll position after switching settings](https://x.com/shinshin86/status/2132667225958158672) · Reported done · X · shinshin86 · [`SD-402`](data/CASES-0251-0500.md#sd-402)
 - [Turn a just-published story into a series of social posts](https://www.axios.com/2026/12/15/openai-skydive-review-future-computing) · Reported done · Axios · Ina Fried · [`SD-379`](data/CASES-0251-0500.md#sd-379)
 - [Check a contributor’s draft against a series style before publication](https://x.com/mazzo/status/2132640484355096682) · Reported done · X · mazzo · [`SD-363`](data/CASES-0251-0500.md#sd-363)
@@ -259,6 +262,7 @@ Wanted · [Reschedule a delivery after a route change](https://github.com/Wanli-
 - [Do extra button labels help Skydive use Amp?](https://x.com/sqs/status/2132768300996165922) · Reported done · X · sqs · [`SD-331`](data/CASES-0251-0500.md#sd-331)
 - [▶ Point to the drop in a viewer retention curve](https://x.com/fumanpnp/status/2132620358641713202) · Reported done · X · fumanpnp · [`SD-326`](data/CASES-0251-0500.md#sd-326)
 - [Dictate a column while talking to someone else](https://www.axios.com/2026/12/15/openai-skydive-review-future-computing) · Reported done · Axios · Ina Fried · [`SD-251`](data/CASES-0251-0500.md#sd-251)
+- [▶ Add matching affiliate links to video drafts](https://www.youtube.com/watch?v=dRMOgEB-HiA&t=222s) · Reported done · YouTube · WhatAboutSaaS · [`SD-207`](data/CASES-0001-0250.md#sd-207)
 - [▶ Transfer channel views to a document](https://www.youtube.com/watch?v=XiEGjUuuzh8&t=300s) · Unclear · YouTube · Brock Mesarich · [`SD-158`](data/CASES-0001-0250.md#sd-158)
 - [▶ Sort two weeks of post analytics](https://www.youtube.com/watch?v=2lDQHLyMngI&t=444s) · Reported done · YouTube · Peter Yang · [`SD-125`](data/CASES-0001-0250.md#sd-125)
 - [▶ Move the latest video's metrics into Sheets](https://www.youtube.com/watch?v=2YJkQ2wXHXE) · Unclear · YouTube · Every · [`SD-085`](data/CASES-0001-0250.md#sd-085)
@@ -271,10 +275,11 @@ Wanted · [Reschedule a delivery after a route change](https://github.com/Wanli-
 - [Claim a Gemini API credit offer spotted on X](https://x.com/shupeiman/status/2133039648956154236) · Reported done · X · shupeiman · [`SD-500`](data/CASES-0251-0500.md#sd-500)
 - [Migrate a show and end the old subscription](https://x.com/MSFMorahan/status/2132712850993131785) · Reported done · X · MSFMorahan · [`SD-070`](data/CASES-0001-0250.md#sd-070)
 
-**Practice or simulation · 2**
+**Practice or simulation · 3**
 
 - [▶ Package and upload the demo to Bilibili](https://www.bilibili.com/video/BV15FUKz7EZs) · Reported done · Bilibili · DK弥彦 · [`SD-838`](data/CASES-0751-1000.md#sd-838)
 - [▶ Coordinate four agents to make a one-minute video](https://www.youtube.com/watch?v=LG134x00LiI) · Reported done · YouTube · AgentMsgr · [`SD-477`](data/CASES-0251-0500.md#sd-477)
+- [▶ All 41 unit tests passed. Where is the Stop button?](https://x.com/VaibhavSisinty/status/2132872081692098583) · Reported done · X · VaibhavSisinty · [`SD-420`](data/CASES-0251-0500.md#sd-420)
 
 Wanted · [Check a correction in a publication’s CMS](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+51+%C2%B7+Information)
 
@@ -329,10 +334,9 @@ Wanted · [Compare a listing against a lease](https://github.com/Wanli-Lee/aweso
 
 ## 54 · Professional, Scientific, and Technical Services
 
-**Work or provider side · 2**
+**Work or provider side · 1**
 
 - [▶ Find the top Meta campaign by attributed purchase value](https://www.youtube.com/watch?v=Y3P_zFj69wY&t=221s) · Reported done · YouTube · Manuel Suarez Marketing · [`SD-777`](data/CASES-0751-1000.md#sd-777)
-- [▶ Review a PCB and share the findings](https://www.bilibili.com/video/BV1pzUczLEYN) · Partial · Bilibili · CY-CHENYUE · [`SD-194`](data/CASES-0001-0250.md#sd-194)
 
 **Practice or simulation · 7**
 
@@ -408,21 +412,18 @@ Wanted · [Reschedule a clinic appointment from the staff side](https://github.c
 
 ## 71 · Arts, Entertainment, and Recreation
 
-**Work or provider side · 1**
-
-- [▶ Share a DJ set with Skydive](https://x.com/_julianschiavo/status/2132605618137727013) · Reported done · X · \_julianschiavo · [`SD-127`](data/CASES-0001-0250.md#sd-127)
-
 **Customer or public side · 3**
 
 - [Ask Skydive to make a Vaundy presale reservation](https://x.com/dobbythelaughm/status/2132980271972753482) · Reported done · X · dobbythelaughm · [`SD-768`](data/CASES-0751-1000.md#sd-768)
 - [▶ Ask for show tickets for a family trip](https://www.youtube.com/watch?v=YLgachxBf2Q&t=20s) · Unclear · YouTube · 晓辉博士 · [`SD-612`](data/CASES-0501-0750.md#sd-612)
 - [Navigate an opera house seating plan](https://x.com/FlorianGallwitz/status/2132606146938913227) · Reported done · X · FlorianGallwitz · [`SD-291`](data/CASES-0251-0500.md#sd-291)
 
-**Practice or simulation · 3**
+**Practice or simulation · 4**
 
 - [▶ Add sound effects to a mini golf clip as it plays](https://x.com/TheMoustafa_/status/2132682993068016069) · Partial · X · TheMoustafa\_ · [`SD-790`](data/CASES-0751-1000.md#sd-790)
 - [▶ Break down a football play while the tape runs](https://www.youtube.com/watch?v=8V-f9Eka0rM&t=1301s) · Reported done · YouTube · Alex Finn · [`SD-536`](data/CASES-0501-0750.md#sd-536)
 - [▶ Recover when the middle seat disappears](https://www.youtube.com/watch?v=m5YPCq76aUQ&t=65s) · Reported done · YouTube · AGIラボ · [`SD-238`](data/CASES-0001-0250.md#sd-238)
+- [▶ Share a DJ set with Skydive](https://x.com/_julianschiavo/status/2132605618137727013) · Reported done · X · \_julianschiavo · [`SD-127`](data/CASES-0001-0250.md#sd-127)
 
 Wanted · [Reassign seats from the venue’s box office](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+71+%C2%B7+Arts%2C+Entertainment%2C+and+Recreation)
 
@@ -442,9 +443,11 @@ Wanted · [Reassign seats from the venue’s box office](https://github.com/Wanl
 - [▶ Find a meal under ₹300 and check the total](https://x.com/arsh_goyal/status/2132847106742460514) · Reported done · X · arsh\_goyal · [`SD-323`](data/CASES-0251-0500.md#sd-323)
 - [Report a wrong food order to a human support agent](https://www.reddit.com/r/OpenAI/comments/1yl6idp/comment/19u5mn5o59on5/) · Reported done · Reddit · britjumper · [`SD-287`](data/CASES-0251-0500.md#sd-287)
 
-**Practice or simulation · 1**
+**Practice or simulation · 3**
 
 - [▶ Follow a simulated sushi order from basket to delivery map](https://x.com/usutaku_channel/status/2132627904240755132) · Reported done · X · usutaku\_channel · [`SD-416`](data/CASES-0251-0500.md#sd-416)
+- [▶ Change a menu price and inspect the file](https://www.youtube.com/watch?v=91J8-553lLk&t=165s) · Partial · YouTube · Beau Johnson · [`SD-082`](data/CASES-0001-0250.md#sd-082)
+- [▶ Check the numbers for 80 coffees](https://www.youtube.com/watch?v=91J8-553lLk&t=88s) · Partial · YouTube · Beau Johnson · [`SD-081`](data/CASES-0001-0250.md#sd-081)
 
 Wanted · [Update a kitchen ticket after a diner changes an order](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+72+%C2%B7+Accommodation+and+Food+Services)
 

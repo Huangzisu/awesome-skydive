@@ -49,23 +49,26 @@ Community examples of [OpenAI Skydive](https://openai.com/index/meet-skydive/). 
 
 ## Find a demo by job or industry
 
-**[O*NET® occupations](OCCUPATIONS.md)** · 356 cases match tasks in 61 occupations across 10 of 22 job families. [Find a gap to fill](OCCUPATIONS.md#gaps).
+**[O*NET® occupations](OCCUPATIONS.md)** · 361 cases match tasks in 71 occupations across 13 of 22 job families. [Find a gap to fill](OCCUPATIONS.md#gaps).
 
 | O*NET | Firsthand example |
 |---|---|
-| [Advertising](OCCUPATIONS.md#soc-11) | **[▶ YouTube · 4:40](https://www.youtube.com/watch?v=Y3P_zFj69wY&t=280s)**　Meta Ads ranks a paused campaign first. The figures reach an email draft. |
+| [Ads](OCCUPATIONS.md#soc-11) | **[▶ YouTube · 4:40](https://www.youtube.com/watch?v=Y3P_zFj69wY&t=280s)**　A paused campaign tops the Meta Ads ranking by purchase value. The figures reach an email draft. |
 | [Drafting](OCCUPATIONS.md#soc-17) | **[▶ X · 0:43](https://x.com/akionionio/status/2133023877047767311)**　A canopy appears in a FreeCAD house model after the window is widened. |
+| [Printing](OCCUPATIONS.md#soc-51) | **[▶ X · 0:33](https://x.com/cybrgalaxy/status/2132882874785251557)**　A shop owner turns square artwork into a circular ornament file. No physical print is shown. |
 | [Geography](OCCUPATIONS.md#soc-19) | **[▶ X · 2:26](https://x.com/kyle_e_walker/status/2132592022380745062)**　County housing values appear on an R map. Watch the filter change at 2:40. |
 | [Sales](OCCUPATIONS.md#soc-41) | **[▶ YouTube · 8:59](https://www.youtube.com/watch?v=s-Gtj6s0Tb4&t=539s)**　A Google Doc lists prospects and flags contacts to check. No outreach is shown. |
 | [Recruiting](OCCUPATIONS.md#soc-43) | **[LinkedIn](https://kr.linkedin.com/posts/yongwoo-kevin-kim-3875836a_manager-applied-ai-architects-activity-7538579728664870912-K2bj)**　Kim says he posted this job opening on LinkedIn entirely by voice. |
 | [Data entry](OCCUPATIONS.md#soc-43) | **[Naver Blog](https://m.blog.naver.com/namjoop2/224516903043)**　Three receipts become 15 fields and a ₩57,200 total on a test form. |
+| [Tours](OCCUPATIONS.md#soc-39) | **[▶ YouTube · 7:23](https://www.youtube.com/watch?v=Yq6-ars5k9U&t=443s)**　Four stops on a Kamakura itinerary are numbered as the map moves. Travel times are unverified. |
+| [Repair](OCCUPATIONS.md#soc-49) | **[X](https://x.com/watakushi_ame/status/2132630721961578642)**　While diagnosing a printer connection, Skydive takes itself offline. The user turns Wi-Fi back on. |
 
 - **Business & public services**　[Management](OCCUPATIONS.md#soc-11) · [Business and Financial Operations](OCCUPATIONS.md#soc-13) · [Community and Social Service](OCCUPATIONS.md#soc-21) · [Legal](OCCUPATIONS.md#soc-23) · [Protective Service](OCCUPATIONS.md#soc-33) · [Sales and Related](OCCUPATIONS.md#soc-41) · [Office and Administrative Support](OCCUPATIONS.md#soc-43)
 - **Science, engineering & education**　[Computer and Mathematical](OCCUPATIONS.md#soc-15) · [Architecture and Engineering](OCCUPATIONS.md#soc-17) · [Life, Physical, and Social Science](OCCUPATIONS.md#soc-19) · [Educational Instruction and Library](OCCUPATIONS.md#soc-25) · [Arts, Design, Entertainment, Sports, and Media](OCCUPATIONS.md#soc-27)
 - **Health & everyday services**　[Healthcare Practitioners and Technical](OCCUPATIONS.md#soc-29) · [Healthcare Support](OCCUPATIONS.md#soc-31) · [Food Preparation and Serving Related](OCCUPATIONS.md#soc-35) · [Building and Grounds Cleaning and Maintenance](OCCUPATIONS.md#soc-37) · [Personal Care and Service](OCCUPATIONS.md#soc-39)
 - **Field work & production**　[Farming, Fishing, and Forestry](OCCUPATIONS.md#soc-45) · [Construction and Extraction](OCCUPATIONS.md#soc-47) · [Installation, Maintenance, and Repair](OCCUPATIONS.md#soc-49) · [Production](OCCUPATIONS.md#soc-51) · [Transportation and Material Moving](OCCUPATIONS.md#soc-53)
 
-**[All 20 industries](INDUSTRIES.md)** · 8 have examples from the provider side. [Contribute to the others](INDUSTRIES.md#gaps).
+**[All 20 industries](INDUSTRIES.md)** · 6 have examples from the provider side. [Contribute to the others](INDUSTRIES.md#gaps).
 
 - [Agriculture, Forestry, Fishing, and Hunting](INDUSTRIES.md#industry-11) · [Mining, Quarrying, and Oil and Gas Extraction](INDUSTRIES.md#industry-21) · [Utilities](INDUSTRIES.md#industry-22) · [Construction](INDUSTRIES.md#industry-23) · [Manufacturing](INDUSTRIES.md#industry-31)
 - [Wholesale Trade](INDUSTRIES.md#industry-42) · [Retail Trade](INDUSTRIES.md#industry-44) · [Transportation and Warehousing](INDUSTRIES.md#industry-48) · [Information](INDUSTRIES.md#industry-51) · [Finance and Insurance](INDUSTRIES.md#industry-52)
@@ -133,7 +136,7 @@ OpenAI’s [original computer-using agent](https://openai.com/index/computer-usi
 
 ## Browse by task
 
-Every case has one primary task. Browse 13 groups and 59 subtopics, or [find a job or industry](#work).
+Every case has one primary task. Browse 13 groups and 60 subtopics, or [find a job or industry](#work).
 
 | Interaction and daily work | Design, engineering and controls |
 |---|---|
@@ -859,7 +862,7 @@ Open a title for the source or a case ID for the outcome, caveats and job links.
 - **[▶ Point to a flagged payment in an audit](https://x.com/lindenxma/status/2132727866882466001)** · 🟢 Reported done · *X · lindenxma* · [`SD-130`](data/CASES-0001-0250.md#sd-130)
 - **[▶ Check the numbers for 80 coffees](https://www.youtube.com/watch?v=91J8-553lLk&t=88s)** · 🟡 Partial · *YouTube · Beau Johnson* · [`SD-081`](data/CASES-0001-0250.md#sd-081)
 - **[▶ Prepare a mock acquisition analysis](https://x.com/murphy_rj/status/2132701306456285299)** · 🟢 Reported done · *X · murphy\_rj* · [`SD-050`](data/CASES-0001-0250.md#sd-050)
-- **[▶ Check the gross profit on a construction dashboard](https://x.com/shotaro_hara/status/2132676220924154015)** · 🟢 Reported done · *X · shotaro\_hara* · [`SD-049`](data/CASES-0001-0250.md#sd-049)
+- **[▶ Build a gross profit dashboard for a fictional builder](https://x.com/shotaro_hara/status/2132676220924154015)** · 🟢 Reported done · *X · shotaro\_hara* · [`SD-049`](data/CASES-0001-0250.md#sd-049)
 
 </details>
 
@@ -924,7 +927,7 @@ Open a title for the source or a case ID for the outcome, caveats and job links.
 </details>
 
 <details>
-<summary><strong>Drawing and illustration · 23</strong></summary>
+<summary><strong>Drawing and illustration · 24</strong></summary>
 
 - **[▶ Interrupt an issue review to draw a self-portrait and a dog](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=305s)** · 🟢 Reported done · *YouTube · Theo - t3․gg* · [`SD-818`](data/CASES-0751-1000.md#sd-818)
 - **[Switch palette colors to draw a house by mouse](https://m.blog.naver.com/namjoop2/224516903043)** · 🟢 Reported done · *Naver Blog · 랜슬롯 (namjoop2)* · [`SD-757`](data/CASES-0751-1000.md#sd-757)
@@ -934,6 +937,7 @@ Open a title for the source or a case ID for the outcome, caveats and job links.
 - **[Draw today’s weather on the desktop](https://x.com/Mileson07/status/2132704898563371235)** · 🟢 Reported done · *X · Mileson07* · [`SD-597`](data/CASES-0501-0750.md#sd-597)
 - **[▶ Draw a portrait in Canva for a Tiny City billboard](https://www.youtube.com/watch?v=eDxivJuAP6k&t=607s)** · 🟢 Reported done · *YouTube · Nate Herk* · [`SD-510`](data/CASES-0501-0750.md#sd-510)
 - **[▶ Turn short acknowledgments into a set of chat stickers](https://x.com/take_pla/status/2132846611525247461)** · 🟢 Reported done · *X · take\_pla* · [`SD-444`](data/CASES-0251-0500.md#sd-444)
+- **[▶ Ask for a bicycle, then hurry the drawing along](https://www.bilibili.com/video/BV167UuzaEHN?t=35)** · 🟢 Reported done · *Bilibili · Token杰-自然智群* · [`SD-399`](data/CASES-0251-0500.md#sd-399)
 - **[▶ Draw the Mona Lisa on a blank canvas using only the cursor](https://www.youtube.com/watch?v=-YaX5E6_iJQ&t=255s)** · 🟢 Reported done · *YouTube · JC BuenaVentura* · [`SD-393`](data/CASES-0251-0500.md#sd-393)
 - **[▶ Redraw the Mona Lisa after switching tools](https://www.youtube.com/watch?v=ufDPeZyYPAo&t=1492s)** · 🟢 Reported done · *YouTube · Ishan Sharma* · [`SD-383`](data/CASES-0251-0500.md#sd-383)
 - **[▶ Use a camera frame as a portrait reference](https://www.youtube.com/watch?v=RrUdGA1XVZA)** · 🟢 Reported done · *YouTube · Nikhil Malankar* · [`SD-352`](data/CASES-0251-0500.md#sd-352)
@@ -953,11 +957,10 @@ Open a title for the source or a case ID for the outcome, caveats and job links.
 </details>
 
 <details>
-<summary><strong>Layout and typography · 14</strong></summary>
+<summary><strong>Layout and typography · 13</strong></summary>
 
 - **[Talk through design changes in a team CMS](https://x.com/mweinbach/status/2132558210552791353)** · 🟢 Reported done · *X · mweinbach* · [`SD-781`](data/CASES-0751-1000.md#sd-781)
 - **[Review a local page and point out paragraphs to rewrite](https://liorenyuhang.github.io/skydive-mac-research-workflow/)** · 🟡 Partial · *Blog · 刘宇杭* · [`SD-717`](data/CASES-0501-0750.md#sd-717)
-- **[Stagger two rows of cars for a merchandise print](https://www.clien.net/service/board/park/19308953)** · 🟢 Reported done · *Clien · Lenzing* · [`SD-711`](data/CASES-0501-0750.md#sd-711)
 - **[Ask for business cards and get a saved Pages document](https://es.wired.com/articulos/probamos-skydive-asi-puedes-usar-la-herramienta-de-chatgpt-que-te-permite-trabajar-en-tu-computadora-con-tu-voz)** · 🟢 Reported done · *WIRED en Español · Jorge Garay* · [`SD-686`](data/CASES-0501-0750.md#sd-686)
 - **[▶ Change a comparison slide’s colors and typeface by voice](https://www.youtube.com/watch?v=y3-hv8zXMJg&t=155s)** · 🟢 Reported done · *YouTube · 不動産会社のためのAI活用TV* · [`SD-484`](data/CASES-0251-0500.md#sd-484)
 - **[Design a New Year card and stop at the print cart](https://x.com/TaKaMaSa_33/status/2132836774871523416)** · 🟡 Partial · *X · TaKaMaSa\_33* · [`SD-432`](data/CASES-0251-0500.md#sd-432)
@@ -1050,14 +1053,13 @@ Open a title for the source or a case ID for the outcome, caveats and job links.
 - **[▶ Prepare a customer’s image for a round crystal ornament](https://x.com/cybrgalaxy/status/2132882874785251557)** · 🟡 Partial<br>At 0:03 the customer artwork is square with a gold bow. By 0:33 the bow is gone and a transparency grid surrounds the circle. At 0:47 the shop owner opens Gigapixel, followed by export settings. No physical print is shown.<br>Photoshop + Topaz Gigapixel · *X · cybrgalaxy* · [`SD-421`](data/CASES-0251-0500.md#sd-421)
 
 <details>
-<summary><strong>CAD and fabrication · 10</strong></summary>
+<summary><strong>CAD and fabrication · 9</strong></summary>
 
 - **[▶ Model a blue brick with two rows of four studs by voice](https://www.youtube.com/watch?v=Jy7dAqtW1aE&t=293s)** · 🟢 Reported done · *YouTube · Van Did This! and Loyal Moses* · [`SD-774`](data/CASES-0751-1000.md#sd-774)
 - **[▶ Model a LEGO brick in Extrudo and explain each step](https://x.com/derrickcchoi/status/2132848130660196362)** · 🟢 Reported done · *X · derrickcchoi* · [`SD-745`](data/CASES-0501-0750.md#sd-745)
 - **[▶ Double the flywheel and check clearance from another angle](https://www.bilibili.com/video/BV1JZUTz4Egn)** · 🟢 Reported done · *Bilibili · 胖虎遛二狗* · [`SD-637`](data/CASES-0501-0750.md#sd-637)
 - **[▶ Model a six-stud part by voice](https://www.youtube.com/watch?v=L64Ecj1BIdM)** · 🟢 Reported done · *YouTube · Loyal Moses* · [`SD-493`](data/CASES-0251-0500.md#sd-493)
 - **[▶ Try a 3D print through Dots](https://x.com/tomiyasu16/status/2133000147122712967)** · 🟡 Partial · *X · tomiyasu16* · [`SD-491`](data/CASES-0251-0500.md#sd-491)
-- **[▶ Ask for a bicycle, then hurry the drawing along](https://www.bilibili.com/video/BV167UuzaEHN?t=35)** · 🟢 Reported done · *Bilibili · Token杰-自然智群* · [`SD-399`](data/CASES-0251-0500.md#sd-399)
 - **[Take a voice-directed model into Bambu Studio and start a print](https://x.com/GOROman/status/2132682968225460295)** · 🟢 Reported done · *X · GOROman* · [`SD-397`](data/CASES-0251-0500.md#sd-397)
 - **[▶ Mark three types of callout on a two-page engineering drawing](https://x.com/shin1_0308/status/2132829740931449000)** · 🟢 Reported done · *X · shin1\_0308* · [`SD-396`](data/CASES-0251-0500.md#sd-396)
 - **[▶ Co-design a biped on a call](https://x.com/kevinjosethomas/status/2132670350932545668)** · 🟡 Partial · *X · kevinjosethomas* · [`SD-255`](data/CASES-0251-0500.md#sd-255)
@@ -1082,6 +1084,13 @@ Open a title for the source or a case ID for the outcome, caveats and job links.
 - **[▶ Check regular and overtime hours in a Procore daily log](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=264s)** · 🟢 Reported done · *YouTube · Rahul Vaishnav* · [`SD-481`](data/CASES-0251-0500.md#sd-481)
 - **[▶ Measure a room and start a bid proposal](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=880s)** · 🟢 Reported done · *YouTube · Rahul Vaishnav* · [`SD-200`](data/CASES-0001-0250.md#sd-200)
 - **[▶ Draft an RFI about an unmarked utility in a Procore sandbox](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=130s)** · 🟢 Reported done · *YouTube · Rahul Vaishnav* · [`SD-199`](data/CASES-0001-0250.md#sd-199)
+
+</details>
+
+<details>
+<summary><strong>Print preparation · 1</strong></summary>
+
+- **[Stagger two rows of cars for a merchandise print](https://www.clien.net/service/board/park/19308953)** · 🟢 Reported done · *Clien · Lenzing* · [`SD-711`](data/CASES-0501-0750.md#sd-711)
 
 </details>
 
