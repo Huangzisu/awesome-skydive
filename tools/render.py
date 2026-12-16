@@ -1106,6 +1106,11 @@ def render(records, videos, cn, reading):
             "[OpenAI 用同一个 GPT‑6.1 Terra 测了两种界面](https://openai.com/index/meet-skydive/)。在 OSWorld 2.1 上，每题耗时从约 11 分钟降到 2 分钟，准确率相近。另一项测试单独测量从看到新信息到点击的反应速度。相比 ChatGPT 电脑操作的 Fast 档，Skydive 的 Default 档快 17 倍，Fastest 档快 26 倍。",
         ),
         "",
+        p(
+            f"[Watch six clicks side by side]({records['SD-586']['source']['url']}). At 0:05 Skydive has finished all six. The previous Codex control has clicked twice. The team timed one run per tool from the first click to the sixth, covering five intervals. Skydive took 3.71 seconds and Codex took 16.18.",
+            f"[看六次点击的同屏对照]({records['SD-586']['source']['url']})。视频到 0:05，Skydive 已点完 6 个按钮，旧版 Codex 才点完 2 个。团队给每种工具各测一轮，从首击到第六击共五个间隔，分别用时 3.71 秒和 16.18 秒。",
+        ),
+        "",
         p("### From the community", "### 社区实测与解读"),
         "",
         *reading_picks(reading, lang),

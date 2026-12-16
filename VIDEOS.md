@@ -2,7 +2,7 @@
 
 **[▶ Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en)** · [← All cases](README.md) · **[By task](#topics)** · [By app](APPS.md) · [Reading list](READING.md) · [简体中文](VIDEOS.zh-CN.md)
 
-**393 original videos** · [YouTube · 144](#youtube) · [Bilibili · 50](#bilibili) · [X shorts · 77](#short) · [Longer X clips · 93](#long) · [In posts · 29](#embedded)
+**394 original videos** · [YouTube · 144](#youtube) · [Bilibili · 50](#bilibili) · [X shorts · 77](#short) · [Longer X clips · 93](#long) · [In posts · 30](#embedded)
 
 [🤖 Robotics across platforms · 36](#robotics) · [Timing](#realtime) · [Visual review](#find-and-check)
 
@@ -14,7 +14,7 @@ YouTube and Bilibili links include chapter times where available. For X and embe
 
 Counts show original videos. A video can span several tasks. Each section shows only relevant chapters.
 
-**Interaction**<br>[Live reactions 24](#watch-live) · [Dictation and translation 8](#watch-voice) · [Task switching 19](#watch-multitasking) · [On-screen help 17](#watch-guidance) · [Accessibility 5](#watch-accessibility)
+**Interaction**<br>[Live reactions 25](#watch-live) · [Dictation and translation 8](#watch-voice) · [Task switching 19](#watch-multitasking) · [On-screen help 17](#watch-guidance) · [Accessibility 5](#watch-accessibility)
 
 **Daily life**<br>[Travel 16](#watch-travel) · [Shopping 12](#watch-shopping) · [Food and dining 6](#watch-food) · [Tickets and support 2](#watch-services) · [Family and care 1](#watch-care) · [Public services 4](#watch-civic)
 
@@ -1017,6 +1017,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 | 0:10 | [▶ Ask for a reply while Claude is still checking two PDFs](https://www.learnwithmeai.com/p/skydive-and-claude-i-worked-on-a)<br>*Gencay · LearnAIWithMe* · [`SD-445`](data/CASES-0251-0500.md#sd-445) · [Task switching](README.md#multitasking) |
 | 0:40 | [▶ Ask for a direct link when the shared file is missing](https://prettycreativecompany.substack.com/p/chatgpt-now-drives-your-computer)<br>*Shane · Pretty Creative Company* · [`SD-453`](data/CASES-0251-0500.md#sd-453) · [Research](README.md#research) |
 | 1:30 | [▶ Find the last difference with help from the player](https://gall.dcinside.com/mgallery/board/view/?id=ai_utilize&no=248167)<br>*Beatz* · Clip 2 · [`SD-455`](data/CASES-0251-0500.md#sd-455) · [Boards and puzzles](README.md#tabletop) |
+| 0:20 | [▶ Follow a blue button as it moves after each click](https://ai-advisors.jp/media/ai-news/chatgpt-skydive-computer-use/)<br>*黒山結音 · 五十嵐康祐* · [`SD-586`](data/CASES-0501-0750.md#sd-586) · [Live reactions](README.md#live) |
 | 0:26 | [▶ Compare two passes of the same beauty filter in Jianying](https://m.weibo.cn/2/detail/5376679832979431)<br>*小王同学\_DrEV* · [`SD-648`](data/CASES-0501-0750.md#sd-648) · [Video production](README.md#media) |
 | 3:18 | [▶ The post goes live before the ticker is added](https://finance.yahoo.com/video/openais-skydive-wows-users-watch-the-yf-demo-212301839.html)<br>*Deirdre Bosa* · [`SD-696`](data/CASES-0501-0750.md#sd-696) · [Task switching](README.md#multitasking) |
 | 1:15 | [▶ Look up a MacBook’s specs and collect price quotes on an HTML page](https://kr.linkedin.com/posts/kjh941213_openai-skydive-aiagent-activity-7538444710021898240-RB7C)<br>*Jaehyun KIM* · [`SD-746`](data/CASES-0501-0750.md#sd-746) · [Shopping](README.md#shopping) |
@@ -1366,7 +1367,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 <a name="watch-live"></a>
 
-## Live reactions · 24
+## Live reactions · 25
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=live) · [All cases and outcomes](README.md#live) · [↑ Watch by task](#topics)
 
@@ -1380,6 +1381,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 | 21:15 | [▶ 2:45 Compare rapid clicks, then try moving targets](https://www.youtube.com/watch?v=yNlvLy2K76o&t=165s) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-679)<br>YouTube · *Alex Grankin* |
 | 8:51 | [▶ Point to the presenter’s finger in a camera feed](https://www.youtube.com/watch?v=sGB_RwM2-mY) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-673)<br>YouTube · *แมวนูน* |
 | 19:42 | [▶ 5:50 Keep a running cash total as banknotes pass the camera](https://www.youtube.com/watch?v=iwrjSkTQ2-w&t=350s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-856)<br>YouTube · *Muratcan Safyürek* |
+| 0:20 | [▶ Follow a blue button as it moves after each click](https://ai-advisors.jp/media/ai-news/chatgpt-skydive-computer-use/) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-586)<br>Blog · *黒山結音 · 五十嵐康祐* |
 | 17:37 | [▶ 10:29 Trace a drawing made in midair](https://www.youtube.com/watch?v=1tGUSXRge2k&t=629s) · 🟡 [Partial](data/CASES-0751-1000.md#sd-982)<br>[▶ 11:29 Make a wave rise with a handclap](https://www.youtube.com/watch?v=1tGUSXRge2k&t=689s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-983)<br>[▶ 12:03 Clap to control YouTube Music](https://www.youtube.com/watch?v=1tGUSXRge2k&t=723s) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-570)<br>YouTube · *Melvynx* |
 | 0:40 | [▶ 0:15 Control Bilibili playback with four hand gestures](https://x.com/AlchainHust/status/2132725733269348396) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-547)<br>X · *AlchainHust* |
 | 0:30 | [▶ Beatbox into the mic and watch a speaker take shape](https://x.com/DaichiBeatboxer/status/2132806569326936331) · 🟢 [Reported done](data/CASES-0251-0500.md#sd-424)<br>X · *DaichiBeatboxer* |

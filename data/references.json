@@ -824,5 +824,13 @@
     "cases": [
       "SD-1040"
     ]
+  },
+  {
+    "url": "https://note.com/yuito_kuroyama/n/nd0ed33162168",
+    "en": "The same team explains when the timer starts and how many times each tool ran",
+    "zh": "同一团队补充说明计时起点和测试轮数",
+    "cases": [
+      "SD-586"
+    ]
   }
 ]

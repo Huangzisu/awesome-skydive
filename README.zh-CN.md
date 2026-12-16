@@ -4,7 +4,7 @@
 
 [OpenAI Skydive](https://openai.com/index/meet-skydive/) 社区案例库。按应用、场景和结果筛选原片与一手记录，看大家尝试了什么、何时接手、最后做到了哪一步。
 
-**[案例 1040](#topics)** · **[视频 393](VIDEOS.zh-CN.md)** · **[文章 38](READING.zh-CN.md)** · [遇阻 43](#blocked) · [最新收录](data/CASES-1001-1250.zh-CN.md) · [🤖 具身](#robotics) · [🔎 查图与审查](#find-and-check)
+**[案例 1040](#topics)** · **[视频 394](VIDEOS.zh-CN.md)** · **[文章 38](READING.zh-CN.md)** · [遇阻 43](#blocked) · [最新收录](data/CASES-1001-1250.zh-CN.md) · [🤖 具身](#robotics) · [🔎 查图与审查](#find-and-check)
 
 **[公开 Demo · 898](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=demo)** · **[真实业务实测 · 35](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=field)** · [实测证据说明](FIELDWORK.zh-CN.md) · [待核记录 · 107](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=archive)
 
@@ -163,6 +163,8 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 [OpenAI 用同一个 GPT‑6.1 Terra 测了两种界面](https://openai.com/index/meet-skydive/)。在 OSWorld 2.1 上，每题耗时从约 11 分钟降到 2 分钟，准确率相近。另一项测试单独测量从看到新信息到点击的反应速度。相比 ChatGPT 电脑操作的 Fast 档，Skydive 的 Default 档快 17 倍，Fastest 档快 26 倍。
 
+[看六次点击的同屏对照](https://ai-advisors.jp/media/ai-news/chatgpt-skydive-computer-use/)。视频到 0:05，Skydive 已点完 6 个按钮，旧版 Codex 才点完 2 个。团队给每种工具各测一轮，从首击到第六击共五个间隔，分别用时 3.71 秒和 16.18 秒。
+
 ### 社区实测与解读
 
 - [用了一整天，为什么要把应用名说在前面](https://substack.com/@danielsemperepico/note/c-413506002) · Daniel Sempere Pico
@@ -253,7 +255,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 ## 实时响应 · 43
 
-[▶ 看本类的 24 条原片](VIDEOS.zh-CN.md#watch-live) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=live) · [返回分类](#topics)
+[▶ 看本类的 25 条原片](VIDEOS.zh-CN.md#watch-live) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=live) · [返回分类](#topics)
 
 - **[▶ 人没折完，教程先停下来等她](https://x.com/annietma/status/2132561445179314680)** · 🟢 自述完成<br>上半屏教折红鹤，下半屏是 OpenAI 员工 Annie Ma 折的白鹤。0:17 教程处于暂停状态。她说跟不上时助手多次主动暂停。片尾成品获 8 分，评语说中间略不对称。原片有 2 倍速片段。<br>YouTube + Camera · *X · annietma* · [`SD-268`](data/CASES-0251-0500.zh-CN.md#sd-268) · [Annie Ma 说明暂停时机](https://x.com/annietma/status/2132596864444928159)
 - **[▶ 两位主持人还在商量，助手已经开始找照片](https://www.youtube.com/watch?v=j7pXJoDDG88&t=116s)** · 🟢 自述完成<br>Nil 提议修一张 Tofi 的照片，Tarık 表示同意。两人说，他们还在彼此商量时，Skydive 已经在 Mac 上开始找这张照片。3:24 两人又聊到了助手听见这段对话的事。<br>Skydive + macOS · *YouTube · Nil Arkan & Tarık Gandur* · [`SD-844`](data/CASES-0751-1000.zh-CN.md#sd-844)
@@ -308,7 +310,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 - **[只给握笔的手和笔杆，看两遍仍读不出写了什么](https://www.woshipm.com/ai/6511102.html)** · 🔴 遇阻 · *人人都是产品经理 · 卡尔 & yc星辰（卡尔的AI沃茨）* · [`SD-915`](data/CASES-0751-1000.zh-CN.md#sd-915)
 - **[阅读时说声“返回”，助手先唤出隐藏按钮](https://gall.dcinside.com/mgallery/board/view/?id=ai_utilize&no=248664)** · 🟢 自述完成 · *DC Inside · 계절범죄* · [`SD-896`](data/CASES-0751-1000.zh-CN.md#sd-896)
 - **[▶ 比完连续点击速度，再追移动目标](https://www.youtube.com/watch?v=yNlvLy2K76o&t=165s)** · 🟢 自述完成 · *YouTube · Alex Grankin* · [`SD-679`](data/CASES-0501-0750.zh-CN.md#sd-679)
-- **[蓝色按钮每点一次就换位置，连点六次用了多久？](https://ai-advisors.jp/media/ai-news/chatgpt-skydive-computer-use/)** · 🟢 自述完成 · *Blog · 黒山結音 · 五十嵐康祐* · [`SD-586`](data/CASES-0501-0750.zh-CN.md#sd-586)
+- **[▶ 蓝色按钮每点一次就换位置，连点六次用了多久？](https://ai-advisors.jp/media/ai-news/chatgpt-skydive-computer-use/)** · 🟢 自述完成 · *Blog · 黒山結音 · 五十嵐康祐* · [`SD-586`](data/CASES-0501-0750.zh-CN.md#sd-586)
 - **[话没说完帖子就滚出了屏幕，助手又把文章找了回来](https://finance.yahoo.com/technology/article/openai-goes-big-on-voice-controlled-ai-with-skydive-app-195018085.html)** · 🟢 自述完成 · *Yahoo Finance · Daniel Howley* · [`SD-543`](data/CASES-0501-0750.zh-CN.md#sd-543)
 - **[▶ 辩论录像播到一半，给两边加计数规则](https://x.com/AlexFinn/status/2132624959583461882)** · 🟢 自述完成 · *X · AlexFinn* · [`SD-328`](data/CASES-0251-0500.zh-CN.md#sd-328)
 - **[▶ 屏幕写着 Blue，倒计时里要选红色](https://www.youtube.com/watch?v=ZqoYKtcrWRM&t=136s)** · 🟢 自述完成 · *YouTube · 개발동생* · [`SD-279`](data/CASES-0251-0500.zh-CN.md#sd-279)

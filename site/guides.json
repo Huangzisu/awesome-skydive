@@ -55,6 +55,14 @@
       [32, "Make a fist to play", "握拳后，继续播放"]
     ]
   },
+  "SD-586": {
+    "title": ["Six clicks in Chrome", "Chrome 六次点击对照"],
+    "steps": [
+      [2, "Skydive leads two clicks to one", "Skydive 点了两个，旧版点了一个"],
+      [5, "Skydive finishes while Codex is at two", "Skydive 完成，旧版仍在第二个"],
+      [18, "3.71 seconds and 16.18 seconds", "用时 3.71 秒和 16.18 秒"]
+    ]
+  },
   "SD-789": {
     "title": ["Two-way translation", "双人对话 · 双语字幕"],
     "steps": [

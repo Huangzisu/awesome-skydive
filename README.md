@@ -4,7 +4,7 @@
 
 Community examples of [OpenAI Skydive](https://openai.com/index/meet-skydive/). Browse original demos and firsthand accounts by app, task and outcome. See where people stepped in and what happened next.
 
-**[1040 cases](#topics)** · **[393 videos](VIDEOS.md)** · **[38 reads](READING.md)** · [43 failures](#blocked) · [Latest](data/CASES-1001-1250.md) · [🤖 Robotics](#robotics) · [🔎 Visual review](#find-and-check)
+**[1040 cases](#topics)** · **[394 videos](VIDEOS.md)** · **[38 reads](READING.md)** · [43 failures](#blocked) · [Latest](data/CASES-1001-1250.md) · [🤖 Robotics](#robotics) · [🔎 Visual review](#find-and-check)
 
 **[Public demos · 898](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=demo)** · **[Fieldwork · 35](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=field)** · [Evidence notes](FIELDWORK.md) · [Archive · 107](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=archive)
 
@@ -163,6 +163,8 @@ OpenAI’s [original computer-using agent](https://openai.com/index/computer-usi
 
 [OpenAI tested GPT‑6.1 Terra in both interfaces](https://openai.com/index/meet-skydive/). On OSWorld 2.1, task time fell from about 11 minutes to 2 at similar accuracy. A separate test measured how quickly the model clicked in response to new information. Skydive was 17× faster on Default and 26× on Fastest, compared with ChatGPT computer use on Fast.
 
+[Watch six clicks side by side](https://ai-advisors.jp/media/ai-news/chatgpt-skydive-computer-use/). At 0:05 Skydive has finished all six. The previous Codex control has clicked twice. The team timed one run per tool from the first click to the sixth, covering five intervals. Skydive took 3.71 seconds and Codex took 16.18.
+
 ### From the community
 
 - [What changes after a full day of voice control?](https://substack.com/@danielsemperepico/note/c-413506002) · Daniel Sempere Pico
@@ -253,7 +255,7 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 
 ## Live reactions · 43
 
-[▶ Watch 24 videos](VIDEOS.md#watch-live) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=live) · [All categories](#topics)
+[▶ Watch 25 videos](VIDEOS.md#watch-live) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=live) · [All categories](#topics)
 
 - **[▶ Pause an origami lesson to let the learner catch up](https://x.com/annietma/status/2132561445179314680)** · 🟢 Reported done<br>OpenAI’s Annie Ma follows a red crane tutorial with white paper. At 0:17 the tutorial is paused. She says Skydive paused it several times to let her catch up. In the last frame it scores her crane 8/10, noting an uneven center. Parts play at 2×.<br>YouTube + Camera · *X · annietma* · [`SD-268`](data/CASES-0251-0500.md#sd-268) · [Annie Ma on automatic pauses](https://x.com/annietma/status/2132596864444928159)
 - **[▶ A conversation between two presenters starts a photo search](https://www.youtube.com/watch?v=j7pXJoDDG88&t=116s)** · 🟢 Reported done<br>Nil proposed editing a picture of Tofi and Tarık agreed. The presenters say that while they were still talking to each other, Skydive had already begun looking for the photo on the Mac. At 3:24 they return to what it overheard.<br>Skydive + macOS · *YouTube · Nil Arkan & Tarık Gandur* · [`SD-844`](data/CASES-0751-1000.md#sd-844)
@@ -308,7 +310,7 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 - **[Try to read handwriting from a moving pen barrel](https://www.woshipm.com/ai/6511102.html)** · 🔴 Blocked · *人人都是产品经理 · 卡尔 & yc星辰（卡尔的AI沃茨）* · [`SD-915`](data/CASES-0751-1000.md#sd-915)
 - **[Reveal the hidden Back button in a reading app](https://gall.dcinside.com/mgallery/board/view/?id=ai_utilize&no=248664)** · 🟢 Reported done · *DC Inside · 계절범죄* · [`SD-896`](data/CASES-0751-1000.md#sd-896)
 - **[▶ Compare rapid clicks, then try moving targets](https://www.youtube.com/watch?v=yNlvLy2K76o&t=165s)** · 🟢 Reported done · *YouTube · Alex Grankin* · [`SD-679`](data/CASES-0501-0750.md#sd-679)
-- **[Follow a blue button as it moves after each click](https://ai-advisors.jp/media/ai-news/chatgpt-skydive-computer-use/)** · 🟢 Reported done · *Blog · 黒山結音 · 五十嵐康祐* · [`SD-586`](data/CASES-0501-0750.md#sd-586)
+- **[▶ Follow a blue button as it moves after each click](https://ai-advisors.jp/media/ai-news/chatgpt-skydive-computer-use/)** · 🟢 Reported done · *Blog · 黒山結音 · 五十嵐康祐* · [`SD-586`](data/CASES-0501-0750.md#sd-586)
 - **[Find a story that slipped out of view mid-request](https://finance.yahoo.com/technology/article/openai-goes-big-on-voice-controlled-ai-with-skydive-app-195018085.html)** · 🟢 Reported done · *Yahoo Finance · Daniel Howley* · [`SD-543`](data/CASES-0501-0750.md#sd-543)
 - **[▶ Change the counting rule while a debate plays](https://x.com/AlexFinn/status/2132624959583461882)** · 🟢 Reported done · *X · AlexFinn* · [`SD-328`](data/CASES-0251-0500.md#sd-328)
 - **[▶ Pick the ink color while the clock runs down](https://www.youtube.com/watch?v=ZqoYKtcrWRM&t=136s)** · 🟢 Reported done · *YouTube · 개발동생* · [`SD-279`](data/CASES-0251-0500.md#sd-279)
