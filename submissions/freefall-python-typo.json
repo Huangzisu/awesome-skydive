@@ -1,0 +1,25 @@
+{
+  "category": "testing",
+  "topic": "debug",
+  "apps": "freefall + Terminal + Mousepad",
+  "status": "reported",
+  "en": {
+    "title": "Mark a misspelled Python variable without editing the file",
+    "summary": "In the Freefall maintainer’s Linux demo, a synthetic voice asks why a script failed. At 0:03 Skydive boxes distnace in the editor. At 0:05 the overlay shows speed = distance / hours. The original line stays visible. No edit or rerun is shown."
+  },
+  "zh": {
+    "title": "在编辑器里框出拼错的 Python 变量名",
+    "summary": "在 Freefall 维护者录制的 Linux 演示中，合成语音询问脚本报错的原因。0:03，Skydive 在编辑器里框出拼错的 distnace。到 0:05，浮层已写出 speed = distance / hours。原代码仍然可见，视频没有展示修改文件或重新运行脚本。"
+  },
+  "source": {
+    "platform": "YouTube",
+    "credit": "Ivan Malison",
+    "date": "2026-12-16",
+    "url": "https://www.youtube.com/watch?v=pK75-wEBRNg"
+  },
+  "video": {
+    "seconds": 18,
+    "start": 0,
+    "timing": "observed"
+  }
+}
