@@ -46,6 +46,8 @@
   const status = row => `<span class="status ${row.status}">${txt(label(data.status[row.status]))}</span>`;
   const platform = video => video.platform === "Blog" ? t("In article", "文内录屏") :
     (video.platform === "Bilibili" ? t("Bilibili", "B 站") : video.platform);
+  const watchLabel = video => video.platform === "Blog" ? t("Watch in the original post", "打开原文看录屏") :
+    t(`Watch on ${platform(video)}`, `去 ${platform(video)} 观看`);
   const env = row => row.environment ? txt(label(data.environments[row.environment])) : "";
   const posted = row => row.source.unavailable
     ? t("Source unavailable", "原帖暂不可用") + " · " + txt(row.source.unavailable)
@@ -102,13 +104,15 @@
 
   function artwork(row, featured = false) {
     const video = data.videos[row.parent];
+    const host = video.platform === "Blog" && row.source.platform !== "Blog"
+      ? row.source.platform : platform(video);
     const picture = video.poster
       ? `<img src="${txt(video.poster)}" alt="" width="480" height="270" ${featured ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">` : "";
     return `<a class="art" ${sourceLink(moment(row).watch)}>
       <span class="sr">${t("Watch", "观看")} ${title(row)} · </span>
       <span class="fallback">${icon("video")}<b>${txt(row.tags[0])}</b></span>
       ${picture}
-      <span class="brand-tag">${txt(platform(video))}</span>
+      <span class="brand-tag">${txt(host)}</span>
       <span class="play-circle">${icon("play")}</span>
       <span class="runtime">${time(video.seconds)}</span></a>`;
   }
@@ -129,7 +133,7 @@
       <div class="eyebrow"><i></i>${t("COMMUNITY SPOTLIGHT", "社区精选")} <span> / </span> OPENAI SKYDIVE</div>
       <h2>${txt(name)}</h2><p>${txt(intro)}</p>
       <div class="feature-actions">
-        <a class="primary" ${sourceLink(moment(row).watch)}>${icon("play")}${t(`Watch on ${platform(video)}`, `去 ${platform(video)} 观看`)}</a>
+        <a class="primary" ${sourceLink(moment(row).watch)}>${icon("play")}${txt(watchLabel(video))}</a>
         <button class="feature-info" data-case="${row.id}">${t("Case notes", "实测详情")} ${icon("arrow")}</button>
       </div>
       <div class="pager"><button id="prev" aria-label="${prev}">${icon("back")}</button>
@@ -303,7 +307,7 @@
       }
     }
     const action = video
-      ? `<a class="primary" ${sourceLink(moment(row).watch)}>${icon("play")}${t("Watch on", "观看")} ${txt(platform(video))}</a>` : "";
+      ? `<a class="primary" ${sourceLink(moment(row).watch)}>${icon("play")}${txt(watchLabel(video))}</a>` : "";
     const source = row.source.unavailable
       ? `<span class="muted">${posted(row)}</span>`
       : video?.url === row.source.url ? "" :

@@ -47,6 +47,8 @@ for (const width of [390, 1366]) {
     assert.match(original, /^https:\/\//);
     await find("#next").click();
     assert.notEqual(await find("#featured a.art").getAttribute("href"), original);
+    await find("#filters").click();
+    assert.ok(await find("#library").evaluate(e => e.getBoundingClientRect().top < 75));
 
     const cards = find("#grid article");
     const initial = await cards.count();
@@ -92,6 +94,11 @@ for (const width of [390, 1366]) {
     await find("#details[open]").waitFor();
     assert.match(await find("#details .primary").getAttribute("href"), /[?&]t=361s$/);
     await fits();
+
+    await page.goto(base + "?lang=en&platform=Blog");
+    await find(".card-title").first().click();
+    assert.equal(await find("#details .primary").innerText(), "Watch in the original post");
+    assert.equal(await find("#details .primary").getAttribute("href"), await find(".card .art").first().getAttribute("href"));
     assert.deepEqual(errors, []);
   });
 }
