@@ -422,5 +422,37 @@
     "cases": [
       "SD-880"
     ]
+  },
+  {
+    "url": "https://www.reddit.com/r/OpenAI/comments/1yl6idp/comment/19u5mn5o59on5/",
+    "en": "Consultant’s estimate of time saved",
+    "zh": "顾问补充说明节省了多长时间",
+    "cases": [
+      "SD-104"
+    ]
+  },
+  {
+    "url": "https://aipick.news/items/m46txfan2ufwpttqexiw6oypp",
+    "en": "Author’s note and automatic transcript of the Douyin version",
+    "zh": "作者在抖音的说明及同一任务的自动转写",
+    "cases": [
+      "SD-270"
+    ]
+  },
+  {
+    "url": "https://note.com/shupeiman/n/n652d8d1f5750",
+    "en": "Host’s written account of the same invoice",
+    "zh": "主播对同一笔 PayPal 账单的文字记录",
+    "cases": [
+      "SD-465"
+    ]
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=hkY0mu94E_c&t=338s",
+    "en": "Author’s full recording · PDF export chapter at 5:38",
+    "zh": "作者长版原片 · 5:38 起为 PDF 导出章节",
+    "cases": [
+      "SD-496"
+    ]
   }
 ]
