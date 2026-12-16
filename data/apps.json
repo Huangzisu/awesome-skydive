@@ -81,6 +81,7 @@
         "Google Docs",
         "Google Drive",
         "Google Slides",
+        "Hoursly",
         "Jedit",
         "Keynote",
         "Notes",
@@ -136,6 +137,7 @@
         "Receipt files",
         "Research chart",
         "S&P 500 chart",
+        "SaaS billing",
         "sales chart",
         "Spreadsheet",
         "Standings table",
@@ -494,7 +496,8 @@
         "Muse",
         "OrcaBot",
         "Other AI chats",
-        "Skydive"
+        "Skydive",
+        "Skysight"
       ]
     ],
     "machines": [
@@ -584,6 +587,7 @@
         "Clock",
         "Desktop wallpaper",
         "Dock",
+        "External drive",
         "Fast.com",
         "File deletion",
         "File manager",
