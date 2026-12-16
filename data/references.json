@@ -792,5 +792,13 @@
     "cases": [
       "SD-1025"
     ]
+  },
+  {
+    "url": "https://x.com/hisatonbo/status/2132669168193577343",
+    "en": "Author’s earlier receipt workflow",
+    "zh": "作者在同一串里说明平时如何处理收据",
+    "cases": [
+      "SD-472"
+    ]
   }
 ]
