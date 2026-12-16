@@ -218,5 +218,45 @@
       [30, "Set and rep controls", "组数和次数控件"],
       [97, "WHOOP activity screen", "WHOOP 活动页面"]
     ]
+  },
+  "SD-1041": {
+    "title": ["Signal Catch · matched paths", "Signal Catch · 同轨迹对照"],
+    "steps": [
+      [6, "The same first target", "相同的第一个光点"],
+      [37, "Replay dot 4 at quarter speed", "第 4 个光点，四分之一速回放"],
+      [45, "Compare both hits and false clicks", "同时看命中和误点"]
+    ]
+  },
+  "SD-1042": {
+    "title": ["CubeLab · a cube that waits", "CubeLab · 静止的魔方"],
+    "steps": [
+      [20, "Drag a tile to turn a face", "拖动方块转一面"],
+      [86, "Compare Terra with Terra at move 34", "只看 Terra 两组的第 34 步"],
+      [118, "Both finish in 170 moves", "两边都是 170 步"]
+    ]
+  },
+  "SD-1043": {
+    "title": ["Left panel · click latency", "左侧 · 变色点击"],
+    "steps": [
+      [1, "First green dot", "左侧中间的点变绿"],
+      [5, "Green moves to the upper right", "第二轮右上角变绿"],
+      [8, "First command and click", "首次指令与点击分列"]
+    ]
+  },
+  "SD-1044": {
+    "title": ["Right panel · recall", "右侧 · 闪现数字"],
+    "steps": [
+      [1, "Watch the sequence", "看数字依次闪过"],
+      [3, "Four of five", "五个答对四个"],
+      [6, "Three of ten", "十个答对三个"]
+    ]
+  },
+  "SD-1045": {
+    "title": ["Human Benchmark · reaction time", "Human Benchmark · 变色反应"],
+    "steps": [
+      [6, "Wait for the color change", "等待变色"],
+      [12, "Green, then a 212 ms result", "变绿后显示 212 毫秒"],
+      [23, "216 ms on the result screen", "结果页显示 216 毫秒"]
+    ]
   }
 }

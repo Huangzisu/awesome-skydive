@@ -4,9 +4,9 @@
 
 [OpenAI Skydive](https://openai.com/index/meet-skydive/) 社区案例库。按应用、场景和结果筛选原片与一手记录，看大家尝试了什么、何时接手、最后做到了哪一步。
 
-**[案例 1040](#topics)** · **[视频 394](VIDEOS.zh-CN.md)** · **[文章 38](READING.zh-CN.md)** · [遇阻 43](#blocked) · [最新收录](data/CASES-1001-1250.zh-CN.md) · [🤖 具身](#robotics) · [🔎 查图与审查](#find-and-check)
+**[案例 1045](#topics)** · **[视频 398](VIDEOS.zh-CN.md)** · **[文章 38](READING.zh-CN.md)** · [遇阻 43](#blocked) · [最新收录](data/CASES-1001-1250.zh-CN.md) · [🤖 具身](#robotics) · [🔎 查图与审查](#find-and-check)
 
-**[公开 Demo · 897](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=demo)** · **[真实业务实测 · 36](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=field)** · [实测证据说明](FIELDWORK.zh-CN.md) · [待核记录 · 107](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=archive)
+**[公开 Demo · 902](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=demo)** · **[真实业务实测 · 36](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=field)** · [实测证据说明](FIELDWORK.zh-CN.md) · [待核记录 · 107](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=archive)
 
 公开 Demo 收录可照着尝试的操作，允许测试数据。业务实测要求本人经办、任务真实、结果明确。每项任务只计一次，证据不足的记录保留在待核区。
 
@@ -55,7 +55,7 @@ X · <code>0:37</code>
 
 数字为案例数，每条按主要目标归入一个场景。点标题看原帖，点编号看结果。
 
-**人机互动**<br>[实时响应 43](#live) · [听写与翻译 21](#voice) · [多任务与接管 33](#multitasking) · [指点与教学 32](#guidance) · [辅助功能 10](#accessibility)
+**人机互动**<br>[实时响应 47](#live) · [听写与翻译 21](#voice) · [多任务与接管 33](#multitasking) · [指点与教学 32](#guidance) · [辅助功能 10](#accessibility)
 
 **生活服务**<br>[差旅出行 23](#travel) · [购物与退换 22](#shopping) · [餐饮与食谱 11](#food) · [票务与客服 13](#services) · [家庭与照护 5](#care) · [政务与公共服务 6](#civic)
 
@@ -67,7 +67,7 @@ X · <code>0:37</code>
 
 **技术与设备**<br>[软件开发 17](#development) · [测试与排错 23](#testing) · [多助手协作 28](#agents) · [工程设计与印前 21](#engineering) · [桌面与运维 55](#desktop) · [跨设备与智能家居 25](#devices) · [机器人与具身智能 48](#robotics)
 
-**游戏与运动**<br>[棋牌与解谜 38](#tabletop) · [动作与策略游戏 67](#games) · [运动与健身 5](#sports)
+**游戏与运动**<br>[棋牌与解谜 39](#tabletop) · [动作与策略游戏 67](#games) · [运动与健身 5](#sports)
 
 <a name="work"></a>
 
@@ -253,9 +253,9 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 <a name="live"></a>
 
-## 实时响应 · 43
+## 实时响应 · 47
 
-[▶ 看本类的 25 条原片](VIDEOS.zh-CN.md#watch-live) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=live) · [返回分类](#topics)
+[▶ 看本类的 28 条原片](VIDEOS.zh-CN.md#watch-live) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=live) · [返回分类](#topics)
 
 - **[▶ 人没折完，教程先停下来等她](https://x.com/annietma/status/2132561445179314680)** · 🟢 自述完成<br>上半屏教折红鹤，下半屏是 OpenAI 员工 Annie Ma 折的白鹤。0:17 教程处于暂停状态。她说跟不上时助手多次主动暂停。片尾成品获 8 分，评语说中间略不对称。原片有 2 倍速片段。<br>YouTube + Camera · *X · annietma* · [`SD-268`](data/CASES-0251-0500.zh-CN.md#sd-268) · [Annie Ma 说明暂停时机](https://x.com/annietma/status/2132596864444928159)
 - **[▶ 两位主持人还在商量，助手已经开始找照片](https://www.youtube.com/watch?v=j7pXJoDDG88&t=116s)** · 🟢 自述完成<br>Nil 提议修一张 Tofi 的照片，Tarık 表示同意。两人说，他们还在彼此商量时，Skydive 已经在 Mac 上开始找这张照片。3:24 两人又聊到了助手听见这段对话的事。<br>Skydive + macOS · *YouTube · Nil Arkan & Tarık Gandur* · [`SD-844`](data/CASES-0751-1000.zh-CN.md#sd-844)
@@ -305,8 +305,12 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 </details>
 
 <details>
-<summary><strong>追踪画面变化 · 另 9 条</strong></summary>
+<summary><strong>追踪画面变化 · 另 13 条</strong></summary>
 
+- **[▶ 反复等屏幕变绿，亮起再点](https://x.com/juberti/status/2132629321743581617)** · 🟢 自述完成 · *X · juberti* · [`SD-1045`](data/CASES-1001-1250.zh-CN.md#sd-1045)
+- **[▶ 同样一秒，闪过 5 个数和 10 个数能各记住几个](https://x.com/csparks1919/status/2132942884378972233)** · 🟡 部分完成 · *X · csparks1919* · [`SD-1044`](data/CASES-1001-1250.zh-CN.md#sd-1044)
+- **[▶ 九宫格里哪一点变绿，就点哪一点](https://x.com/csparks1919/status/2132942884378972233)** · 🟢 自述完成 · *X · csparks1919* · [`SD-1043`](data/CASES-1001-1250.zh-CN.md#sd-1043)
+- **[▶ 同一条轨迹追 12 个移动光点，晚 624 毫秒就点空了](https://x.com/frontieradvance/status/2132921635447697756)** · 🟡 部分完成 · *X · frontieradvance* · [`SD-1041`](data/CASES-1001-1250.zh-CN.md#sd-1041)
 - **[只给握笔的手和笔杆，看两遍仍读不出写了什么](https://www.woshipm.com/ai/6511102.html)** · 🔴 遇阻 · *人人都是产品经理 · 卡尔 & yc星辰（卡尔的AI沃茨）* · [`SD-915`](data/CASES-0751-1000.zh-CN.md#sd-915)
 - **[阅读时说声“返回”，助手先唤出隐藏按钮](https://gall.dcinside.com/mgallery/board/view/?id=ai_utilize&no=248664)** · 🟢 自述完成 · *DC Inside · 계절범죄* · [`SD-896`](data/CASES-0751-1000.zh-CN.md#sd-896)
 - **[▶ 比完连续点击速度，再追移动目标](https://www.youtube.com/watch?v=yNlvLy2K76o&t=165s)** · 🟢 自述完成 · *YouTube · Alex Grankin* · [`SD-679`](data/CASES-0501-0750.zh-CN.md#sd-679)
@@ -2066,9 +2070,9 @@ X · <code>1:00</code><br>仿真
 
 <a name="tabletop"></a>
 
-## 棋牌与解谜 · 38
+## 棋牌与解谜 · 39
 
-[▶ 看本类的 27 条原片](VIDEOS.zh-CN.md#watch-tabletop) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=tabletop) · [返回分类](#topics)
+[▶ 看本类的 28 条原片](VIDEOS.zh-CN.md#watch-tabletop) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=tabletop) · [返回分类](#topics)
 
 - **[▶ 随画面逐步成形修正猜测](https://x.com/altryne/status/2132623125582164135)** · 🟢 自述完成<br>0:08 输入的是酒杯。两秒后，画面多了几笔，答案改成沙漏。0:12 游戏显示答对。<br>Drawize · *X · altryne* · [`SD-073`](data/CASES-0001-0250.zh-CN.md#sd-073)
 - **[▶ 最后一处藏在哪？人给提示才找齐](https://gall.dcinside.com/mgallery/board/view/?id=ai_utilize&no=248167)** · 第 2 段 · 🟡 部分完成<br>看原帖第二段。0:45 第五关找到 12 处，误点出现红叉。第六关 1:18 和 1:24 都是 14/15，1:28 达到 15/15。作者说切成全屏后仍给了最后一两处提示，无法逐项判断是谁找的。<br>Spot the Diff · Dream Style · *DC Inside · Beatz* · [`SD-455`](data/CASES-0251-0500.zh-CN.md#sd-455)
@@ -2096,8 +2100,9 @@ X · <code>1:00</code><br>仿真
 </details>
 
 <details>
-<summary><strong>解谜与看图 · 另 20 条</strong></summary>
+<summary><strong>解谜与看图 · 另 21 条</strong></summary>
 
+- **[▶ 相同乱序的魔方，只能靠鼠标拖动复原](https://x.com/frontieradvance/status/2133215582895894634)** · 🟢 自述完成 · *X · frontieradvance* · [`SD-1042`](data/CASES-1001-1250.zh-CN.md#sd-1042)
 - **[▶ 先自己玩 2048，再交给 Skydive 接手](https://www.youtube.com/watch?v=fcrek1lgrFI&t=526s)** · 🟢 自述完成 · *YouTube · Avenox* · [`SD-976`](data/CASES-0751-1000.zh-CN.md#sd-976)
 - **[▶ 看街景猜地点，作者报出 23,433 分](https://www.youtube.com/watch?v=Qn7TZQn64ig&t=604s)** · 🟢 自述完成 · *YouTube · Mia 码上 AI* · [`SD-925`](data/CASES-0751-1000.zh-CN.md#sd-925)
 - **[从维基百科的 OpenAI 条目找到“哲学”](https://www.woshipm.com/evaluating/6511317.html)** · 🟢 自述完成 · *人人都是产品经理 · 卫夕（卫夕指北）* · [`SD-919`](data/CASES-0751-1000.zh-CN.md#sd-919)

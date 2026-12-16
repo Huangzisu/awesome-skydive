@@ -4,9 +4,9 @@
 
 Community examples of [OpenAI Skydive](https://openai.com/index/meet-skydive/). Browse original demos and firsthand accounts by app, task and outcome. See where people stepped in and what happened next.
 
-**[1040 cases](#topics)** · **[394 videos](VIDEOS.md)** · **[38 reads](READING.md)** · [43 failures](#blocked) · [Latest](data/CASES-1001-1250.md) · [🤖 Robotics](#robotics) · [🔎 Visual review](#find-and-check)
+**[1045 cases](#topics)** · **[398 videos](VIDEOS.md)** · **[38 reads](READING.md)** · [43 failures](#blocked) · [Latest](data/CASES-1001-1250.md) · [🤖 Robotics](#robotics) · [🔎 Visual review](#find-and-check)
 
-**[Public demos · 897](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=demo)** · **[Fieldwork · 36](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=field)** · [Evidence notes](FIELDWORK.md) · [Archive · 107](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=archive)
+**[Public demos · 902](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=demo)** · **[Fieldwork · 36](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=field)** · [Evidence notes](FIELDWORK.md) · [Archive · 107](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=archive)
 
 Demos describe operations you can try, including tests with sample data. Fieldwork requires a practitioner doing real work with a concrete outcome. Each task counts once. Incomplete evidence stays in the archive.
 
@@ -55,7 +55,7 @@ X · <code>0:37</code>
 
 Counts show cases by main goal. Open a title for the source or a case ID for the outcome.
 
-**Interaction**<br>[Live reactions 43](#live) · [Dictation and translation 21](#voice) · [Task switching 33](#multitasking) · [On-screen help 32](#guidance) · [Accessibility 10](#accessibility)
+**Interaction**<br>[Live reactions 47](#live) · [Dictation and translation 21](#voice) · [Task switching 33](#multitasking) · [On-screen help 32](#guidance) · [Accessibility 10](#accessibility)
 
 **Daily life**<br>[Travel 23](#travel) · [Shopping 22](#shopping) · [Food and dining 11](#food) · [Tickets and support 13](#services) · [Family and care 5](#care) · [Public services 6](#civic)
 
@@ -67,7 +67,7 @@ Counts show cases by main goal. Open a title for the source or a case ID for the
 
 **Tech**<br>[Development 17](#development) · [Testing and debugging 23](#testing) · [AI collaboration 28](#agents) · [Engineering and print 21](#engineering) · [Desktop and IT 55](#desktop) · [Connected devices 25](#devices) · [Robotics & Embodied AI 48](#robotics)
 
-**Games and sport**<br>[Boards and puzzles 38](#tabletop) · [Action and strategy 67](#games) · [Sports and fitness 5](#sports)
+**Games and sport**<br>[Boards and puzzles 39](#tabletop) · [Action and strategy 67](#games) · [Sports and fitness 5](#sports)
 
 <a name="work"></a>
 
@@ -253,9 +253,9 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 
 <a name="live"></a>
 
-## Live reactions · 43
+## Live reactions · 47
 
-[▶ Watch 25 videos](VIDEOS.md#watch-live) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=live) · [All categories](#topics)
+[▶ Watch 28 videos](VIDEOS.md#watch-live) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=live) · [All categories](#topics)
 
 - **[▶ Pause an origami lesson to let the learner catch up](https://x.com/annietma/status/2132561445179314680)** · 🟢 Reported done<br>OpenAI’s Annie Ma follows a red crane tutorial with white paper. At 0:17 the tutorial is paused. She says Skydive paused it several times to let her catch up. In the last frame it scores her crane 8/10, noting an uneven center. Parts play at 2×.<br>YouTube + Camera · *X · annietma* · [`SD-268`](data/CASES-0251-0500.md#sd-268) · [Annie Ma on automatic pauses](https://x.com/annietma/status/2132596864444928159)
 - **[▶ A conversation between two presenters starts a photo search](https://www.youtube.com/watch?v=j7pXJoDDG88&t=116s)** · 🟢 Reported done<br>Nil proposed editing a picture of Tofi and Tarık agreed. The presenters say that while they were still talking to each other, Skydive had already begun looking for the photo on the Mac. At 3:24 they return to what it overheard.<br>Skydive + macOS · *YouTube · Nil Arkan & Tarık Gandur* · [`SD-844`](data/CASES-0751-1000.md#sd-844)
@@ -305,8 +305,12 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 </details>
 
 <details>
-<summary><strong>Following a changing screen · 9 more</strong></summary>
+<summary><strong>Following a changing screen · 13 more</strong></summary>
 
+- **[▶ Click on green across repeated color changes](https://x.com/juberti/status/2132629321743581617)** · 🟢 Reported done · *X · juberti* · [`SD-1045`](data/CASES-1001-1250.md#sd-1045)
+- **[▶ Recall five or ten numbers flashed in one second](https://x.com/csparks1919/status/2132942884378972233)** · 🟡 Partial · *X · csparks1919* · [`SD-1044`](data/CASES-1001-1250.md#sd-1044)
+- **[▶ Wait for one of nine dots to turn green](https://x.com/csparks1919/status/2132942884378972233)** · 🟢 Reported done · *X · csparks1919* · [`SD-1043`](data/CASES-1001-1250.md#sd-1043)
+- **[▶ Track 12 moving dots on identical paths in 30 seconds](https://x.com/frontieradvance/status/2132921635447697756)** · 🟡 Partial · *X · frontieradvance* · [`SD-1041`](data/CASES-1001-1250.md#sd-1041)
 - **[Try to read handwriting from a moving pen barrel](https://www.woshipm.com/ai/6511102.html)** · 🔴 Blocked · *人人都是产品经理 · 卡尔 & yc星辰（卡尔的AI沃茨）* · [`SD-915`](data/CASES-0751-1000.md#sd-915)
 - **[Reveal the hidden Back button in a reading app](https://gall.dcinside.com/mgallery/board/view/?id=ai_utilize&no=248664)** · 🟢 Reported done · *DC Inside · 계절범죄* · [`SD-896`](data/CASES-0751-1000.md#sd-896)
 - **[▶ Compare rapid clicks, then try moving targets](https://www.youtube.com/watch?v=yNlvLy2K76o&t=165s)** · 🟢 Reported done · *YouTube · Alex Grankin* · [`SD-679`](data/CASES-0501-0750.md#sd-679)
@@ -2066,9 +2070,9 @@ X · <code>1:00</code><br>Simulation
 
 <a name="tabletop"></a>
 
-## Boards and puzzles · 38
+## Boards and puzzles · 39
 
-[▶ Watch 27 videos](VIDEOS.md#watch-tabletop) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=tabletop) · [All categories](#topics)
+[▶ Watch 28 videos](VIDEOS.md#watch-tabletop) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=tabletop) · [All categories](#topics)
 
 - **[▶ Guess as a sketch develops](https://x.com/altryne/status/2132623125582164135)** · 🟢 Reported done<br>At 0:08 the typed guess is a wine glass. Two seconds later the extra strokes suggest an hourglass, and the guess changes. By 0:12 the game accepts it.<br>Drawize · *X · altryne* · [`SD-073`](data/CASES-0001-0250.md#sd-073)
 - **[▶ Find the last difference with help from the player](https://gall.dcinside.com/mgallery/board/view/?id=ai_utilize&no=248167)** · Clip 2 · 🟡 Partial<br>In the second recording, Level 5 shows 12 of 13 and a red cross at 0:45. Level 6 stays at 14 of 15 from 1:18 to 1:24 and reaches 15 at 1:28. The author says they switched to full screen and gave hints for the last few differences. The footage does not establish who found each one.<br>Spot the Diff · Dream Style · *DC Inside · Beatz* · [`SD-455`](data/CASES-0251-0500.md#sd-455)
@@ -2096,8 +2100,9 @@ X · <code>1:00</code><br>Simulation
 </details>
 
 <details>
-<summary><strong>Puzzles and visual clues · 20 more</strong></summary>
+<summary><strong>Puzzles and visual clues · 21 more</strong></summary>
 
+- **[▶ Solve the same 3D cube using mouse drags](https://x.com/frontieradvance/status/2133215582895894634)** · 🟢 Reported done · *X · frontieradvance* · [`SD-1042`](data/CASES-1001-1250.md#sd-1042)
 - **[▶ Start a game of 2048 and hand control to Skydive](https://www.youtube.com/watch?v=fcrek1lgrFI&t=526s)** · 🟢 Reported done · *YouTube · Avenox* · [`SD-976`](data/CASES-0751-1000.md#sd-976)
 - **[▶ Guess locations from street views in WorldGuessr](https://www.youtube.com/watch?v=Qn7TZQn64ig&t=604s)** · 🟢 Reported done · *YouTube · Mia 码上 AI* · [`SD-925`](data/CASES-0751-1000.md#sd-925)
 - **[Navigate from OpenAI to philosophy on Wikipedia](https://www.woshipm.com/evaluating/6511317.html)** · 🟢 Reported done · *人人都是产品经理 · 卫夕（卫夕指北）* · [`SD-919`](data/CASES-0751-1000.md#sd-919)

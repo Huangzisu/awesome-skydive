@@ -2439,5 +2439,25 @@
     "chapters": {
       "SD-1040": 0
     }
+  },
+  "SD-1041": {
+    "seconds": 54,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132891702390321152/img/WxlmjocHvof9rY3S.jpg"
+  },
+  "SD-1042": {
+    "seconds": 144,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2133123904965357569/img/2OyUnj-kgGJ4pOJS.jpg"
+  },
+  "SD-1043": {
+    "seconds": 10,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132935439879372800/img/Z2ov-EIHybQ1B1cl.jpg",
+    "chapters": {
+      "SD-1043": 0,
+      "SD-1044": 0
+    }
+  },
+  "SD-1045": {
+    "seconds": 25,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132627313963745280/img/ywUIlVwPHhdjI0VV.jpg"
   }
 }
