@@ -27,7 +27,10 @@
         "Stampin",
         "Topaz Gigapixel",
         "ウェブポ",
-        "Pixelmator"
+        "Pixelmator",
+        "Meta Muse",
+        "ComfyUI",
+        "포토크래프트"
       ]
     ],
     "video": [
@@ -55,7 +58,9 @@
         "AITuber OnAir",
         "Frame.io",
         "VODForge",
-        "剪映"
+        "剪映",
+        "Jianying",
+        "Ecamm Live"
       ]
     ],
     "audio": [
@@ -81,7 +86,8 @@
         "REAPER",
         "Super8",
         "Virtual Piano",
-        "YouTube Music"
+        "YouTube Music",
+        "VOICEVOX"
       ]
     ],
     "work": [
@@ -195,7 +201,12 @@
         "USCardForum",
         "The Daily AI Show archive",
         "Chunkbase",
-        "X Pro"
+        "X Pro",
+        "Ctrip",
+        "Yemeksepeti",
+        "Migros",
+        "Mercado Livre",
+        "Skyscanner"
       ]
     ],
     "coding": [
@@ -230,7 +241,8 @@
         "Muse",
         "Duet",
         "freefall",
-        "Sparkle"
+        "Sparkle",
+        "Grok Build"
       ]
     ],
     "machines": [
@@ -287,7 +299,8 @@
         "Skydive Speech",
         "VoiceOver",
         "WeChat Input",
-        "EnviousWispr Local"
+        "EnviousWispr Local",
+        "Tacit"
       ]
     ],
     "desktop": [
@@ -326,7 +339,8 @@
         "Sill",
         "iPhone Duo",
         "Automator",
-        "Bluetooth keyboard"
+        "Bluetooth keyboard",
+        "1Password"
       ]
     ],
     "play": [

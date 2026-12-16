@@ -16,21 +16,21 @@ Each case with a clear industry context appears once here. Work means a task on 
 | [23 · Construction](#industry-23) | **0** | 0 / 5 |
 | [31 · Manufacturing](#industry-31) | **1** | 0 / 6 |
 | [42 · Wholesale Trade](#industry-42) | **0** | 0 / 0 |
-| [44 · Retail Trade](#industry-44) | **1** | 7 / 0 |
-| [48 · Transportation and Warehousing](#industry-48) | **0** | 6 / 0 |
-| [51 · Information](#industry-51) | **22** | 2 / 1 |
-| [52 · Finance and Insurance](#industry-52) | **0** | 0 / 6 |
-| [53 · Real Estate and Rental and Leasing](#industry-53) | **3** | 1 / 2 |
+| [44 · Retail Trade](#industry-44) | **1** | 11 / 0 |
+| [48 · Transportation and Warehousing](#industry-48) | **0** | 8 / 2 |
+| [51 · Information](#industry-51) | **36** | 3 / 1 |
+| [52 · Finance and Insurance](#industry-52) | **0** | 1 / 6 |
+| [53 · Real Estate and Rental and Leasing](#industry-53) | **3** | 2 / 2 |
 | [54 · Professional, Scientific, and Technical Services](#industry-54) | **1** | 0 / 5 |
 | [55 · Management of Companies and Enterprises](#industry-55) | **0** | 0 / 0 |
 | [56 · Administrative and Support Services](#industry-56) | **0** | 0 / 1 |
-| [61 · Educational Services](#industry-61) | **3** | 0 / 1 |
+| [61 · Educational Services](#industry-61) | **4** | 0 / 2 |
 | [62 · Health Care and Social Assistance](#industry-62) | **0** | 2 / 0 |
-| [71 · Arts, Entertainment, and Recreation](#industry-71) | **1** | 1 / 2 |
-| [72 · Accommodation and Food Services](#industry-72) | **0** | 3 / 1 |
+| [71 · Arts, Entertainment, and Recreation](#industry-71) | **1** | 2 / 2 |
+| [72 · Accommodation and Food Services](#industry-72) | **0** | 5 / 1 |
 | [81 · Other Services (Except Public Administration)](#industry-81) | **1** | 0 / 0 |
 | [93 · Government](#industry-93) | **0** | 5 / 0 |
-| **Total** | **33** | 27 / 30 |
+| **Total** | **48** | 39 / 33 |
 
 <a name="gaps"></a>
 
@@ -138,8 +138,12 @@ Wanted · [Compare a bulk order with the supplier’s packing list](https://gith
 
 - [▶ Add matching affiliate links to video drafts](https://www.youtube.com/watch?v=dRMOgEB-HiA&t=222s) · Reported done · YouTube · WhatAboutSaaS · `SD-207`
 
-**Customer or public side · 7**
+**Customer or public side · 11**
 
+- [▶ Change a repeat purchase to two units mid-order](https://www.youtube.com/watch?v=5unvoKLTTHA&t=69s) · Unclear · YouTube · Vinicius da IA Rodrigues · `SD-624`
+- [▶ Order toilet paper with a saved card](https://www.youtube.com/watch?v=iwrjSkTQ2-w&t=197s) · Reported done · YouTube · Muratcan Safyürek · `SD-621`
+- [▶ Plan breakfast around a 350-lira budget](https://www.youtube.com/watch?v=iwrjSkTQ2-w&t=412s) · Reported done · YouTube · Muratcan Safyürek · `SD-616`
+- [▶ Pick a high-protein dish, then shop for its ingredients](https://www.youtube.com/watch?v=iwrjSkTQ2-w&t=845s) · Reported done · YouTube · Muratcan Safyürek · `SD-615`
 - [Compare same-day charger options while cooking](https://x.com/viticci/status/2132796529081811197) · Reported done · X · viticci · `SD-535`
 - [▶ Change how to pay and remove both packs of cookies mid-order](https://www.youtube.com/watch?v=ufDPeZyYPAo&t=1049s) · Reported done · YouTube · Ishan Sharma · `SD-381`
 - [Find a replacement filter for a just-purchased purifier](https://x.com/xengt/status/2132853400631181766) · Reported done · X · xengt · `SD-369`
@@ -156,14 +160,21 @@ Wanted · [Reconcile a return with a store’s inventory](https://github.com/Wan
 
 ## 48 · Transportation and Warehousing
 
-**Customer or public side · 6**
+**Customer or public side · 8**
 
+- [▶ Ask by voice for an afternoon flight and a short Istanbul layover](https://www.youtube.com/watch?v=jB8fcxVpEc0) · Reported done · YouTube · AI Tool Drop · `SD-631`
+- [Can six people visit Okinawa for ¥300,000?](https://ktlog.net/posts/chatgpt-skydive-guide) · Reported done · Blog · KEITO（三浦圭人） · `SD-576`
 - [▶ Compare two airlines on the same one-way route](https://www.youtube.com/watch?v=h9cjkIrU-CA) · Reported done · YouTube · JM · `SD-434`
 - [Book a work trip with a handoff for verification](https://x.com/yusukeohtaki/status/2132853398462681137) · Reported done · X · yusukeohtaki · `SD-428`
 - [▶ Start with a wallpaper and correct the destination airport](https://www.youtube.com/watch?v=ufDPeZyYPAo&t=1704s) · Partial · YouTube · Ishan Sharma · `SD-384`
 - [▶ Check the departure point for a train to Mysuru](https://x.com/arsh_goyal/status/2132847106742460514) · Partial · X · arsh\_goyal · `SD-320`
 - [▶ Try booking a train from Madrid to Seville](https://x.com/DotCSV/status/2132616647961985437) · Blocked · X · DotCSV · `SD-269`
 - [Find flights for a complicated itinerary](https://www.reddit.com/r/ChatGPT/comments/1yl10bz/im_pretty_blown_away_by_skydive_in_chatgpt/) · Reported done · Reddit · Dacadey · post · `SD-107`
+
+**Practice or simulation · 2**
+
+- [▶ Look up Shinkansen times for a mock Osaka trip](https://www.youtube.com/watch?v=tV4o_U_132I&t=547s) · Reported done · YouTube · fussa AI ch · `SD-632`
+- [▶ Go from a year-end list to a flight search without speaking aloud](https://x.com/TacitAI/status/2132642356461756795) · Partial · X · TacitAI · `SD-629`
 
 Wanted · [Reschedule a delivery after a route change](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+48+%C2%B7+Transportation+and+Warehousing)
 
@@ -173,8 +184,22 @@ Wanted · [Reschedule a delivery after a route change](https://github.com/Wanli-
 
 ## 51 · Information
 
-**Work or provider side · 22**
+**Work or provider side · 36**
 
+- [▶ Cue a new camera position, background and logo](https://www.youtube.com/watch?v=bdaJIZwkqR8&t=478s) · Partial · YouTube · Shanee Moret · `SD-636`
+- [▶ Inspect a rough cut after exporting it](https://www.youtube.com/watch?v=NATGVf0tPcI&t=110s) · Reported done · YouTube · Orbix · `SD-626`
+- [▶ Look up an answer for a YouTube comment](https://www.youtube.com/watch?v=iwrjSkTQ2-w&t=72s) · Reported done · YouTube · Muratcan Safyürek · `SD-623`
+- [▶ Stop a new banner from replacing the current one](https://www.youtube.com/watch?v=iwrjSkTQ2-w&t=463s) · Partial · YouTube · Muratcan Safyürek · `SD-617`
+- [▶ Keep adjusting a cover font by voice](https://www.youtube.com/watch?v=YLgachxBf2Q&t=129s) · Partial · YouTube · 晓辉博士 · `SD-613`
+- [Trim the screen recording of a Skydive test](https://de.linkedin.com/posts/marie-astrid-langer-91032352_manchmal-testet-man-als-tech-korrespondentin-activity-7538444330391302144-G9lp) · Reported done · LinkedIn · Marie-Astrid Langer · `SD-608`
+- [▶ Update a livestream thumbnail during a game](https://www.youtube.com/watch?v=xPQhHj4Gprw&t=244s) · Reported done · YouTube · Max Blade · `SD-606`
+- [▶ Chart trends in popular AI videos and tabulate the results](https://www.youtube.com/watch?v=uEAsMPyqwBk&t=1023s) · Reported done · YouTube · 社長のAI実践チャンネル -眼から鱗 長島- · `SD-604`
+- [Ask a team of agents for video titles and descriptions](https://note.com/joyous_otter67/n/n701a86f29a9f) · Reported done · note · クイナ · `SD-596`
+- [▶ Replace a VLOOKUP tutorial’s lead image by voice](https://www.youtube.com/watch?v=J4BQbeN6U7k) · Reported done · YouTube · 천추의 IT 이야기 · `SD-587`
+- [▶ Make a short film after one spoken start signal](https://www.youtube.com/watch?v=MO4bKTw0JUo&t=74s) · Reported done · YouTube · チャピコのゼロからはじめるAI倶楽部 · `SD-582`
+- [Restore Ripple Delete after a Premiere Pro update](https://ktlog.net/posts/chatgpt-skydive-guide) · Reported done · Blog · KEITO（三浦圭人） · `SD-580`
+- [Set one crop by voice and apply it to 12 more images](https://ktlog.net/posts/chatgpt-skydive-guide) · Reported done · Blog · KEITO（三浦圭人） · `SD-574`
+- [Cut a dance clip made in Muse](https://note.com/kinu885/n/n6d2d2c62f433) · Reported done · note · Kinu｜AIイラストとAI副業 · `SD-571`
 - [▶ Cut pauses from an eight-minute talking-head clip](https://www.youtube.com/watch?v=8V-f9Eka0rM&t=1177s) · Partial · YouTube · Alex Finn · `SD-540`
 - [Look up episode 500 on air](https://podcasts.apple.com/us/podcast/openai-skydive-takes-over-your-mac/id1707077660?i=1000807717971) · Reported done · Apple Podcasts · Gareth Hood · The Daily AI Show · `SD-521`
 - [▶ Write the sign-off while the camera is rolling](https://www.youtube.com/watch?v=MBM7soMfkBs&t=1502s) · Reported done · YouTube · AI with Amit · `SD-520`
@@ -198,8 +223,9 @@ Wanted · [Reschedule a delivery after a route change](https://github.com/Wanli-
 - [▶ One verified file. Why does Export show zero?](https://x.com/coopernusbaum/status/2132695508145590569) · Partial · X · coopernusbaum · `SD-054`
 - [▶ Use recent views to pick the next topic](https://x.com/Ishansharma7390/status/2132717594612474016) · Unclear · X · Ishansharma7390 · `SD-051`
 
-**Customer or public side · 2**
+**Customer or public side · 3**
 
+- [Email GitHub about regaining access](https://x.com/xiaohuiyuan/status/2132689288680845613) · Partial · X · xiaohuiyuan · `SD-633`
 - [Claim a Gemini API credit offer spotted on X](https://x.com/shupeiman/status/2133039648956154236) · Reported done · X · shupeiman · `SD-500`
 - [Migrate a show and end the old subscription](https://x.com/MSFMorahan/status/2132712850993131785) · Reported done · X · MSFMorahan · `SD-070`
 
@@ -214,6 +240,10 @@ Wanted · [Check a correction in a publication’s CMS](https://github.com/Wanli
 <a name="industry-52"></a>
 
 ## 52 · Finance and Insurance
+
+**Customer or public side · 1**
+
+- [Recover from a mistyped bank address and compare three yen rates](https://www.techrabbit.biz/50922/) · Reported done · Blog · Eason · 科技兔 · `SD-585`
 
 **Practice or simulation · 6**
 
@@ -238,8 +268,9 @@ Wanted · [Register a claim and flag missing documents](https://github.com/Wanli
 - [▶ Rank nearby agencies and mark the map](https://www.youtube.com/watch?v=y3-hv8zXMJg&t=491s) · Reported done · YouTube · 不動産会社のためのAI活用TV · `SD-242`
 - [▶ Filter three days of new listings in Hakata](https://www.youtube.com/watch?v=y3-hv8zXMJg&t=331s) · Partial · YouTube · 不動産会社のためのAI活用TV · `SD-241`
 
-**Customer or public side · 1**
+**Customer or public side · 2**
 
+- [▶ Find a home for sale near the sea in İzmir](https://www.youtube.com/watch?v=iwrjSkTQ2-w&t=731s) · Reported done · YouTube · Muratcan Safyürek · `SD-620`
 - [▶ Compare a rental quote with the checkout total](https://www.youtube.com/watch?v=MBM7soMfkBs&t=1251s) · Reported done · YouTube · AI with Amit · `SD-314`
 
 **Practice or simulation · 2**
@@ -297,14 +328,16 @@ Wanted · [Resolve a support ticket and log the outcome](https://github.com/Wanl
 
 ## 61 · Educational Services
 
-**Work or provider side · 3**
+**Work or provider side · 4**
 
+- [Turn a seminar into course materials](https://note.com/kousuke_nishino/n/n2535541400fe) · Partial · note · 西埜巧祐 · `SD-595`
 - [▶ Rewrite a seven-day course while a game builds](https://www.youtube.com/watch?v=eDxivJuAP6k&t=723s) · Reported done · YouTube · Nate Herk · `SD-523`
 - [▶ Adapt a school commute lesson for three age groups](https://x.com/lnest_p/status/2132653494448631857) · Reported done · X · lnest\_p · `SD-412`
 - [Check a course archive before sending it](https://note.com/samurai_worker/n/n3826b1752ac3) · Reported done · note · 森本 洋平 · `SD-121`
 
-**Practice or simulation · 1**
+**Practice or simulation · 2**
 
+- [Fill only the first slide of a venue proposal](https://note.com/lucky_fox8724/n/ncc26478345a3) · Reported done · note · GenLab所長 · `SD-614`
 - [▶ Build a page where a student can explore a tree](https://x.com/arsh_goyal/status/2132847106742460514) · Reported done · X · arsh\_goyal · `SD-318`
 
 Wanted · [Adapt a lesson and review a student’s revision](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+61+%C2%B7+Educational+Services)
@@ -332,8 +365,9 @@ Wanted · [Reschedule a clinic appointment from the staff side](https://github.c
 
 - [▶ Share a DJ set with Skydive](https://x.com/_julianschiavo/status/2132605618137727013) · Reported done · X · \_julianschiavo · `SD-127`
 
-**Customer or public side · 1**
+**Customer or public side · 2**
 
+- [▶ Ask for show tickets for a family trip](https://www.youtube.com/watch?v=YLgachxBf2Q&t=20s) · Unclear · YouTube · 晓辉博士 · `SD-612`
 - [Navigate an opera house seating plan](https://x.com/FlorianGallwitz/status/2132606146938913227) · Reported done · X · FlorianGallwitz · `SD-291`
 
 **Practice or simulation · 2**
@@ -349,8 +383,10 @@ Wanted · [Reassign seats from the venue’s box office](https://github.com/Wanl
 
 ## 72 · Accommodation and Food Services
 
-**Customer or public side · 3**
+**Customer or public side · 5**
 
+- [▶ Check neighborhoods before picking a San Francisco hotel](https://www.youtube.com/watch?v=YLgachxBf2Q&t=361s) · Partial · YouTube · 晓辉博士 · `SD-611`
+- [▶ Build an illustrated family itinerary for Okinawa](https://www.youtube.com/watch?v=kZaRPOocdck&t=1775s) · Reported done · YouTube · neco.🐈‍⬛　焚き火をみながらAIの話 · `SD-588`
 - [Compare reviews and order ramen](https://x.com/timmakalinao/status/2132631295104565295) · Reported done · X · timmakalinao · `SD-431`
 - [▶ Find a meal under ₹300 and check the total](https://x.com/arsh_goyal/status/2132847106742460514) · Reported done · X · arsh\_goyal · `SD-323`
 - [Report a wrong food order to a human support agent](https://www.reddit.com/r/OpenAI/comments/1yl6idp/comment/19u5mn5o59on5/) · Reported done · Reddit · britjumper · `SD-287`

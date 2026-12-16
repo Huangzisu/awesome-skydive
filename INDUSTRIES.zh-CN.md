@@ -16,21 +16,21 @@
 | [23 · 建筑施工](#industry-23) | **0** | 0 / 5 |
 | [31 · 制造业](#industry-31) | **1** | 0 / 6 |
 | [42 · 批发](#industry-42) | **0** | 0 / 0 |
-| [44 · 零售](#industry-44) | **1** | 7 / 0 |
-| [48 · 运输与仓储](#industry-48) | **0** | 6 / 0 |
-| [51 · 信息与传媒](#industry-51) | **22** | 2 / 1 |
-| [52 · 金融与保险](#industry-52) | **0** | 0 / 6 |
-| [53 · 房地产与租赁](#industry-53) | **3** | 1 / 2 |
+| [44 · 零售](#industry-44) | **1** | 11 / 0 |
+| [48 · 运输与仓储](#industry-48) | **0** | 8 / 2 |
+| [51 · 信息与传媒](#industry-51) | **36** | 3 / 1 |
+| [52 · 金融与保险](#industry-52) | **0** | 1 / 6 |
+| [53 · 房地产与租赁](#industry-53) | **3** | 2 / 2 |
 | [54 · 专业、科学与技术服务](#industry-54) | **1** | 0 / 5 |
 | [55 · 公司与企业管理](#industry-55) | **0** | 0 / 0 |
 | [56 · 行政与支持服务](#industry-56) | **0** | 0 / 1 |
-| [61 · 教育服务](#industry-61) | **3** | 0 / 1 |
+| [61 · 教育服务](#industry-61) | **4** | 0 / 2 |
 | [62 · 医疗与社会援助](#industry-62) | **0** | 2 / 0 |
-| [71 · 艺术、娱乐与休闲](#industry-71) | **1** | 1 / 2 |
-| [72 · 住宿与餐饮](#industry-72) | **0** | 3 / 1 |
+| [71 · 艺术、娱乐与休闲](#industry-71) | **1** | 2 / 2 |
+| [72 · 住宿与餐饮](#industry-72) | **0** | 5 / 1 |
 | [81 · 其他服务（公共管理除外）](#industry-81) | **1** | 0 / 0 |
 | [93 · 政府](#industry-93) | **0** | 5 / 0 |
-| **合计** | **33** | 27 / 30 |
+| **合计** | **48** | 39 / 33 |
 
 <a name="gaps"></a>
 
@@ -138,8 +138,12 @@
 
 - [▶ 给视频草稿补上对应带货链接](https://www.youtube.com/watch?v=dRMOgEB-HiA&t=222s) · 自述完成 · YouTube · WhatAboutSaaS · `SD-207`
 
-**用户侧 · 7**
+**用户侧 · 11**
 
+- [▶ 复购木糖醇时改口要两件](https://www.youtube.com/watch?v=5unvoKLTTHA&t=69s) · 结果未明 · YouTube · Vinicius da IA Rodrigues · `SD-624`
+- [▶ 用 Amazon 里已保存的卡订购卫生纸](https://www.youtube.com/watch?v=iwrjSkTQ2-w&t=197s) · 自述完成 · YouTube · Muratcan Safyürek · `SD-621`
+- [▶ 用 350 里拉预算列一份早餐采购单](https://www.youtube.com/watch?v=iwrjSkTQ2-w&t=412s) · 自述完成 · YouTube · Muratcan Safyürek · `SD-616`
+- [▶ 在外卖平台选好高蛋白菜肴，再去超市凑食材](https://www.youtube.com/watch?v=iwrjSkTQ2-w&t=845s) · 自述完成 · YouTube · Muratcan Safyürek · `SD-615`
 - [在厨房腾不开手，口述找当天能送到的充电器](https://x.com/viticci/status/2132796529081811197) · 自述完成 · X · viticci · `SD-535`
 - [▶ 临近下单改成货到付款，再把两包饼干都删掉](https://www.youtube.com/watch?v=ufDPeZyYPAo&t=1049s) · 自述完成 · YouTube · Ishan Sharma · `SD-381`
 - [根据刚买的空气净化器，找配套加湿滤芯](https://x.com/xengt/status/2132853400631181766) · 自述完成 · X · xengt · `SD-369`
@@ -156,14 +160,21 @@
 
 ## 48 · 运输与仓储
 
-**用户侧 · 6**
+**用户侧 · 8**
 
+- [▶ 查去曼谷的机票，临时加上下午起飞和伊斯坦布尔短转机](https://www.youtube.com/watch?v=jB8fcxVpEc0) · 自述完成 · YouTube · AI Tool Drop · `SD-631`
+- [六口人去冲绳，30 万日元够吗？](https://ktlog.net/posts/chatgpt-skydive-guide) · 自述完成 · Blog · KEITO（三浦圭人） · `SD-576`
 - [▶ 同一天从仁川到成田，大韩航空和济州航空差多少？](https://www.youtube.com/watch?v=h9cjkIrU-CA) · 自述完成 · YouTube · JM · `SD-434`
 - [给一次出差订交通、住宿和租车，验证码由本人填](https://x.com/yusukeohtaki/status/2132853398462681137) · 自述完成 · X · yusukeohtaki · `SD-428`
 - [▶ 从壁纸认城市，再把航班目的地从奥克兰纠正到旧金山](https://www.youtube.com/watch?v=ufDPeZyYPAo&t=1704s) · 部分完成 · YouTube · Ishan Sharma · `SD-384`
 - [▶ 查去迈索尔的火车，出发地是车站还是机场？](https://x.com/arsh_goyal/status/2132847106742460514) · 部分完成 · X · arsh\_goyal · `SD-320`
 - [▶ 从马德里订火车去塞维利亚](https://x.com/DotCSV/status/2132616647961985437) · 遇阻 · X · DotCSV · `SD-269`
 - [检索复杂航线的机票](https://www.reddit.com/r/ChatGPT/comments/1yl10bz/im_pretty_blown_away_by_skydive_in_chatgpt/) · 自述完成 · Reddit · Dacadey · post · `SD-107`
+
+**练习与模拟 · 2**
+
+- [▶ 用虚构的大阪出差安排查新干线时刻](https://www.youtube.com/watch?v=tV4o_U_132I&t=547s) · 自述完成 · YouTube · fussa AI ch · `SD-632`
+- [▶ 用无声输入列完年末清单，再开始订机票](https://x.com/TacitAI/status/2132642356461756795) · 部分完成 · X · TacitAI · `SD-629`
 
 征集 · [路线变化后重新安排配送](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+48+%C2%B7+%E8%BF%90%E8%BE%93%E4%B8%8E%E4%BB%93%E5%82%A8)
 
@@ -173,8 +184,22 @@
 
 ## 51 · 信息与传媒
 
-**从业侧 · 22**
+**从业侧 · 36**
 
+- [▶ 口头调度画中画、背景和台标](https://www.youtube.com/watch?v=bdaJIZwkqR8&t=478s) · 部分完成 · YouTube · Shanee Moret · `SD-636`
+- [▶ 录屏剪成初版，导出回看才发现遗漏](https://www.youtube.com/watch?v=NATGVf0tPcI&t=110s) · 自述完成 · YouTube · Orbix · `SD-626`
+- [▶ 先查资料，再写 YouTube 评论回复](https://www.youtube.com/watch?v=iwrjSkTQ2-w&t=72s) · 自述完成 · YouTube · Muratcan Safyürek · `SD-623`
+- [▶ 设计好频道头图，准备替换时被作者叫停](https://www.youtube.com/watch?v=iwrjSkTQ2-w&t=463s) · 部分完成 · YouTube · Muratcan Safyürek · `SD-617`
+- [▶ 在剪映里反复口述修改封面字号](https://www.youtube.com/watch?v=YLgachxBf2Q&t=129s) · 部分完成 · YouTube · 晓辉博士 · `SD-613`
+- [让 Skydive 剪短自己的天气查询演示](https://de.linkedin.com/posts/marie-astrid-langer-91032352_manchmal-testet-man-als-tech-korrespondentin-activity-7538444330391302144-G9lp) · 自述完成 · LinkedIn · Marie-Astrid Langer · `SD-608`
+- [▶ 玩割草游戏时更换正在直播的封面](https://www.youtube.com/watch?v=xPQhHj4Gprw&t=244s) · 自述完成 · YouTube · Max Blade · `SD-606`
+- [▶ 分析热门 AI 视频的共同点，再整理成表](https://www.youtube.com/watch?v=uEAsMPyqwBk&t=1023s) · 自述完成 · YouTube · 社長のAI実践チャンネル -眼から鱗 長島- · `SD-604`
+- [把口头想法转给 OrcaBot 的团队，拟视频标题和简介](https://note.com/joyous_otter67/n/n701a86f29a9f) · 自述完成 · note · クイナ · `SD-596`
+- [▶ 给 VLOOKUP 教程换首图，滚动方式也临时改了](https://www.youtube.com/watch?v=J4BQbeN6U7k) · 自述完成 · YouTube · 천추의 IT 이야기 · `SD-587`
+- [▶ 先备好工具和流程，再用一句话启动短片制作](https://www.youtube.com/watch?v=MO4bKTw0JUo&t=74s) · 自述完成 · YouTube · チャピコのゼロからはじめるAI倶楽部 · `SD-582`
+- [找回 Premiere Pro 更新后丢失的波纹删除快捷键](https://ktlog.net/posts/chatgpt-skydive-guide) · 自述完成 · Blog · KEITO（三浦圭人） · `SD-580`
+- [第一张裁框往下挪一点，余下 12 张照着裁](https://ktlog.net/posts/chatgpt-skydive-guide) · 自述完成 · Blog · KEITO（三浦圭人） · `SD-574`
+- [把 Muse 生成的舞蹈素材放进 Filmora 剪辑](https://note.com/kinu885/n/n6d2d2c62f433) · 自述完成 · note · Kinu｜AIイラストとAI副業 · `SD-571`
 - [▶ 删掉口播停顿，八分钟素材剪到五分钟](https://www.youtube.com/watch?v=8V-f9Eka0rM&t=1177s) · 部分完成 · YouTube · Alex Finn · `SD-540`
 - [录到第 877 期，现场让助手找出第 500 期](https://podcasts.apple.com/us/podcast/openai-skydive-takes-over-your-mac/id1707077660?i=1000807717971) · 自述完成 · Apple Podcasts · Gareth Hood · The Daily AI Show · `SD-521`
 - [▶ 还在录节目，现场请助手写结束语](https://www.youtube.com/watch?v=MBM7soMfkBs&t=1502s) · 自述完成 · YouTube · AI with Amit · `SD-520`
@@ -198,8 +223,9 @@
 - [▶ 文件已验证 1 个，导出按钮怎么显示 0？](https://x.com/coopernusbaum/status/2132695508145590569) · 部分完成 · X · coopernusbaum · `SD-054`
 - [▶ 复盘频道播放量推荐选题](https://x.com/Ishansharma7390/status/2132717594612474016) · 结果未明 · X · Ishansharma7390 · `SD-051`
 
-**用户侧 · 2**
+**用户侧 · 3**
 
+- [给 GitHub 写求助邮件，尝试找回账号](https://x.com/xiaohuiyuan/status/2132689288680845613) · 部分完成 · X · xiaohuiyuan · `SD-633`
 - [把在 X 上看到的 Gemini API 优惠领到账户里](https://x.com/shupeiman/status/2133039648956154236) · 自述完成 · X · shupeiman · `SD-500`
 - [迁移节目并终止旧订阅](https://x.com/MSFMorahan/status/2132712850993131785) · 自述完成 · X · MSFMorahan · `SD-070`
 
@@ -214,6 +240,10 @@
 <a name="industry-52"></a>
 
 ## 52 · 金融与保险
+
+**用户侧 · 1**
+
+- [输错银行网址后自行纠正，核对三家日元现钞卖出价](https://www.techrabbit.biz/50922/) · 自述完成 · Blog · Eason · 科技兔 · `SD-585`
 
 **练习与模拟 · 6**
 
@@ -238,8 +268,9 @@
 - [▶ 按评论数排出八家中介，再在地图上圈位置](https://www.youtube.com/watch?v=y3-hv8zXMJg&t=491s) · 自述完成 · YouTube · 不動産会社のためのAI活用TV · `SD-242`
 - [▶ 筛出博多区近三天新上的二手公寓](https://www.youtube.com/watch?v=y3-hv8zXMJg&t=331s) · 部分完成 · YouTube · 不動産会社のためのAI活用TV · `SD-241`
 
-**用户侧 · 1**
+**用户侧 · 2**
 
+- [▶ 在伊兹密尔找离海边约 300 米的在售房源](https://www.youtube.com/watch?v=iwrjSkTQ2-w&t=731s) · 自述完成 · YouTube · Muratcan Safyürek · `SD-620`
 - [▶ 租车比价时查到结算页的含税总价](https://www.youtube.com/watch?v=MBM7soMfkBs&t=1251s) · 自述完成 · YouTube · AI with Amit · `SD-314`
 
 **练习与模拟 · 2**
@@ -297,14 +328,16 @@
 
 ## 61 · 教育服务
 
-**从业侧 · 3**
+**从业侧 · 4**
 
+- [把研讨会内容做成课堂讲义，却找不到保存位置](https://note.com/kousuke_nishino/n/n2535541400fe) · 部分完成 · note · 西埜巧祐 · `SD-595`
 - [▶ 游戏还在开发，临时给七天课程加一条要求](https://www.youtube.com/watch?v=eDxivJuAP6k&t=723s) · 自述完成 · YouTube · Nate Herk · `SD-523`
 - [▶ 把同一个通学主题做成低、中、高年级三版教材](https://x.com/lnest_p/status/2132653494448631857) · 自述完成 · X · lnest\_p · `SD-412`
 - [核对教材压缩包，校订姓名后发送](https://note.com/samurai_worker/n/n3826b1752ac3) · 自述完成 · note · 森本 洋平 · `SD-121`
 
-**练习与模拟 · 1**
+**练习与模拟 · 2**
 
+- [会议室提案只让助手填第一页](https://note.com/lucky_fox8724/n/ncc26478345a3) · 自述完成 · note · GenLab所長 · `SD-614`
 - [▶ 口述一个算法学习页，打开树结构演示再改颜色](https://x.com/arsh_goyal/status/2132847106742460514) · 自述完成 · X · arsh\_goyal · `SD-318`
 
 征集 · [分层备课并批阅学生订正](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+61+%C2%B7+%E6%95%99%E8%82%B2%E6%9C%8D%E5%8A%A1)
@@ -332,8 +365,9 @@
 
 - [▶ 和 Skydive 一起打碟](https://x.com/_julianschiavo/status/2132605618137727013) · 自述完成 · X · \_julianschiavo · `SD-127`
 
-**用户侧 · 1**
+**用户侧 · 2**
 
+- [▶ 带孩子看演出，边选票边说清需求](https://www.youtube.com/watch?v=YLgachxBf2Q&t=20s) · 结果未明 · YouTube · 晓辉博士 · `SD-612`
 - [在纽伦堡歌剧院网站操作座位图](https://x.com/FlorianGallwitz/status/2132606146938913227) · 自述完成 · X · FlorianGallwitz · `SD-291`
 
 **练习与模拟 · 2**
@@ -349,8 +383,10 @@
 
 ## 72 · 住宿与餐饮
 
-**用户侧 · 3**
+**用户侧 · 5**
 
+- [▶ 挑旧金山酒店前，先看街区情况](https://www.youtube.com/watch?v=YLgachxBf2Q&t=361s) · 部分完成 · YouTube · 晓辉博士 · `SD-611`
+- [▶ 带孩子去冲绳，把亲子活动排成图文行程](https://www.youtube.com/watch?v=kZaRPOocdck&t=1775s) · 自述完成 · YouTube · neco.🐈‍⬛　焚き火をみながらAIの話 · `SD-588`
 - [比完几家拉面店的评价，再去 DoorDash 下单](https://x.com/timmakalinao/status/2132631295104565295) · 自述完成 · X · timmakalinao · `SD-431`
 - [▶ 在 Swiggy 找 300 卢比以内的一餐，核到付款页](https://x.com/arsh_goyal/status/2132847106742460514) · 自述完成 · X · arsh\_goyal · `SD-323`
 - [外卖送错了，让助手接着和人工客服沟通](https://www.reddit.com/r/OpenAI/comments/1yl6idp/comment/19u5mn5o59on5/) · 自述完成 · Reddit · britjumper · `SD-287`
