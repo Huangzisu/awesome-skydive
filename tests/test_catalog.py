@@ -115,6 +115,8 @@ class CatalogTests(unittest.TestCase):
         apps = render.grouped_apps(self.rows)
         for suffix in (".md", ".zh-CN.md"):
             directory, videos = (self.pages[name + suffix] for name in ("APPS", "VIDEOS"))
+            for category in render.TOPICS:
+                self.assertIn(f"(README{suffix}#{category})", directory)
             self.assertEqual(set(re.findall(r"`(SD-\d+)`", directory)), set(self.rows))
             self.assertEqual(Counter(re.findall(r"`(SD-\d+)`", directory)),
                              Counter(c for entries in apps.values() for c in entries))
@@ -125,6 +127,16 @@ class CatalogTests(unittest.TestCase):
                 if self.rows[code]["category"] == "robotics":
                     url = render.video_url(key, self.rows, self.media)
                     self.assertIn(render.watch(url, self.media[key].get("chapters", {}).get(code, 0)), robots)
+
+    def test_unlisted_interface_still_appears_in_the_app_index(self):
+        rows = self.rows.copy()
+        item = dict(rows["SD-001"])
+        item["apps"] += " + Unlisted test interface"
+        rows["SD-001"] = item
+        text = render.app_index(rows, self.media, False, [])
+        self.assertEqual(text.count('<a name="other"></a>'), 1)
+        self.assertIn("**Unlisted test interface**", text)
+        self.assertIn("Other interfaces and tools", text)
 
     def test_notes_visible_at_stable_case_ids(self):
         for cn in [False, True]:

@@ -720,6 +720,7 @@ def source_link(code, records, url, cn):
 def app_index(records, videos, cn, reading):
     n = int(cn)
     lang = "zh" if cn else "en"
+    readme = "README.zh-CN.md" if cn else "README.md"
     apps = grouped_apps(records)
     unique = {code for codes in apps.values() for code in codes}
     sections = dict(APP_SECTIONS)
@@ -747,19 +748,24 @@ def app_index(records, videos, cn, reading):
             cue = clip_label(media, cn) or (length(t) if t else "")
             tag = "▶ " + (cue + " " if cue else "")
         status = r["status"]
+        cat = r["category"]
         return (f"[{tag}{r[lang]['title']}]({link}){extra}<br>"
-                f"{MEDIUM[status]} {OUTCOMES[status][n]} · {author} · {note_link(code, cn)}")
+                f"{MEDIUM[status]} {OUTCOMES[status][n]} · [{TOPICS[cat][n]}]({readme}#{cat})"
+                f" · {author} · {note_link(code, cn)}")
 
     out = [
         '<a name="directory"></a>', "",
         p("# Skydive by app", "# 按应用找 Skydive 案例"), "",
         p("[← All cases](README.md) · [By task](README.md#topics) · [Videos](VIDEOS.md) · [简体中文](APPS.zh-CN.md)",
           "[← 全部案例](README.zh-CN.md) · [按场景](README.zh-CN.md#topics) · [视频](VIDEOS.zh-CN.md) · [English](APPS.md)"), "",
-        p(f"**{len(apps)} apps and interfaces · {len(unique)} distinct tasks**",
-          f"**{len(apps)} 个应用与界面 · {len(unique)} 项不同任务**"), "",
+        p(f"**{len(apps)} app and interface labels · {len(unique)} distinct tasks**",
+          f"**{len(apps)} 个应用与界面标签 · {len(unique)} 项不同任务**"), "",
         p("Use ⌘F or Ctrl+F. The same task can appear under several tools. Follow ▶ to watch or the case ID to read the outcome. Generic labels such as “Browser” identify interfaces when the specific app is unknown.",
           "用 ⌘F 或 Ctrl+F 搜索。跨应用任务沿用同一编号。▶ 打开原片或带录屏的原文，点编号看结果。软件名未公开时保留 Browser 等通用界面名。"), "",
     ]
+    # Keep links to the former catch-all section useful once all labels have a home.
+    if not others:
+        out.insert(0, '<a name="other"></a>')
     for key, section in sections.items():
         names = section[2]
         sample = sorted(names, key=lambda name: -len(apps[name]))[:3]
