@@ -4,7 +4,7 @@
 
 Community examples of [OpenAI Skydive](https://openai.com/index/meet-skydive/). Browse original demos and firsthand accounts by app, task and outcome. See where people stepped in and what happened next.
 
-**[881 cases](#topics)** · **[342 videos](VIDEOS.md)** · **[38 reads](READING.md)** · [37 failures](#blocked) · [Latest](data/CASES-0751-1000.md) · [🤖 Robotics](#robotics) · [🔎 Visual review](#find-and-check)
+**[882 cases](#topics)** · **[342 videos](VIDEOS.md)** · **[38 reads](READING.md)** · [37 failures](#blocked) · [Latest](data/CASES-0751-1000.md) · [🤖 Robotics](#robotics) · [🔎 Visual review](#find-and-check)
 
 <table>
 <tr>
@@ -61,7 +61,7 @@ Counts show cases by main goal. Open a title for the source or a case ID for the
 
 **Creative work**<br>[Drawing and design 64](#design) · [Photo editing 16](#photo) · [3D and animation 20](#modeling) · [Video production 57](#media) · [Music and audio 22](#music) · [Streaming and podcasts 11](#streaming)
 
-**Tech**<br>[Development 14](#development) · [Testing and debugging 19](#testing) · [AI collaboration 20](#agents) · [Engineering and print 17](#engineering) · [Desktop and IT 40](#desktop) · [Connected devices 24](#devices) · [Robotics & Embodied AI 48](#robotics)
+**Tech**<br>[Development 14](#development) · [Testing and debugging 19](#testing) · [AI collaboration 20](#agents) · [Engineering and print 17](#engineering) · [Desktop and IT 41](#desktop) · [Connected devices 24](#devices) · [Robotics & Embodied AI 48](#robotics)
 
 **Games and sport**<br>[Boards and puzzles 33](#tabletop) · [Action and strategy 63](#games) · [Sports 4](#sports)
 
@@ -1641,7 +1641,7 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 
 <a name="desktop"></a>
 
-## Desktop and IT · 40
+## Desktop and IT · 41
 
 [▶ Watch 9 videos](VIDEOS.md#watch-desktop) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=desktop) · [All categories](#topics)
 
@@ -1668,8 +1668,9 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 </details>
 
 <details>
-<summary><strong>Files and folders · 6 more</strong></summary>
+<summary><strong>Files and folders · 7 more</strong></summary>
 
+- **[Sort company documents on a 4 TB external drive](https://x.com/Maticated/status/2133032063653875719)** · 🟡 Partial · *X · Maticated* · [`SD-882`](data/CASES-0751-1000.md#sd-882)
 - **[▶ Look for inactive T3 Code projects to archive in bulk](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=862s)** · ⚪ Unclear · *YouTube · Theo - t3․gg* · [`SD-828`](data/CASES-0751-1000.md#sd-828)
 - **[Let the assistant name a folder for loose desktop files](https://www.techradar.com/ai-platforms-assistants/chatgpt/i-gave-chatgpt-skydive-control-of-my-mac-and-used-photoshop-without-touching-my-keyboard-it-was-as-wild-as-it-sounds)** · 🟢 Reported done · *TechRadar · Lance Ulanoff* · [`SD-706`](data/CASES-0501-0750.md#sd-706)
 - **[Try to compress thousands of cloud files](https://x.com/_simonsmith/status/2132640095610053048)** · 🟡 Partial · *X · \_simonsmith* · [`SD-357`](data/CASES-0251-0500.md#sd-357)

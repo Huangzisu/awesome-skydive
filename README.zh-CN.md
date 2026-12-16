@@ -4,7 +4,7 @@
 
 [OpenAI Skydive](https://openai.com/index/meet-skydive/) 社区案例库。按应用、场景和结果筛选原片与一手记录，看大家尝试了什么、何时接手、最后做到了哪一步。
 
-**[案例 881](#topics)** · **[视频 342](VIDEOS.zh-CN.md)** · **[文章 38](READING.zh-CN.md)** · [遇阻 37](#blocked) · [最新收录](data/CASES-0751-1000.zh-CN.md) · [🤖 具身](#robotics) · [🔎 查图与审查](#find-and-check)
+**[案例 882](#topics)** · **[视频 342](VIDEOS.zh-CN.md)** · **[文章 38](READING.zh-CN.md)** · [遇阻 37](#blocked) · [最新收录](data/CASES-0751-1000.zh-CN.md) · [🤖 具身](#robotics) · [🔎 查图与审查](#find-and-check)
 
 <table>
 <tr>
@@ -61,7 +61,7 @@ X · <code>0:37</code>
 
 **内容创作**<br>[绘图与设计 64](#design) · [照片处理 16](#photo) · [三维与动画 20](#modeling) · [视频制作 57](#media) · [音乐与音频 22](#music) · [直播与播客 11](#streaming)
 
-**技术与设备**<br>[软件开发 14](#development) · [测试与排错 19](#testing) · [多助手协作 20](#agents) · [工程设计与印前 17](#engineering) · [桌面与运维 40](#desktop) · [跨设备与智能家居 24](#devices) · [机器人与具身智能 48](#robotics)
+**技术与设备**<br>[软件开发 14](#development) · [测试与排错 19](#testing) · [多助手协作 20](#agents) · [工程设计与印前 17](#engineering) · [桌面与运维 41](#desktop) · [跨设备与智能家居 24](#devices) · [机器人与具身智能 48](#robotics)
 
 **游戏与运动**<br>[棋牌与解谜 33](#tabletop) · [动作与策略游戏 63](#games) · [体育赛事 4](#sports)
 
@@ -1641,7 +1641,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 <a name="desktop"></a>
 
-## 桌面与运维 · 40
+## 桌面与运维 · 41
 
 [▶ 看本类的 9 条原片](VIDEOS.zh-CN.md#watch-desktop) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=desktop) · [返回分类](#topics)
 
@@ -1668,8 +1668,9 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 </details>
 
 <details>
-<summary><strong>文件整理 · 另 6 条</strong></summary>
+<summary><strong>文件整理 · 另 7 条</strong></summary>
 
+- **[整理 4 TB 外接硬盘上的公司文档](https://x.com/Maticated/status/2133032063653875719)** · 🟡 部分完成 · *X · Maticated* · [`SD-882`](data/CASES-0751-1000.zh-CN.md#sd-882)
 - **[▶ 查找久未使用的 T3 Code 项目，尝试批量归档](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=862s)** · ⚪ 结果未明 · *YouTube · Theo - t3․gg* · [`SD-828`](data/CASES-0751-1000.zh-CN.md#sd-828)
 - **[把桌面散落文件收进一个按月命名的目录](https://www.techradar.com/ai-platforms-assistants/chatgpt/i-gave-chatgpt-skydive-control-of-my-mac-and-used-photoshop-without-touching-my-keyboard-it-was-as-wild-as-it-sounds)** · 🟢 自述完成 · *TechRadar · Lance Ulanoff* · [`SD-706`](data/CASES-0501-0750.zh-CN.md#sd-706)
 - **[压缩数千个 iCloud 文件时遇到权限报错](https://x.com/_simonsmith/status/2132640095610053048)** · 🟡 部分完成 · *X · \_simonsmith* · [`SD-357`](data/CASES-0251-0500.zh-CN.md#sd-357)

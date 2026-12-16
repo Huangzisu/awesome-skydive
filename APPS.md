@@ -4,7 +4,7 @@
 
 **[Choose an app ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&pick=apps)** · [← All cases](README.md) · [By task](README.md#topics) · [Videos](VIDEOS.md) · [简体中文](APPS.zh-CN.md)
 
-**648 app and interface labels · 881 distinct tasks**
+**649 app and interface labels · 882 distinct tasks**
 
 Use ⌘F or Ctrl+F. The same task can appear under several tools. Follow ▶ to watch or the case ID to read the outcome. Generic labels such as “Browser” identify interfaces when the specific app is unknown.
 
@@ -28,7 +28,7 @@ Use ⌘F or Ctrl+F. The same task can appear under several tools. Follow ▶ to 
 - **[Devices and remote desktops](#devices)** · 32　iPhone Mirroring / Meta Quest / Multiple displays
 - **[Boards, cards and puzzles](#tabletop)** · 33　Chess / 2048 / Chess.com
 - **[Action games, strategy and sports](#play)** · 65　Minecraft / Blue Archive / Clash Royale
-- **[Other interfaces and tools](#other)** · 1　SaaS billing
+- **[Other interfaces and tools](#other)** · 2　External drive / SaaS billing
 
 X times are manual cues. Outcomes apply to the whole task. [How to read the labels](README.md#method)
 
@@ -907,6 +907,7 @@ X times are manual cues. Outcomes apply to the whole task. [How to read the labe
 
 | App or interface | Original demos and reports |
 |---|---|
+| **External drive** | [Sort company documents on a 4 TB external drive](https://x.com/Maticated/status/2133032063653875719)<br>🟡 Partial · [Desktop and IT](README.md#desktop) · X · Maticated · [`SD-882`](data/CASES-0751-1000.md#sd-882) |
 | **SaaS billing** | [Run recurring billing checks for a SaaS product](https://www.reddit.com/r/OpenAI/comments/1ykvcc8/comment/19u50s6tu0fwj/)<br>🟢 Reported done · [Finance](README.md#finance) · Reddit · robsantos · [`SD-881`](data/CASES-0751-1000.md#sd-881) |
 
 [↑ Directory](#directory)

@@ -4,7 +4,7 @@
 
 **[打开应用选择器 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&pick=apps)** · [← 全部案例](README.zh-CN.md) · [按场景](README.zh-CN.md#topics) · [视频](VIDEOS.zh-CN.md) · [English](APPS.md)
 
-**648 个应用与界面标签 · 881 项不同任务**
+**649 个应用与界面标签 · 882 项不同任务**
 
 用 ⌘F 或 Ctrl+F 搜索。跨应用任务沿用同一编号。▶ 打开原片或带录屏的原文，点编号看结果。软件名未公开时保留 Browser 等通用界面名。
 
@@ -28,7 +28,7 @@
 - **[跨设备与远程桌面](#devices)** · 32　iPhone Mirroring / Meta Quest / Multiple displays
 - **[棋牌与解谜](#tabletop)** · 33　Chess / 2048 / Chess.com
 - **[动作、策略与运动](#play)** · 65　Minecraft / Blue Archive / Clash Royale
-- **[其他界面与工具](#other)** · 1　SaaS billing
+- **[其他界面与工具](#other)** · 2　External drive / SaaS billing
 
 X 需手动定位。状态对应整项任务。[如何理解结果](README.zh-CN.md#method)
 
@@ -907,6 +907,7 @@ X 需手动定位。状态对应整项任务。[如何理解结果](README.zh-CN
 
 | 应用或界面 | 原始演示与实测 |
 |---|---|
+| **External drive** | [整理 4 TB 外接硬盘上的公司文档](https://x.com/Maticated/status/2133032063653875719)<br>🟡 部分完成 · [桌面与运维](README.zh-CN.md#desktop) · X · Maticated · [`SD-882`](data/CASES-0751-1000.zh-CN.md#sd-882) |
 | **SaaS billing** | [定期核查自营 SaaS 产品的计费](https://www.reddit.com/r/OpenAI/comments/1ykvcc8/comment/19u50s6tu0fwj/)<br>🟢 自述完成 · [财务与行情](README.zh-CN.md#finance) · Reddit · robsantos · [`SD-881`](data/CASES-0751-1000.zh-CN.md#sd-881) |
 
 [↑ 返回应用目录](#directory)
