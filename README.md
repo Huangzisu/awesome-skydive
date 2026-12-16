@@ -4,9 +4,9 @@
 
 Community examples of [OpenAI Skydive](https://openai.com/index/meet-skydive/). Browse original demos and firsthand accounts by app, task and outcome. See where people stepped in and what happened next.
 
-**[1026 cases](#topics)** · **[390 videos](VIDEOS.md)** · **[38 reads](READING.md)** · [43 failures](#blocked) · [Latest](data/CASES-1001-1250.md) · [🤖 Robotics](#robotics) · [🔎 Visual review](#find-and-check)
+**[1029 cases](#topics)** · **[390 videos](VIDEOS.md)** · **[38 reads](READING.md)** · [43 failures](#blocked) · [Latest](data/CASES-1001-1250.md) · [🤖 Robotics](#robotics) · [🔎 Visual review](#find-and-check)
 
-**[Public demos · 888](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=demo)** · **[Fieldwork · 31](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=field)** · [Evidence notes](FIELDWORK.md) · [Archive · 107](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=archive)
+**[Public demos · 891](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=demo)** · **[Fieldwork · 31](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=field)** · [Evidence notes](FIELDWORK.md) · [Archive · 107](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=archive)
 
 Demos describe operations you can try, including tests with sample data. Fieldwork requires a practitioner doing real work with a concrete outcome. Each task counts once. Incomplete evidence stays in the archive.
 
@@ -63,9 +63,9 @@ Counts show cases by main goal. Open a title for the source or a case ID for the
 
 **Learning and research**<br>[Education 11](#education) · [Research 43](#research) · [Visual search and review 15](#visual) · [Data analysis 31](#data)
 
-**Creative work**<br>[Drawing and design 76](#design) · [Photo editing 18](#photo) · [3D and animation 22](#modeling) · [Video production 72](#media) · [Music and audio 23](#music) · [Streaming and podcasts 11](#streaming)
+**Creative work**<br>[Drawing and design 77](#design) · [Photo editing 18](#photo) · [3D and animation 22](#modeling) · [Video production 72](#media) · [Music and audio 23](#music) · [Streaming and podcasts 11](#streaming)
 
-**Tech**<br>[Development 17](#development) · [Testing and debugging 21](#testing) · [AI collaboration 28](#agents) · [Engineering and print 21](#engineering) · [Desktop and IT 52](#desktop) · [Connected devices 24](#devices) · [Robotics & Embodied AI 48](#robotics)
+**Tech**<br>[Development 17](#development) · [Testing and debugging 21](#testing) · [AI collaboration 28](#agents) · [Engineering and print 21](#engineering) · [Desktop and IT 54](#desktop) · [Connected devices 24](#devices) · [Robotics & Embodied AI 48](#robotics)
 
 **Games and sport**<br>[Boards and puzzles 38](#tabletop) · [Action and strategy 66](#games) · [Sports 4](#sports)
 
@@ -1225,7 +1225,7 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 
 <a name="design"></a>
 
-## Drawing and design · 76
+## Drawing and design · 77
 
 [▶ Watch 52 videos](VIDEOS.md#watch-design) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=design) · [All categories](#topics)
 
@@ -1295,8 +1295,9 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 </details>
 
 <details>
-<summary><strong>Layout and interface design · 10 more</strong></summary>
+<summary><strong>Layout and interface design · 11 more</strong></summary>
 
+- **[Build a mockup template with linked smart objects](https://www.reddit.com/r/OpenAI/comments/1yl6idp/comment/19u68a99brpq8/)** · 🟢 Reported done · *Reddit · chatterwrack* · [`SD-1028`](data/CASES-1001-1250.md#sd-1028)
 - **[▶ Redesign a Figma poster by voice and resume after a pause](https://www.youtube.com/watch?v=X16RodZiQBw&t=6807s)** · 🟢 Reported done · *YouTube · EDteam* · [`SD-950`](data/CASES-0751-1000.md#sd-950)
 - **[▶ Sketch the ChatGPT interface on a whiteboard](https://x.com/TheMoustafa_/status/2132682993068016069)** · 🟢 Reported done · *X · TheMoustafa\_* · [`SD-797`](data/CASES-0751-1000.md#sd-797)
 - **[Talk through design changes in a team CMS](https://x.com/mweinbach/status/2132558210552791353)** · 🟢 Reported done · *X · mweinbach* · [`SD-781`](data/CASES-0751-1000.md#sd-781)
@@ -1786,7 +1787,7 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 
 <a name="desktop"></a>
 
-## Desktop and IT · 52
+## Desktop and IT · 54
 
 [▶ Watch 13 videos](VIDEOS.md#watch-desktop) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=desktop) · [All categories](#topics)
 
@@ -1794,8 +1795,9 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 - **[▶ Arrange Chrome pages in four corners](https://x.com/arsh_goyal/status/2132713996927271325)** · 🟢 Reported done<br>The creator reports getting Maps, a squirrel video, Skydive examples and Bengaluru breakfast spots into separate corners of the screen.<br>Chrome · *X · arsh\_goyal* · [`SD-123`](data/CASES-0001-0250.md#sd-123)
 
 <details>
-<summary><strong>Windows, tabs and displays · 16 more</strong></summary>
+<summary><strong>Windows, tabs and displays · 17 more</strong></summary>
 
+- **[Tidy a crowded home screen before opening a project](https://x.com/tokiwa_app_jp/status/2132772316195201065)** · 🟢 Reported done · *X · tokiwa\_app\_jp* · [`SD-1029`](data/CASES-1001-1250.md#sd-1029)
 - **[Ask to switch windows and watch the Codex view change](https://charts.ru/hello_computer_skydive)** · 🔴 Blocked · *Teletype · Дмитрий Алтухов · Звёздные карты* · [`SD-990`](data/CASES-0751-1000.md#sd-990)
 - **[▶ Read a project code from the window beside a spreadsheet](https://www.youtube.com/watch?v=8hbzlowgfpc&t=11s)** · 🟢 Reported done · *YouTube · Cesar Zayas · Under the Hood* · [`SD-949`](data/CASES-0751-1000.md#sd-949)
 - **[Quit UU Remote by asking to close a window](https://www.woshipm.com/evaluating/6511317.html)** · 🔴 Blocked · *人人都是产品经理 · 卫夕（卫夕指北）* · [`SD-910`](data/CASES-0751-1000.md#sd-910)
@@ -1816,8 +1818,9 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 </details>
 
 <details>
-<summary><strong>Files and folders · 10 more</strong></summary>
+<summary><strong>Files and folders · 11 more</strong></summary>
 
+- **[Locate old Adobe files on a Mac and remove them](https://www.reddit.com/r/OpenAI/comments/1yl6idp/comment/19u67nupfk8ar/)** · 🟢 Reported done · *Reddit · KillaRoyalty* · [`SD-1027`](data/CASES-1001-1250.md#sd-1027)
 - **[▶ Rehearse a SharePoint walkthrough from instructions on a second screen](https://x.com/spencerscreens/status/2132932904552472891)** · 🟢 Reported done · *X · spencerscreens* · [`SD-995`](data/CASES-0751-1000.md#sd-995)
 - **[Collect review screenshots and miss two in Downloads](https://tech.yahoo.com/ai/chatgpt/articles/tried-openai-stunning-skydive-agent-175140873.html)** · 🟡 Partial · *ZDNET via Yahoo Tech · David Gewirtz* · [`SD-939`](data/CASES-0751-1000.md#sd-939)
 - **[Retry a save when TextEdit mistakes a path for a filename](https://ai-data-base.com/archives/165339)** · 🟡 Partial · *Blog · AIDB編集部* · [`SD-893`](data/CASES-0751-1000.md#sd-893)
