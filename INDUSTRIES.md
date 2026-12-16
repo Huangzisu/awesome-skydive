@@ -18,19 +18,19 @@ Each case with a clear industry context appears once here. Work means a task on 
 | [42 · Wholesale Trade](#industry-42) | **0** | 0 / 0 |
 | [44 · Retail Trade](#industry-44) | **0** | 17 / 2 |
 | [48 · Transportation and Warehousing](#industry-48) | **0** | 10 / 2 |
-| [51 · Information](#industry-51) | **61** | 3 / 3 |
+| [51 · Information](#industry-51) | **62** | 3 / 3 |
 | [52 · Finance and Insurance](#industry-52) | **0** | 1 / 6 |
 | [53 · Real Estate and Rental and Leasing](#industry-53) | **3** | 2 / 2 |
-| [54 · Professional, Scientific, and Technical Services](#industry-54) | **1** | 0 / 7 |
+| [54 · Professional, Scientific, and Technical Services](#industry-54) | **2** | 0 / 7 |
 | [55 · Management of Companies and Enterprises](#industry-55) | **0** | 0 / 0 |
 | [56 · Administrative and Support Services](#industry-56) | **0** | 0 / 1 |
-| [61 · Educational Services](#industry-61) | **5** | 0 / 2 |
+| [61 · Educational Services](#industry-61) | **4** | 0 / 1 |
 | [62 · Health Care and Social Assistance](#industry-62) | **0** | 2 / 0 |
 | [71 · Arts, Entertainment, and Recreation](#industry-71) | **0** | 3 / 4 |
 | [72 · Accommodation and Food Services](#industry-72) | **0** | 7 / 3 |
 | [81 · Other Services (Except Public Administration)](#industry-81) | **1** | 0 / 0 |
 | [93 · Government](#industry-93) | **0** | 5 / 0 |
-| **Total** | **72** | 51 / 49 |
+| **Total** | **73** | 51 / 48 |
 
 <a name="gaps"></a>
 
@@ -205,8 +205,9 @@ Wanted · [Reschedule a delivery after a route change](https://github.com/Wanli-
 
 ## 51 · Information
 
-**Work or provider side · 61**
+**Work or provider side · 62**
 
+- [▶ Mute the mic to address viewers and continue by typing](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=332s) · Reported done · YouTube · Theo - t3․gg · [`SD-833`](data/CASES-0751-1000.md#sd-833)
 - [▶ Drop an issue review before the assistant gives suggestions](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=289s) · Unclear · YouTube · Theo - t3․gg · [`SD-832`](data/CASES-0751-1000.md#sd-832)
 - [▶ Ask for two Twitch roles, then return to the stream dashboard](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=1302s) · Unclear · YouTube · Theo - t3․gg · [`SD-831`](data/CASES-0751-1000.md#sd-831)
 - [▶ Fit Twitch chat beside the game and clear space for messages](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=453s) · Reported done · YouTube · Theo - t3․gg · [`SD-820`](data/CASES-0751-1000.md#sd-820)
@@ -334,9 +335,10 @@ Wanted · [Compare a listing against a lease](https://github.com/Wanli-Lee/aweso
 
 ## 54 · Professional, Scientific, and Technical Services
 
-**Work or provider side · 1**
+**Work or provider side · 2**
 
 - [▶ Find the top Meta campaign by attributed purchase value](https://www.youtube.com/watch?v=Y3P_zFj69wY&t=221s) · Reported done · YouTube · Manuel Suarez Marketing · [`SD-777`](data/CASES-0751-1000.md#sd-777)
+- [▶ Export a tax return packet from a remote Windows PC](https://x.com/sabaaji0113/status/2132777120263016641) · Reported done · X · sabaaji0113 · [`SD-496`](data/CASES-0251-0500.md#sd-496)
 
 **Practice or simulation · 7**
 
@@ -378,17 +380,15 @@ Wanted · [Resolve a support ticket and log the outcome](https://github.com/Wanl
 
 ## 61 · Educational Services
 
-**Work or provider side · 5**
+**Work or provider side · 4**
 
-- [Prepare a private workshop invite and hand off the last keystroke](https://note.com/mana2518/n/n8589554efe5d) · Partial · note · マナミ｜LINEスタンプ×AIで月100万 · [`SD-709`](data/CASES-0501-0750.md#sd-709)
 - [▶ Turn a seminar into course materials](https://www.youtube.com/watch?v=Yq6-ars5k9U&t=615s) · [Account](https://note.com/kousuke_nishino/n/n2535541400fe) · Partial · note · 西埜巧祐 · [`SD-595`](data/CASES-0501-0750.md#sd-595)
 - [▶ Rewrite a seven-day course while a game builds](https://www.youtube.com/watch?v=eDxivJuAP6k&t=723s) · Reported done · YouTube · Nate Herk · [`SD-523`](data/CASES-0501-0750.md#sd-523)
 - [▶ Clip 1 Adapt a school commute lesson for three age groups](https://x.com/lnest_p/status/2132653494448631857) · Reported done · X · lnest\_p · [`SD-412`](data/CASES-0251-0500.md#sd-412)
 - [Check a course archive before sending it](https://note.com/samurai_worker/n/n3826b1752ac3) · Reported done · note · 森本 洋平 · [`SD-121`](data/CASES-0001-0250.md#sd-121)
 
-**Practice or simulation · 2**
+**Practice or simulation · 1**
 
-- [Fill only the first slide of a venue proposal](https://note.com/lucky_fox8724/n/ncc26478345a3) · Reported done · note · GenLab所長 · [`SD-614`](data/CASES-0501-0750.md#sd-614)
 - [▶ Build a page where a student can explore a tree](https://x.com/arsh_goyal/status/2132847106742460514) · Reported done · X · arsh\_goyal · [`SD-318`](data/CASES-0251-0500.md#sd-318)
 
 Wanted · [Adapt a lesson and review a student’s revision](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+61+%C2%B7+Educational+Services)

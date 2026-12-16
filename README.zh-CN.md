@@ -49,7 +49,7 @@
 
 ## 按职业或行业找演示
 
-**[O*NET® 职业目录](OCCUPATIONS.zh-CN.md)** · 361 条案例直接对应 71 个职业的任务，覆盖有任务说明的 22 个大类中的 13 类。[查看还缺哪些实测](OCCUPATIONS.zh-CN.md#gaps)。
+**[O*NET® 职业目录](OCCUPATIONS.zh-CN.md)** · 373 条案例直接对应 77 个职业的任务，覆盖有任务说明的 22 个大类中的 13 类。[查看还缺哪些实测](OCCUPATIONS.zh-CN.md#gaps)。
 
 | O*NET | 原始案例 |
 |---|---|
@@ -732,7 +732,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 - **[▶ 直播中先喊停，再指明要拖的 Notion 卡片](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=259s)** · 🟡 部分完成 · *YouTube · Theo - t3․gg* · [`SD-817`](data/CASES-0751-1000.zh-CN.md#sd-817)
 - **[▶ 唤起助手，口述添加一条 Google 日历日程](https://www.youtube.com/watch?v=w_qSAdzX8Xw&t=21s)** · ⚪ 结果未明 · *YouTube · NiceKate AI* · [`SD-739`](data/CASES-0501-0750.zh-CN.md#sd-739)
-- **[给付费学员约工作坊，最后由讲师按下发送](https://note.com/mana2518/n/n8589554efe5d)** · 🟡 部分完成 · *note · マナミ｜LINEスタンプ×AIで月100万* · [`SD-709`](data/CASES-0501-0750.zh-CN.md#sd-709)
+- **[给贴图共创活动发邀请，回车由本人按](https://note.com/mana2518/n/n8589554efe5d)** · 🟡 部分完成 · *note · マナミ｜LINEスタンプ×AIで月100万* · [`SD-709`](data/CASES-0501-0750.zh-CN.md#sd-709)
 - **[记下随后几天的待办并排日程](https://x.com/xiaohuiyuan/status/2132689288680845613)** · 🟢 自述完成 · *X · xiaohuiyuan* · [`SD-634`](data/CASES-0501-0750.zh-CN.md#sd-634)
 - **[▶ 用无声输入列完年末清单，再开始订机票](https://x.com/TacitAI/status/2132642356461756795)** · 🟡 部分完成 · *X · TacitAI* · [`SD-629`](data/CASES-0501-0750.zh-CN.md#sd-629)
 - **[从邮件里读出时间，核对日程后安排会议并回信](https://finance.yahoo.com/technology/article/openai-goes-big-on-voice-controlled-ai-with-skydive-app-195018085.html)** · 🟢 自述完成 · *Yahoo Finance · Daniel Howley* · [`SD-545`](data/CASES-0501-0750.zh-CN.md#sd-545)
@@ -1399,7 +1399,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 - **[关闭应用开机自启](https://bsky.app/profile/cee.wtf/post/3n4osvfy5s22v)** · 🟢 自述完成 · *Bluesky · cee.wtf* · [`SD-185`](data/CASES-0001-0250.zh-CN.md#sd-185)
 - **[全屏时输入法候选窗消失](https://github.com/openai/codex/issues/68142)** · 🔴 遇阻 · *GitHub · zherunliu* · [`SD-164`](data/CASES-0001-0250.zh-CN.md#sd-164)
 - **[尝试和助手同时使用键鼠](https://github.com/openai/codex/issues/68138)** · 🔴 遇阻 · *GitHub · NandoTheessen* · [`SD-103`](data/CASES-0001-0250.zh-CN.md#sd-103)
-- **[排查控制期间出现的连接提示](https://github.com/openai/codex/issues/68075)** · ⚪ 结果未明 · *GitHub · iamhectorlopez* · [`SD-102`](data/CASES-0001-0250.zh-CN.md#sd-102)
+- **[记录桌面控制期间的连接缓慢提示](https://github.com/openai/codex/issues/68075)** · ⚪ 结果未明 · *GitHub · iamhectorlopez* · [`SD-102`](data/CASES-0001-0250.zh-CN.md#sd-102)
 - **[把用户验证交还本人](https://x.com/indykish/status/2132698432318116236)** · 🟢 自述完成 · *X · indykish* · [`SD-067`](data/CASES-0001-0250.zh-CN.md#sd-067)
 
 </details>

@@ -49,7 +49,7 @@ Community examples of [OpenAI Skydive](https://openai.com/index/meet-skydive/). 
 
 ## Find a demo by job or industry
 
-**[O*NET® occupations](OCCUPATIONS.md)** · 361 cases match tasks in 71 occupations across 13 of 22 job families. [Find a gap to fill](OCCUPATIONS.md#gaps).
+**[O*NET® occupations](OCCUPATIONS.md)** · 373 cases match tasks in 77 occupations across 13 of 22 job families. [Find a gap to fill](OCCUPATIONS.md#gaps).
 
 | O*NET | Firsthand example |
 |---|---|
@@ -732,7 +732,7 @@ Open a title for the source or a case ID for the outcome, caveats and job links.
 
 - **[▶ Stop a detour before moving a card on a live Notion board](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=259s)** · 🟡 Partial · *YouTube · Theo - t3․gg* · [`SD-817`](data/CASES-0751-1000.md#sd-817)
 - **[▶ Dictate a new event in Google Calendar](https://www.youtube.com/watch?v=w_qSAdzX8Xw&t=21s)** · ⚪ Unclear · *YouTube · NiceKate AI* · [`SD-739`](data/CASES-0501-0750.md#sd-739)
-- **[Prepare a private workshop invite and hand off the last keystroke](https://note.com/mana2518/n/n8589554efe5d)** · 🟡 Partial · *note · マナミ｜LINEスタンプ×AIで月100万* · [`SD-709`](data/CASES-0501-0750.md#sd-709)
+- **[Prepare a Zoom invitation and leave the final keystroke to Manami](https://note.com/mana2518/n/n8589554efe5d)** · 🟡 Partial · *note · マナミ｜LINEスタンプ×AIで月100万* · [`SD-709`](data/CASES-0501-0750.md#sd-709)
 - **[Put the next few days of tasks on a schedule](https://x.com/xiaohuiyuan/status/2132689288680845613)** · 🟢 Reported done · *X · xiaohuiyuan* · [`SD-634`](data/CASES-0501-0750.md#sd-634)
 - **[▶ Go from a year-end list to a flight search without speaking aloud](https://x.com/TacitAI/status/2132642356461756795)** · 🟡 Partial · *X · TacitAI* · [`SD-629`](data/CASES-0501-0750.md#sd-629)
 - **[Check a proposed meeting time, add the location and confirm by email](https://finance.yahoo.com/technology/article/openai-goes-big-on-voice-controlled-ai-with-skydive-app-195018085.html)** · 🟢 Reported done · *Yahoo Finance · Daniel Howley* · [`SD-545`](data/CASES-0501-0750.md#sd-545)
@@ -1399,7 +1399,7 @@ Open a title for the source or a case ID for the outcome, caveats and job links.
 - **[Stop an app from opening at login](https://bsky.app/profile/cee.wtf/post/3n4osvfy5s22v)** · 🟢 Reported done · *Bluesky · cee.wtf* · [`SD-185`](data/CASES-0001-0250.md#sd-185)
 - **[Type in Skydive over a full-screen app](https://github.com/openai/codex/issues/68142)** · 🔴 Blocked · *GitHub · zherunliu* · [`SD-164`](data/CASES-0001-0250.md#sd-164)
 - **[Try to work alongside the agent](https://github.com/openai/codex/issues/68138)** · 🔴 Blocked · *GitHub · NandoTheessen* · [`SD-103`](data/CASES-0001-0250.md#sd-103)
-- **[Investigate a connection warning mid-session](https://github.com/openai/codex/issues/68075)** · ⚪ Unclear · *GitHub · iamhectorlopez* · [`SD-102`](data/CASES-0001-0250.md#sd-102)
+- **[Record a slow-connection warning during desktop control](https://github.com/openai/codex/issues/68075)** · ⚪ Unclear · *GitHub · iamhectorlopez* · [`SD-102`](data/CASES-0001-0250.md#sd-102)
 - **[Hand verification back to the user](https://x.com/indykish/status/2132698432318116236)** · 🟢 Reported done · *X · indykish* · [`SD-067`](data/CASES-0001-0250.md#sd-067)
 
 </details>

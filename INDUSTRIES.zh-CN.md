@@ -18,19 +18,19 @@
 | [42 · 批发](#industry-42) | **0** | 0 / 0 |
 | [44 · 零售](#industry-44) | **0** | 17 / 2 |
 | [48 · 运输与仓储](#industry-48) | **0** | 10 / 2 |
-| [51 · 信息与传媒](#industry-51) | **61** | 3 / 3 |
+| [51 · 信息与传媒](#industry-51) | **62** | 3 / 3 |
 | [52 · 金融与保险](#industry-52) | **0** | 1 / 6 |
 | [53 · 房地产与租赁](#industry-53) | **3** | 2 / 2 |
-| [54 · 专业、科学与技术服务](#industry-54) | **1** | 0 / 7 |
+| [54 · 专业、科学与技术服务](#industry-54) | **2** | 0 / 7 |
 | [55 · 公司与企业管理](#industry-55) | **0** | 0 / 0 |
 | [56 · 行政与支持服务](#industry-56) | **0** | 0 / 1 |
-| [61 · 教育服务](#industry-61) | **5** | 0 / 2 |
+| [61 · 教育服务](#industry-61) | **4** | 0 / 1 |
 | [62 · 医疗与社会援助](#industry-62) | **0** | 2 / 0 |
 | [71 · 艺术、娱乐与休闲](#industry-71) | **0** | 3 / 4 |
 | [72 · 住宿与餐饮](#industry-72) | **0** | 7 / 3 |
 | [81 · 其他服务（公共管理除外）](#industry-81) | **1** | 0 / 0 |
 | [93 · 政府](#industry-93) | **0** | 5 / 0 |
-| **合计** | **72** | 51 / 49 |
+| **合计** | **73** | 51 / 48 |
 
 <a name="gaps"></a>
 
@@ -205,8 +205,9 @@
 
 ## 51 · 信息与传媒
 
-**从业侧 · 61**
+**从业侧 · 62**
 
+- [▶ 关麦跟观众说话，游戏中途再用文字给指令](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=332s) · 自述完成 · YouTube · Theo - t3․gg · [`SD-833`](data/CASES-0751-1000.zh-CN.md#sd-833)
 - [▶ 准备对照 GitHub 补充视频提纲，11 秒后改口](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=289s) · 结果未明 · YouTube · Theo - t3․gg · [`SD-832`](data/CASES-0751-1000.zh-CN.md#sd-832)
 - [▶ 在 Twitch 后台先提编辑权限，再补充首席版主](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=1302s) · 结果未明 · YouTube · Theo - t3․gg · [`SD-831`](data/CASES-0751-1000.zh-CN.md#sd-831)
 - [▶ 游戏旁边只留聊天，缩窄窗口再藏起管理图标](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=453s) · 自述完成 · YouTube · Theo - t3․gg · [`SD-820`](data/CASES-0751-1000.zh-CN.md#sd-820)
@@ -334,9 +335,10 @@
 
 ## 54 · 专业、科学与技术服务
 
-**从业侧 · 1**
+**从业侧 · 2**
 
 - [▶ 按归因购买金额找出排名第一的 Meta 广告活动](https://www.youtube.com/watch?v=Y3P_zFj69wY&t=221s) · 自述完成 · YouTube · Manuel Suarez Marketing · [`SD-777`](data/CASES-0751-1000.zh-CN.md#sd-777)
+- [▶ 远程操作 Windows 上的 TKC，导出整套申报表](https://x.com/sabaaji0113/status/2132777120263016641) · 自述完成 · X · sabaaji0113 · [`SD-496`](data/CASES-0251-0500.zh-CN.md#sd-496)
 
 **练习与模拟 · 7**
 
@@ -378,17 +380,15 @@
 
 ## 61 · 教育服务
 
-**从业侧 · 5**
+**从业侧 · 4**
 
-- [给付费学员约工作坊，最后由讲师按下发送](https://note.com/mana2518/n/n8589554efe5d) · 部分完成 · note · マナミ｜LINEスタンプ×AIで月100万 · [`SD-709`](data/CASES-0501-0750.zh-CN.md#sd-709)
 - [▶ 把研讨会内容做成课堂讲义，却找不到保存位置](https://www.youtube.com/watch?v=Yq6-ars5k9U&t=615s) · [原文](https://note.com/kousuke_nishino/n/n2535541400fe) · 部分完成 · note · 西埜巧祐 · [`SD-595`](data/CASES-0501-0750.zh-CN.md#sd-595)
 - [▶ 游戏还在开发，临时给七天课程加一条要求](https://www.youtube.com/watch?v=eDxivJuAP6k&t=723s) · 自述完成 · YouTube · Nate Herk · [`SD-523`](data/CASES-0501-0750.zh-CN.md#sd-523)
 - [▶ 第 1 段 把同一个通学主题做成低、中、高年级三版教材](https://x.com/lnest_p/status/2132653494448631857) · 自述完成 · X · lnest\_p · [`SD-412`](data/CASES-0251-0500.zh-CN.md#sd-412)
 - [核对教材压缩包，校订姓名后发送](https://note.com/samurai_worker/n/n3826b1752ac3) · 自述完成 · note · 森本 洋平 · [`SD-121`](data/CASES-0001-0250.zh-CN.md#sd-121)
 
-**练习与模拟 · 2**
+**练习与模拟 · 1**
 
-- [会议室提案只让助手填第一页](https://note.com/lucky_fox8724/n/ncc26478345a3) · 自述完成 · note · GenLab所長 · [`SD-614`](data/CASES-0501-0750.zh-CN.md#sd-614)
 - [▶ 口述一个算法学习页，打开树结构演示再改颜色](https://x.com/arsh_goyal/status/2132847106742460514) · 自述完成 · X · arsh\_goyal · [`SD-318`](data/CASES-0251-0500.zh-CN.md#sd-318)
 
 征集 · [分层备课并批阅学生订正](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+61+%C2%B7+%E6%95%99%E8%82%B2%E6%9C%8D%E5%8A%A1)

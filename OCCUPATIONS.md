@@ -4,7 +4,7 @@
 
 [← All cases](README.md) · [Industries](INDUSTRIES.md) · [Apps](APPS.md) · [Open calls](#gaps) · [简体中文](OCCUPATIONS.zh-CN.md)
 
-**13 of 22 families** with task descriptions have direct matches. **361 distinct cases** match 124 tasks in 71 occupations.
+**13 of 22 families** with task descriptions have direct matches. **373 distinct cases** match 137 tasks in 77 occupations.
 
 [O*NET® 31.1](data/onet/README.md) covers 923 occupations with 18,838 task descriptions. The [official directory](https://www.onetonline.org/find/family) also includes family 55, which has no task descriptions in this release.
 
@@ -13,14 +13,14 @@
 | Job family | Direct | Related only |
 |---|---:|---:|
 | [11 · Management](#soc-11)<br>1 of 56 roles matched | **1** | 4 |
-| [13 · Business and Financial Operations](#soc-13)<br>7 of 48 roles matched | **21** | 9 |
-| [15 · Computer and Mathematical](#soc-15)<br>9 of 36 roles matched | **45** | 14 |
+| [13 · Business and Financial Operations](#soc-13)<br>8 of 48 roles matched | **21** | 10 |
+| [15 · Computer and Mathematical](#soc-15)<br>12 of 36 roles matched | **60** | 16 |
 | [17 · Architecture and Engineering](#soc-17)<br>6 of 56 roles matched | **22** | 30 |
 | [19 · Life, Physical, and Social Science](#soc-19)<br>2 of 60 roles matched | **2** | 3 |
 | [21 · Community and Social Service](#soc-21)<br>0 of 14 roles matched | **0** | 0 |
 | [23 · Legal](#soc-23)<br>0 of 7 roles matched | **0** | 1 |
-| [25 · Educational Instruction and Library](#soc-25)<br>3 of 62 roles matched | **6** | 8 |
-| [27 · Arts, Design, Entertainment, Sports, and Media](#soc-27)<br>20 of 40 roles matched | **186** | 33 |
+| [25 · Educational Instruction and Library](#soc-25)<br>3 of 62 roles matched | **6** | 7 |
+| [27 · Arts, Design, Entertainment, Sports, and Media](#soc-27)<br>22 of 40 roles matched | **183** | 33 |
 | [29 · Healthcare Practitioners and Technical](#soc-29)<br>0 of 89 roles matched | **0** | 0 |
 | [31 · Healthcare Support](#soc-31)<br>0 of 19 roles matched | **0** | 0 |
 | [33 · Protective Service](#soc-33)<br>0 of 26 roles matched | **0** | 0 |
@@ -28,7 +28,7 @@
 | [37 · Building and Grounds Cleaning and Maintenance](#soc-37)<br>0 of 8 roles matched | **0** | 1 |
 | [39 · Personal Care and Service](#soc-39)<br>1 of 31 roles matched | **1** | 9 |
 | [41 · Sales and Related](#soc-41)<br>3 of 22 roles matched | **6** | 6 |
-| [43 · Office and Administrative Support](#soc-43)<br>11 of 51 roles matched | **82** | 11 |
+| [43 · Office and Administrative Support](#soc-43)<br>11 of 51 roles matched | **83** | 9 |
 | [45 · Farming, Fishing, and Forestry](#soc-45)<br>0 of 12 roles matched | **0** | 0 |
 | [47 · Construction and Extraction](#soc-47)<br>1 of 61 roles matched | **2** | 3 |
 | [49 · Installation, Maintenance, and Repair](#soc-49)<br>1 of 50 roles matched | **1** | 1 |
@@ -118,6 +118,14 @@ Wanted · [Construction Managers](https://www.onetonline.org/link/summary/11-902
 - [Recheck three training rooms after a 20% budget cut](https://note.com/lucky_fox8724/n/ncc26478345a3) · Reported done · note · GenLab所長 · [`SD-302`](data/CASES-0251-0500.md#sd-302)
 - Related · [▶ Change a CES shortlist as events come into view](https://www.youtube.com/watch?v=YLgachxBf2Q&t=224s) · Partial · YouTube · 晓辉博士 · [`SD-248`](data/CASES-0001-0250.md#sd-248)
 
+### [Training and Development Specialists](https://www.onetonline.org/link/summary/13-1151.00) · `13-1151.00`
+
+<a name="task-20476"></a>
+
+**Track training costs and prepare a budget report** · Task 20476
+
+- [Recheck three training rooms after a 20% budget cut](https://note.com/lucky_fox8724/n/ncc26478345a3) · Reported done · note · GenLab所長 · [`SD-302`](data/CASES-0251-0500.md#sd-302)
+
 ### [Market Research Analysts and Marketing Specialists](https://www.onetonline.org/link/summary/13-1161.00) · `13-1161.00`
 
 <a name="task-5439"></a>
@@ -196,6 +204,14 @@ Wanted · [Construction Managers](https://www.onetonline.org/link/summary/11-902
 - [▶ Mark Fed decisions on a Bitcoin chart](https://www.youtube.com/watch?v=JPbP1Cq4r1A&t=60s) · Reported done · YouTube · Crypto Hustle · [`SD-468`](data/CASES-0251-0500.md#sd-468)
 - Related · [Add lines and comments to a currency chart by voice](https://x.com/yyosshu/status/2132972552654073949) · Reported done · X · yyosshu · [`SD-474`](data/CASES-0251-0500.md#sd-474)
 
+### [Tax Preparers](https://www.onetonline.org/link/summary/13-2082.00) · `13-2082.00`
+
+<a name="task-7359"></a>
+
+**Help prepare a tax return** · Task 7359
+
+- Related · [▶ Export a tax return packet from a remote Windows PC](https://x.com/sabaaji0113/status/2132777120263016641) · Reported done · X · sabaaji0113 · [`SD-496`](data/CASES-0251-0500.md#sd-496)
+
 Wanted · [Claims Adjusters, Examiners, and Investigators](https://www.onetonline.org/link/summary/13-1031.00) · `13-1031.00` · [Enter a new insurance claim or payment](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=O%2ANET-SOC+13-1031.00+%C2%B7+Task+21429+%C2%B7+Enter+a+new+insurance+claim+or+payment) · Task 21429
 
 [↑ Directory](#directory) · [O*NET directory](https://www.onetonline.org/find/family?f=13)
@@ -215,13 +231,37 @@ Wanted · [Claims Adjusters, Examiners, and Investigators](https://www.onetonlin
 - [▶ Research Skydive and diagram it in the same session](https://www.youtube.com/watch?v=u8V8nS4QzQs) · Unclear · YouTube · Kevin Farugia AI Automation · [`SD-162`](data/CASES-0001-0250.md#sd-162)
 - [Sketch a system architecture](https://news.ycombinator.com/item?id=50900431) · Reported done · Hacker News · discordance · [`SD-014`](data/CASES-0001-0250.md#sd-014)
 
+### [Computer Network Support Specialists](https://www.onetonline.org/link/summary/15-1231.00) · `15-1231.00`
+
+<a name="task-18991"></a>
+
+**Assign access permissions to a user or group** · Task 18991
+
+- [▶ Ask for two Twitch roles, then return to the stream dashboard](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=1302s) · Unclear · YouTube · Theo - t3․gg · [`SD-831`](data/CASES-0751-1000.md#sd-831)
+
+<a name="task-19002"></a>
+
+**Troubleshoot a network or connectivity issue** · Task 19002
+
+- [Show the connection failure instead of describing it](https://note.com/nobu28_tp/n/nd9cf8e2628d8) · Reported done · note · Nobu · [`SD-722`](data/CASES-0501-0750.md#sd-722)
+- [Lose the connection while troubleshooting a printer](https://x.com/watakushi_ame/status/2132630721961578642) · Partial · X · watakushi\_ame · [`SD-400`](data/CASES-0251-0500.md#sd-400)
+
 ### [Computer User Support Specialists](https://www.onetonline.org/link/summary/15-1232.00) · `15-1232.00`
+
+<a name="task-1282"></a>
+
+**Answer a software or hardware question** · Task 1282
+
+- [Write a weekly checklist and point out the Bold button](https://m.blog.naver.com/afterwork_ai/224516896779) · Reported done · Naver Blog · 퇴근노트 (afterwork\_ai) · [`SD-758`](data/CASES-0751-1000.md#sd-758)
+- [Find controls across several applications](https://www.nzz.ch/technologie/open-ai-kann-nun-auch-unsere-computer-steuern-ld.10092227) · Reported done · NZZ · Marie-Astrid Langer · [`SD-610`](data/CASES-0501-0750.md#sd-610)
+- [Find where to change a Siri shortcut](https://bsky.app/profile/cee.wtf/post/3n4osvfy5s22v) · Reported done · Bluesky · cee.wtf · [`SD-186`](data/CASES-0001-0250.md#sd-186)
+- [Show where to switch to dark mode](https://bluesnyaiper.com/chatgpt-skydive-guide/) · Reported done · Blog · ぶるすな · [`SD-006`](data/CASES-0001-0250.md#sd-006)
 
 <a name="task-1283"></a>
 
 **Run a command and check system behavior** · Task 1283
 
-- [▶ Ask Skydive to look up its own CPU use](https://www.youtube.com/watch?v=o4WhkoatqiM&t=630s) · Reported done · YouTube · Izzat Azizi · [`SD-309`](data/CASES-0251-0500.md#sd-309)
+- Related · [▶ Ask Skydive to look up its own CPU use](https://www.youtube.com/watch?v=o4WhkoatqiM&t=630s) · Reported done · YouTube · Izzat Azizi · [`SD-309`](data/CASES-0251-0500.md#sd-309)
 - Related · [Verify a form submission against a separate receipt](https://github.com/1510207073/skydive-bridge) · Reported done · GitHub · 1510207073 · [`SD-267`](data/CASES-0251-0500.md#sd-267)
 
 <a name="task-1284"></a>
@@ -230,47 +270,83 @@ Wanted · [Claims Adjusters, Examiners, and Investigators](https://www.onetonlin
 
 - [Pick up a previous project in a newly installed 3D editor](https://x.com/xiaohuiyuan/status/2132689288680845613) · Partial · X · xiaohuiyuan · [`SD-349`](data/CASES-0251-0500.md#sd-349)
 - [Set up a new Linux desktop remotely](https://x.com/Oceanswave/status/2132628054581432600) · Reported done · X · Oceanswave · [`SD-340`](data/CASES-0251-0500.md#sd-340)
-- Related · [Work through open IT support tickets](https://www.reddit.com/r/OpenAI/comments/1yl6idp/comment/19u5udirucjya/) · Reported done · Reddit · Protorox08 · [`SD-286`](data/CASES-0251-0500.md#sd-286)
 
 <a name="task-1288"></a>
 
 **Troubleshoot a computer or device** · Task 1288
 
 - [Show the connection failure instead of describing it](https://note.com/nobu28_tp/n/nd9cf8e2628d8) · Reported done · note · Nobu · [`SD-722`](data/CASES-0501-0750.md#sd-722)
-- [Change browsers when a speed test hangs](https://x.com/adonis_singh/status/2132567796592812177) · Reported done · X · adonis\_singh · [`SD-449`](data/CASES-0251-0500.md#sd-449)
 - [Lose the connection while troubleshooting a printer](https://x.com/watakushi_ame/status/2132630721961578642) · Partial · X · watakushi\_ame · [`SD-400`](data/CASES-0251-0500.md#sd-400)
 - [Work through open IT support tickets](https://www.reddit.com/r/OpenAI/comments/1yl6idp/comment/19u5udirucjya/) · Reported done · Reddit · Protorox08 · [`SD-286`](data/CASES-0251-0500.md#sd-286)
-- [Investigate a connection warning mid-session](https://github.com/openai/codex/issues/68075) · Unclear · GitHub · iamhectorlopez · [`SD-102`](data/CASES-0001-0250.md#sd-102)
+- Related · [Change browsers when a speed test hangs](https://x.com/adonis_singh/status/2132567796592812177) · Reported done · X · adonis\_singh · [`SD-449`](data/CASES-0251-0500.md#sd-449)
 
 <a name="task-1290"></a>
 
 **Guide a user through software** · Task 1290
 
 - [▶ Follow step-by-step guidance in DaVinci Resolve](https://www.youtube.com/watch?v=m33aKci70LI&t=1117s) · Reported done · YouTube · Carlos Alarcón - AI · [`SD-788`](data/CASES-0751-1000.md#sd-788)
-- [Write a weekly checklist and point out the Bold button](https://m.blog.naver.com/afterwork_ai/224516896779) · Reported done · Naver Blog · 퇴근노트 (afterwork\_ai) · [`SD-758`](data/CASES-0751-1000.md#sd-758)
-- [Mark the expense total without submitting, then use Calculator](https://m.blog.naver.com/namjoop2/224516903043) · Reported done · Naver Blog · 랜슬롯 (namjoop2) · [`SD-756`](data/CASES-0751-1000.md#sd-756)
+- [▶ Model a LEGO brick in Extrudo and explain each step](https://x.com/derrickcchoi/status/2132848130660196362) · Reported done · X · derrickcchoi · [`SD-745`](data/CASES-0501-0750.md#sd-745)
 - [▶ Ask where to click to remove a background in Affinity](https://www.youtube.com/watch?v=BQhqmQjxQ48&t=370s) · Reported done · YouTube · Rodrigo Rojo · [`SD-669`](data/CASES-0501-0750.md#sd-669)
-- [Find controls across several applications](https://www.nzz.ch/technologie/open-ai-kann-nun-auch-unsere-computer-steuern-ld.10092227) · Reported done · NZZ · Marie-Astrid Langer · [`SD-610`](data/CASES-0501-0750.md#sd-610)
 - [▶ Guide an HEIC export one click at a time](https://www.youtube.com/watch?v=Ny5PicSTNOs) · [Account](https://www.techrabbit.biz/50922/) · Reported done · Blog · Eason · 科技兔 · [`SD-584`](data/CASES-0501-0750.md#sd-584)
 - [▶ Ask for a map of the Codex window](https://www.youtube.com/watch?v=eDxivJuAP6k) · Reported done · YouTube · Nate Herk · [`SD-522`](data/CASES-0501-0750.md#sd-522)
 - [Get a guided tour of a newly built app](https://x.com/aurelcorp/status/2132885825163780182) · Reported done · X · aurelcorp · [`SD-489`](data/CASES-0251-0500.md#sd-489)
+- [▶ Return to league standings after an Illustrator lesson](https://www.youtube.com/watch?v=oNbantrpTJs&t=504s) · Partial · YouTube · Feras Byte · RealFeras · [`SD-461`](data/CASES-0251-0500.md#sd-461)
+- [▶ Take turns at the controls for the same pivot table](https://ai-data-base.com/archives/165339) · Reported done · Blog · AIDB編集部 · [`SD-360`](data/CASES-0251-0500.md#sd-360)
+- [▶ Turn the current Blender window into a Russian reference sheet](https://www.youtube.com/watch?v=Dv8FYXFturk&t=408s) · Reported done · YouTube · Нейронный Калейдоскоп · [`SD-281`](data/CASES-0251-0500.md#sd-281)
+- [▶ Learn how gradients work](https://x.com/helloitsaustin/status/2132560653336670636) · Unclear · X · helloitsaustin · [`SD-008`](data/CASES-0001-0250.md#sd-008)
+
+<a name="task-1296"></a>
+
+**Customize commercial software for internal use** · Task 1296
+
+- [▶ Restore Ripple Delete after a Premiere Pro update](https://www.youtube.com/watch?v=Hw-r6TkfZ0g&t=2249s) · [Account](https://ktlog.net/posts/chatgpt-skydive-guide) · Reported done · Blog · KEITO（三浦圭人） · [`SD-580`](data/CASES-0501-0750.md#sd-580)
+
+### [Computer Programmers](https://www.onetonline.org/link/summary/15-1251.00) · `15-1251.00`
+
+<a name="task-1267"></a>
+
+**Change a program and recheck the fix** · Task 1267
+
+- [▶ Change a menu price and inspect the file](https://www.youtube.com/watch?v=91J8-553lLk&t=165s) · Partial · YouTube · Beau Johnson · [`SD-082`](data/CASES-0001-0250.md#sd-082)
+
+<a name="task-1268"></a>
+
+**Run a program to check expected behavior** · Task 1268
+
+- [Verify a form submission against a separate receipt](https://github.com/1510207073/skydive-bridge) · Reported done · GitHub · 1510207073 · [`SD-267`](data/CASES-0251-0500.md#sd-267)
+- [▶ Test a setting and check that it was restored](https://x.com/EnviousLabs/status/2132688899231437136) · Reported done · X · EnviousLabs · [`SD-056`](data/CASES-0001-0250.md#sd-056)
+
+<a name="task-1270"></a>
+
+**Write a program for a specific task** · Task 1270
+
+- [Build a shortcut from a spoken request](https://www.macstories.net/stories/openais-skydive-redefines-computer-use-again/) · Partial · MacStories · Federico Viticci · [`SD-112`](data/CASES-0001-0250.md#sd-112)
+- [Build and use a remote control](https://x.com/dakdevs/status/2132729796702687366) · Reported done · X · dakdevs · [`SD-058`](data/CASES-0001-0250.md#sd-058)
+
+<a name="task-1272"></a>
+
+**Direct or perform changes to an existing program** · Task 1272
+
+- [▶ Hand a usage-tracking feature to Codex](https://www.bilibili.com/video/BV1vWUTzSEdb) · Reported done · Bilibili · 程序员阿江-Relakkes · [`SD-275`](data/CASES-0251-0500.md#sd-275)
 
 ### [Software Developers](https://www.onetonline.org/link/summary/15-1252.00) · `15-1252.00`
 
-<a name="task-21667"></a>
+<a name="task-21669"></a>
 
-**Develop a software system using scientific models** · Task 21667
+**Develop or direct software programming and testing** · Task 21669
 
 - [Turn a robotics discussion into a simulation framework](https://liorenyuhang.github.io/skydive-mac-research-workflow/) · Reported done · Blog · 刘宇杭 · [`SD-761`](data/CASES-0751-1000.md#sd-761)
+- [▶ Build a game and bring up its start screen](https://www.youtube.com/watch?v=DE0oYPelM3U&t=1444s) · Partial · YouTube · AKIN YILMAZ · [`SD-694`](data/CASES-0501-0750.md#sd-694)
+- [▶ Split a city game and its artwork between two Codex threads](https://www.youtube.com/watch?v=eDxivJuAP6k&t=406s) · Reported done · YouTube · Nate Herk · [`SD-509`](data/CASES-0501-0750.md#sd-509)
+- [▶ Switch between chess and building a game](https://www.youtube.com/watch?v=xPQhHj4Gprw&t=1159s) · Unclear · YouTube · Max Blade · [`SD-153`](data/CASES-0001-0250.md#sd-153)
+- [▶ Turn an app walkthrough into a build brief](https://x.com/nicbstme/status/2132679570008760400) · Reported done · X · nicbstme · [`SD-133`](data/CASES-0001-0250.md#sd-133)
 
 <a name="task-21670"></a>
 
-**Modify existing software** · Task 21670
+**Modify software to fix faults, adapt or improve it** · Task 21670
 
-- [▶ Carry suggestions into a GitHub edit](https://x.com/mustafaergisi/status/2132631802858856933) · Reported done · X · mustafaergisi · [`SD-134`](data/CASES-0001-0250.md#sd-134)
 - Related · [Sign a Mac app and set up automatic releases](https://x.com/matteing/status/2132945678905254033) · Reported done · X · matteing · [`SD-531`](data/CASES-0501-0750.md#sd-531)
-- Related · [▶ Hand a usage-tracking feature to Codex](https://www.bilibili.com/video/BV1vWUTzSEdb) · Reported done · Bilibili · 程序员阿江-Relakkes · [`SD-275`](data/CASES-0251-0500.md#sd-275)
-- Related · [▶ Turn an app walkthrough into a build brief](https://x.com/nicbstme/status/2132679570008760400) · Reported done · X · nicbstme · [`SD-133`](data/CASES-0001-0250.md#sd-133)
+- Related · [▶ Carry suggestions into a GitHub edit](https://x.com/mustafaergisi/status/2132631802858856933) · Reported done · X · mustafaergisi · [`SD-134`](data/CASES-0001-0250.md#sd-134)
 
 ### [Software Quality Assurance Analysts and Testers](https://www.onetonline.org/link/summary/15-1253.00) · `15-1253.00`
 
@@ -286,10 +362,9 @@ Wanted · [Claims Adjusters, Examiners, and Investigators](https://www.onetonlin
 
 **Identify and document software faults** · Task 14642
 
-- [▶ Check that the chart in a local market page actually loads](https://www.youtube.com/watch?v=nWUYQGX5QF8&t=287s) · Partial · YouTube · GlobalCobots · [`SD-315`](data/CASES-0251-0500.md#sd-315)
-- [▶ Inspect a mobile site through iPhone Mirroring](https://x.com/vanveluwen/status/2132731455478563033) · Partial · X · vanveluwen · [`SD-258`](data/CASES-0251-0500.md#sd-258)
+- [▶ Notice the old scroll position after switching settings](https://x.com/shinshin86/status/2132667225958158672) · Reported done · X · shinshin86 · [`SD-402`](data/CASES-0251-0500.md#sd-402)
 - [▶ One verified file. Why does Export show zero?](https://x.com/coopernusbaum/status/2132695508145590569) · Partial · X · coopernusbaum · [`SD-054`](data/CASES-0001-0250.md#sd-054)
-- Related · [▶ Notice the old scroll position after switching settings](https://x.com/shinshin86/status/2132667225958158672) · Reported done · X · shinshin86 · [`SD-402`](data/CASES-0251-0500.md#sd-402)
+- Related · [▶ Inspect a mobile site through iPhone Mirroring](https://x.com/vanveluwen/status/2132731455478563033) · Partial · X · vanveluwen · [`SD-258`](data/CASES-0251-0500.md#sd-258)
 
 <a name="task-14653"></a>
 
@@ -307,17 +382,25 @@ Wanted · [Claims Adjusters, Examiners, and Investigators](https://www.onetonlin
 
 **Test software compatibility** · Task 14655
 
+- [Steer a Mac from a phone on the same network](https://github.com/honzasanford-vangst/skydive-remote) · Reported done · GitHub · honzasanford-vangst · [`SD-117`](data/CASES-0001-0250.md#sd-117)
 - [Try to follow the session with a screen reader](https://www.reddit.com/r/ChatGPT/comments/1ykxdpf/comment/19u52xw3m21j6/) · Blocked · Reddit · SuspiciousBurrito256 · [`SD-109`](data/CASES-0001-0250.md#sd-109)
+- Related · [Use a TV remote as the microphone](https://github.com/zfdang/remote-buddy/issues/466) · Partial · GitHub · ZBoxMan · [`SD-264`](data/CASES-0251-0500.md#sd-264)
 
 ### [Web Developers](https://www.onetonline.org/link/summary/15-1254.00) · `15-1254.00`
+
+<a name="task-14694"></a>
+
+**Build a website with code or authoring tools** · Task 14694
+
+- [▶ Direct a website build in Lovable by voice](https://www.youtube.com/watch?v=DE0oYPelM3U&t=724s) · Partial · YouTube · AKIN YILMAZ · [`SD-811`](data/CASES-0751-1000.md#sd-811)
+- [▶ Build a page where a student can explore a tree](https://x.com/arsh_goyal/status/2132847106742460514) · Reported done · X · arsh\_goyal · [`SD-318`](data/CASES-0251-0500.md#sd-318)
+- [▶ Check that the chart in a local market page actually loads](https://www.youtube.com/watch?v=nWUYQGX5QF8&t=287s) · Partial · YouTube · GlobalCobots · [`SD-315`](data/CASES-0251-0500.md#sd-315)
 
 <a name="task-14707"></a>
 
 **Write code for a website** · Task 14707
 
-- [▶ Build a page where a student can explore a tree](https://x.com/arsh_goyal/status/2132847106742460514) · Reported done · X · arsh\_goyal · [`SD-318`](data/CASES-0251-0500.md#sd-318)
 - [Turn an audience suggestion into a web page](https://www.macstories.net/stories/openais-skydive-redefines-computer-use-again/) · Reported done · MacStories · Federico Viticci · [`SD-168`](data/CASES-0001-0250.md#sd-168)
-- [▶ Ask for a second balloon while watching a preview](https://www.youtube.com/watch?v=KmiMBQhGaac&t=121s) · Unclear · YouTube · Carol Monroe · [`SD-151`](data/CASES-0001-0250.md#sd-151)
 - [▶ Change a menu price and inspect the file](https://www.youtube.com/watch?v=91J8-553lLk&t=165s) · Partial · YouTube · Beau Johnson · [`SD-082`](data/CASES-0001-0250.md#sd-082)
 - [Write HTML and check its rendering](https://bluesnyaiper.com/chatgpt-skydive-guide/) · Reported done · Blog · ぶるすな · [`SD-060`](data/CASES-0001-0250.md#sd-060)
 
@@ -328,8 +411,8 @@ Wanted · [Claims Adjusters, Examiners, and Investigators](https://www.onetonlin
 **Revise an interface from stakeholder feedback** · Task 21694
 
 - [▶ Move a diagonal accent around a logistics landing page](https://x.com/Tomoki_sbt/status/2132835767689056653) · Reported done · X · Tomoki\_sbt · [`SD-367`](data/CASES-0251-0500.md#sd-367)
-- [▶ Ask for a second balloon while watching a preview](https://www.youtube.com/watch?v=KmiMBQhGaac&t=121s) · Unclear · YouTube · Carol Monroe · [`SD-151`](data/CASES-0001-0250.md#sd-151)
 - Related · [▶ Mark suggested changes on a live landing page](https://www.youtube.com/watch?v=Yq6-ars5k9U&t=701s) · [Account](https://note.com/kousuke_nishino/n/n2535541400fe) · Partial · note · 西埜巧祐 · [`SD-304`](data/CASES-0251-0500.md#sd-304)
+- Related · [▶ Ask for a second balloon while watching a preview](https://www.youtube.com/watch?v=KmiMBQhGaac&t=121s) · Unclear · YouTube · Carol Monroe · [`SD-151`](data/CASES-0001-0250.md#sd-151)
 
 ### [Video Game Designers](https://www.onetonline.org/link/summary/15-1255.01) · `15-1255.01`
 
@@ -341,10 +424,10 @@ Wanted · [Claims Adjusters, Examiners, and Investigators](https://www.onetonlin
 
 <a name="task-16203"></a>
 
-**Build a 3D mock-up of a game environment** · Task 16203
+**Prepare a game concept layout or a 3D mock-up** · Task 16203
 
 - [▶ Build a Thai temple scene and try it in Roblox](https://www.youtube.com/watch?v=aJzVxkvcfiM&t=311s) · Reported done · YouTube · 2noobs · [`SD-671`](data/CASES-0501-0750.md#sd-671)
-- Related · [▶ Build a game and bring up its start screen](https://www.youtube.com/watch?v=DE0oYPelM3U&t=1444s) · Partial · YouTube · AKIN YILMAZ · [`SD-694`](data/CASES-0501-0750.md#sd-694)
+- [▶ Build a scene on a remote PC and move the character](https://www.youtube.com/watch?v=eKB8LNV_Qdk&t=138s) · Reported done · YouTube · CuriAWEsity - The Awe in Curiosity · [`SD-342`](data/CASES-0251-0500.md#sd-342)
 
 ### [Web Administrators](https://www.onetonline.org/link/summary/15-1299.01) · `15-1299.01`
 
@@ -354,6 +437,20 @@ Wanted · [Claims Adjusters, Examiners, and Investigators](https://www.onetonlin
 
 - [▶ Publish an article through a blog dashboard](https://www.bilibili.com/video/BV1hhUNzTEK9) · Reported done · Bilibili · benphant聊AI · [`SD-643`](data/CASES-0501-0750.md#sd-643)
 - Related · [Talk through design changes in a team CMS](https://x.com/mweinbach/status/2132558210552791353) · Reported done · X · mweinbach · [`SD-781`](data/CASES-0751-1000.md#sd-781)
+
+### [Computer Systems Engineers/Architects](https://www.onetonline.org/link/summary/15-1299.08) · `15-1299.08`
+
+<a name="task-14669"></a>
+
+**Check whether systems can work together** · Task 14669
+
+- Related · [Connect apps across two machines](https://github.com/openai/codex/issues/68084) · Partial · GitHub · ardjo-s · #68084 · [`SD-061`](data/CASES-0001-0250.md#sd-061)
+
+<a name="task-14678"></a>
+
+**Maintain systems and upgrade installed software** · Task 14678
+
+- [Run a Homebrew upgrade, then switch to an M4 Mac mini](https://x.com/count0/status/2132775393057018244) · Reported done · X · count0 · [`SD-775`](data/CASES-0751-1000.md#sd-775)
 
 ### [Operations Research Analysts](https://www.onetonline.org/link/summary/15-2031.00) · `15-2031.00`
 
@@ -610,11 +707,10 @@ Wanted · [Paralegals and Legal Assistants](https://www.onetonline.org/link/summ
 
 ### [Tutors](https://www.onetonline.org/link/summary/25-3041.00) · `25-3041.00`
 
-<a name="task-17026"></a>
+<a name="task-17034"></a>
 
-**Review course material with a learner** · Task 17026
+**Assess progress during tutoring** · Task 17034
 
-- Related · [▶ Take turns at the controls for the same pivot table](https://ai-data-base.com/archives/165339) · Reported done · Blog · AIDB編集部 · [`SD-360`](data/CASES-0251-0500.md#sd-360)
 - Related · [▶ Pause an origami lesson to let the learner catch up](https://x.com/annietma/status/2132561445179314680) · Reported done · X · annietma · [`SD-268`](data/CASES-0251-0500.md#sd-268)
 
 ### [Librarians and Media Collections Specialists](https://www.onetonline.org/link/summary/25-4022.00) · `25-4022.00`
@@ -634,13 +730,23 @@ Wanted · [Paralegals and Legal Assistants](https://www.onetonline.org/link/summ
 
 **Design teaching materials** · Task 22442
 
-- [▶ Turn a seminar into course materials](https://www.youtube.com/watch?v=Yq6-ars5k9U&t=615s) · [Account](https://note.com/kousuke_nishino/n/n2535541400fe) · Partial · note · 西埜巧祐 · [`SD-595`](data/CASES-0501-0750.md#sd-595)
 - [▶ Clip 1 Adapt a school commute lesson for three age groups](https://x.com/lnest_p/status/2132653494448631857) · Reported done · X · lnest\_p · [`SD-412`](data/CASES-0251-0500.md#sd-412)
 - [Make an Apple Log tutorial and choose its narrator](https://x.com/toecheese/status/2132756788164669925) · Reported done · X · toecheese · [`SD-405`](data/CASES-0251-0500.md#sd-405)
-- [▶ Build a page where a student can explore a tree](https://x.com/arsh_goyal/status/2132847106742460514) · Reported done · X · arsh\_goyal · [`SD-318`](data/CASES-0251-0500.md#sd-318)
 - [▶ Turn the current Blender window into a Russian reference sheet](https://www.youtube.com/watch?v=Dv8FYXFturk&t=408s) · Reported done · YouTube · Нейронный Калейдоскоп · [`SD-281`](data/CASES-0251-0500.md#sd-281)
 - Related · [▶ Put five question cards on the desktop during a presentation](https://www.bilibili.com/video/BV1Yhm2zsE4g?t=21) · Reported done · Bilibili · Token杰-自然智群 · [`SD-650`](data/CASES-0501-0750.md#sd-650)
 - Related · [▶ Make a six-page guide to the tool itself](https://x.com/ario/status/2132622350202122562) · Reported done · X · ario · [`SD-263`](data/CASES-0251-0500.md#sd-263)
+
+<a name="task-22443"></a>
+
+**Design a web-based learning aid** · Task 22443
+
+- [▶ Build a page where a student can explore a tree](https://x.com/arsh_goyal/status/2132847106742460514) · Reported done · X · arsh\_goyal · [`SD-318`](data/CASES-0251-0500.md#sd-318)
+
+<a name="task-22444"></a>
+
+**Prepare instructional materials such as handouts** · Task 22444
+
+- [▶ Turn a seminar into course materials](https://www.youtube.com/watch?v=Yq6-ars5k9U&t=615s) · [Account](https://note.com/kousuke_nishino/n/n2535541400fe) · Partial · note · 西埜巧祐 · [`SD-595`](data/CASES-0501-0750.md#sd-595)
 
 Wanted · [Librarians and Media Collections Specialists](https://www.onetonline.org/link/summary/25-4022.00) · `25-4022.00` · [Catalog books and audiovisual materials](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=O%2ANET-SOC+25-4022.00+%C2%B7+Task+22416+%C2%B7+Catalog+books+and+audiovisual+materials) · Task 22416
 
@@ -659,6 +765,7 @@ Wanted · [Librarians and Media Collections Specialists](https://www.onetonline.
 - [▶ Interrupt an issue review to draw a self-portrait and a dog](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=305s) · Reported done · YouTube · Theo - t3․gg · [`SD-818`](data/CASES-0751-1000.md#sd-818)
 - [Switch palette colors to draw a house by mouse](https://m.blog.naver.com/namjoop2/224516903043) · Reported done · Naver Blog · 랜슬롯 (namjoop2) · [`SD-757`](data/CASES-0751-1000.md#sd-757)
 - [▶ Interrupt a cat drawing and ask for five changes](https://www.youtube.com/watch?v=xnoo6TJWm2Q&t=118s) · Reported done · YouTube · AI超元域 · [`SD-652`](data/CASES-0501-0750.md#sd-652)
+- [Draw a parachutist over a photo of Earth](https://note.com/kazu_t/n/n44e8875c78b1) · Reported done · note · 谷 一徳 (kazu) · [`SD-514`](data/CASES-0501-0750.md#sd-514)
 - [▶ Draw a portrait in Canva for a Tiny City billboard](https://www.youtube.com/watch?v=eDxivJuAP6k&t=607s) · Reported done · YouTube · Nate Herk · [`SD-510`](data/CASES-0501-0750.md#sd-510)
 - [▶ Did it draw the portrait or just copy it?](https://x.com/maddiedreese/status/2132590953244627331) · Partial · X · maddiedreese · [`SD-454`](data/CASES-0251-0500.md#sd-454)
 - [▶ Draw the Mona Lisa on a blank canvas using only the cursor](https://www.youtube.com/watch?v=-YaX5E6_iJQ&t=255s) · Reported done · YouTube · JC BuenaVentura · [`SD-393`](data/CASES-0251-0500.md#sd-393)
@@ -692,7 +799,6 @@ Wanted · [Librarians and Media Collections Specialists](https://www.onetonline.
 - [Point out a motion problem and stop before the sleeve tears](https://x.com/tokiwa_app_jp/status/2132772316195201065) · Partial · X · tokiwa\_app\_jp · [`SD-403`](data/CASES-0251-0500.md#sd-403)
 - [▶ Use reference clips to animate five pre-rigged animals](https://www.youtube.com/watch?v=-YaX5E6_iJQ&t=36s) · Reported done · YouTube · JC BuenaVentura · [`SD-392`](data/CASES-0251-0500.md#sd-392)
 - [▶ Build a title scene with 3D text](https://www.youtube.com/watch?v=o4WhkoatqiM&t=885s) · Partial · YouTube · Izzat Azizi · [`SD-353`](data/CASES-0251-0500.md#sd-353)
-- [▶ Build a scene on a remote PC and move the character](https://www.youtube.com/watch?v=eKB8LNV_Qdk&t=138s) · Reported done · YouTube · CuriAWEsity - The Awe in Curiosity · [`SD-342`](data/CASES-0251-0500.md#sd-342)
 - [▶ Build a miniature city from gray blocks](https://x.com/Ricburton/status/2132614854410428482) · Reported done · X · Ricburton · [`SD-262`](data/CASES-0251-0500.md#sd-262)
 - [▶ Model a pet cat from a photo](https://www.bilibili.com/video/BV1GdUczeEYm) · Partial · Bilibili · 酒念你么 · [`SD-195`](data/CASES-0001-0250.md#sd-195)
 - [▶ Sculpt and texture a penguin](https://www.youtube.com/watch?v=HsvhH4tyEyQ&t=964s) · Reported done · YouTube · Matt Johnston · [`SD-155`](data/CASES-0001-0250.md#sd-155)
@@ -821,6 +927,15 @@ Wanted · [Librarians and Media Collections Specialists](https://www.onetonline.
 
 - [▶ Review an editor’s sample cut and follow up in Slack](https://www.youtube.com/watch?v=IHfHkJvXhY8&t=57s) · Partial · YouTube · WhatAboutSaaS · [`SD-778`](data/CASES-0751-1000.md#sd-778)
 
+### [Media Technical Directors/Managers](https://www.onetonline.org/link/summary/27-2012.05) · `27-2012.05`
+
+<a name="task-3905"></a>
+
+**Set up video transitions or effects** · Task 3905
+
+- [▶ Point to two clips and ask for a transition between them](https://www.bilibili.com/video/BV1wYUMzYEzV) · Partial · Bilibili · iceleelikejay · [`SD-641`](data/CASES-0501-0750.md#sd-641)
+- [▶ Cut silence and add chapter titles](https://www.youtube.com/watch?v=TJ3qG4S9fY0&t=613s) · Partial · YouTube · AI共創イノベーション · [`SD-094`](data/CASES-0001-0250.md#sd-094)
+
 ### [Coaches and Scouts](https://www.onetonline.org/link/summary/27-2022.00) · `27-2022.00`
 
 <a name="task-20114"></a>
@@ -943,8 +1058,6 @@ Wanted · [Librarians and Media Collections Specialists](https://www.onetonline.
 
 **Develop online help material** · Task 20243
 
-- [Make an Apple Log tutorial and choose its narrator](https://x.com/toecheese/status/2132756788164669925) · Reported done · X · toecheese · [`SD-405`](data/CASES-0251-0500.md#sd-405)
-- [▶ Turn the current Blender window into a Russian reference sheet](https://www.youtube.com/watch?v=Dv8FYXFturk&t=408s) · Reported done · YouTube · Нейронный Калейдоскоп · [`SD-281`](data/CASES-0251-0500.md#sd-281)
 - [▶ Make a six-page guide to the tool itself](https://x.com/ario/status/2132622350202122562) · Reported done · X · ario · [`SD-263`](data/CASES-0251-0500.md#sd-263)
 - Related · [▶ Turn an Antigravity guide into a notebook source](https://x.com/omercoskun_tech/status/2132593884941181094) · Reported done · X · omercoskun\_tech · [`SD-462`](data/CASES-0251-0500.md#sd-462)
 
@@ -962,7 +1075,6 @@ Wanted · [Librarians and Media Collections Specialists](https://www.onetonline.
 
 **Write a piece of prose** · Task 22671
 
-- [Dictate an article brief for a second Mac](https://note.com/samurai_worker/n/n3826b1752ac3) · Reported done · note · 森本 洋平 · [`SD-488`](data/CASES-0251-0500.md#sd-488)
 - [Move from a podcast idea to the article you are reading](https://www.techno-edge.net/article/2026/12/15/6014.html) · Reported done · Blog · 松尾公也 · TechnoEdge · [`SD-362`](data/CASES-0251-0500.md#sd-362)
 - [Dictate a column while talking to someone else](https://www.axios.com/2026/12/15/openai-skydive-review-future-computing) · Reported done · Axios · Ina Fried · [`SD-251`](data/CASES-0251-0500.md#sd-251)
 
@@ -1009,6 +1121,15 @@ Wanted · [Librarians and Media Collections Specialists](https://www.onetonline.
 - [▶ End the video by stopping OBS](https://www.youtube.com/watch?v=mldRfElO4dA&t=126s) · Reported done · YouTube · Terp Tech · [`SD-201`](data/CASES-0001-0250.md#sd-201)
 - Related · [▶ Cue a new camera position, background and logo](https://www.youtube.com/watch?v=bdaJIZwkqR8&t=478s) · Partial · YouTube · Shanee Moret · [`SD-636`](data/CASES-0501-0750.md#sd-636)
 
+### [Broadcast Technicians](https://www.onetonline.org/link/summary/27-4012.00) · `27-4012.00`
+
+<a name="task-4029"></a>
+
+**Produce a training or educational video** · Task 4029
+
+- [▶ Clip 1 Adapt a school commute lesson for three age groups](https://x.com/lnest_p/status/2132653494448631857) · Reported done · X · lnest\_p · [`SD-412`](data/CASES-0251-0500.md#sd-412)
+- [Make an Apple Log tutorial and choose its narrator](https://x.com/toecheese/status/2132756788164669925) · Reported done · X · toecheese · [`SD-405`](data/CASES-0251-0500.md#sd-405)
+
 ### [Sound Engineering Technicians](https://www.onetonline.org/link/summary/27-4014.00) · `27-4014.00`
 
 <a name="task-7725"></a>
@@ -1054,7 +1175,6 @@ Wanted · [Librarians and Media Collections Specialists](https://www.onetonline.
 - [▶ Turn three generated cat portraits into square icons](https://www.youtube.com/watch?v=Hw-r6TkfZ0g&t=981s) · [Account](https://ktlog.net/posts/chatgpt-skydive-guide) · Reported done · Blog · KEITO（三浦圭人） · [`SD-577`](data/CASES-0501-0750.md#sd-577)
 - [▶ Set one crop by voice and apply it to 12 more images](https://www.youtube.com/watch?v=Hw-r6TkfZ0g&t=162s) · [Account](https://ktlog.net/posts/chatgpt-skydive-guide) · Reported done · Blog · KEITO（三浦圭人） · [`SD-574`](data/CASES-0501-0750.md#sd-574)
 - [Zoom in and remove stray beard hairs one at a time](https://finance.yahoo.com/technology/article/openai-goes-big-on-voice-controlled-ai-with-skydive-app-195018085.html) · Reported done · Yahoo Finance · Daniel Howley · [`SD-544`](data/CASES-0501-0750.md#sd-544)
-- [▶ Prepare photos for an article from an iPhone Duo](https://x.com/xeno_twit/status/2132812754436419889) · [Account](https://mobilelaby.com/blog-entry-iphone-duo-remote-desktop-impact-with-chatgpt-skydive.html) · Reported done · 携帯総合研究所 · Yusuke Sakakura · [`SD-492`](data/CASES-0251-0500.md#sd-492)
 - [▶ Prepare a customer’s image for a round crystal ornament](https://x.com/cybrgalaxy/status/2132882874785251557) · Partial · X · cybrgalaxy · [`SD-421`](data/CASES-0251-0500.md#sd-421)
 - [▶ Bring a moose out of the background and export at full size](https://www.youtube.com/watch?v=pBHuXs3txJE&t=470s) · Reported done · YouTube · Tim Hildesheim · [`SD-390`](data/CASES-0251-0500.md#sd-390)
 - [Start at a clear desktop and finish with a published desk photo](https://x.com/fatherlog/status/2132636925966323763) · Reported done · X · fatherlog · [`SD-371`](data/CASES-0251-0500.md#sd-371)
@@ -1113,7 +1233,6 @@ Wanted · [Librarians and Media Collections Specialists](https://www.onetonline.
 - [▶ Compare two passes of the same beauty filter in Jianying](https://m.weibo.cn/2/detail/5376679832979431) · Reported done · Weibo · 小王同学\_DrEV · [`SD-648`](data/CASES-0501-0750.md#sd-648)
 - [▶ Point to two clips and ask for a transition between them](https://www.bilibili.com/video/BV1wYUMzYEzV) · Partial · Bilibili · iceleelikejay · [`SD-641`](data/CASES-0501-0750.md#sd-641)
 - [▶ Retime and zoom in on the creator’s own footage](https://www.bilibili.com/video/BV1JAUGzzEnG?t=351) · Partial · Bilibili · Mike\_AI · [`SD-590`](data/CASES-0501-0750.md#sd-590)
-- [▶ Restore Ripple Delete after a Premiere Pro update](https://www.youtube.com/watch?v=Hw-r6TkfZ0g&t=2249s) · [Account](https://ktlog.net/posts/chatgpt-skydive-guide) · Reported done · Blog · KEITO（三浦圭人） · [`SD-580`](data/CASES-0501-0750.md#sd-580)
 - Related · [▶ Send the current recording to HyperFrames by voice](https://www.youtube.com/watch?v=NA3fpe_JQAU&t=851s) · Reported done · YouTube · Maksim Lukashevich · [`SD-676`](data/CASES-0501-0750.md#sd-676)
 
 <a name="task-4066"></a>
@@ -1367,7 +1486,6 @@ Wanted · [Retail Salespersons](https://www.onetonline.org/link/summary/41-2031.
 
 - [▶ Fix a sales total and summarize unpaid items by branch](https://x.com/shota7180/status/2133034442231042303) · Reported done · X · shota7180 · [`SD-473`](data/CASES-0251-0500.md#sd-473)
 - [▶ Build a gross profit dashboard for a fictional builder](https://x.com/shotaro_hara/status/2132676220924154015) · Reported done · X · shotaro\_hara · [`SD-049`](data/CASES-0001-0250.md#sd-049)
-- Related · [▶ Export a tax return packet from a remote Windows PC](https://x.com/sabaaji0113/status/2132777120263016641) · Reported done · X · sabaaji0113 · [`SD-496`](data/CASES-0251-0500.md#sd-496)
 
 <a name="task-2494"></a>
 
@@ -1403,11 +1521,10 @@ Wanted · [Retail Salespersons](https://www.onetonline.org/link/summary/41-2031.
 
 **Sort and classify files** · Task 2597
 
-- [Let the assistant name a folder for loose desktop files](https://www.techradar.com/ai-platforms-assistants/chatgpt/i-gave-chatgpt-skydive-control-of-my-mac-and-used-photoshop-without-touching-my-keyboard-it-was-as-wild-as-it-sounds) · Reported done · TechRadar · Lance Ulanoff · [`SD-706`](data/CASES-0501-0750.md#sd-706)
 - [▶ Which screen got the file-sorting explanation?](https://x.com/reach_vb/status/2132561200055787682) · Reported done · X · reach\_vb · [`SD-348`](data/CASES-0251-0500.md#sd-348)
 - [Rename and file downloads on a remote Windows PC](https://bsky.app/profile/bergmayer.net/post/3n4odwvpfac2b) · Reported done · Bluesky · bergmayer.net · [`SD-184`](data/CASES-0001-0250.md#sd-184)
 - [▶ Organize a folder while the user watches](https://x.com/mustafaergisi/status/2132601841338790333) · Reported done · X · mustafaergisi · [`SD-141`](data/CASES-0001-0250.md#sd-141)
-- Related · [Try to compress thousands of cloud files](https://x.com/_simonsmith/status/2132640095610053048) · Partial · X · \_simonsmith · [`SD-357`](data/CASES-0251-0500.md#sd-357)
+- Related · [Let the assistant name a folder for loose desktop files](https://www.techradar.com/ai-platforms-assistants/chatgpt/i-gave-chatgpt-skydive-control-of-my-mac-and-used-photoshop-without-touching-my-keyboard-it-was-as-wild-as-it-sounds) · Reported done · TechRadar · Lance Ulanoff · [`SD-706`](data/CASES-0501-0750.md#sd-706)
 
 <a name="task-20630"></a>
 
@@ -1415,6 +1532,7 @@ Wanted · [Retail Salespersons](https://www.onetonline.org/link/summary/41-2031.
 
 - [Narrow a Drive search while it is running](https://www.techradar.com/ai-platforms-assistants/chatgpt/i-gave-chatgpt-skydive-control-of-my-mac-and-used-photoshop-without-touching-my-keyboard-it-was-as-wild-as-it-sounds) · Reported done · TechRadar · Lance Ulanoff · [`SD-701`](data/CASES-0501-0750.md#sd-701)
 - [▶ Ask for a direct link when the shared file is missing](https://prettycreativecompany.substack.com/p/chatgpt-now-drives-your-computer) · Partial · Substack · Shane · Pretty Creative Company · [`SD-453`](data/CASES-0251-0500.md#sd-453)
+- [▶ Start a video search on a Mac and see it reach a PC](https://www.youtube.com/watch?v=2o0pDll1Z3U&t=716s) · Partial · YouTube · Copfy · Lucas Bernardes · [`SD-358`](data/CASES-0251-0500.md#sd-358)
 - [Reopen “the other document” hours later](https://x.com/benhylak/status/2132600574671818980) · Reported done · X · benhylak · [`SD-338`](data/CASES-0251-0500.md#sd-338)
 - [Find a file in email when Excel fails](https://www.reddit.com/r/OpenAI/comments/1ykvcc8/comment/19u4rygjj24jm/) · Reported done · Reddit · Mental-Attempt-3020 · [`SD-174`](data/CASES-0001-0250.md#sd-174)
 - [Hand a document to a second reviewer](https://x.com/jkubicki/status/2132604862269378727) · Reported done · X · jkubicki · [`SD-043`](data/CASES-0001-0250.md#sd-043)
@@ -1435,10 +1553,12 @@ Wanted · [Retail Salespersons](https://www.onetonline.org/link/summary/41-2031.
 
 **Prepare business documents and presentations** · Task 2771
 
+- [Write a weekly checklist and point out the Bold button](https://m.blog.naver.com/afterwork_ai/224516896779) · Reported done · Naver Blog · 퇴근노트 (afterwork\_ai) · [`SD-758`](data/CASES-0751-1000.md#sd-758)
 - [▶ Review revenue in Sheets, then draft a business plan](https://www.youtube.com/watch?v=5lp-J5XDZ9w&t=147s) · Partial · YouTube · 코드팩토리 · [`SD-726`](data/CASES-0501-0750.md#sd-726)
 - [▶ Update a Keynote slide with a new Gemini agent](https://www.youtube.com/watch?v=FOan91D-_eg&t=176s) · Reported done · YouTube · Raúl Ordóñez · [`SD-667`](data/CASES-0501-0750.md#sd-667)
 - [Fill only the first slide of a venue proposal](https://note.com/lucky_fox8724/n/ncc26478345a3) · Reported done · note · GenLab所長 · [`SD-614`](data/CASES-0501-0750.md#sd-614)
 - [▶ Change the color while dictating a five-slide deck](https://www.youtube.com/watch?v=wbpD0UOTMvE&t=37s) · Reported done · YouTube · グローバルYSインテリジェンス(合同会社) · [`SD-513`](data/CASES-0501-0750.md#sd-513)
+- [Build slides to explain JEPA](https://www.xiaohongshu.com/explore/6b20d460000000000401b6c6) · Reported done · Xiaohongshu · Zager · [`SD-224`](data/CASES-0001-0250.md#sd-224)
 
 <a name="task-2773"></a>
 
@@ -1520,17 +1640,11 @@ Wanted · [Retail Salespersons](https://www.onetonline.org/link/summary/41-2031.
 
 **Coordinate a meeting or conference** · Task 20287
 
-- [Prepare a private workshop invite and hand off the last keystroke](https://note.com/mana2518/n/n8589554efe5d) · Partial · note · マナミ｜LINEスタンプ×AIで月100万 · [`SD-709`](data/CASES-0501-0750.md#sd-709)
+- [Prepare a Zoom invitation and leave the final keystroke to Manami](https://note.com/mana2518/n/n8589554efe5d) · Partial · note · マナミ｜LINEスタンプ×AIで月100万 · [`SD-709`](data/CASES-0501-0750.md#sd-709)
 - [▶ Schedule a test meeting with a handoff for sign-in](https://www.youtube.com/watch?v=eDxivJuAP6k&t=214s) · Partial · YouTube · Nate Herk · [`SD-507`](data/CASES-0501-0750.md#sd-507)
 - [Check the company calendar and draft a reply for a 30-minute meeting](https://x.com/yoshienagatomo/status/2132621891974410490) · Reported done · X · yoshienagatomo · [`SD-480`](data/CASES-0251-0500.md#sd-480)
 - [▶ Carry one Zoom link into an email thread and a calendar invite](https://www.youtube.com/watch?v=ufDPeZyYPAo&t=102s) · Partial · YouTube · Ishan Sharma · [`SD-380`](data/CASES-0251-0500.md#sd-380)
 - [Hold tentative dates from an email subject](https://shift-ai.co.jp/blog/77918/) · Reported done · Blog · Chie Suzuki · SHIFT AI TIMES · [`SD-297`](data/CASES-0251-0500.md#sd-297)
-
-<a name="task-20290"></a>
-
-**Prepare conference materials** · Task 20290
-
-- Related · [Build slides to explain JEPA](https://www.xiaohongshu.com/explore/6b20d460000000000401b6c6) · Reported done · Xiaohongshu · Zager · [`SD-224`](data/CASES-0001-0250.md#sd-224)
 
 ### [Data Entry Keyers](https://www.onetonline.org/link/summary/43-9021.00) · `43-9021.00`
 
@@ -1590,7 +1704,6 @@ Wanted · [Retail Salespersons](https://www.onetonline.org/link/summary/41-2031.
 **Format a document from dictated notes** · Task 840
 
 - [▶ Dictate notes, move them into the show rundown and add emphasis](https://www.youtube.com/watch?v=hi9qzouwN4s&t=495s) · Reported done · YouTube · Tom Merritt · Daily Tech News Show · [`SD-814`](data/CASES-0751-1000.md#sd-814)
-- [Write a weekly checklist and point out the Bold button](https://m.blog.naver.com/afterwork_ai/224516896779) · Reported done · Naver Blog · 퇴근노트 (afterwork\_ai) · [`SD-758`](data/CASES-0751-1000.md#sd-758)
 
 ### [Proofreaders and Copy Markers](https://www.onetonline.org/link/summary/43-9081.00) · `43-9081.00`
 
