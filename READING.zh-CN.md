@@ -2,7 +2,7 @@
 
 [按职业](OCCUPATIONS.zh-CN.md) · [按行业](INDUSTRIES.zh-CN.md) · [← 案例库](README.zh-CN.md) · [按应用查找](APPS.zh-CN.md) · [视频](VIDEOS.zh-CN.md) · [English](READING.md)
 
-**29 篇英文原文**。下方标题概括各篇看点。多家媒体可能报道了同一场演示，分析文章和未实测的教程不计入案例数。
+**35 篇英文原文**。下方标题概括各篇看点。多家媒体可能报道了同一场演示，分析文章和未实测的教程不计入案例数。
 
 [亲历记录与媒体演示](#field) / [交互方式与技术分析](#analysis) / [开发记录与使用指南](#practice)
 
@@ -37,6 +37,16 @@
 **[记者能在助手做报表时继续写稿吗？](https://es.wired.com/articulos/probamos-skydive-asi-puedes-usar-la-herramienta-de-chatgpt-que-te-permite-trabajar-en-tu-computadora-con-tu-voz)** · Jorge Garay · WIRED en Español<br>Garay 让助手把年度写稿数据整理成 PDF，自己试着切到第二台显示器和虚拟桌面继续工作。他还试做了名片，填了配图元数据。
 
 **[哪些动作是后来补录的？](https://reader.mx/p/17973504009257)** · 早起、四号 · 差评 X.PIN / ReaderMX<br>作者交代了手机镜像操作中哪些步骤经过补录，还用同一张图测试建模，并记录了策略游戏和卡关后查攻略的过程。
+
+**[直播发帖早了一步](https://finance.yahoo.com/video/openais-skydive-wows-users-watch-the-yf-demo-212301839.html)** · Deirdre Bosa · Yahoo Finance<br>从 2:34 开始看口述发帖，再对照原帖的版本记录。播出片段能听到指令，编辑历史能核实哪一版有股票代码。
+
+**[同一艘飞船，换三个应用](https://www.pcworld.com/article/3314025/i-asked-skydive-to-build-the-millenium-falcon-in-minecraft-it-was-done-in-minutes.html)** · Ben Patterson · PCWorld<br>Patterson 进驾驶舱检查，要求补细节，又让助手画示意图、写会话总结。他记录了口述要求和游戏中文字指令的分工。
+
+**[编辑在操作中途改口](https://www.techradar.com/ai-platforms-assistants/chatgpt/i-gave-chatgpt-skydive-control-of-my-mac-and-used-photoshop-without-touching-my-keyboard-it-was-as-wild-as-it-sounds)** · Lance Ulanoff · TechRadar<br>Ulanoff 中途改查工作邮箱，接手回 Slack 消息，再检查 Photoshop 留下的 PSD 和 JPEG。他还记录了图库检索失败时的反馈。
+
+**[从查论文到搭仿真框架](https://liorenyuhang.github.io/skydive-mac-research-workflow/)** · 刘宇杭 · Blog<br>作者记录了检索论文、审阅本地页面和搭建仿真框架的过程。换台电脑复现仍是设想。
+
+**[讲师在哪一步接手](https://note.com/mana2518/n/n8589554efe5d)** · マナミ · note<br>作者先在 Discord 的付费频道准备 Zoom 邀请，又对照 Alexa 清单买菜，写明自己亲手确认了哪些步骤。
 
 <a name="analysis"></a>
 
@@ -75,6 +85,8 @@
 **[听写前先看焦点在哪个输入框](https://github.com/ethangoble/wispr-flow-for-skydive)** · ethangoble · GitHub<br>这个 Wispr Flow 集成可以预览接收文字的输入框。切换应用后可先检查焦点，再开始听写。
 
 **[从日志看仿真柜门打开的角度](https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/README.en.md)** · MuQY1818 · GitHub<br>这份 MuJoCo 指南介绍如何在日志里读取微波炉门的角度。示例图来自脚本测试，尚无证据说明 Skydive 能独立完成。
+
+**[第一次连接手机要谁确认？](https://9to5mac.com/2026/12/15/this-clever-workaround-lets-chatgpts-skydive-interact-with-your-iphone/)** · Marcus Mendes · 9to5Mac<br>编辑部亲测 iPhone 镜像，记录首次连接时必须回到手机操作的步骤。
 
 另看[交互设计师](https://x.com/Gavmn/status/2132557245913395223) Cameron Burgess 的[设计展示](https://x.com/supercgeek/status/2132564401391869975)。0:14，箭头指着快速选择工具，旁边写着如何给樱花枝条加蒙版。片中没有展示抠图结果。
 

@@ -1292,6 +1292,7 @@
   "SD-589": {
     "seconds": 448,
     "chapters": {
+      "SD-713": 112,
       "SD-589": 276,
       "SD-590": 351
     }
@@ -1543,5 +1544,35 @@
   },
   "SD-695": {
     "seconds": 37
+  },
+  "SD-696": {
+    "seconds": 198,
+    "embedded": true
+  },
+  "SD-718": {
+    "seconds": 495,
+    "url": "https://www.youtube.com/watch?v=YE8aZ78_hPM",
+    "credit": "凍番薯",
+    "chapters": {
+      "SD-718": 297
+    }
+  },
+  "SD-723": {
+    "seconds": 151,
+    "chapters": {
+      "SD-723": 0
+    }
+  },
+  "SD-724": {
+    "seconds": 172,
+    "chapters": {
+      "SD-724": 0
+    }
+  },
+  "SD-725": {
+    "seconds": 1828,
+    "chapters": {
+      "SD-725": 0
+    }
   }
 }

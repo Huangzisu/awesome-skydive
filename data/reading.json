@@ -375,5 +375,83 @@
       "title": "哪些动作是后来补录的？",
       "summary": "作者交代了手机镜像操作中哪些步骤经过补录，还用同一张图测试建模，并记录了策略游戏和卡关后查攻略的过程。"
     }
+  },
+  {
+    "section": "field",
+    "url": "https://finance.yahoo.com/video/openais-skydive-wows-users-watch-the-yf-demo-212301839.html",
+    "credit": "Deirdre Bosa · Yahoo Finance",
+    "en": {
+      "title": "A live chart, an early post and a correction",
+      "summary": "Watch from 2:34, then compare the on-air account with the public edits to the post. The two sources answer different questions."
+    },
+    "zh": {
+      "title": "直播发帖早了一步",
+      "summary": "从 2:34 开始看口述发帖，再对照原帖的版本记录。播出片段能听到指令，编辑历史能核实哪一版有股票代码。"
+    }
+  },
+  {
+    "section": "field",
+    "url": "https://www.pcworld.com/article/3314025/i-asked-skydive-to-build-the-millenium-falcon-in-minecraft-it-was-done-in-minutes.html",
+    "credit": "Ben Patterson · PCWorld",
+    "en": {
+      "title": "One spaceship across Minecraft, Freeform and Pages",
+      "summary": "Patterson steps into the cockpit, asks for a change, then requests a diagram and a written recap. His account distinguishes spoken directions from the commands used in the game."
+    },
+    "zh": {
+      "title": "同一艘飞船，换三个应用",
+      "summary": "Patterson 进驾驶舱检查，要求补细节，又让助手画示意图、写会话总结。他记录了口述要求和游戏中文字指令的分工。"
+    }
+  },
+  {
+    "section": "field",
+    "url": "https://www.techradar.com/ai-platforms-assistants/chatgpt/i-gave-chatgpt-skydive-control-of-my-mac-and-used-photoshop-without-touching-my-keyboard-it-was-as-wild-as-it-sounds",
+    "credit": "Lance Ulanoff · TechRadar",
+    "en": {
+      "title": "An editor changes course while the assistant works",
+      "summary": "Ulanoff redirects an inbox search, takes over for Slack and checks the PSD and JPEG left by a Photoshop job. The Getty search also shows what happens when a lookup fails."
+    },
+    "zh": {
+      "title": "编辑在操作中途改口",
+      "summary": "Ulanoff 中途改查工作邮箱，接手回 Slack 消息，再检查 Photoshop 留下的 PSD 和 JPEG。他还记录了图库检索失败时的反馈。"
+    }
+  },
+  {
+    "section": "practice",
+    "url": "https://9to5mac.com/2026/12/15/this-clever-workaround-lets-chatgpts-skydive-interact-with-your-iphone/",
+    "credit": "Marcus Mendes · 9to5Mac",
+    "en": {
+      "title": "Who approves the first connection?",
+      "summary": "The editors try iPhone Mirroring and identify the approval that takes place on the phone."
+    },
+    "zh": {
+      "title": "第一次连接手机要谁确认？",
+      "summary": "编辑部亲测 iPhone 镜像，记录首次连接时必须回到手机操作的步骤。"
+    }
+  },
+  {
+    "section": "field",
+    "url": "https://liorenyuhang.github.io/skydive-mac-research-workflow/",
+    "credit": "刘宇杭 · Blog",
+    "en": {
+      "title": "From a paper search to a simulation project",
+      "summary": "Liu describes finding papers, reviewing a local page and starting a simulation project. Running it on a second computer is a proposed next step."
+    },
+    "zh": {
+      "title": "从查论文到搭仿真框架",
+      "summary": "作者记录了检索论文、审阅本地页面和搭建仿真框架的过程。换台电脑复现仍是设想。"
+    }
+  },
+  {
+    "section": "field",
+    "url": "https://note.com/mana2518/n/n8589554efe5d",
+    "credit": "マナミ · note",
+    "en": {
+      "title": "Where a workshop host took over",
+      "summary": "A workshop host describes preparing a Zoom invitation for a private Discord channel and shopping from an Alexa list. Both accounts identify the steps she did herself."
+    },
+    "zh": {
+      "title": "讲师在哪一步接手",
+      "summary": "作者先在 Discord 的付费频道准备 Zoom 邀请，又对照 Alexa 清单买菜，写明自己亲手确认了哪些步骤。"
+    }
   }
 ]

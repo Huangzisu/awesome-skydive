@@ -16,21 +16,21 @@ Each case with a clear industry context appears once here. Work means a task on 
 | [23 · Construction](#industry-23) | **0** | 0 / 5 |
 | [31 · Manufacturing](#industry-31) | **1** | 0 / 8 |
 | [42 · Wholesale Trade](#industry-42) | **0** | 0 / 0 |
-| [44 · Retail Trade](#industry-44) | **1** | 13 / 0 |
+| [44 · Retail Trade](#industry-44) | **1** | 14 / 0 |
 | [48 · Transportation and Warehousing](#industry-48) | **0** | 8 / 2 |
-| [51 · Information](#industry-51) | **46** | 3 / 1 |
+| [51 · Information](#industry-51) | **48** | 3 / 1 |
 | [52 · Finance and Insurance](#industry-52) | **0** | 1 / 6 |
 | [53 · Real Estate and Rental and Leasing](#industry-53) | **3** | 2 / 2 |
 | [54 · Professional, Scientific, and Technical Services](#industry-54) | **1** | 0 / 5 |
 | [55 · Management of Companies and Enterprises](#industry-55) | **0** | 0 / 0 |
 | [56 · Administrative and Support Services](#industry-56) | **0** | 0 / 1 |
-| [61 · Educational Services](#industry-61) | **4** | 0 / 2 |
+| [61 · Educational Services](#industry-61) | **5** | 0 / 2 |
 | [62 · Health Care and Social Assistance](#industry-62) | **0** | 2 / 0 |
 | [71 · Arts, Entertainment, and Recreation](#industry-71) | **1** | 2 / 2 |
 | [72 · Accommodation and Food Services](#industry-72) | **0** | 6 / 1 |
 | [81 · Other Services (Except Public Administration)](#industry-81) | **1** | 0 / 0 |
 | [93 · Government](#industry-93) | **0** | 5 / 0 |
-| **Total** | **58** | 42 / 35 |
+| **Total** | **61** | 43 / 35 |
 
 <a name="gaps"></a>
 
@@ -140,8 +140,9 @@ Wanted · [Compare a bulk order with the supplier’s packing list](https://gith
 
 - [▶ Add matching affiliate links to video drafts](https://www.youtube.com/watch?v=dRMOgEB-HiA&t=222s) · Reported done · YouTube · WhatAboutSaaS · `SD-207`
 
-**Customer or public side · 13**
+**Customer or public side · 14**
 
+- [Add vegetables from the fridge and check off the Alexa list](https://note.com/mana2518/n/n8589554efe5d) · Reported done · note · マナミ｜LINEスタンプ×AIで月100万 · `SD-710`
 - [▶ Check a return and track a parcel without using the mouse](https://www.youtube.com/watch?v=NA3fpe_JQAU&t=297s) · Unclear · YouTube · Maksim Lukashevich · `SD-674`
 - [▶ Show a family rice recipe to the camera and build a grocery basket](https://www.youtube.com/watch?v=FOan91D-_eg&t=269s) · Partial · YouTube · Raúl Ordóñez · `SD-665`
 - [▶ Change a repeat purchase to two units mid-order](https://www.youtube.com/watch?v=5unvoKLTTHA&t=69s) · Unclear · YouTube · Vinicius da IA Rodrigues · `SD-624`
@@ -188,8 +189,10 @@ Wanted · [Reschedule a delivery after a route change](https://github.com/Wanli-
 
 ## 51 · Information
 
-**Work or provider side · 46**
+**Work or provider side · 48**
 
+- [Combine three stock photos and deliver two formats](https://www.techradar.com/ai-platforms-assistants/chatgpt/i-gave-chatgpt-skydive-control-of-my-mac-and-used-photoshop-without-touching-my-keyboard-it-was-as-wild-as-it-sounds) · Reported done · TechRadar · Lance Ulanoff · `SD-702`
+- [▶ The post goes live before the ticker is added](https://finance.yahoo.com/video/openais-skydive-wows-users-watch-the-yf-demo-212301839.html) · Reported done · Yahoo Finance · Deirdre Bosa · `SD-696`
 - [Try alternate keywords after a Getty Images search comes up empty](https://www.techradar.com/ai-platforms-assistants/chatgpt/i-gave-chatgpt-skydive-control-of-my-mac-and-used-photoshop-without-touching-my-keyboard-it-was-as-wild-as-it-sounds) · Blocked · TechRadar · Lance Ulanoff · `SD-692`
 - [Try to keep working on a second display while Skydive runs](https://es.wired.com/articulos/probamos-skydive-asi-puedes-usar-la-herramienta-de-chatgpt-que-te-permite-trabajar-en-tu-computadora-con-tu-voz) · Blocked · WIRED en Español · Jorge Garay · `SD-689`
 - [Turn a year of writing statistics into a PDF](https://es.wired.com/articulos/probamos-skydive-asi-puedes-usar-la-herramienta-de-chatgpt-que-te-permite-trabajar-en-tu-computadora-con-tu-voz) · Reported done · WIRED en Español · Jorge Garay · `SD-688`
@@ -342,8 +345,9 @@ Wanted · [Resolve a support ticket and log the outcome](https://github.com/Wanl
 
 ## 61 · Educational Services
 
-**Work or provider side · 4**
+**Work or provider side · 5**
 
+- [Prepare a private workshop invite and hand off the last keystroke](https://note.com/mana2518/n/n8589554efe5d) · Partial · note · マナミ｜LINEスタンプ×AIで月100万 · `SD-709`
 - [Turn a seminar into course materials](https://note.com/kousuke_nishino/n/n2535541400fe) · Partial · note · 西埜巧祐 · `SD-595`
 - [▶ Rewrite a seven-day course while a game builds](https://www.youtube.com/watch?v=eDxivJuAP6k&t=723s) · Reported done · YouTube · Nate Herk · `SD-523`
 - [▶ Adapt a school commute lesson for three age groups](https://x.com/lnest_p/status/2132653494448631857) · Reported done · X · lnest\_p · `SD-412`

@@ -16,21 +16,21 @@
 | [23 · 建筑施工](#industry-23) | **0** | 0 / 5 |
 | [31 · 制造业](#industry-31) | **1** | 0 / 8 |
 | [42 · 批发](#industry-42) | **0** | 0 / 0 |
-| [44 · 零售](#industry-44) | **1** | 13 / 0 |
+| [44 · 零售](#industry-44) | **1** | 14 / 0 |
 | [48 · 运输与仓储](#industry-48) | **0** | 8 / 2 |
-| [51 · 信息与传媒](#industry-51) | **46** | 3 / 1 |
+| [51 · 信息与传媒](#industry-51) | **48** | 3 / 1 |
 | [52 · 金融与保险](#industry-52) | **0** | 1 / 6 |
 | [53 · 房地产与租赁](#industry-53) | **3** | 2 / 2 |
 | [54 · 专业、科学与技术服务](#industry-54) | **1** | 0 / 5 |
 | [55 · 公司与企业管理](#industry-55) | **0** | 0 / 0 |
 | [56 · 行政与支持服务](#industry-56) | **0** | 0 / 1 |
-| [61 · 教育服务](#industry-61) | **4** | 0 / 2 |
+| [61 · 教育服务](#industry-61) | **5** | 0 / 2 |
 | [62 · 医疗与社会援助](#industry-62) | **0** | 2 / 0 |
 | [71 · 艺术、娱乐与休闲](#industry-71) | **1** | 2 / 2 |
 | [72 · 住宿与餐饮](#industry-72) | **0** | 6 / 1 |
 | [81 · 其他服务（公共管理除外）](#industry-81) | **1** | 0 / 0 |
 | [93 · 政府](#industry-93) | **0** | 5 / 0 |
-| **合计** | **58** | 42 / 35 |
+| **合计** | **61** | 43 / 35 |
 
 <a name="gaps"></a>
 
@@ -140,8 +140,9 @@
 
 - [▶ 给视频草稿补上对应带货链接](https://www.youtube.com/watch?v=dRMOgEB-HiA&t=222s) · 自述完成 · YouTube · WhatAboutSaaS · `SD-207`
 
-**用户侧 · 13**
+**用户侧 · 14**
 
+- [走到冰箱前临时加菜，还要勾掉 Alexa 购物清单](https://note.com/mana2518/n/n8589554efe5d) · 自述完成 · note · マナミ｜LINEスタンプ×AIで月100万 · `SD-710`
 - [▶ 不用鼠标，在速卖通查退货和包裹进度](https://www.youtube.com/watch?v=NA3fpe_JQAU&t=297s) · 结果未明 · YouTube · Maksim Lukashevich · `SD-674`
 - [▶ 把妈妈的米饭食谱对准摄像头，再按清单装购物篮](https://www.youtube.com/watch?v=FOan91D-_eg&t=269s) · 部分完成 · YouTube · Raúl Ordóñez · `SD-665`
 - [▶ 复购木糖醇时改口要两件](https://www.youtube.com/watch?v=5unvoKLTTHA&t=69s) · 结果未明 · YouTube · Vinicius da IA Rodrigues · `SD-624`
@@ -188,8 +189,10 @@
 
 ## 51 · 信息与传媒
 
-**从业侧 · 46**
+**从业侧 · 48**
 
+- [用三张图库照片合成电池主图，交付 PSD 和 JPEG](https://www.techradar.com/ai-platforms-assistants/chatgpt/i-gave-chatgpt-skydive-control-of-my-mac-and-used-photoshop-without-touching-my-keyboard-it-was-as-wild-as-it-sounds) · 自述完成 · TechRadar · Lance Ulanoff · `SD-702`
+- [▶ 直播中发帖早了一步，下一版才补上股票代码](https://finance.yahoo.com/video/openais-skydive-wows-users-watch-the-yf-demo-212301839.html) · 自述完成 · Yahoo Finance · Deirdre Bosa · `SD-696`
 - [在 Getty Images 换词找图，最后明确报失败](https://www.techradar.com/ai-platforms-assistants/chatgpt/i-gave-chatgpt-skydive-control-of-my-mac-and-used-photoshop-without-touching-my-keyboard-it-was-as-wild-as-it-sounds) · 遇阻 · TechRadar · Lance Ulanoff · `SD-692`
 - [切虚拟桌面、用第二块屏幕，仍不能同时工作](https://es.wired.com/articulos/probamos-skydive-asi-puedes-usar-la-herramienta-de-chatgpt-que-te-permite-trabajar-en-tu-computadora-con-tu-voz) · 遇阻 · WIRED en Español · Jorge Garay · `SD-689`
 - [统计一年的写稿数据，存成 PDF](https://es.wired.com/articulos/probamos-skydive-asi-puedes-usar-la-herramienta-de-chatgpt-que-te-permite-trabajar-en-tu-computadora-con-tu-voz) · 自述完成 · WIRED en Español · Jorge Garay · `SD-688`
@@ -342,8 +345,9 @@
 
 ## 61 · 教育服务
 
-**从业侧 · 4**
+**从业侧 · 5**
 
+- [给付费学员约工作坊，最后由讲师按下发送](https://note.com/mana2518/n/n8589554efe5d) · 部分完成 · note · マナミ｜LINEスタンプ×AIで月100万 · `SD-709`
 - [把研讨会内容做成课堂讲义，却找不到保存位置](https://note.com/kousuke_nishino/n/n2535541400fe) · 部分完成 · note · 西埜巧祐 · `SD-595`
 - [▶ 游戏还在开发，临时给七天课程加一条要求](https://www.youtube.com/watch?v=eDxivJuAP6k&t=723s) · 自述完成 · YouTube · Nate Herk · `SD-523`
 - [▶ 把同一个通学主题做成低、中、高年级三版教材](https://x.com/lnest_p/status/2132653494448631857) · 自述完成 · X · lnest\_p · `SD-412`

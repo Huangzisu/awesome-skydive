@@ -2,7 +2,7 @@
 
 [按职业](OCCUPATIONS.zh-CN.md) · [按行业](INDUSTRIES.zh-CN.md) · [← 返回案例库](README.zh-CN.md) · [按应用查找](APPS.zh-CN.md) · [英文阅读](READING.zh-CN.md) · [English](VIDEOS.md)
 
-**287 条原片** / [🤖 机器人 · 18](#robotics) / [YouTube · 102](#youtube) / [B 站 · 41](#bilibili) / [其他 X 短片 · 59](#short) / [X 长视频 · 63](#long) / [文内录屏 · 4](#embedded)
+**292 条原片** / [🤖 机器人 · 18](#robotics) / [YouTube · 103](#youtube) / [B 站 · 44](#bilibili) / [其他 X 短片 · 59](#short) / [X 长视频 · 63](#long) / [文内录屏 · 5](#embedded)
 
 YouTube 和 B 站链接有章节时可直达对应操作。X 链接打开原帖，请按片段序号和时间定位。时长为整段原片或所链接分集的长度。
 
@@ -572,6 +572,10 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 - [▶ 口述球路，让助手控制鼠标](https://www.youtube.com/watch?v=aaMg-DCegBI) · Pool Champs · ⚪ 结果未明 · `SD-118`
 
+### [凍番薯](https://www.youtube.com/watch?v=YE8aZ78_hPM) · 8:15
+
+- [▶ 4:57　26 人都去伐木，24 秒后终于有 6 人去采食物](https://www.youtube.com/watch?v=YE8aZ78_hPM&t=297s) · Age of Empires IV · 🟡 部分完成 · `SD-718`
+
 ### [Marc De Fanti](https://www.youtube.com/watch?v=J9_6NLCjITQ) · 8:16
 
 - [▶ 1:18　整理文件时突然要改照片，最后画面只留帆船](https://www.youtube.com/watch?v=J9_6NLCjITQ&t=78s) · Finder + Photo editor · 🟡 部分完成 · `SD-391`
@@ -666,9 +670,12 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 | 时长 | 视频与作者 |
 |---:|---|
-| 7:28 | [▶ 4:36 幻灯片做到一半喊停，改做网页并加上折线图](https://www.bilibili.com/video/BV1JAUGzzEnG?t=276) · `SD-589`<br>[▶ 5:51 给自己的视频改字幕、调速度、放大画面](https://www.bilibili.com/video/BV1JAUGzzEnG?t=351) · `SD-590`<br>*Mike\_AI* · [实时互动](README.zh-CN.md#live) · [音视频制作](README.zh-CN.md#media) |
+| 7:28 | [▶ 1:52 遮住窗口十秒，切回来没再说话，它从 4 接着点](https://www.bilibili.com/video/BV1JAUGzzEnG?t=112) · `SD-713`<br>[▶ 4:36 幻灯片做到一半喊停，改做网页并加上折线图](https://www.bilibili.com/video/BV1JAUGzzEnG?t=276) · `SD-589`<br>[▶ 5:51 给自己的视频改字幕、调速度、放大画面](https://www.bilibili.com/video/BV1JAUGzzEnG?t=351) · `SD-590`<br>*Mike\_AI* · [实时互动](README.zh-CN.md#live) · [音视频制作](README.zh-CN.md#media) |
 | 6:26 | [▶ 0:06 手势没看清，直接在桌面写字请人重比](https://www.bilibili.com/video/BV167UuzaEHN?t=6) · `SD-398`<br>[▶ 0:35 让 AutoCAD 画自行车，画完两只轮子就催它快点](https://www.bilibili.com/video/BV167UuzaEHN?t=35) · `SD-399`<br>*Token杰-自然智群* · [实时互动](README.zh-CN.md#live) · [工程与制造](README.zh-CN.md#engineering) |
 | 7:46 | [▶ 1:32 把网页上的产品截图放进邮件](https://www.bilibili.com/video/BV1HDUTzwE7p?t=92) · `SD-271`<br>[▶ 4:17 查一周天气，做图导出 PDF，再标出指定日期](https://www.bilibili.com/video/BV1HDUTzwE7p?t=257) · `SD-272`<br>*Rico的AI搞钱指南* · [办公与通信](README.zh-CN.md#office) · [数据与分析](README.zh-CN.md#data) |
+| 30:28 | [▶ 从 25 层已有存档接着打，到 51 层落败](https://www.bilibili.com/video/BV17BUKzHEan) · `SD-725`<br>*當然我依然愛你* · [游戏与操控](README.zh-CN.md#games) |
+| 2:52 | [▶ 快丢城时议和，读档后走向分数胜利](https://www.bilibili.com/video/BV1fFmmzeEvL) · `SD-724`<br>*Nuseikci* · [游戏与操控](README.zh-CN.md#games) |
+| 2:31 | [▶ 边说边整理给另一个剪辑助手的任务，传文件时自己接手](https://www.bilibili.com/video/BV18iUuzJEQf) · `SD-723`<br>*Rico有三猫* · [开发与测试](README.zh-CN.md#development) |
 | 4:58 | [▶ 玩《三国杀》，再让助手做封面、上传视频](https://www.bilibili.com/video/BV1B5UTzdELZ) · `SD-660`<br>*城猫* · [音视频制作](README.zh-CN.md#media) |
 | 18:48 | [▶ 扫雷不好指挥，录屏到上传却只用了语音](https://www.bilibili.com/video/BV1LBUPzCEMB) · `SD-659`<br>*chaostang* · [音视频制作](README.zh-CN.md#media) |
 | 4:33 | [▶ 在《皇室战争》天梯对上电脑，作者称全程没接手](https://www.bilibili.com/video/BV1quUAzCETT) · `SD-658`<br>*木星的忍者* · [游戏与操控](README.zh-CN.md#games) |
@@ -718,6 +725,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 | 0:40 | [▶ Gmail 和网盘都找不到，助手转向人要直链](https://prettycreativecompany.substack.com/p/chatgpt-now-drives-your-computer)<br>*Shane · Pretty Creative Company* · `SD-453` · [检索与核对](README.zh-CN.md#research) |
 | 1:30 | [▶ 最后一处藏在哪？人给提示才找齐](https://gall.dcinside.com/mgallery/board/view/?id=ai_utilize&no=248167)<br>*Beatz* · 第 2 段 · `SD-455` · [游戏与操控](README.zh-CN.md#games) |
 | 0:26 | [▶ 同一段素材加美颜，核对 14 项结果](https://m.weibo.cn/2/detail/5376679832979431)<br>*小王同学\_DrEV* · `SD-648` · [音视频制作](README.zh-CN.md#media) |
+| 3:18 | [▶ 直播中发帖早了一步，下一版才补上股票代码](https://finance.yahoo.com/video/openais-skydive-wows-users-watch-the-yf-demo-212301839.html)<br>*Deirdre Bosa* · `SD-696` · [实时互动](README.zh-CN.md#live) |
 
 <a name="short"></a>
 

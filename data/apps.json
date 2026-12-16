@@ -30,7 +30,8 @@
         "Pixelmator",
         "Meta Muse",
         "ComfyUI",
-        "포토크래프트"
+        "포토크래프트",
+        "Adobe Firefly"
       ]
     ],
     "video": [
@@ -89,7 +90,8 @@
         "Virtual Piano",
         "YouTube Music",
         "VOICEVOX",
-        "Qwen3-TTS"
+        "Qwen3-TTS",
+        "Aqua Voice"
       ]
     ],
     "work": [
@@ -125,7 +127,8 @@
         "Google Ads",
         "TKC",
         "Skool",
-        "Internal expense tools"
+        "Internal expense tools",
+        "Apple Mail"
       ]
     ],
     "messages": [
@@ -159,7 +162,8 @@
         "Zoom",
         "Xiaohongshu",
         "Weibo",
-        "Xiaohongshu Creator Center"
+        "Xiaohongshu Creator Center",
+        "Clien"
       ]
     ],
     "lookup": [
@@ -213,7 +217,9 @@
         "Skyscanner",
         "Getty Images",
         "AliExpress",
-        "Mercadona"
+        "Mercadona",
+        "AEON Online Supermarket",
+        "Alexa"
       ]
     ],
     "coding": [
@@ -424,7 +430,10 @@
         "Honor of Kings",
         "Roblox",
         "Stockfish",
-        "Lichess"
+        "Lichess",
+        "Magic: The Gathering Arena",
+        "Age of Empires IV",
+        "Civilization VII"
       ]
     ]
   },

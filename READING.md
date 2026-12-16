@@ -2,7 +2,7 @@
 
 [Occupations](OCCUPATIONS.md) · [Industries](INDUSTRIES.md) · [← All cases](README.md) · [Browse by app](APPS.md) · [Videos](VIDEOS.md) · [简体中文](READING.zh-CN.md)
 
-**29 English sources.** Each link describes what to look for. Several writers attended the same briefing. Analysis and untested tutorials are excluded from the case count.
+**35 English sources.** Each link describes what to look for. Several writers attended the same briefing. Analysis and untested tutorials are excluded from the case count.
 
 [Firsthand accounts and press demos](#field) / [How the interaction changes](#analysis) / [Build notes and walkthroughs](#practice)
 
@@ -37,6 +37,16 @@
 **[A reporter tries to keep writing while Skydive works](https://es.wired.com/articulos/probamos-skydive-asi-puedes-usar-la-herramienta-de-chatgpt-que-te-permite-trabajar-en-tu-computadora-con-tu-voz)** · Jorge Garay · WIRED en Español<br>Garay tries a second screen and a virtual desktop while Skydive compiles a year of writing statistics. His tests also include a business card and photo metadata.
 
 **[What the first recording missed](https://reader.mx/p/17973504009257)** · 早起、四号 · 差评 X.PIN / ReaderMX<br>The authors distinguish the initial phone workflow from a reenactment. They also test a Blender model, a strategy game and a puzzle that sends Skydive looking for help.
+
+**[A live chart, an early post and a correction](https://finance.yahoo.com/video/openais-skydive-wows-users-watch-the-yf-demo-212301839.html)** · Deirdre Bosa · Yahoo Finance<br>Watch from 2:34, then compare the on-air account with the public edits to the post. The two sources answer different questions.
+
+**[One spaceship across Minecraft, Freeform and Pages](https://www.pcworld.com/article/3314025/i-asked-skydive-to-build-the-millenium-falcon-in-minecraft-it-was-done-in-minutes.html)** · Ben Patterson · PCWorld<br>Patterson steps into the cockpit, asks for a change, then requests a diagram and a written recap. His account distinguishes spoken directions from the commands used in the game.
+
+**[An editor changes course while the assistant works](https://www.techradar.com/ai-platforms-assistants/chatgpt/i-gave-chatgpt-skydive-control-of-my-mac-and-used-photoshop-without-touching-my-keyboard-it-was-as-wild-as-it-sounds)** · Lance Ulanoff · TechRadar<br>Ulanoff redirects an inbox search, takes over for Slack and checks the PSD and JPEG left by a Photoshop job. The Getty search also shows what happens when a lookup fails.
+
+**[From a paper search to a simulation project](https://liorenyuhang.github.io/skydive-mac-research-workflow/)** · 刘宇杭 · Blog<br>Liu describes finding papers, reviewing a local page and starting a simulation project. Running it on a second computer is a proposed next step.
+
+**[Where a workshop host took over](https://note.com/mana2518/n/n8589554efe5d)** · マナミ · note<br>A workshop host describes preparing a Zoom invitation for a private Discord channel and shopping from an Alexa list. Both accounts identify the steps she did herself.
 
 <a name="analysis"></a>
 
@@ -75,6 +85,8 @@
 **[Preview the text target before dictation](https://github.com/ethangoble/wispr-flow-for-skydive)** · ethangoble · GitHub<br>This Wispr Flow integration shows a preview of the target field. Check the focus before switching apps or recording a request.
 
 **[Inspect a simulated door movement](https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/README.en.md)** · MuQY1818 · GitHub<br>The MuJoCo guide explains how to read a microwave door angle from a run log. The example image shows a scripted test. It leaves autonomous completion open.
+
+**[Who approves the first connection?](https://9to5mac.com/2026/12/15/this-clever-workaround-lets-chatgpts-skydive-interact-with-your-iphone/)** · Marcus Mendes · 9to5Mac<br>The editors try iPhone Mirroring and identify the approval that takes place on the phone.
 
 Also watch [interaction designer](https://x.com/Gavmn/status/2132557245913395223) Cameron Burgess’s [design reel](https://x.com/supercgeek/status/2132564401391869975). At 0:14 an arrow points to Quick Selection beside instructions for masking a cherry branch. The reel does not show the finished mask.
 

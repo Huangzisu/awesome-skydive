@@ -2,7 +2,7 @@
 
 [Occupations](OCCUPATIONS.md) · [Industries](INDUSTRIES.md) · [← All cases](README.md) · [Browse by app](APPS.md) · [Reading list](READING.md) · [简体中文](VIDEOS.zh-CN.md)
 
-**287 original videos** / [🤖 Robotics · 18](#robotics) / [YouTube · 102](#youtube) / [Bilibili · 41](#bilibili) / [Other X shorts · 59](#short) / [Longer X clips · 63](#long) / [In articles · 4](#embedded)
+**292 original videos** / [🤖 Robotics · 18](#robotics) / [YouTube · 103](#youtube) / [Bilibili · 44](#bilibili) / [Other X shorts · 59](#short) / [Longer X clips · 63](#long) / [In articles · 5](#embedded)
 
 YouTube and Bilibili links include chapter times where available. X links open the post. Use the clip number and seek manually. Durations cover the full recording or the linked part of a series.
 
@@ -572,6 +572,10 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 - [▶ Coach a pool player by voice](https://www.youtube.com/watch?v=aaMg-DCegBI) · Pool Champs · ⚪ Unclear · `SD-118`
 
+### [凍番薯](https://www.youtube.com/watch?v=YE8aZ78_hPM) · 8:15
+
+- [▶ 4:57　Wait for workers to switch from wood to food](https://www.youtube.com/watch?v=YE8aZ78_hPM&t=297s) · Age of Empires IV · 🟡 Partial · `SD-718`
+
 ### [Marc De Fanti](https://www.youtube.com/watch?v=J9_6NLCjITQ) · 8:16
 
 - [▶ 1:18　Break into a file sort to crop a sailboat](https://www.youtube.com/watch?v=J9_6NLCjITQ&t=78s) · Finder + Photo editor · 🟡 Partial · `SD-391`
@@ -666,9 +670,12 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 | Length | Video and creator |
 |---:|---|
-| 7:28 | [▶ 4:36 Stop the slides and carry a chart into a web page](https://www.bilibili.com/video/BV1JAUGzzEnG?t=276) · `SD-589`<br>[▶ 5:51 Retime and zoom in on the creator’s own footage](https://www.bilibili.com/video/BV1JAUGzzEnG?t=351) · `SD-590`<br>*Mike\_AI* · [Live interaction](README.md#live) · [Audio and video](README.md#media) |
+| 7:28 | [▶ 1:52 Uncover the grid and watch it resume at four](https://www.bilibili.com/video/BV1JAUGzzEnG?t=112) · `SD-713`<br>[▶ 4:36 Stop the slides and carry a chart into a web page](https://www.bilibili.com/video/BV1JAUGzzEnG?t=276) · `SD-589`<br>[▶ 5:51 Retime and zoom in on the creator’s own footage](https://www.bilibili.com/video/BV1JAUGzzEnG?t=351) · `SD-590`<br>*Mike\_AI* · [Live interaction](README.md#live) · [Audio and video](README.md#media) |
 | 6:26 | [▶ 0:06 Miss a hand signal and ask for a repeat on the desktop](https://www.bilibili.com/video/BV167UuzaEHN?t=6) · `SD-398`<br>[▶ 0:35 Ask for a bicycle, then hurry the drawing along](https://www.bilibili.com/video/BV167UuzaEHN?t=35) · `SD-399`<br>*Token杰-自然智群* · [Live interaction](README.md#live) · [Engineering and fabrication](README.md#engineering) |
 | 7:46 | [▶ 1:32 Put a screenshot of a product page into an email](https://www.bilibili.com/video/BV1HDUTzwE7p?t=92) · `SD-271`<br>[▶ 4:17 Turn a week of weather into an annotated PDF](https://www.bilibili.com/video/BV1HDUTzwE7p?t=257) · `SD-272`<br>*Rico的AI搞钱指南* · [Office and communication](README.md#office) · [Data analysis](README.md#data) |
+| 30:28 | [▶ Pick up a saved run on floor 25 and lose on floor 51](https://www.bilibili.com/video/BV17BUKzHEan) · `SD-725`<br>*當然我依然愛你* · [Games and controls](README.md#games) |
+| 2:52 | [▶ Negotiate peace and reload a Civilization VII save](https://www.bilibili.com/video/BV1fFmmzeEvL) · `SD-724`<br>*Nuseikci* · [Games and controls](README.md#games) |
+| 2:31 | [▶ Brief a second editing assistant and take over the file transfer](https://www.bilibili.com/video/BV18iUuzJEQf) · `SD-723`<br>*Rico有三猫* · [Development and testing](README.md#development) |
 | 4:58 | [▶ Make the cover and upload a Sanguosha gameplay video](https://www.bilibili.com/video/BV1B5UTzdELZ) · `SD-660`<br>*城猫* · [Audio and video](README.md#media) |
 | 18:48 | [▶ Record and upload a slow Minesweeper session by voice](https://www.bilibili.com/video/BV1LBUPzCEMB) · `SD-659`<br>*chaostang* · [Audio and video](README.md#media) |
 | 4:33 | [▶ Win a ladder match against a bot without a takeover](https://www.bilibili.com/video/BV1quUAzCETT) · `SD-658`<br>*木星的忍者* · [Games and controls](README.md#games) |
@@ -718,6 +725,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 | 0:40 | [▶ Ask for a direct link when the shared file is missing](https://prettycreativecompany.substack.com/p/chatgpt-now-drives-your-computer)<br>*Shane · Pretty Creative Company* · `SD-453` · [Search and verification](README.md#research) |
 | 1:30 | [▶ Find the last difference with help from the player](https://gall.dcinside.com/mgallery/board/view/?id=ai_utilize&no=248167)<br>*Beatz* · Clip 2 · `SD-455` · [Games and controls](README.md#games) |
 | 0:26 | [▶ Compare two passes of the same beauty filter in Jianying](https://m.weibo.cn/2/detail/5376679832979431)<br>*小王同学\_DrEV* · `SD-648` · [Audio and video](README.md#media) |
+| 3:18 | [▶ The post goes live before the ticker is added](https://finance.yahoo.com/video/openais-skydive-wows-users-watch-the-yf-demo-212301839.html)<br>*Deirdre Bosa* · `SD-696` · [Live interaction](README.md#live) |
 
 <a name="short"></a>
 

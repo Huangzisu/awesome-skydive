@@ -4,7 +4,7 @@
 
 [← All cases](README.md) · [Industries](INDUSTRIES.md) · [Apps](APPS.md) · [Open calls](#gaps) · [简体中文](OCCUPATIONS.zh-CN.md)
 
-**9 of 22 families** with task descriptions have direct matches. **301 distinct cases** match 99 tasks in 57 occupations.
+**9 of 22 families** with task descriptions have direct matches. **315 distinct cases** match 99 tasks in 57 occupations.
 
 [O*NET® 31.1](data/onet/README.md) covers 923 occupations with 18,838 task descriptions. The [official directory](https://www.onetonline.org/find/family) also includes family 55, which has no task descriptions in this release.
 
@@ -14,13 +14,13 @@
 |---|---:|---:|
 | [11 · Management](#soc-11)<br>0 of 56 roles matched | **0** | 3 |
 | [13 · Business and Financial Operations](#soc-13)<br>7 of 48 roles matched | **17** | 8 |
-| [15 · Computer and Mathematical](#soc-15)<br>9 of 36 roles matched | **38** | 11 |
+| [15 · Computer and Mathematical](#soc-15)<br>9 of 36 roles matched | **39** | 12 |
 | [17 · Architecture and Engineering](#soc-17)<br>4 of 56 roles matched | **18** | 25 |
 | [19 · Life, Physical, and Social Science](#soc-19)<br>2 of 60 roles matched | **2** | 3 |
 | [21 · Community and Social Service](#soc-21)<br>0 of 14 roles matched | **0** | 0 |
 | [23 · Legal](#soc-23)<br>0 of 7 roles matched | **0** | 0 |
 | [25 · Educational Instruction and Library](#soc-25)<br>3 of 62 roles matched | **6** | 8 |
-| [27 · Arts, Design, Entertainment, Sports, and Media](#soc-27)<br>19 of 40 roles matched | **161** | 29 |
+| [27 · Arts, Design, Entertainment, Sports, and Media](#soc-27)<br>19 of 40 roles matched | **168** | 30 |
 | [29 · Healthcare Practitioners and Technical](#soc-29)<br>0 of 89 roles matched | **0** | 0 |
 | [31 · Healthcare Support](#soc-31)<br>0 of 19 roles matched | **0** | 0 |
 | [33 · Protective Service](#soc-33)<br>0 of 26 roles matched | **0** | 0 |
@@ -28,7 +28,7 @@
 | [37 · Building and Grounds Cleaning and Maintenance](#soc-37)<br>0 of 8 roles matched | **0** | 1 |
 | [39 · Personal Care and Service](#soc-39)<br>0 of 31 roles matched | **0** | 6 |
 | [41 · Sales and Related](#soc-41)<br>3 of 22 roles matched | **5** | 11 |
-| [43 · Office and Administrative Support](#soc-43)<br>9 of 51 roles matched | **63** | 12 |
+| [43 · Office and Administrative Support](#soc-43)<br>9 of 51 roles matched | **69** | 12 |
 | [45 · Farming, Fishing, and Forestry](#soc-45)<br>0 of 12 roles matched | **0** | 0 |
 | [47 · Construction and Extraction](#soc-47)<br>1 of 61 roles matched | **3** | 2 |
 | [49 · Installation, Maintenance, and Repair](#soc-49)<br>0 of 50 roles matched | **0** | 2 |
@@ -187,6 +187,7 @@ Wanted · [Claims Adjusters, Examiners, and Investigators](https://www.onetonlin
 
 **Troubleshoot a computer or device** · Task 1288
 
+- [Show the connection failure instead of describing it](https://note.com/nobu28_tp/n/nd9cf8e2628d8) · Reported done · note · Nobu · `SD-722`
 - [Change browsers when a speed test hangs](https://x.com/adonis_singh/status/2132567796592812177) · Reported done · X · adonis\_singh · `SD-449`
 - [Lose the connection while troubleshooting a printer](https://x.com/watakushi_ame/status/2132630721961578642) · Partial · X · watakushi\_ame · `SD-400`
 - [Work through open IT support tickets](https://www.reddit.com/r/OpenAI/comments/1yl6idp/comment/19u5udirucjya/) · Reported done · Reddit · Protorox08 · `SD-286`
@@ -266,6 +267,12 @@ Wanted · [Claims Adjusters, Examiners, and Investigators](https://www.onetonlin
 **Update web page content** · Task 14733
 
 - [▶ Publish an article through a blog dashboard](https://www.bilibili.com/video/BV1hhUNzTEK9) · Reported done · Bilibili · benphant聊AI · `SD-643`
+
+### [Operations Research Analysts](https://www.onetonline.org/link/summary/15-2031.00) · `15-2031.00`
+
+**Review research literature** · Task 23986
+
+- Related · [Turn a discussion about control methods into a paper search](https://liorenyuhang.github.io/skydive-mac-research-workflow/) · Reported done · Blog · 刘宇杭 · `SD-716`
 
 ### [Data Scientists](https://www.onetonline.org/link/summary/15-2051.00) · `15-2051.00`
 
@@ -535,11 +542,13 @@ Wanted · [Librarians and Media Collections Specialists](https://www.onetonline.
 
 **Generate or create images in software** · Task 301
 
+- [Stop a rough Photoshop sketch and switch to Firefly](https://www.techradar.com/ai-platforms-assistants/chatgpt/i-gave-chatgpt-skydive-control-of-my-mac-and-used-photoshop-without-touching-my-keyboard-it-was-as-wild-as-it-sounds) · Partial · TechRadar · Lance Ulanoff · `SD-703`
 - [Turn three generated cat portraits into square icons](https://ktlog.net/posts/chatgpt-skydive-guide) · Reported done · Blog · KEITO（三浦圭人） · `SD-577`
 - Related · [Ask two versions of ChatGPT for a thumbnail](https://note.com/kinu885/n/n6d2d2c62f433) · Partial · note · Kinu｜AIイラストとAI副業 · `SD-573`
 
 **Draw a chart or illustration** · Task 303
 
+- [Sketch the same spaceship in a different app](https://www.pcworld.com/article/3314025/i-asked-skydive-to-build-the-millenium-falcon-in-minecraft-it-was-done-in-minutes.html) · Reported done · PCWorld · Ben Patterson · `SD-698`
 - [▶ Switch from an on-screen comparison to an agent diagram](https://www.youtube.com/watch?v=NA3fpe_JQAU&t=408s) · Reported done · YouTube · Maksim Lukashevich · `SD-675`
 - [Turn a spoken introduction request into a mind map](https://reader.mx/p/17973504009257) · Reported done · WeChat via ReaderMX · 早起、四号（差评 X.PIN） · `SD-662`
 - [▶ Map a video workflow from incoming footage to publication](https://www.bilibili.com/video/BV1DhUNzTEEy) · Reported done · Bilibili · AI刀客寒哥 · `SD-642`
@@ -557,12 +566,14 @@ Wanted · [Librarians and Media Collections Specialists](https://www.onetonline.
 
 **Review a final layout and suggest changes** · Task 304
 
+- [Review a local page and point out paragraphs to rewrite](https://liorenyuhang.github.io/skydive-mac-research-workflow/) · Partial · Blog · 刘宇杭 · `SD-717`
 - [▶ Catch a clipped letter after enlarging only part of a headline](https://x.com/shinoko0000/status/2132775461696811310) · Reported done · X · shinoko0000 · `SD-365`
 - [▶ Does the thumbnail explain the demo?](https://x.com/arsh_goyal/status/2132847106742460514) · Reported done · X · arsh\_goyal · `SD-319`
 - Related · [▶ Check whether an image edit really shrank the dog by 30%](https://www.youtube.com/watch?v=BKqxazDdDeo&t=760s) · Partial · YouTube · 감자나라ai · `SD-310`
 
 **Design graphics and layouts** · Task 306
 
+- [Stagger two rows of cars for a merchandise print](https://www.clien.net/service/board/park/19308953) · Reported done · Clien · Lenzing · `SD-711`
 - [Ask for business cards and get a saved Pages document](https://es.wired.com/articulos/probamos-skydive-asi-puedes-usar-la-herramienta-de-chatgpt-que-te-permite-trabajar-en-tu-computadora-con-tu-voz) · Reported done · WIRED en Español · Jorge Garay · `SD-686`
 - [▶ Recreate the video’s thumbnail in Canva](https://www.youtube.com/watch?v=aJzVxkvcfiM&t=510s) · Reported done · YouTube · 2noobs · `SD-672`
 - [▶ Make the cover and upload a Sanguosha gameplay video](https://www.bilibili.com/video/BV1B5UTzdELZ) · Reported done · Bilibili · 城猫 · `SD-660`
@@ -651,6 +662,7 @@ Wanted · [Librarians and Media Collections Specialists](https://www.onetonline.
 **Prepare updates for an organization’s social channels** · Task 23951
 
 - [Turn a just-published story into a series of social posts](https://www.axios.com/2026/12/15/openai-skydive-review-future-computing) · Reported done · Axios · Ina Fried · `SD-379`
+- Related · [▶ The post goes live before the ticker is added](https://finance.yahoo.com/video/openais-skydive-wows-users-watch-the-yf-demo-212301839.html) · Reported done · Yahoo Finance · Deirdre Bosa · `SD-696`
 - Related · [▶ Update a livestream thumbnail during a game](https://www.youtube.com/watch?v=xPQhHj4Gprw&t=244s) · Reported done · YouTube · Max Blade · `SD-606`
 - Related · [▶ Move a post across platforms in one recording](https://x.com/rileybrown/status/2132604277881176326) · Partial · X · rileybrown · `SD-534`
 - Related · [▶ Revise just the second sentence and wait for the cue to post](https://x.com/KCG3D/status/2132619506459787302) · Reported done · X · KCG3D · `SD-409`
@@ -662,6 +674,7 @@ Wanted · [Librarians and Media Collections Specialists](https://www.onetonline.
 
 **Edit copy for readability** · Task 1776
 
+- [Review a local page and point out paragraphs to rewrite](https://liorenyuhang.github.io/skydive-mac-research-workflow/) · Partial · Blog · 刘宇杭 · `SD-717`
 - [▶ Revise a Xiaohongshu caption and encounter a disconnect](https://www.bilibili.com/video/BV1HDUTzwE9q?t=43) · Partial · Bilibili · 一个话剧爱好者 · `SD-651`
 - [Scroll to a weak sentence and revise it in context](https://x.com/cupcakevicyrhd/status/2132805545069576471) · Reported done · X · cupcakevicyrhd · `SD-401`
 - [Reject the first draft and ask for the writer’s own phrasing](https://x.com/binhara/status/2132635979341328570) · Reported done · X · binhara · `SD-372`
@@ -751,6 +764,7 @@ Wanted · [Librarians and Media Collections Specialists](https://www.onetonline.
 
 **Edit a digital photograph** · Task 9352
 
+- [Combine three stock photos and deliver two formats](https://www.techradar.com/ai-platforms-assistants/chatgpt/i-gave-chatgpt-skydive-control-of-my-mac-and-used-photoshop-without-touching-my-keyboard-it-was-as-wild-as-it-sounds) · Reported done · TechRadar · Lance Ulanoff · `SD-702`
 - [▶ Replace a VLOOKUP tutorial’s lead image by voice](https://www.youtube.com/watch?v=J4BQbeN6U7k) · Reported done · YouTube · 천추의 IT 이야기 · `SD-587`
 - [Turn three generated cat portraits into square icons](https://ktlog.net/posts/chatgpt-skydive-guide) · Reported done · Blog · KEITO（三浦圭人） · `SD-577`
 - [Set one crop by voice and apply it to 12 more images](https://ktlog.net/posts/chatgpt-skydive-guide) · Reported done · Blog · KEITO（三浦圭人） · `SD-574`
@@ -797,6 +811,7 @@ Wanted · [Librarians and Media Collections Specialists](https://www.onetonline.
 
 **Set up a video editing system** · Task 4061
 
+- [Describe the mood and let Resolve pick an effect](https://www.clien.net/service/board/park/19308527) · Reported done · Clien · 빈느 · `SD-715`
 - [▶ Try to keep a section while the cut is underway](https://www.youtube.com/watch?v=nWUYQGX5QF8&t=406s) · Unclear · YouTube · GlobalCobots · `SD-683`
 - [▶ From color correction in Premiere to YouTube’s upload screen](https://www.youtube.com/watch?v=IFKAdIEoC4A) · Reported done · YouTube · Python Arabic Community · `SD-664`
 - [▶ Compare two passes of the same beauty filter in Jianying](https://m.weibo.cn/2/detail/5376679832979431) · Reported done · Weibo · 小王同学\_DrEV · `SD-648`
@@ -807,6 +822,7 @@ Wanted · [Librarians and Media Collections Specialists](https://www.onetonline.
 
 **Trim and reassemble video segments** · Task 4066
 
+- [Ask which ceremony is on screen during a wedding edit](https://note.com/toecheese6486/n/n7399cb6fac07) · Reported done · note · Cheese · `SD-712`
 - [Trim the screen recording of a Skydive test](https://de.linkedin.com/posts/marie-astrid-langer-91032352_manchmal-testet-man-als-tech-korrespondentin-activity-7538444330391302144-G9lp) · Reported done · LinkedIn · Marie-Astrid Langer · `SD-608`
 - [Cut a dance clip made in Muse](https://note.com/kinu885/n/n6d2d2c62f433) · Reported done · note · Kinu｜AIイラストとAI副業 · `SD-571`
 - [▶ Cut pauses from an eight-minute talking-head clip](https://www.youtube.com/watch?v=8V-f9Eka0rM&t=1177s) · Partial · YouTube · Alex Finn · `SD-540`
@@ -1018,6 +1034,7 @@ Wanted · [Retail Salespersons](https://www.onetonline.org/link/summary/41-2031.
 
 **Sort and classify files** · Task 2597
 
+- [Let the assistant name a folder for loose desktop files](https://www.techradar.com/ai-platforms-assistants/chatgpt/i-gave-chatgpt-skydive-control-of-my-mac-and-used-photoshop-without-touching-my-keyboard-it-was-as-wild-as-it-sounds) · Reported done · TechRadar · Lance Ulanoff · `SD-706`
 - [▶ Which screen got the file-sorting explanation?](https://x.com/reach_vb/status/2132561200055787682) · Reported done · X · reach\_vb · `SD-348`
 - [Rename and file downloads on a remote Windows PC](https://bsky.app/profile/bergmayer.net/post/3n4odwvpfac2b) · Reported done · Bluesky · bergmayer.net · `SD-184`
 - [▶ Organize a folder while the user watches](https://x.com/mustafaergisi/status/2132601841338790333) · Reported done · X · mustafaergisi · `SD-141`
@@ -1025,6 +1042,7 @@ Wanted · [Retail Salespersons](https://www.onetonline.org/link/summary/41-2031.
 
 **Retrieve information from files** · Task 20630
 
+- [Narrow a Drive search while it is running](https://www.techradar.com/ai-platforms-assistants/chatgpt/i-gave-chatgpt-skydive-control-of-my-mac-and-used-photoshop-without-touching-my-keyboard-it-was-as-wild-as-it-sounds) · Reported done · TechRadar · Lance Ulanoff · `SD-701`
 - [▶ Ask for a direct link when the shared file is missing](https://prettycreativecompany.substack.com/p/chatgpt-now-drives-your-computer) · Partial · Substack · Shane · Pretty Creative Company · `SD-453`
 - [Reopen “the other document” hours later](https://x.com/benhylak/status/2132600574671818980) · Reported done · X · benhylak · `SD-338`
 - [Find a file in email when Excel fails](https://www.reddit.com/r/OpenAI/comments/1ykvcc8/comment/19u4rygjj24jm/) · Reported done · Reddit · Mental-Attempt-3020 · `SD-174`
@@ -1049,6 +1067,7 @@ Wanted · [Retail Salespersons](https://www.onetonline.org/link/summary/41-2031.
 
 **Fill in administrative forms** · Task 2795
 
+- [Turn calendar entries into a work report](https://note.com/ludicmind/n/n6813bbf4ad97) · Reported done · note · ludicmind · `SD-719`
 - [Find pending expenses and fill in the missing details](https://finance.yahoo.com/technology/article/openai-goes-big-on-voice-controlled-ai-with-skydive-app-195018085.html) · Partial · Yahoo Finance · Daniel Howley · `SD-546`
 - [▶ Match a payment screenshot to an invoice](https://www.bilibili.com/video/BV1cVUuzKEjZ) · Reported done · Bilibili · 问问黑哥 · `SD-270`
 - [▶ Draft an RFI about an unmarked utility in a Procore sandbox](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=130s) · Reported done · YouTube · Rahul Vaishnav · `SD-199`
@@ -1075,6 +1094,7 @@ Wanted · [Retail Salespersons](https://www.onetonline.org/link/summary/41-2031.
 
 **Manage an inbox and route messages** · Task 2813
 
+- [Switch to work Gmail in the middle of an inbox search](https://www.techradar.com/ai-platforms-assistants/chatgpt/i-gave-chatgpt-skydive-control-of-my-mac-and-used-photoshop-without-touching-my-keyboard-it-was-as-wild-as-it-sounds) · Partial · TechRadar · Lance Ulanoff · `SD-700`
 - [Find the oldest unread message](https://note.com/ludicmind/n/n6813bbf4ad97) · Reported done · note · ludicmind · `SD-594`
 - [▶ Label a sender’s mail with a Gmail filter](https://www.youtube.com/watch?v=yHxK3k6es6Y&t=85s) · Reported done · YouTube · Rushi Shukla · `SD-386`
 - [Find the right inbox in a tangle of tabs](https://x.com/dee_bosa/status/2132660721871884400) · Reported done · X · dee\_bosa · `SD-337`
@@ -1097,6 +1117,7 @@ Wanted · [Retail Salespersons](https://www.onetonline.org/link/summary/41-2031.
 
 **Coordinate a meeting or conference** · Task 20287
 
+- [Prepare a private workshop invite and hand off the last keystroke](https://note.com/mana2518/n/n8589554efe5d) · Partial · note · マナミ｜LINEスタンプ×AIで月100万 · `SD-709`
 - [▶ Schedule a test meeting with a handoff for sign-in](https://www.youtube.com/watch?v=eDxivJuAP6k&t=214s) · Partial · YouTube · Nate Herk · `SD-507`
 - [Check the company calendar and draft a reply for a 30-minute meeting](https://x.com/yoshienagatomo/status/2132621891974410490) · Reported done · X · yoshienagatomo · `SD-480`
 - [▶ Carry one Zoom link into an email thread and a calendar invite](https://www.youtube.com/watch?v=ufDPeZyYPAo&t=102s) · Partial · YouTube · Ishan Sharma · `SD-380`
@@ -1114,6 +1135,7 @@ Wanted · [Retail Salespersons](https://www.onetonline.org/link/summary/41-2031.
 
 **Set layout, spacing and styles** · Task 802
 
+- [Write a recap in Pages and choose a folder](https://www.pcworld.com/article/3314025/i-asked-skydive-to-build-the-millenium-falcon-in-minecraft-it-was-done-in-minutes.html) · Reported done · PCWorld · Ben Patterson · `SD-699`
 - [▶ Check the line spacing after a voice edit](https://www.youtube.com/watch?v=cfagCgoDsCE&t=92s) · Partial · YouTube · oil-oil · `SD-457`
 - [▶ Reformat an existing Pages document](https://www.youtube.com/watch?v=8J3sla7ouzI&t=293s) · Unclear · YouTube · 喵懂 AI · `SD-088`
 
