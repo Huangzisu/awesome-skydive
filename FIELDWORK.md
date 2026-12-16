@@ -2,7 +2,7 @@
 
 [← All cases](README.md) · [简体中文](FIELDWORK.zh-CN.md) · [Filter fieldwork ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=field)
 
-29 tasks with an identified practitioner, a real work assignment and a documented result. This includes failures and human handoffs. Footage supports visible steps only. A public output confirms its existence. Other claims are attributed to the practitioner.
+30 tasks with an identified practitioner, a real work assignment and a documented result. This includes failures and human handoffs. Footage supports visible steps only. A public output confirms its existence. Other claims are attributed to the practitioner.
 
 ## Dictation and translation · 1
 
@@ -281,6 +281,18 @@ Product co-founder · *LinkedIn · Hyeonji Hwang* · 2026-12-16 · [`SD-880`](da
 Hyeonji Hwang reports that while preparing Meta ads for a new Latent Studio feature, Skydive tried Notion search and failed to find an existing strategy document. Hwang found the plan and supplied it. The post gives no campaign results.
 
 **Firsthand report**　The founder had to locate the campaign strategy herself. The outcome concerns document retrieval alone.
+
+## AI collaboration · 1
+
+<a name="sd-1019"></a>
+
+**[Hold a team handoff while the founder dictates corrections](https://www.linkedin.com/posts/asif2bd_chatgpt-openai-aiagents-activity-7538565896437587968-ztyD)** · Reported done
+
+Software company founder · *LinkedIn · M Asif Rahman* · 2026-12-15 · [`SD-1019`](data/CASES-1001-1250.md#sd-1019)
+
+M Asif Rahman reports that Skydive passed instructions to Claude Code and checked its progress. He corrected the work aloud, requested testing and approved a handoff to his team. He says nothing went live and the team still had to review and test it.
+
+**Firsthand report**　The founder describes handing off his own corrections after approval. The handoff is self-reported. Its contents and the team’s review are not public.
 
 ## Engineering and print · 2
 

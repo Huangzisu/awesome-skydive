@@ -2,7 +2,7 @@
 
 **[▶ Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en)** · [← All cases](README.md) · **[By task](#topics)** · [By app](APPS.md) · [Reading list](READING.md) · [简体中文](VIDEOS.zh-CN.md)
 
-**385 original videos** · [YouTube · 142](#youtube) · [Bilibili · 50](#bilibili) · [X shorts · 76](#short) · [Longer X clips · 92](#long) · [In posts · 25](#embedded)
+**389 original videos** · [YouTube · 142](#youtube) · [Bilibili · 50](#bilibili) · [X shorts · 77](#short) · [Longer X clips · 92](#long) · [In posts · 28](#embedded)
 
 [🤖 Robotics across platforms · 36](#robotics) · [Timing](#realtime) · [Visual review](#find-and-check)
 
@@ -16,13 +16,13 @@ Counts show original videos. A video can span several tasks. Each section shows 
 
 **Interaction**<br>[Live reactions 23](#watch-live) · [Dictation and translation 8](#watch-voice) · [Task switching 18](#watch-multitasking) · [On-screen help 17](#watch-guidance) · [Accessibility 5](#watch-accessibility)
 
-**Daily life**<br>[Travel 16](#watch-travel) · [Shopping 11](#watch-shopping) · [Food and dining 6](#watch-food) · [Tickets and support 2](#watch-services) · [Family and care 1](#watch-care) · [Public services 4](#watch-civic)
+**Daily life**<br>[Travel 16](#watch-travel) · [Shopping 12](#watch-shopping) · [Food and dining 6](#watch-food) · [Tickets and support 2](#watch-services) · [Family and care 1](#watch-care) · [Public services 4](#watch-civic)
 
-**Work**<br>[Mail and meetings 18](#watch-office) · [Documents and forms 13](#watch-documents) · [Finance 19](#watch-finance) · [Sales, ads and hiring 10](#watch-business) · [Writing and publishing 11](#watch-publishing) · [Property and construction 5](#watch-property)
+**Work**<br>[Mail and meetings 18](#watch-office) · [Documents and forms 13](#watch-documents) · [Finance 20](#watch-finance) · [Sales, ads and hiring 11](#watch-business) · [Writing and publishing 11](#watch-publishing) · [Property and construction 5](#watch-property)
 
-**Learning and research**<br>[Education 6](#watch-education) · [Research 21](#watch-research) · [Visual search and review 10](#watch-visual) · [Data analysis 21](#watch-data)
+**Learning and research**<br>[Education 6](#watch-education) · [Research 22](#watch-research) · [Visual search and review 10](#watch-visual) · [Data analysis 21](#watch-data)
 
-**Creative work**<br>[Drawing and design 52](#watch-design) · [Photo editing 9](#watch-photo) · [3D and animation 13](#watch-modeling) · [Video production 49](#watch-media) · [Music and audio 16](#watch-music) · [Streaming and podcasts 9](#watch-streaming)
+**Creative work**<br>[Drawing and design 52](#watch-design) · [Photo editing 9](#watch-photo) · [3D and animation 13](#watch-modeling) · [Video production 50](#watch-media) · [Music and audio 16](#watch-music) · [Streaming and podcasts 9](#watch-streaming)
 
 **Tech**<br>[Development 9](#watch-development) · [Testing and debugging 11](#watch-testing) · [AI collaboration 16](#watch-agents) · [Engineering and print 13](#watch-engineering) · [Desktop and IT 13](#watch-desktop) · [Connected devices 10](#watch-devices) · [Robotics & Embodied AI 36](#robotics)
 
@@ -1029,6 +1029,9 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 | 0:40 | [▶ Turn the application switches themselves into the example](https://www.xiaohongshu.com/explore/6b221df8000000001201d637)<br>*赞赞在线接rpa开发* · [`SD-1003`](data/CASES-1001-1250.md#sd-1003) · [Task switching](README.md#multitasking) |
 | 1:20 | [▶ Reverse only three arrows and compare the exported slide](https://www.xiaohongshu.com/explore/6b211f10000000000c00d666)<br>*胖小天AI* · [`SD-1004`](data/CASES-1001-1250.md#sd-1004) · [Visual search and review](README.md#visual) |
 | 1:11 | [▶ Open LinkedIn in a new tab and dictate the post announcing the demo](https://www.linkedin.com/posts/thomas-guilcher_when-i-first-saw-and-then-tried-skydive-internally-activity-7538372900010237952-pbeT)<br>*Thomas Guilcher-Trouche* · [`SD-1013`](data/CASES-1001-1250.md#sd-1013) · [Dictation and translation](README.md#voice) |
+| 2:06 | [▶ Turn a spoken request for six city forecasts into a note](https://www.linkedin.com/posts/lionelshen_i-gave-chatgpt-control-of-my-macbook-for-activity-7538438479849050112-18Z9) · [`SD-1015`](data/CASES-1001-1250.md#sd-1015)<br>[▶ 1:02 Change the gift budget mid-sentence while shopping for pickleball paddles](https://www.linkedin.com/posts/lionelshen_i-gave-chatgpt-control-of-my-macbook-for-activity-7538438479849050112-18Z9) · [`SD-1016`](data/CASES-1001-1250.md#sd-1016)<br>*Lionel Sim* · [Research](README.md#research) · [Shopping](README.md#shopping) |
+| 1:11 | [▶ Use an older claim as a guide for a late-night taxi expense](https://www.xiaohongshu.com/explore/6b20f13a000000001b0283a1)<br>*一颗豌豆米米* · [`SD-1020`](data/CASES-1001-1250.md#sd-1020) · [Finance](README.md#finance) |
+| 3:35 | [▶ Compare a reference clip with a multitrack edit](https://www.xiaohongshu.com/explore/6b20cefb0000000013007998)<br>*白羊武士弗拉明戈* · [`SD-1021`](data/CASES-1001-1250.md#sd-1021) · [Video production](README.md#media) |
 
 <a name="short"></a>
 
@@ -1088,6 +1091,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 | 0:45 | [▶ Turn near misses in a game into a highlight reel](https://x.com/jxnlco/status/2132916897314488359)<br>*jxnlco* · [`SD-532`](data/CASES-0501-0750.md#sd-532) · [Video production](README.md#media) |
 | 0:45 | [▶ Widen a window and add a canopy to a FreeCAD house model](https://x.com/akionionio/status/2133023877047767311)<br>*akionionio* · [`SD-751`](data/CASES-0751-1000.md#sd-751) · [Property and construction](README.md#property) |
 | 0:46 | [▶ Revise a trip booklet on the fly](https://x.com/Yuka_23_www/status/2132740468375253465)<br>*Yuka\_23\_www* · [`SD-036`](data/CASES-0001-0250.md#sd-036) · [Travel](README.md#travel) |
+| 0:47 | [▶ Take a hat from a Shopify store to a Meta ad campaign](https://x.com/kevinzwong/status/2133014986662486040)<br>*kevinzwong* · [`SD-1017`](data/CASES-1001-1250.md#sd-1017) · [Sales, ads and hiring](README.md#business) |
 | 0:48 | [▶ Turn minutes into follow-up work](https://x.com/shota7180/status/2132650935478628674)<br>*shota7180* · [`SD-029`](data/CASES-0001-0250.md#sd-029) · [Mail and meetings](README.md#office) |
 | 0:48 | [▶ Mix a live stream with a microphone](https://x.com/OnlyTerp/status/2132732334587662343)<br>*OnlyTerp* · [`SD-131`](data/CASES-0001-0250.md#sd-131) · [Streaming and podcasts](README.md#streaming) |
 | 0:48 | [▶ Take turns in a Japanese word game played entirely in pictures](https://x.com/mihilopps/status/2132843167657664845)<br>*mihilopps* · [`SD-414`](data/CASES-0251-0500.md#sd-414) · [Live reactions](README.md#live) |
@@ -1492,12 +1496,13 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 <a name="watch-shopping"></a>
 
-## Shopping · 11
+## Shopping · 12
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=shopping) · [All cases and outcomes](README.md#shopping) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
+| 2:06 | [▶ 1:02 Change the gift budget mid-sentence while shopping for pickleball paddles](https://www.linkedin.com/posts/lionelshen_i-gave-chatgpt-control-of-my-macbook-for-activity-7538438479849050112-18Z9) · 🟢 [Reported done](data/CASES-1001-1250.md#sd-1016)<br>LinkedIn · *Lionel Sim* |
 | 20:27 | [▶ 9:27 Compare microphones in a Google Sheets table](https://www.youtube.com/watch?v=4Wx2hQR1CvE&t=567s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-972)<br>YouTube · *Julio · Lucrar com IA* |
 | 1:36 | [▶ Find a sweater by voice and filter the results](https://x.com/vthallam/status/2132881370443575740) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-935)<br>X · *vthallam* |
 | 11:53 | [▶ 9:05 Make a lower offer for a kayak on OLX](https://www.youtube.com/watch?v=xAqJqvHyglI&t=545s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-779)<br>YouTube · *Copfy (Lucas Bernardes)* |
@@ -1610,12 +1615,13 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 <a name="watch-finance"></a>
 
-## Finance · 19
+## Finance · 20
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=finance) · [All cases and outcomes](README.md#finance) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
+| 1:11 | [▶ Use an older claim as a guide for a late-night taxi expense](https://www.xiaohongshu.com/explore/6b20f13a000000001b0283a1) · 🟡 [Partial](data/CASES-1001-1250.md#sd-1020)<br>Xiaohongshu · *一颗豌豆米米* |
 | 9:19 | [▶ 3:50 Attach an invoice PDF to a Gmail draft](https://www.youtube.com/watch?v=UbEeSJLnXuw&t=230s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-943)<br>YouTube · *Christian Beatty* |
 | 8:20 | [▶ Check a monthly budget against 30 sample expenses](https://www.youtube.com/watch?v=-f-mti1EkPs) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-924)<br>YouTube · *Keeping Up With AI* |
 | 5:37 | [▶ 2:40 Turn a monthly profit and loss table into an analysis memo](https://www.youtube.com/watch?v=TWp85G6pMGM&t=160s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-863)<br>YouTube · *荒井悠輔* |
@@ -1638,12 +1644,13 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 <a name="watch-business"></a>
 
-## Sales, ads and hiring · 10
+## Sales, ads and hiring · 11
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=business) · [All cases and outcomes](README.md#business) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
+| 0:47 | [▶ Take a hat from a Shopify store to a Meta ad campaign](https://x.com/kevinzwong/status/2133014986662486040) · 🟡 [Partial](data/CASES-1001-1250.md#sd-1017)<br>X · *kevinzwong* |
 | 14:57 | [▶ 10:05 Create a GoHighLevel sub-account for an HVAC business](https://www.youtube.com/watch?v=Gpf4VRoFqdE&t=605s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-944)<br>YouTube · *Jasper Aiken* |
 | 19:12 | [▶ 14:06 Set up a Meta ad until Skydive asks for the budget](https://www.youtube.com/watch?v=_61p9ma5hPo&t=846s) · 🟡 [Partial](data/CASES-0751-1000.md#sd-931)<br>YouTube · *หัวหน้าแบงค์ Full Funnel* |
 | 0:31 | [▶ Set up campaign tracking and define a funnel in Analytics](https://x.com/joaovitor2763/status/2133036134133387551) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-890)<br>X · *joaovitor2763* |
@@ -1706,12 +1713,13 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 <a name="watch-research"></a>
 
-## Research · 21
+## Research · 22
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=research) · [All cases and outcomes](README.md#research) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
+| 2:06 | [▶ Turn a spoken request for six city forecasts into a note](https://www.linkedin.com/posts/lionelshen_i-gave-chatgpt-control-of-my-macbook-for-activity-7538438479849050112-18Z9) · 🟢 [Reported done](data/CASES-1001-1250.md#sd-1015)<br>LinkedIn · *Lionel Sim* |
 | 1:04 | [▶ Narrow a HireSeeker search to three community roles](https://vc.ru/id6049545/3324941-kak-ispolzovat-skydive-dlya-poiska-rabotyi-golosom) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-989)<br>vc.ru · *Кристина Гегеглия* |
 | 20:27 | [▶ 5:46 Research a topic and summarize the sources in Notes](https://www.youtube.com/watch?v=4Wx2hQR1CvE&t=346s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-973)<br>YouTube · *Julio · Lucrar com IA* |
 | 25:09 | [▶ 4:49 Drop an issue review before the assistant gives suggestions](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=289s) · ⚪ [Unclear](data/CASES-0751-1000.md#sd-832)<br>[▶ 11:49 Scroll back to a usage post and correct a claim on air](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=709s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-827)<br>[▶ 15:45 Look for the model name in the launch post](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=945s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-829)<br>YouTube · *Theo - t3․gg* |
@@ -1886,12 +1894,13 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 <a name="watch-media"></a>
 
-## Video production · 49
+## Video production · 50
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=media) · [All cases and outcomes](README.md#media) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
+| 3:35 | [▶ Compare a reference clip with a multitrack edit](https://www.xiaohongshu.com/explore/6b20cefb0000000013007998) · 🟡 [Partial](data/CASES-1001-1250.md#sd-1021)<br>Xiaohongshu · *白羊武士弗拉明戈* |
 | 2:48 | [▶ Upload a recording and hand the Publish step back to the user](https://x.com/vista8/status/2132856658384859359) · 🟡 [Partial](data/CASES-1001-1250.md#sd-1010)<br>X · *vista8* |
 | 1:49 | [▶ Shorten four redacted recordings, then cancel the second export](https://x.com/servasyy_ai/status/2132843359056392444) · 🟡 [Partial](data/CASES-1001-1250.md#sd-1005)<br>X · *servasyy\_ai* |
 | 12:15 | [▶ 5:48 Look up a way to cut silent passages in DaVinci Resolve](https://www.youtube.com/watch?v=4wVlAGfzRNM&t=348s) · 🟡 [Partial](data/CASES-0751-1000.md#sd-971)<br>YouTube · *DevClub · Programação* |

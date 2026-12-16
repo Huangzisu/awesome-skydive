@@ -758,5 +758,31 @@
     "cases": [
       "SD-965"
     ]
+  },
+  {
+    "url": "https://x.com/rahulstheory/status/2132646105087189318",
+    "en": "Author’s short recap on X",
+    "zh": "作者另发在 X 上的短版回顾",
+    "cases": [
+      "SD-199",
+      "SD-200",
+      "SD-481"
+    ]
+  },
+  {
+    "url": "https://www.xiaohongshu.com/search_result?keyword=Skydive%E5%B8%AE%E6%88%91%E6%8F%90%E6%8A%A5%E9%94%80%EF%BC%8C%E5%A4%AA%E7%89%9B%E4%BA%86&source=web_search_result_notes",
+    "en": "Search for the original title",
+    "zh": "按原题站内查找",
+    "cases": [
+      "SD-1020"
+    ]
+  },
+  {
+    "url": "https://www.xiaohongshu.com/search_result?keyword=OpenAI%20%E5%8F%91%E5%B8%83skydive%20%E6%88%91%E4%BB%AC%E7%9C%9F%E7%9A%84%E5%8D%8F%E5%90%8C%E5%B7%A5%E4%BD%9C%E4%BA%86%EF%BC%81&source=web_search_result_notes",
+    "en": "Search for the original title",
+    "zh": "按原题站内查找",
+    "cases": [
+      "SD-1021"
+    ]
   }
 ]

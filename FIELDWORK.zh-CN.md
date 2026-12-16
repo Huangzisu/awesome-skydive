@@ -2,7 +2,7 @@
 
 [← 案例库](README.zh-CN.md) · [English](FIELDWORK.md) · [筛选实测 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=field)
 
-29 条任务。逐条核对经办者、实际工作和可描述的结果，包括遇阻或人工接手。画面只支持可见步骤，公开产物只能证明产物存在。未独立核实的环节以当事人自述为准。
+30 条任务。逐条核对经办者、实际工作和可描述的结果，包括遇阻或人工接手。画面只支持可见步骤，公开产物只能证明产物存在。未独立核实的环节以当事人自述为准。
 
 ## 听写与翻译 · 1
 
@@ -281,6 +281,18 @@ TORA 用已有课件做内部培训视频。助手没听完旁白就要导出，
 Hyeonji Hwang 说，在为 Latent Studio 新功能准备 Meta 广告时，Skydive 用 Notion 自带的搜索功能查找现成的策略文档，没能找到。最后由她本人找出文档交给助手。原帖未披露投放效果。
 
 **本人自述**　联合创始人最后亲自找出策略文档。失败发生在检索环节，投放结果未知。
+
+## 多助手协作 · 1
+
+<a name="sd-1019"></a>
+
+**[口头修正 Claude Code 的工作，等负责人点头再交给团队](https://www.linkedin.com/posts/asif2bd_chatgpt-openai-aiagents-activity-7538565896437587968-ztyD)** · 自述完成
+
+软件公司创始人 · *LinkedIn · M Asif Rahman* · 2026-12-15 · [`SD-1019`](data/CASES-1001-1250.zh-CN.md#sd-1019)
+
+M Asif Rahman 自述，Skydive 把要求传给 Claude Code 并回查进度。他边看边口头修正，要求先做测试，确认后才将改动交给团队。他明确说尚未上线，团队仍需审核和测试。
+
+**本人自述**　创始人自述确认后已将本次修订交给自己的团队。交接内容与团队后续审核均未公开。
 
 ## 工程设计与印前 · 2
 
