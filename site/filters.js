@@ -90,7 +90,7 @@ const Library = (() => {
       (!state.appGroup || row.tags.some(tag => idx.appGroups.get(tag) === state.appGroup)) &&
       words.every(word => idx.text.get(row.id).includes(word))
     );
-    const priority = r => idx.ranking.get(r.id) ?? Infinity;
+    const priority = r => state.collection ? data.collections[state.collection].indexOf(r.id) : idx.ranking.get(r.id) ?? Infinity;
     const duration = r => data.videos[r.parent]?.seconds ?? Infinity;
     rows.sort((a, b) => {
       if (state.order === "featured" && priority(a) !== priority(b)) return priority(a) - priority(b);
@@ -126,7 +126,11 @@ const Library = (() => {
     return {counts, groups};
   }
 
-  return { index, read, params, filter, appCounts, fields, normalize };
+  function moment(data, collection, row) {
+    return data.cues[collection]?.[row.id] || row;
+  }
+
+  return { index, read, params, filter, appCounts, fields, normalize, moment };
 })();
 
 if (typeof module !== "undefined") module.exports = Library;

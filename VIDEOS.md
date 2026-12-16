@@ -1,6 +1,6 @@
 # Skydive on video
 
-[← All cases](README.md) · **[By task](#topics)** · [By app](APPS.md) · [Reading list](READING.md) · [简体中文](VIDEOS.zh-CN.md)
+**[▶ Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en)** · [← All cases](README.md) · **[By task](#topics)** · [By app](APPS.md) · [Reading list](READING.md) · [简体中文](VIDEOS.zh-CN.md)
 
 **326 original videos** · [YouTube · 117](#youtube) · [Bilibili · 47](#bilibili) · [X shorts · 71](#short) · [Longer X clips · 85](#long) · [In posts · 6](#embedded)
 
@@ -32,6 +32,8 @@ Counts show original videos. A video can span several tasks. Each section shows 
 
 ## Demos where timing matters
 
+[Filter live interactions ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&collection=live)
+
 | Live demo | What to watch for |
 |---|---|
 | **[✋ Pause with a palm](https://x.com/AlchainHust/status/2132725733269348396)**<br>X · 0:40 | At 0:29 an open palm pauses the night scene. A fist resumes playback at 0:32. Watch for an extra exit from full screen three seconds later. |
@@ -57,6 +59,8 @@ Counts show original videos. A video can span several tasks. Each section shows 
 
 ## Search and review
 
+[Filter search and review demos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&collection=review)
+
 | Original | What to check |
 |---|---|
 | **[Test the timer](https://x.com/VaibhavSisinty/status/2132872081692098583)**<br>X · 0:23 | Claude Code reports 41 passing tests. A real countdown ends with no visible Stop button. Watch the bug go back to Claude Code at 0:28. By 0:39 the button is there. |
@@ -81,7 +85,7 @@ Counts show original videos. A video can span several tasks. Each section shows 
 
 ## Robotics & Embodied AI · 24
 
-[All robot cases and outcomes](README.md#robotics)
+[Real robots ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=robotics&env=hardware) · [Simulation ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=robotics&env=simulation) · [All robot cases and outcomes](README.md#robotics)
 
 ### Real robots · 9
 
@@ -1165,7 +1169,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 ## Live reactions · 21
 
-[All cases and outcomes](README.md#live) · [↑ Watch by task](#topics)
+[Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=live) · [All cases and outcomes](README.md#live) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
@@ -1195,7 +1199,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 ## Dictation and translation · 6
 
-[All cases and outcomes](README.md#voice) · [↑ Watch by task](#topics)
+[Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=voice) · [All cases and outcomes](README.md#voice) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
@@ -1210,7 +1214,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 ## Task switching · 17
 
-[All cases and outcomes](README.md#multitasking) · [↑ Watch by task](#topics)
+[Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=multitasking) · [All cases and outcomes](README.md#multitasking) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
@@ -1236,7 +1240,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 ## On-screen help · 13
 
-[All cases and outcomes](README.md#guidance) · [↑ Watch by task](#topics)
+[Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=guidance) · [All cases and outcomes](README.md#guidance) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
@@ -1258,7 +1262,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 ## Accessibility · 5
 
-[All cases and outcomes](README.md#accessibility) · [↑ Watch by task](#topics)
+[Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=accessibility) · [All cases and outcomes](README.md#accessibility) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
@@ -1272,7 +1276,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 ## Travel · 16
 
-[All cases and outcomes](README.md#travel) · [↑ Watch by task](#topics)
+[Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=travel) · [All cases and outcomes](README.md#travel) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
@@ -1297,7 +1301,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 ## Shopping · 8
 
-[All cases and outcomes](README.md#shopping) · [↑ Watch by task](#topics)
+[Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=shopping) · [All cases and outcomes](README.md#shopping) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
@@ -1314,7 +1318,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 ## Food and dining · 6
 
-[All cases and outcomes](README.md#food) · [↑ Watch by task](#topics)
+[Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=food) · [All cases and outcomes](README.md#food) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
@@ -1329,7 +1333,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 ## Tickets and support · 2
 
-[All cases and outcomes](README.md#services) · [↑ Watch by task](#topics)
+[Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=services) · [All cases and outcomes](README.md#services) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
@@ -1340,7 +1344,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 ## Family and care · 1
 
-[All cases and outcomes](README.md#care) · [↑ Watch by task](#topics)
+[Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=care) · [All cases and outcomes](README.md#care) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
@@ -1350,7 +1354,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 ## Public services · 2
 
-[All cases and outcomes](README.md#civic) · [↑ Watch by task](#topics)
+[Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=civic) · [All cases and outcomes](README.md#civic) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
@@ -1361,7 +1365,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 ## Mail and meetings · 17
 
-[All cases and outcomes](README.md#office) · [↑ Watch by task](#topics)
+[Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=office) · [All cases and outcomes](README.md#office) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
@@ -1387,7 +1391,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 ## Documents and forms · 11
 
-[All cases and outcomes](README.md#documents) · [↑ Watch by task](#topics)
+[Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=documents) · [All cases and outcomes](README.md#documents) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
@@ -1407,7 +1411,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 ## Finance · 16
 
-[All cases and outcomes](README.md#finance) · [↑ Watch by task](#topics)
+[Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=finance) · [All cases and outcomes](README.md#finance) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
@@ -1432,7 +1436,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 ## Sales, ads and hiring · 5
 
-[All cases and outcomes](README.md#business) · [↑ Watch by task](#topics)
+[Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=business) · [All cases and outcomes](README.md#business) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
@@ -1446,7 +1450,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 ## Writing and publishing · 9
 
-[All cases and outcomes](README.md#publishing) · [↑ Watch by task](#topics)
+[Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=publishing) · [All cases and outcomes](README.md#publishing) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
@@ -1464,7 +1468,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 ## Property and construction · 5
 
-[All cases and outcomes](README.md#property) · [↑ Watch by task](#topics)
+[Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=property) · [All cases and outcomes](README.md#property) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
@@ -1478,7 +1482,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 ## Education · 6
 
-[All cases and outcomes](README.md#education) · [↑ Watch by task](#topics)
+[Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=education) · [All cases and outcomes](README.md#education) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
@@ -1493,7 +1497,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 ## Research · 19
 
-[All cases and outcomes](README.md#research) · [↑ Watch by task](#topics)
+[Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=research) · [All cases and outcomes](README.md#research) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
@@ -1521,7 +1525,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 ## Visual search and review · 9
 
-[All cases and outcomes](README.md#visual) · [↑ Watch by task](#topics)
+[Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=visual) · [All cases and outcomes](README.md#visual) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
@@ -1539,7 +1543,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 ## Data analysis · 16
 
-[All cases and outcomes](README.md#data) · [↑ Watch by task](#topics)
+[Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=data) · [All cases and outcomes](README.md#data) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
@@ -1564,7 +1568,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 ## Drawing and design · 43
 
-[All cases and outcomes](README.md#design) · [↑ Watch by task](#topics)
+[Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=design) · [All cases and outcomes](README.md#design) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
@@ -1616,7 +1620,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 ## Photo editing · 7
 
-[All cases and outcomes](README.md#photo) · [↑ Watch by task](#topics)
+[Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=photo) · [All cases and outcomes](README.md#photo) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
@@ -1632,7 +1636,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 ## 3D and animation · 11
 
-[All cases and outcomes](README.md#modeling) · [↑ Watch by task](#topics)
+[Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=modeling) · [All cases and outcomes](README.md#modeling) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
@@ -1652,7 +1656,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 ## Video production · 41
 
-[All cases and outcomes](README.md#media) · [↑ Watch by task](#topics)
+[Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=media) · [All cases and outcomes](README.md#media) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
@@ -1702,7 +1706,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 ## Music and audio · 15
 
-[All cases and outcomes](README.md#music) · [↑ Watch by task](#topics)
+[Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=music) · [All cases and outcomes](README.md#music) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
@@ -1726,7 +1730,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 ## Streaming and podcasts · 9
 
-[All cases and outcomes](README.md#streaming) · [↑ Watch by task](#topics)
+[Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=streaming) · [All cases and outcomes](README.md#streaming) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
@@ -1744,7 +1748,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 ## Development · 6
 
-[All cases and outcomes](README.md#development) · [↑ Watch by task](#topics)
+[Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=development) · [All cases and outcomes](README.md#development) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
@@ -1759,7 +1763,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 ## Testing and debugging · 9
 
-[All cases and outcomes](README.md#testing) · [↑ Watch by task](#topics)
+[Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=testing) · [All cases and outcomes](README.md#testing) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
@@ -1777,7 +1781,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 ## AI collaboration · 14
 
-[All cases and outcomes](README.md#agents) · [↑ Watch by task](#topics)
+[Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=agents) · [All cases and outcomes](README.md#agents) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
@@ -1800,7 +1804,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 ## Engineering and print · 12
 
-[All cases and outcomes](README.md#engineering) · [↑ Watch by task](#topics)
+[Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=engineering) · [All cases and outcomes](README.md#engineering) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
@@ -1821,7 +1825,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 ## Desktop and IT · 9
 
-[All cases and outcomes](README.md#desktop) · [↑ Watch by task](#topics)
+[Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=desktop) · [All cases and outcomes](README.md#desktop) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
@@ -1839,7 +1843,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 ## Connected devices · 10
 
-[All cases and outcomes](README.md#devices) · [↑ Watch by task](#topics)
+[Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=devices) · [All cases and outcomes](README.md#devices) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
@@ -1858,7 +1862,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 ## Boards and puzzles · 24
 
-[All cases and outcomes](README.md#tabletop) · [↑ Watch by task](#topics)
+[Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=tabletop) · [All cases and outcomes](README.md#tabletop) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
@@ -1891,7 +1895,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 ## Action and strategy · 37
 
-[All cases and outcomes](README.md#games) · [↑ Watch by task](#topics)
+[Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=games) · [All cases and outcomes](README.md#games) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
@@ -1937,7 +1941,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 ## Sports · 2
 
-[All cases and outcomes](README.md#sports) · [↑ Watch by task](#topics)
+[Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=sports) · [All cases and outcomes](README.md#sports) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|

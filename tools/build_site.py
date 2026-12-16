@@ -40,6 +40,8 @@ def data():
         item = dict(record, tags=tags[code], **chapters.get(code, {}))
         if code in render.FOLLOWUPS:
             item["reference"] = render.FOLLOWUPS[code]
+        if code == "SD-113":
+            item["reference"] = render.launch_replay(records, videos)
         cards.append(item)
     sections = [{**group, "id": key, "categories": list(group["categories"])}
                 for key, group in render.NAVIGATION.items()]
@@ -60,14 +62,25 @@ def data():
     # Picks are case IDs. A single video may be represented by different tasks after filtering.
     picks = [*render.PICKS, *render.REALTIME, *render.REVIEW, *render.ROBOT_PICKS]
     picks.extend(code for group in render.LEADS.values() for code in group)
+    # A collection may point to a moment later than the start of the task.
+    cues = {}
+    for collection, entries in (("live", render.LIVE_CUES), ("work", render.WORK_PICKS), ("review", render.REVIEW)):
+        cues[collection] = {}
+        for code, entry in entries.items():
+            second = entry if collection == "live" else entry[0]
+            if second is None:
+                continue
+            recording = recordings[chapters[code]["parent"]]
+            catalog.require(0 <= second < recording["seconds"], f"Check {collection} cue for {code}")
+            cues[collection][code] = {"start": second, "watch": render.watch(recording["url"], second)}
     return {
         "cases": cards, "videos": recordings, "groups": sections, "categories": categories,
         "status": render.OUTCOMES, "environments": render.ENVIRONMENTS, "aliases": render.APP_ALIASES,
         "appGroups": [{"id": key, "en": en, "zh": zh, "items": labels}
                       for key, (en, zh, labels) in render.app_sections(apps).items()],
         "picks": list(dict.fromkeys(picks)), "spotlights": spotlights,
-        "collections": {"live": list(render.REALTIME), "review": list(render.REVIEW)},
-        "issue": catalog.ISSUE,
+        "collections": {"live": list(render.REALTIME), "review": list(render.REVIEW), "work": list(render.WORK_PICKS)},
+        "cues": cues, "issue": catalog.ISSUE, "site": render.SITE,
     }
 
 

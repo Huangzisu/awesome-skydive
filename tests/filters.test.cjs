@@ -101,3 +101,44 @@ test("hardware, provenance, collections, outcome and sort apply before deduplica
   const times = short.cards.map(r => data.videos[r.parent].seconds);
   assert.deepEqual(times, [...times].sort((a, b) => a - b));
 });
+
+test("curated views seek to the demonstrated moment without changing the full catalog", () => {
+  for (const [collection, cases] of Object.entries(data.collections)) {
+    const rows = search({collection}).rows;
+    assert.deepEqual(rows.map(row => row.id), cases);
+    for (const row of rows.filter(r => r.parent)) {
+      const video = data.videos[row.parent];
+      const cue = Library.moment(data, collection, row);
+      assert.ok(cue.start >= 0 && cue.start < video.seconds);
+      if (["X", "Blog"].includes(video.platform)) assert.equal(cue.watch, video.url);
+      assert.equal(Library.moment(data, "", row).watch, row.watch);
+    }
+  }
+  const windows = idx.byID.get("SD-350");
+  assert.match(Library.moment(data, "live", windows).watch, /[?&]t=1419s$/);
+  assert.match(windows.watch, /[?&]t=1315s$/);
+  const briefing = idx.byID.get("SD-113");
+  assert.equal(briefing.parent, undefined);
+  assert.match(briefing.reference[2], /[?&]t=787s$/);
+});
+
+test("all website links in both languages open existing selections", () => {
+  for (const lang of ["en", "zh"]) {
+    const suffix = lang === "zh" ? ".zh-CN.md" : ".md";
+    for (const stem of ["README", "VIDEOS", "APPS", "CONTRIBUTING"]) {
+      const markdown = readFileSync(join(__dirname, "..", stem + suffix), "utf8");
+      const targets = markdown.match(/https:\/\/wanli-lee\.github\.io\/awesome-skydive\/\?[^)\s]+/g);
+      assert.ok(targets, stem + suffix);
+      for (const target of targets) {
+        const params = new URL(target).searchParams;
+        const state = read(params);
+        assert.equal(state.lang, lang);
+        for (const [key, value] of params) {
+          if (key === "pick") assert.equal(value, "apps");
+          else assert.equal(state[key], value, target);
+        }
+        assert.ok(Library.filter(idx, state).cards.length > 0, target);
+      }
+    }
+  }
+});

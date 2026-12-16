@@ -3,7 +3,7 @@
 
 # 按应用找 Skydive 案例
 
-[← 全部案例](README.zh-CN.md) · [按场景](README.zh-CN.md#topics) · [视频](VIDEOS.zh-CN.md) · [English](APPS.md)
+**[打开应用选择器 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&pick=apps)** · [← 全部案例](README.zh-CN.md) · [按场景](README.zh-CN.md#topics) · [视频](VIDEOS.zh-CN.md) · [English](APPS.md)
 
 **634 个应用与界面标签 · 852 项不同任务**
 
@@ -35,6 +35,8 @@ X 需手动定位。状态对应整项任务。[如何理解结果](README.zh-CN
 <a name="assist"></a>
 
 ## 语音与辅助功能
+
+[筛选这组案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&appGroup=assist)
 
 | 应用或界面 | 原始演示与实测 |
 |---|---|
@@ -74,6 +76,8 @@ X 需手动定位。状态对应整项任务。[如何理解结果](README.zh-CN
 
 ## 通信、会议与日程
 
+[筛选这组案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&appGroup=messages)
+
 | 应用或界面 | 原始演示与实测 |
 |---|---|
 | **Apple Mail** | [切到网页版邮箱翻译邮件](https://note.com/ludicmind/n/n6813bbf4ad97)<br>🟢 自述完成 · [听写与翻译](README.zh-CN.md#voice) · note · ludicmind · [`SD-839`](data/CASES-0751-1000.zh-CN.md#sd-839)<br><br>[邮箱开错了，直接说换到工作 Gmail](https://www.techradar.com/ai-platforms-assistants/chatgpt/i-gave-chatgpt-skydive-control-of-my-mac-and-used-photoshop-without-touching-my-keyboard-it-was-as-wild-as-it-sounds)<br>🟡 部分完成 · [沟通与日程](README.zh-CN.md#office) · TechRadar · Lance Ulanoff · [`SD-700`](data/CASES-0501-0750.zh-CN.md#sd-700) |
@@ -111,6 +115,8 @@ X 需手动定位。状态对应整项任务。[如何理解结果](README.zh-CN
 <a name="work"></a>
 
 ## 文档、表单与学习
+
+[筛选这组案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&appGroup=work)
 
 | 应用或界面 | 原始演示与实测 |
 |---|---|
@@ -150,6 +156,8 @@ X 需手动定位。状态对应整项任务。[如何理解结果](README.zh-CN
 <a name="analysis"></a>
 
 ## 表格、财务与数据
+
+[筛选这组案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&appGroup=analysis)
 
 | 应用或界面 | 原始演示与实测 |
 |---|---|
@@ -194,6 +202,8 @@ X 需手动定位。状态对应整项任务。[如何理解结果](README.zh-CN
 
 ## 社区、发布与广告
 
+[筛选这组案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&appGroup=publishing)
+
 | 应用或界面 | 原始演示与实测 |
 |---|---|
 | **Blog editor** | [▶ 在博客后台把一篇文章发出去](https://www.bilibili.com/video/BV1hhUNzTEK9)<br>🟢 自述完成 · [编辑与发布](README.zh-CN.md#publishing) · Bilibili · benphant聊AI · [`SD-643`](data/CASES-0501-0750.zh-CN.md#sd-643) |
@@ -231,6 +241,8 @@ X 需手动定位。状态对应整项任务。[如何理解结果](README.zh-CN
 
 ## 网络检索与资料
 
+[筛选这组案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&appGroup=lookup)
+
 | 应用或界面 | 原始演示与实测 |
 |---|---|
 | **Al Jazeera** | [▶ 1:19 从新闻摘要指回原文的具体段落](https://x.com/OnlyTerp/status/2132650535106789568)<br>🟢 自述完成 · [检索与核实](README.zh-CN.md#research) · X · OnlyTerp · [`SD-329`](data/CASES-0251-0500.zh-CN.md#sd-329) |
@@ -263,6 +275,8 @@ X 需手动定位。状态对应整项任务。[如何理解结果](README.zh-CN
 
 ## 地图、出行与票务
 
+[筛选这组案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&appGroup=travel)
+
 | 应用或界面 | 原始演示与实测 |
 |---|---|
 | **Airbnb** | [▶ 19:47 一边看 Airbnb 房源，一边在照片两侧下棋](https://www.youtube.com/watch?v=MBM7soMfkBs&t=1187s)<br>🟢 自述完成 · [多任务与接管](README.zh-CN.md#multitasking) · YouTube · AI with Amit · [`SD-313`](data/CASES-0251-0500.zh-CN.md#sd-313) |
@@ -293,6 +307,8 @@ X 需手动定位。状态对应整项任务。[如何理解结果](README.zh-CN
 <a name="shopping"></a>
 
 ## 购物与餐饮
+
+[筛选这组案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&appGroup=shopping)
 
 | 应用或界面 | 原始演示与实测 |
 |---|---|
@@ -326,6 +342,8 @@ X 需手动定位。状态对应整项任务。[如何理解结果](README.zh-CN
 
 ## 公共服务、房产与照护
 
+[筛选这组案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&appGroup=services)
+
 | 应用或界面 | 原始演示与实测 |
 |---|---|
 | **Demo property form** | [▶ 0:50 在一组测试网站间切换，最后填完看房咨询](https://x.com/usutaku_channel/status/2132627904240755132)<br>🟢 自述完成 · [房产与建筑](README.zh-CN.md#property) · X · usutaku\_channel · [`SD-346`](data/CASES-0251-0500.zh-CN.md#sd-346) |
@@ -346,6 +364,8 @@ X 需手动定位。状态对应整项任务。[如何理解结果](README.zh-CN
 <a name="images"></a>
 
 ## 查图与平面设计
+
+[筛选这组案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&appGroup=images)
 
 | 应用或界面 | 原始演示与实测 |
 |---|---|
@@ -406,6 +426,8 @@ X 需手动定位。状态对应整项任务。[如何理解结果](README.zh-CN
 
 ## 视频、直播与播客
 
+[筛选这组案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&appGroup=video)
+
 | 应用或界面 | 原始演示与实测 |
 |---|---|
 | **AITuber OnAir** | [▶ 切换设置分类，怎么还停在上一页的滚动位置？](https://x.com/shinshin86/status/2132667225958158672)<br>🟢 自述完成 · [测试与排错](README.zh-CN.md#testing) · X · shinshin86 · [`SD-402`](data/CASES-0251-0500.zh-CN.md#sd-402) |
@@ -457,6 +479,8 @@ X 需手动定位。状态对应整项任务。[如何理解结果](README.zh-CN
 
 ## 音乐与音频
 
+[筛选这组案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&appGroup=audio)
+
 | 应用或界面 | 原始演示与实测 |
 |---|---|
 | **Ableton Live** | [▶ 2:03 在 Ableton 里选底鼓采样，再打开钢琴卷帘](https://www.youtube.com/watch?v=MprxfycipD4&t=123s)<br>🟡 部分完成 · [音乐与音频](README.zh-CN.md#music) · YouTube · Gleb Kolyada · [`SD-438`](data/CASES-0251-0500.zh-CN.md#sd-438)<br><br>[在 Ableton 里换一版风格提示，比较两次起稿](https://www.reddit.com/r/OpenAI/comments/1yl6idp/comment/19u5xa4vqlslg/)<br>🟡 部分完成 · [音乐与音频](README.zh-CN.md#music) · Reddit · brutally\_frank · [`SD-288`](data/CASES-0251-0500.zh-CN.md#sd-288)<br><br>[▶ 从空工程开始做音乐](https://x.com/davenotik/status/2132613836007981367)<br>🟡 部分完成 · [音乐与音频](README.zh-CN.md#music) · X · davenotik · [`SD-026`](data/CASES-0001-0250.zh-CN.md#sd-026) |
@@ -491,6 +515,8 @@ X 需手动定位。状态对应整项任务。[如何理解结果](README.zh-CN
 <a name="coding"></a>
 
 ## 开发与测试
+
+[筛选这组案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&appGroup=coding)
 
 | 应用或界面 | 原始演示与实测 |
 |---|---|
@@ -542,6 +568,8 @@ X 需手动定位。状态对应整项任务。[如何理解结果](README.zh-CN
 
 ## AI 助手与协作
 
+[筛选这组案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&appGroup=ai)
+
 | 应用或界面 | 原始演示与实测 |
 |---|---|
 | **AgentMsgr** | [▶ 用群聊给四个助手分工，做一条一分钟的短片](https://www.youtube.com/watch?v=LG134x00LiI)<br>🟢 自述完成 · [多助手协作](README.zh-CN.md#agents) · YouTube · AgentMsgr · [`SD-477`](data/CASES-0251-0500.zh-CN.md#sd-477) |
@@ -567,6 +595,8 @@ X 需手动定位。状态对应整项任务。[如何理解结果](README.zh-CN
 <a name="machines"></a>
 
 ## 三维、制图与工程
+
+[筛选这组案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&appGroup=machines)
 
 | 应用或界面 | 原始演示与实测 |
 |---|---|
@@ -598,6 +628,8 @@ X 需手动定位。状态对应整项任务。[如何理解结果](README.zh-CN
 <a name="robotics"></a>
 
 ## 机器人与仿真
+
+[筛选这组案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&appGroup=robotics)
 
 | 应用或界面 | 原始演示与实测 |
 |---|---|
@@ -639,6 +671,8 @@ X 需手动定位。状态对应整项任务。[如何理解结果](README.zh-CN
 <a name="desktop"></a>
 
 ## 桌面与技术支持
+
+[筛选这组案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&appGroup=desktop)
 
 | 应用或界面 | 原始演示与实测 |
 |---|---|
@@ -693,6 +727,8 @@ X 需手动定位。状态对应整项任务。[如何理解结果](README.zh-CN
 
 ## 跨设备与远程桌面
 
+[筛选这组案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&appGroup=devices)
+
 | 应用或界面 | 原始演示与实测 |
 |---|---|
 | **Alexa** | [走到冰箱前临时加菜，还要勾掉 Alexa 购物清单](https://note.com/mana2518/n/n8589554efe5d)<br>🟢 自述完成 · [餐饮与食谱](README.zh-CN.md#food) · note · マナミ｜LINEスタンプ×AIで月100万 · [`SD-710`](data/CASES-0501-0750.zh-CN.md#sd-710) |
@@ -733,6 +769,8 @@ X 需手动定位。状态对应整项任务。[如何理解结果](README.zh-CN
 <a name="tabletop"></a>
 
 ## 棋牌与解谜
+
+[筛选这组案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&appGroup=tabletop)
 
 | 应用或界面 | 原始演示与实测 |
 |---|---|
@@ -775,6 +813,8 @@ X 需手动定位。状态对应整项任务。[如何理解结果](README.zh-CN
 <a name="play"></a>
 
 ## 动作、策略与运动
+
+[筛选这组案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&appGroup=play)
 
 | 应用或界面 | 原始演示与实测 |
 |---|---|

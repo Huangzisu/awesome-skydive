@@ -2,7 +2,9 @@
 
 [简体中文](CONTRIBUTING.zh-CN.md) · [Share a case](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml) · [Report a correction](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=correction.yml)
 
-**A link and a few sentences are enough.** Use the issue form in English or Chinese. Include the goal, the software and what actually happened. A failed attempt or a human correction can make a great example. Browse the [categories](README.md#topics) for similar examples.
+**A link and a few sentences are enough.** Use the issue form in English or Chinese. Include the goal, the software and what actually happened. A failed attempt or a human correction can make a great example.
+
+Before submitting, [search all cases](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases) for the video ID or creator, then check the [app directory](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&pick=apps). The Videos tab groups matching tasks under each recording. The Cases tab includes written accounts. To correct an entry, open **Case notes** and use the correction link at the bottom.
 
 ## Choose a source
 
@@ -95,3 +97,18 @@ git diff --check
 ```
 
 CI checks data, links inside the repository and generated output. Checking whether external evidence still supports the summary is a human review step.
+
+If the original is confirmed gone, keep its ID, credit and URL. Record the check date in `source.unavailable` as `YYYY-MM-DD` and remove the unavailable recording from the video index. Check any shared chapters, featured selections and references. A login prompt, a CAPTCHA or a transient network error does not establish removal.
+
+## Maintain the demo browser
+
+Run `python3 tools/build_site.py` and open `_site/index.html` locally. The page reads from the same catalog as the Markdown indexes. Edit [spotlights](site/spotlights.json) for the opening carousel and [site](site/) for layout or behavior. Leave `_site/` untracked.
+
+For browser changes, run the following after building. The tests use Node.js 20+ and an installed Chrome. They block external requests and check both desktop and mobile layouts.
+
+```sh
+npm --prefix tests ci --ignore-scripts
+npm --prefix tests test
+```
+
+Pull requests run checks only. A successful push to `main` in the upstream repository publishes the tested page to GitHub Pages. Posters and full recordings stay on their original hosts.

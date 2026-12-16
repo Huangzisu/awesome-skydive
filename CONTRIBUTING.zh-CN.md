@@ -2,7 +2,9 @@
 
 [English](CONTRIBUTING.md) · [提交案例](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml) · [勘误或请求移除](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=correction.yml)
 
-**有原始链接和几句话就能投稿。** 直接用中文或英文填 Issue，写明用什么软件、想做什么、实际做到哪一步。失败、人工接手和意外恢复都欢迎。可先从[场景分类](README.zh-CN.md#topics)找相似案例。
+**有原始链接和几句话就能投稿。** 直接用中文或英文填 Issue，写明用什么软件、想做什么、实际做到哪一步。失败、人工接手和意外恢复都欢迎。
+
+投稿前，先在[全部案例](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases)搜视频 ID 或作者，再按[应用与界面](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&pick=apps)查相似任务。“视频”按原片去重，“案例”还包含文字记录。要更正已有条目，点“看结果”，用底部的勘误链接提交。
 
 ## 怎样选案例
 
@@ -95,3 +97,18 @@ git diff --check
 ```
 
 自动检查覆盖数据、仓库内链接和生成结果。外链是否仍可用、原文能否支撑结论，仍需人工核对。
+
+确认原帖失效后，保留编号、作者和原链接。将核查日期按 `YYYY-MM-DD` 写入 `source.unavailable`，移除失效的视频索引，并复查共用该原片的章节、精选和引用。遇到登录页、验证码或临时网络错误时，先保留记录，待后续核实。
+
+## 维护演示筛选器
+
+运行 `python3 tools/build_site.py` 后，在本地打开 `_site/index.html`。筛选器与 Markdown 索引共用数据。首页轮播内容在[精选配置](site/spotlights.json)，样式和交互在 [site](site/) 目录。无需提交 `_site/`。
+
+改动界面后，先构建，再运行以下检查。需要 Node.js 20 以上版本和本机安装的 Chrome。测试会拦截外部请求，并检查桌面和手机布局。
+
+```sh
+npm --prefix tests ci --ignore-scripts
+npm --prefix tests test
+```
+
+PR 只运行检查。主仓库的 `main` 分支更新且检查通过后，GitHub Pages 会自动发布已测试的页面。封面和原片都由原平台托管。

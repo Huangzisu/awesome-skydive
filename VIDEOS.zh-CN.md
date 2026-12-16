@@ -1,6 +1,6 @@
 # Skydive 视频索引
 
-[← 返回案例库](README.zh-CN.md) · **[按场景](#topics)** · [按应用](APPS.zh-CN.md) · [延伸阅读](READING.zh-CN.md) · [English](VIDEOS.md)
+**[▶ 打开视频筛选器 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh)** · [← 返回案例库](README.zh-CN.md) · **[按场景](#topics)** · [按应用](APPS.zh-CN.md) · [延伸阅读](READING.zh-CN.md) · [English](VIDEOS.md)
 
 **326 条原片** · [YouTube · 117](#youtube) · [B 站 · 47](#bilibili) · [X 短片 · 71](#short) · [X 长视频 · 85](#long) · [文内录屏 · 6](#embedded)
 
@@ -32,6 +32,8 @@ YouTube 和 B 站链接有章节时可直达对应操作。X 链接打开原帖�
 
 ## 环境不会停下来等模型思考
 
+[筛选实时互动 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&collection=live)
+
 | 实时演示 | 现场发生了什么 |
 |---|---|
 | **[✋ 张手暂停，握拳继续](https://x.com/AlchainHust/status/2132725733269348396)**<br>X · 0:40 | 0:29 张开手掌，夜景停住。握拳后，0:32 画面继续。再过三秒，播放器又退出了全屏。 |
@@ -48,7 +50,7 @@ YouTube 和 B 站链接有章节时可直达对应操作。X 链接打开原帖�
 | **[⏱️ 看房下棋](https://www.youtube.com/watch?v=MBM7soMfkBs&t=1187s)**<br>YT ↗ 19:47 | 20:10 房源相册翻到第 27 张。左边井字棋盘已有六子，右边两秒倒计时跳到了 1。中间仍能看房。 |
 | **[🪟 四窗切换](https://www.youtube.com/watch?v=xPQhHj4Gprw&t=1419s)**<br>YT ↗ 23:39 | 留意顶部提示从猜地点变成刷 Shorts。到 24:36，右下角的街景有了结果，左下角的跑酷仍在继续。片子有剪辑。 |
 | **[🌐 维基竞速](https://x.com/gabrielchua/status/2132633890502447170)**<br>X · 3:01 | Gabriel 边翻词条边追问。2:05 屏幕上算起了多少块鸡块能排满长城，旁边的秒表还在走。 |
-| **[✊ 实时裁判](https://www.macstories.net/stories/openais-skydive-redefines-computer-use-again/)**<br>MacStories 报道 | OpenAI 演示中，两人对着镜头玩石头剪刀布，画面上逐轮显示比分和判定理由。 [DLO 发布会回看 · 13:07](https://www.youtube.com/watch?v=1vI-rvDVx7o&t=787s) |
+| **[✊ 实时裁判](https://www.macstories.net/stories/openais-skydive-redefines-computer-use-again/)**<br>MacStories 报道 | OpenAI 演示中，两人对着镜头玩石头剪刀布，画面上逐轮显示比分和判定理由。 [DLO 公开发布会回看 · 13:07](https://www.youtube.com/watch?v=1vI-rvDVx7o&t=787s) |
 | **[🤖 临时换黄块](https://x.com/aravindr93/status/2132662449820336511)**<br>X · 1:56 | 1:17 仿真机械臂已经夹住红块，操作者改口要黄色。1:23 它放回红块，1:43 黄块已在塔上。 |
 | **[🎧 人机打碟](https://x.com/_julianschiavo/status/2132605618137727013)**<br>X · 2:50 | DJ 和 Skydive 共用一套打碟台，音乐不停。留意两边的波形和曲名变化。 |
 | **[🎮 星际争霸](https://www.youtube.com/watch?v=2lDQHLyMngI&t=40s)**<br>YT ↗ 0:40 | Peter Yang 展示了《星际争霸 II》的胜局。他说困难难度下，微操仍然吃亏。 |
@@ -56,6 +58,8 @@ YouTube 和 B 站链接有章节时可直达对应操作。X 链接打开原帖�
 <a name="find-and-check"></a>
 
 ## 查找与审查
+
+[筛选查找与审查演示 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&collection=review)
 
 | 看原片 | 看哪里 |
 |---|---|
@@ -81,7 +85,7 @@ YouTube 和 B 站链接有章节时可直达对应操作。X 链接打开原帖�
 
 ## 机器人与具身智能 · 24
 
-[查看机器人案例与结果](README.zh-CN.md#robotics)
+[真机 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=robotics&env=hardware) · [仿真 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=robotics&env=simulation) · [查看机器人案例与结果](README.zh-CN.md#robotics)
 
 ### 真机 · 9
 
@@ -1165,7 +1169,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 ## 实时响应 · 21
 
-[本类全部案例和结果](README.zh-CN.md#live) · [↑ 按场景看视频](#topics)
+[筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=live) · [本类全部案例和结果](README.zh-CN.md#live) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
@@ -1195,7 +1199,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 ## 听写与翻译 · 6
 
-[本类全部案例和结果](README.zh-CN.md#voice) · [↑ 按场景看视频](#topics)
+[筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=voice) · [本类全部案例和结果](README.zh-CN.md#voice) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
@@ -1210,7 +1214,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 ## 多任务与接管 · 17
 
-[本类全部案例和结果](README.zh-CN.md#multitasking) · [↑ 按场景看视频](#topics)
+[筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=multitasking) · [本类全部案例和结果](README.zh-CN.md#multitasking) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
@@ -1236,7 +1240,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 ## 指点与教学 · 13
 
-[本类全部案例和结果](README.zh-CN.md#guidance) · [↑ 按场景看视频](#topics)
+[筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=guidance) · [本类全部案例和结果](README.zh-CN.md#guidance) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
@@ -1258,7 +1262,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 ## 辅助功能 · 5
 
-[本类全部案例和结果](README.zh-CN.md#accessibility) · [↑ 按场景看视频](#topics)
+[筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=accessibility) · [本类全部案例和结果](README.zh-CN.md#accessibility) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
@@ -1272,7 +1276,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 ## 差旅出行 · 16
 
-[本类全部案例和结果](README.zh-CN.md#travel) · [↑ 按场景看视频](#topics)
+[筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=travel) · [本类全部案例和结果](README.zh-CN.md#travel) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
@@ -1297,7 +1301,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 ## 购物与退换 · 8
 
-[本类全部案例和结果](README.zh-CN.md#shopping) · [↑ 按场景看视频](#topics)
+[筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=shopping) · [本类全部案例和结果](README.zh-CN.md#shopping) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
@@ -1314,7 +1318,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 ## 餐饮与食谱 · 6
 
-[本类全部案例和结果](README.zh-CN.md#food) · [↑ 按场景看视频](#topics)
+[筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=food) · [本类全部案例和结果](README.zh-CN.md#food) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
@@ -1329,7 +1333,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 ## 票务与客服 · 2
 
-[本类全部案例和结果](README.zh-CN.md#services) · [↑ 按场景看视频](#topics)
+[筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=services) · [本类全部案例和结果](README.zh-CN.md#services) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
@@ -1340,7 +1344,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 ## 家庭与照护 · 1
 
-[本类全部案例和结果](README.zh-CN.md#care) · [↑ 按场景看视频](#topics)
+[筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=care) · [本类全部案例和结果](README.zh-CN.md#care) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
@@ -1350,7 +1354,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 ## 政务与公共服务 · 2
 
-[本类全部案例和结果](README.zh-CN.md#civic) · [↑ 按场景看视频](#topics)
+[筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=civic) · [本类全部案例和结果](README.zh-CN.md#civic) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
@@ -1361,7 +1365,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 ## 沟通与日程 · 17
 
-[本类全部案例和结果](README.zh-CN.md#office) · [↑ 按场景看视频](#topics)
+[筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=office) · [本类全部案例和结果](README.zh-CN.md#office) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
@@ -1387,7 +1391,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 ## 文档与表单 · 11
 
-[本类全部案例和结果](README.zh-CN.md#documents) · [↑ 按场景看视频](#topics)
+[筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=documents) · [本类全部案例和结果](README.zh-CN.md#documents) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
@@ -1407,7 +1411,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 ## 财务与行情 · 16
 
-[本类全部案例和结果](README.zh-CN.md#finance) · [↑ 按场景看视频](#topics)
+[筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=finance) · [本类全部案例和结果](README.zh-CN.md#finance) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
@@ -1432,7 +1436,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 ## 销售、广告与招聘 · 5
 
-[本类全部案例和结果](README.zh-CN.md#business) · [↑ 按场景看视频](#topics)
+[筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=business) · [本类全部案例和结果](README.zh-CN.md#business) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
@@ -1446,7 +1450,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 ## 编辑与发布 · 9
 
-[本类全部案例和结果](README.zh-CN.md#publishing) · [↑ 按场景看视频](#topics)
+[筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=publishing) · [本类全部案例和结果](README.zh-CN.md#publishing) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
@@ -1464,7 +1468,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 ## 房产与建筑 · 5
 
-[本类全部案例和结果](README.zh-CN.md#property) · [↑ 按场景看视频](#topics)
+[筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=property) · [本类全部案例和结果](README.zh-CN.md#property) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
@@ -1478,7 +1482,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 ## 教育学习 · 6
 
-[本类全部案例和结果](README.zh-CN.md#education) · [↑ 按场景看视频](#topics)
+[筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=education) · [本类全部案例和结果](README.zh-CN.md#education) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
@@ -1493,7 +1497,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 ## 检索与核实 · 19
 
-[本类全部案例和结果](README.zh-CN.md#research) · [↑ 按场景看视频](#topics)
+[筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=research) · [本类全部案例和结果](README.zh-CN.md#research) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
@@ -1521,7 +1525,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 ## 查图与审片 · 9
 
-[本类全部案例和结果](README.zh-CN.md#visual) · [↑ 按场景看视频](#topics)
+[筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=visual) · [本类全部案例和结果](README.zh-CN.md#visual) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
@@ -1539,7 +1543,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 ## 数据分析 · 16
 
-[本类全部案例和结果](README.zh-CN.md#data) · [↑ 按场景看视频](#topics)
+[筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=data) · [本类全部案例和结果](README.zh-CN.md#data) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
@@ -1564,7 +1568,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 ## 绘图与设计 · 43
 
-[本类全部案例和结果](README.zh-CN.md#design) · [↑ 按场景看视频](#topics)
+[筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=design) · [本类全部案例和结果](README.zh-CN.md#design) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
@@ -1616,7 +1620,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 ## 照片处理 · 7
 
-[本类全部案例和结果](README.zh-CN.md#photo) · [↑ 按场景看视频](#topics)
+[筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=photo) · [本类全部案例和结果](README.zh-CN.md#photo) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
@@ -1632,7 +1636,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 ## 三维与动画 · 11
 
-[本类全部案例和结果](README.zh-CN.md#modeling) · [↑ 按场景看视频](#topics)
+[筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=modeling) · [本类全部案例和结果](README.zh-CN.md#modeling) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
@@ -1652,7 +1656,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 ## 视频制作 · 41
 
-[本类全部案例和结果](README.zh-CN.md#media) · [↑ 按场景看视频](#topics)
+[筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=media) · [本类全部案例和结果](README.zh-CN.md#media) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
@@ -1702,7 +1706,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 ## 音乐与音频 · 15
 
-[本类全部案例和结果](README.zh-CN.md#music) · [↑ 按场景看视频](#topics)
+[筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=music) · [本类全部案例和结果](README.zh-CN.md#music) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
@@ -1726,7 +1730,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 ## 直播与播客 · 9
 
-[本类全部案例和结果](README.zh-CN.md#streaming) · [↑ 按场景看视频](#topics)
+[筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=streaming) · [本类全部案例和结果](README.zh-CN.md#streaming) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
@@ -1744,7 +1748,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 ## 软件开发 · 6
 
-[本类全部案例和结果](README.zh-CN.md#development) · [↑ 按场景看视频](#topics)
+[筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=development) · [本类全部案例和结果](README.zh-CN.md#development) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
@@ -1759,7 +1763,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 ## 测试与排错 · 9
 
-[本类全部案例和结果](README.zh-CN.md#testing) · [↑ 按场景看视频](#topics)
+[筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=testing) · [本类全部案例和结果](README.zh-CN.md#testing) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
@@ -1777,7 +1781,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 ## 多助手协作 · 14
 
-[本类全部案例和结果](README.zh-CN.md#agents) · [↑ 按场景看视频](#topics)
+[筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=agents) · [本类全部案例和结果](README.zh-CN.md#agents) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
@@ -1800,7 +1804,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 ## 工程设计与印前 · 12
 
-[本类全部案例和结果](README.zh-CN.md#engineering) · [↑ 按场景看视频](#topics)
+[筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=engineering) · [本类全部案例和结果](README.zh-CN.md#engineering) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
@@ -1821,7 +1825,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 ## 桌面与运维 · 9
 
-[本类全部案例和结果](README.zh-CN.md#desktop) · [↑ 按场景看视频](#topics)
+[筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=desktop) · [本类全部案例和结果](README.zh-CN.md#desktop) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
@@ -1839,7 +1843,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 ## 跨设备与智能家居 · 10
 
-[本类全部案例和结果](README.zh-CN.md#devices) · [↑ 按场景看视频](#topics)
+[筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=devices) · [本类全部案例和结果](README.zh-CN.md#devices) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
@@ -1858,7 +1862,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 ## 棋牌与解谜 · 24
 
-[本类全部案例和结果](README.zh-CN.md#tabletop) · [↑ 按场景看视频](#topics)
+[筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=tabletop) · [本类全部案例和结果](README.zh-CN.md#tabletop) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
@@ -1891,7 +1895,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 ## 动作与策略游戏 · 37
 
-[本类全部案例和结果](README.zh-CN.md#games) · [↑ 按场景看视频](#topics)
+[筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=games) · [本类全部案例和结果](README.zh-CN.md#games) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
@@ -1937,7 +1941,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 ## 体育赛事 · 2
 
-[本类全部案例和结果](README.zh-CN.md#sports) · [↑ 按场景看视频](#topics)
+[筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=sports) · [本类全部案例和结果](README.zh-CN.md#sports) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|

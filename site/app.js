@@ -25,6 +25,7 @@
   const time = s => [Math.floor(s / 3600) || null, Math.floor(s % 3600 / 60), s % 60]
     .filter(n => n !== null).map((n, i) => i ? String(n).padStart(2, "0") : n).join(":");
   const title = row => txt(row[state.lang].title);
+  const moment = row => Library.moment(data, state.collection, row);
   const categoryName = row => data.categories[row.category][state.lang];
   const paths = {
     play: "M6 4.5L19 12 6 19.5Z", back: "m14 6-6 6 6 6", next: "m10 6 6 6-6 6",
@@ -69,8 +70,10 @@
     $("home").href = "?lang=" + state.lang;
     $("share").innerHTML = icon("link");
     buttonLabel($("share"), t("Copy this selection", "复制筛选链接"));
-    $("search").placeholder = t("Search apps, tasks or creators", "搜索应用、任务或作者");
-    buttonLabel($("search"), $("search").placeholder);
+    $("filters").innerHTML = icon("sliders") + `<span class="wide">${t("Filters", "筛选")}</span>`;
+    buttonLabel($("filters"), t("Jump to filters", "跳到筛选器"));
+    $("search").placeholder = t("App, task or creator", "搜索应用、任务或作者");
+    buttonLabel($("search"), t("Search apps, tasks or creators", "搜索应用、任务或作者"));
     $("app-search").placeholder = t("Search by name, e.g. Excel", "输入名称，例如 Excel");
     buttonLabel($("app-search"), $("app-search").placeholder);
     const all = t("All app groups", "全部用途");
@@ -87,8 +90,9 @@
     if (!video) return "";
     const tokens = [];
     if (video.attachment) tokens.push(t(`Clip ${video.attachment}`, `第 ${video.attachment} 段`));
-    if (row.start) {
-      const at = time(row.start);
+    const {start} = moment(row);
+    if (start) {
+      const at = time(start);
       if (video.platform === "X" || video.platform === "Blog") tokens.push(t(`Seek to ${at}`, `手动定位 ${at}`));
       else if (video.timing === "transcript") tokens.push(t(`Around ${at}`, `约 ${at}`));
       else tokens.push(t(`From ${at}`, `从 ${at} 开始`));
@@ -100,7 +104,8 @@
     const video = data.videos[row.parent];
     const picture = video.poster
       ? `<img src="${txt(video.poster)}" alt="" width="480" height="270" ${featured ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">` : "";
-    return `<a class="art" ${sourceLink(row.watch)} aria-label="${t("Watch", "观看")} ${title(row)} · ${txt(platform(video))}">
+    return `<a class="art" ${sourceLink(moment(row).watch)}>
+      <span class="sr">${t("Watch", "观看")} ${title(row)} · </span>
       <span class="fallback">${icon("video")}<b>${txt(row.tags[0])}</b></span>
       ${picture}
       <span class="brand-tag">${txt(platform(video))}</span>
@@ -124,7 +129,7 @@
       <div class="eyebrow"><i></i>${t("COMMUNITY SPOTLIGHT", "社区精选")} <span> / </span> OPENAI SKYDIVE</div>
       <h2>${txt(name)}</h2><p>${txt(intro)}</p>
       <div class="feature-actions">
-        <a class="primary" ${sourceLink(row.watch)}>${icon("play")}${t(`Watch on ${platform(video)}`, `去 ${platform(video)} 观看`)}</a>
+        <a class="primary" ${sourceLink(moment(row).watch)}>${icon("play")}${t(`Watch on ${platform(video)}`, `去 ${platform(video)} 观看`)}</a>
         <button class="feature-info" data-case="${row.id}">${t("Case notes", "实测详情")} ${icon("arrow")}</button>
       </div>
       <div class="pager"><button id="prev" aria-label="${prev}">${icon("back")}</button>
@@ -177,7 +182,8 @@
     select("source", t("Original source", "原始来源"),
       originals.map(([name]) => option(name, name)).join(""), state.view === "cases" || Boolean(state.source));
     select("collection", t("All collections", "全部专题"),
-      option("live", t("Live interaction", "实时互动精选")) + option("review", t("Visual review", "查图与审查精选")));
+      option("live", t("Live interaction", "实时互动精选")) + option("review", t("Visual review", "查图与审查精选")) +
+      option("work", t("At work", "工作实例精选")));
     select("order", t("Sort", "排序"), option("featured", t("Curated first", "精选优先")) +
       option("recent", t("Recently added", "最近收录")) + option("short", t("Shortest videos", "短片优先")));
     const appName = state.app || data.appGroups.find(g => g.id === state.appGroup)?.[state.lang] || t("All apps", "全部应用");
@@ -196,7 +202,7 @@
     const links = [chapter, more].filter(Boolean).join(" · ");
     const badge = env(row) || txt(categoryName(row));
     const cover = video ? artwork(row) : `<div class="report-line">${icon("book")} ${where}</div>`;
-    const note = !video || state.view === "cases" ? `<p>${txt(row[state.lang].summary)}</p>` : "";
+    const note = !video || state.view === "cases" || state.collection ? `<p>${txt(row[state.lang].summary)}</p>` : "";
     const labelText = t("Case notes", "看结果");
     return `<article class="card ${video ? "recording" : "report"}" data-row="${row.id}">
       ${cover}
@@ -285,7 +291,7 @@
       if (list.length > 1) {
         const subset = matching ? list.filter(x => inView.includes(x)) : list;
         const taskButton = item => `<button data-case="${item.id}" aria-pressed="${item.id === row.id}">
-            <time>${item.start ? time(item.start) : t("Full", "全片")}</time>
+            <time>${moment(item).start ? time(moment(item).start) : t("Full", "全片")}</time>
             <span>${title(item)}</span></button>`;
         chapters = `<div class="chapters"><h3>${matching ? t("Matching tasks", "筛选命中的任务") :
           t("Tasks in this video", "同一原片的任务")}</h3>${subset.map(taskButton).join("")}`;
@@ -297,7 +303,7 @@
       }
     }
     const action = video
-      ? `<a class="primary" ${sourceLink(row.watch)}>${icon("play")}${t("Watch on", "观看")} ${txt(platform(video))}</a>` : "";
+      ? `<a class="primary" ${sourceLink(moment(row).watch)}>${icon("play")}${t("Watch on", "观看")} ${txt(platform(video))}</a>` : "";
     const source = row.source.unavailable
       ? `<span class="muted">${posted(row)}</span>`
       : video?.url === row.source.url ? "" :
@@ -373,7 +379,7 @@
   }
 
   async function copySelection() {
-    const url = new URL(location.protocol === "file:" ? "https://wanli-lee.github.io/awesome-skydive/" : location.href);
+    const url = new URL(location.protocol === "file:" ? data.site : location.href);
     url.search = Library.params(state);
     url.hash = "";
     try {
@@ -393,6 +399,10 @@
     if (!target) return;
     const keys = target.dataset;
     if (target.id === "more") drawCards(true);
+    if (target.id === "filters") {
+      $("library").scrollIntoView();
+      $("library").focus({preventScroll: true});
+    }
     if (keys.case) openCase(keys.case, target);
     if (keys.view) {
       update({view: keys.view});

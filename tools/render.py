@@ -6,7 +6,7 @@ import re
 from collections import Counter
 from html import escape
 from pathlib import Path
-from urllib.parse import parse_qs, urlparse
+from urllib.parse import parse_qs, urlencode, urlparse
 
 if __package__:
     from . import catalog
@@ -14,6 +14,7 @@ else:
     import catalog
 
 ROOT = Path(__file__).resolve().parents[1]
+SITE = "https://wanli-lee.github.io/awesome-skydive/"
 CATEGORIES = catalog.load_topics()
 NAVIGATION = catalog.load_navigation(CATEGORIES)
 LEADS = {key: picks for section in NAVIGATION.values() for key, picks in section["categories"].items()}
@@ -532,9 +533,14 @@ def gallery(records, videos, n, picks=PICKS):
     return result + ["</table>"]
 
 
+def browser_url(cn, **selection):
+    return SITE + "?" + urlencode({"lang": "zh" if cn else "en", **selection})
+
+
 def work_demos(records, videos, cn):
     out = ['<a name="work"></a>', "",
            "## 工作场景速览" if cn else "## Skydive at work", "",
+           f"[{'筛选工作实例' if cn else 'Filter work examples'} ↗]({browser_url(cn, view='cases', collection='work')})", "",
            "| 场景 | 现场记录 |" if cn else "| Workflow | What happened |", "|---|---|"]
     for code, (cue, en, zh, outcome, result) in WORK_PICKS.items():
         r = records[code]
@@ -551,12 +557,22 @@ def work_demos(records, videos, cn):
     return out + [""]
 
 
+def launch_replay(records, videos):
+    # The public launch is a separate source from Viticci's first-person briefing report.
+    start = 13 * 60 + 7
+    require(start < videos["SD-147"]["seconds"], "Check the Photo Booth chapter")
+    return (f"DLO launch replay · {length(start)}", f"DLO 公开发布会回看 · {length(start)}",
+            watch(video_url("SD-147", records, videos), start))
+
+
 def realtime_demos(records, videos, cn, compact=False):
     n = int(cn)
     lines = [
         '<a name="realtime"></a>',
         "",
         "## 环境不会停下来等模型思考" if cn else "## Demos where timing matters",
+        "",
+        f"[{'筛选实时互动' if cn else 'Filter live interactions'} ↗]({browser_url(cn, collection='live')})",
         "",
         "| 实时演示 | 现场发生了什么 |" if cn else "| Live demo | What to watch for |",
         "|---|---|",
@@ -573,13 +589,9 @@ def realtime_demos(records, videos, cn, compact=False):
         url = source["url"]
         note = entry[n + 2]
         if code == "SD-113":
-            # Viticci attended the press briefing. DLO's watch-along covers the public launch.
-            start = 13 * 60 + 7
-            require(start < videos["SD-147"]["seconds"], "Check the Photo Booth chapter")
-            replay = watch(video_url("SD-147", records, videos), start)
+            replay = launch_replay(records, videos)
             credit = source["platform"] + (" 报道" if cn else " report")
-            label = "DLO 发布会回看" if cn else "DLO launch replay"
-            note += f" [{label} · {length(start)}]({replay})"
+            note += f" [{replay[n]}]({replay[2]})"
         else:
             key, start = clip_for(code, videos)
             start = LIVE_CUES.get(code, start)
@@ -600,6 +612,7 @@ def review_demos(records, videos, cn):
     lines = [
         '<a name="find-and-check"></a>', "",
         "## 查找与审查" if cn else "## Search and review", "",
+        f"[{'筛选查找与审查演示' if cn else 'Filter search and review demos'} ↗]({browser_url(cn, collection='review')})", "",
         "| 看原片 | 看哪里 |" if cn else "| Original | What to check |",
         "|---|---|",
     ]
@@ -774,7 +787,8 @@ def app_index(records, videos, cn, reading):
     out = [
         '<a name="directory"></a>', "",
         p("# Skydive by app", "# 按应用找 Skydive 案例"), "",
-        p("[← All cases](README.md) · [By task](README.md#topics) · [Videos](VIDEOS.md) · [简体中文](APPS.zh-CN.md)",
+        f"**[{p('Choose an app ↗', '打开应用选择器 ↗')}]({browser_url(cn, view='cases', pick='apps')})** · "
+        + p("[← All cases](README.md) · [By task](README.md#topics) · [Videos](VIDEOS.md) · [简体中文](APPS.zh-CN.md)",
           "[← 全部案例](README.zh-CN.md) · [按场景](README.zh-CN.md#topics) · [视频](VIDEOS.zh-CN.md) · [English](APPS.md)"), "",
         p(f"**{len(apps)} app and interface labels · {len(unique)} distinct tasks**",
           f"**{len(apps)} 个应用与界面标签 · {len(unique)} 项不同任务**"), "",
@@ -792,6 +806,7 @@ def app_index(records, videos, cn, reading):
                   "X 需手动定位。状态对应整项任务。[如何理解结果](README.zh-CN.md#method)")]
     for key, section in sections.items():
         out += ["", f'<a name="{key}"></a>', "", "## " + section[n], "",
+                f"[{p('Filter these cases ↗', '筛选这组案例 ↗')}]({browser_url(cn, view='cases', appGroup=key)})", "",
                 p("| App or interface | Original demos and reports |", "| 应用或界面 | 原始演示与实测 |"), "|---|---|"]
         for name in sorted(section[2], key=str.casefold):
             examples = "<br><br>".join(entry(code) for code in reversed(apps[name]))
@@ -869,20 +884,21 @@ def render(records, videos, cn, reading):
     newest = max(records, key=lambda x: int(x[3:]))
     blocked = [r for r in rows if r["status"] == "blocked"]
     out = [
-        "# ![Awesome Skydive](assets/awesome-skydive.svg)",
+        f"# [![Awesome Skydive](assets/awesome-skydive.svg)]({browser_url(cn)})",
         "",
-        p("[简体中文](README.zh-CN.md)", "[English](README.md)")
-        + p(" · **[Categories](#topics)** · [At work](#work) · [Apps](APPS.md)",
-            " · **[按场景](#topics)** · [工作实例](#work) · [按应用](APPS.zh-CN.md)")
+        f"**[{p('▶ Browse demos ↗', '▶ 打开演示筛选器 ↗')}]({browser_url(cn)})** · "
+        + p("[简体中文](README.zh-CN.md)", "[English](README.md)")
+        + p(" · [By task](#topics) · [At work](#work) · [Apps](APPS.md)",
+            " · [按场景](#topics) · [工作实例](#work) · [按应用](APPS.zh-CN.md)")
         + " · "
         + p("[Submit a case]", "[提交案例]")
         + f"({issue}) · "
-        + p("[Get the data]", "[数据]")
+        + p("[Data]", "[数据]")
         + "(data/cases.jsonl)" + p(" · [Contribute](CONTRIBUTING.md)", " · [贡献指南](CONTRIBUTING.zh-CN.md)"),
         "",
         p(
-            "Community examples of [OpenAI Skydive](https://openai.com/index/meet-skydive/). Follow the original demos and firsthand accounts to see what people tried, where they stepped in and how it ended.",
-            "[OpenAI Skydive](https://openai.com/index/meet-skydive/) 社区案例库。跟着原始演示和一手记录，看大家尝试了什么、何时接手、最后发生了什么。",
+            "Community examples of [OpenAI Skydive](https://openai.com/index/meet-skydive/). Browse original demos and firsthand accounts by app, task and outcome. See where people stepped in and what happened next.",
+            "[OpenAI Skydive](https://openai.com/index/meet-skydive/) 社区案例库。按应用、场景和结果筛选原片与一手记录，看大家尝试了什么、何时接手、最后做到了哪一步。",
         ),
         "",
         p(
@@ -962,11 +978,14 @@ def render(records, videos, cn, reading):
         here = [r for r in rows if r["category"] == cat]
         leads = LEADS[cat]
         section(cat, titles[n] + f" · {len(here)}")
+        actions = []
         if recordings[cat]:
             count = len(recordings[cat])
-            out += [p(f"[▶ Watch {count} {'video' if count == 1 else 'videos'}]({index}#{video_anchor(cat)})",
-                      f"[▶ 看本类的 {count} 条原片]({index}#{video_anchor(cat)})")
-                    + p(f" · [Browse all categories]({nav})", f" · [返回分类]({nav})"), ""]
+            actions.append(p(f"[▶ Watch {count} {'video' if count == 1 else 'videos'}]({index}#{video_anchor(cat)})",
+                             f"[▶ 看本类的 {count} 条原片]({index}#{video_anchor(cat)})"))
+        actions.append(f"[{p('Filter cases ↗', '筛选本类案例 ↗')}]({browser_url(cn, view='cases', category=cat)})")
+        actions.append(p(f"[All categories]({nav})", f"[返回分类]({nav})"))
+        out += [" · ".join(actions), ""]
         if cat == "robotics":
             out += gallery(records, videos, n, ROBOT_PICKS) + [""]
         environments = ENVIRONMENTS if cat == "robotics" else [None]
@@ -1054,7 +1073,7 @@ def video_index(records, videos, cn, reading):
     out = [
         p("# Skydive on video", "# Skydive 视频索引"),
         "",
-        p(
+        f"**[{p('▶ Filter videos ↗', '▶ 打开视频筛选器 ↗')}]({browser_url(cn)})** · " + p(
             "[← All cases](README.md) · **[By task](#topics)** · [By app](APPS.md) · [Reading list](READING.md) · [简体中文](VIDEOS.zh-CN.md)",
             "[← 返回案例库](README.zh-CN.md) · **[按场景](#topics)** · [按应用](APPS.zh-CN.md) · [延伸阅读](READING.zh-CN.md) · [English](VIDEOS.md)",
         ),
@@ -1121,7 +1140,10 @@ def video_index(records, videos, cn, reading):
         out.append("")
 
     sec("robotics", TOPICS["robotics"][n] + f" · {len(robots)}")
-    out += [p(f"[All robot cases and outcomes]({readme}#robotics)", f"[查看机器人案例与结果]({readme}#robotics)"), ""]
+    robot_links = [f"[{label[n]} ↗]({browser_url(cn, category='robotics', env=key)})"
+                   for key, label in ENVIRONMENTS.items()]
+    robot_links.append(p(f"[All robot cases and outcomes]({readme}#robotics)", f"[查看机器人案例与结果]({readme}#robotics)"))
+    out += [" · ".join(robot_links), ""]
     for env, labels in ENVIRONMENTS.items():
         group = [k for k in robots
                  if any(records[c].get("environment") == env for c in videos[k].get("chapters", {k: 0}))]
@@ -1192,7 +1214,8 @@ def video_index(records, videos, cn, reading):
         if cat == "robotics" or not codes:
             continue
         sec(video_anchor(cat), f"{TOPICS[cat][n]} · {len(codes)}")
-        out += [p(f"[All cases and outcomes]({readme}#{cat}) · [↑ Watch by task](#topics)",
+        out += [f"[{p('Filter videos ↗', '筛选本类视频 ↗')}]({browser_url(cn, category=cat)}) · "
+                + p(f"[All cases and outcomes]({readme}#{cat}) · [↑ Watch by task](#topics)",
                   f"[本类全部案例和结果]({readme}#{cat}) · [↑ 按场景看视频](#topics)"), ""]
         block(codes, category=cat)
     out += [

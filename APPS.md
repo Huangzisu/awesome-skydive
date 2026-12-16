@@ -3,7 +3,7 @@
 
 # Skydive by app
 
-[← All cases](README.md) · [By task](README.md#topics) · [Videos](VIDEOS.md) · [简体中文](APPS.zh-CN.md)
+**[Choose an app ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&pick=apps)** · [← All cases](README.md) · [By task](README.md#topics) · [Videos](VIDEOS.md) · [简体中文](APPS.zh-CN.md)
 
 **634 app and interface labels · 852 distinct tasks**
 
@@ -35,6 +35,8 @@ X times are manual cues. Outcomes apply to the whole task. [How to read the labe
 <a name="assist"></a>
 
 ## Voice and accessibility
+
+[Filter these cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&appGroup=assist)
 
 | App or interface | Original demos and reports |
 |---|---|
@@ -74,6 +76,8 @@ X times are manual cues. Outcomes apply to the whole task. [How to read the labe
 
 ## Mail, meetings and calendars
 
+[Filter these cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&appGroup=messages)
+
 | App or interface | Original demos and reports |
 |---|---|
 | **Apple Mail** | [Open webmail to translate an email](https://note.com/ludicmind/n/n6813bbf4ad97)<br>🟢 Reported done · [Dictation and translation](README.md#voice) · note · ludicmind · [`SD-839`](data/CASES-0751-1000.md#sd-839)<br><br>[Switch to work Gmail in the middle of an inbox search](https://www.techradar.com/ai-platforms-assistants/chatgpt/i-gave-chatgpt-skydive-control-of-my-mac-and-used-photoshop-without-touching-my-keyboard-it-was-as-wild-as-it-sounds)<br>🟡 Partial · [Mail and meetings](README.md#office) · TechRadar · Lance Ulanoff · [`SD-700`](data/CASES-0501-0750.md#sd-700) |
@@ -111,6 +115,8 @@ X times are manual cues. Outcomes apply to the whole task. [How to read the labe
 <a name="work"></a>
 
 ## Documents, forms and learning
+
+[Filter these cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&appGroup=work)
 
 | App or interface | Original demos and reports |
 |---|---|
@@ -150,6 +156,8 @@ X times are manual cues. Outcomes apply to the whole task. [How to read the labe
 <a name="analysis"></a>
 
 ## Spreadsheets, finance and data
+
+[Filter these cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&appGroup=analysis)
 
 | App or interface | Original demos and reports |
 |---|---|
@@ -194,6 +202,8 @@ X times are manual cues. Outcomes apply to the whole task. [How to read the labe
 
 ## Publishing, communities and ads
 
+[Filter these cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&appGroup=publishing)
+
 | App or interface | Original demos and reports |
 |---|---|
 | **Blog editor** | [▶ Publish an article through a blog dashboard](https://www.bilibili.com/video/BV1hhUNzTEK9)<br>🟢 Reported done · [Writing and publishing](README.md#publishing) · Bilibili · benphant聊AI · [`SD-643`](data/CASES-0501-0750.md#sd-643) |
@@ -231,6 +241,8 @@ X times are manual cues. Outcomes apply to the whole task. [How to read the labe
 
 ## Web search and reference
 
+[Filter these cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&appGroup=lookup)
+
 | App or interface | Original demos and reports |
 |---|---|
 | **Al Jazeera** | [▶ 1:19 Point back to the paragraph behind a news summary](https://x.com/OnlyTerp/status/2132650535106789568)<br>🟢 Reported done · [Research](README.md#research) · X · OnlyTerp · [`SD-329`](data/CASES-0251-0500.md#sd-329) |
@@ -263,6 +275,8 @@ X times are manual cues. Outcomes apply to the whole task. [How to read the labe
 
 ## Maps, trips and tickets
 
+[Filter these cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&appGroup=travel)
+
 | App or interface | Original demos and reports |
 |---|---|
 | **Airbnb** | [▶ 19:47 Play tic-tac-toe around a listing photo](https://www.youtube.com/watch?v=MBM7soMfkBs&t=1187s)<br>🟢 Reported done · [Task switching](README.md#multitasking) · YouTube · AI with Amit · [`SD-313`](data/CASES-0251-0500.md#sd-313) |
@@ -293,6 +307,8 @@ X times are manual cues. Outcomes apply to the whole task. [How to read the labe
 <a name="shopping"></a>
 
 ## Shopping and food
+
+[Filter these cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&appGroup=shopping)
 
 | App or interface | Original demos and reports |
 |---|---|
@@ -326,6 +342,8 @@ X times are manual cues. Outcomes apply to the whole task. [How to read the labe
 
 ## Public services, property and care
 
+[Filter these cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&appGroup=services)
+
 | App or interface | Original demos and reports |
 |---|---|
 | **Demo property form** | [▶ 0:50 Switch between mock sites and finish a viewing inquiry](https://x.com/usutaku_channel/status/2132627904240755132)<br>🟢 Reported done · [Property and construction](README.md#property) · X · usutaku\_channel · [`SD-346`](data/CASES-0251-0500.md#sd-346) |
@@ -346,6 +364,8 @@ X times are manual cues. Outcomes apply to the whole task. [How to read the labe
 <a name="images"></a>
 
 ## Photo and graphic design
+
+[Filter these cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&appGroup=images)
 
 | App or interface | Original demos and reports |
 |---|---|
@@ -406,6 +426,8 @@ X times are manual cues. Outcomes apply to the whole task. [How to read the labe
 
 ## Video, streaming and podcasts
 
+[Filter these cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&appGroup=video)
+
 | App or interface | Original demos and reports |
 |---|---|
 | **AITuber OnAir** | [▶ Notice the old scroll position after switching settings](https://x.com/shinshin86/status/2132667225958158672)<br>🟢 Reported done · [Testing and debugging](README.md#testing) · X · shinshin86 · [`SD-402`](data/CASES-0251-0500.md#sd-402) |
@@ -457,6 +479,8 @@ X times are manual cues. Outcomes apply to the whole task. [How to read the labe
 
 ## Music and audio
 
+[Filter these cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&appGroup=audio)
+
 | App or interface | Original demos and reports |
 |---|---|
 | **Ableton Live** | [▶ 2:03 Pick a kick sample and open the MIDI editor](https://www.youtube.com/watch?v=MprxfycipD4&t=123s)<br>🟡 Partial · [Music and audio](README.md#music) · YouTube · Gleb Kolyada · [`SD-438`](data/CASES-0251-0500.md#sd-438)<br><br>[Compare two starts on an ambient track](https://www.reddit.com/r/OpenAI/comments/1yl6idp/comment/19u5xa4vqlslg/)<br>🟡 Partial · [Music and audio](README.md#music) · Reddit · brutally\_frank · [`SD-288`](data/CASES-0251-0500.md#sd-288)<br><br>[▶ Start a music track](https://x.com/davenotik/status/2132613836007981367)<br>🟡 Partial · [Music and audio](README.md#music) · X · davenotik · [`SD-026`](data/CASES-0001-0250.md#sd-026) |
@@ -491,6 +515,8 @@ X times are manual cues. Outcomes apply to the whole task. [How to read the labe
 <a name="coding"></a>
 
 ## Development and testing
+
+[Filter these cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&appGroup=coding)
 
 | App or interface | Original demos and reports |
 |---|---|
@@ -542,6 +568,8 @@ X times are manual cues. Outcomes apply to the whole task. [How to read the labe
 
 ## AI assistants and coordination
 
+[Filter these cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&appGroup=ai)
+
 | App or interface | Original demos and reports |
 |---|---|
 | **AgentMsgr** | [▶ Coordinate four agents to make a one-minute video](https://www.youtube.com/watch?v=LG134x00LiI)<br>🟢 Reported done · [AI collaboration](README.md#agents) · YouTube · AgentMsgr · [`SD-477`](data/CASES-0251-0500.md#sd-477) |
@@ -567,6 +595,8 @@ X times are manual cues. Outcomes apply to the whole task. [How to read the labe
 <a name="machines"></a>
 
 ## 3D modeling, CAD and engineering
+
+[Filter these cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&appGroup=machines)
 
 | App or interface | Original demos and reports |
 |---|---|
@@ -598,6 +628,8 @@ X times are manual cues. Outcomes apply to the whole task. [How to read the labe
 <a name="robotics"></a>
 
 ## Robotics and simulation
+
+[Filter these cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&appGroup=robotics)
 
 | App or interface | Original demos and reports |
 |---|---|
@@ -639,6 +671,8 @@ X times are manual cues. Outcomes apply to the whole task. [How to read the labe
 <a name="desktop"></a>
 
 ## Desktop and IT support
+
+[Filter these cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&appGroup=desktop)
 
 | App or interface | Original demos and reports |
 |---|---|
@@ -693,6 +727,8 @@ X times are manual cues. Outcomes apply to the whole task. [How to read the labe
 
 ## Devices and remote desktops
 
+[Filter these cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&appGroup=devices)
+
 | App or interface | Original demos and reports |
 |---|---|
 | **Alexa** | [Add vegetables from the fridge and check off the Alexa list](https://note.com/mana2518/n/n8589554efe5d)<br>🟢 Reported done · [Food and dining](README.md#food) · note · マナミ｜LINEスタンプ×AIで月100万 · [`SD-710`](data/CASES-0501-0750.md#sd-710) |
@@ -733,6 +769,8 @@ X times are manual cues. Outcomes apply to the whole task. [How to read the labe
 <a name="tabletop"></a>
 
 ## Boards, cards and puzzles
+
+[Filter these cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&appGroup=tabletop)
 
 | App or interface | Original demos and reports |
 |---|---|
@@ -775,6 +813,8 @@ X times are manual cues. Outcomes apply to the whole task. [How to read the labe
 <a name="play"></a>
 
 ## Action games, strategy and sports
+
+[Filter these cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&appGroup=play)
 
 | App or interface | Original demos and reports |
 |---|---|
