@@ -92,4 +92,4 @@
 
 另看[交互设计师](https://x.com/Gavmn/status/2132557245913395223) Cameron Burgess 的[设计展示](https://x.com/supercgeek/status/2132564401391869975)。0:14，箭头指着快速选择工具，旁边写着如何给樱花枝条加蒙版。片中没有展示抠图结果。
 
-[对照早期 CUA 与 Skydive](README.zh-CN.md#cua) · [推荐文章](CONTRIBUTING.md)
+[对照早期 CUA 与 Skydive](README.zh-CN.md#cua) · [推荐文章](CONTRIBUTING.zh-CN.md)

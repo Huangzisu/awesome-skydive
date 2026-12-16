@@ -67,10 +67,25 @@ class CatalogTests(unittest.TestCase):
             self.assertEqual(Counter(re.findall(r"`(SD-\d+)`", videos)), Counter(chapters.keys()))
             robots = videos.split('<a name="robotics"></a>')[1].split('<a name="moments"></a>')[0]
             for code, key in chapters.items():
-                self.assertIn(f"[`{code}`](README{suffix}#{code.lower()})", videos)
+                self.assertIn(render.note_link(code, suffix != ".md"), videos)
                 if self.rows[code]["category"] == "robotics":
                     url = render.video_url(key, self.rows, self.media)
                     self.assertIn(render.watch(url, self.media[key].get("chapters", {}).get(code, 0)), robots)
+
+    def test_notes_visible_at_stable_case_ids(self):
+        for cn in [False, True]:
+            notes = render.case_notes(self.rows, self.media, cn)
+            found = []
+            for name, text in notes.items():
+                self.assertNotIn("<details", text)
+                for code in re.findall(r"`(SD-\d+)`", text):
+                    self.assertEqual(name, "data/" + render.note_file(code, cn))
+                    self.assertIn(f'<a name="{code.lower()}"></a>', text)
+                    self.assertIn(self.rows[code]["zh" if cn else "en"]["summary"], text)
+                    found.append(code)
+            self.assertEqual(Counter(found), Counter(self.rows.keys()))
+        self.assertEqual(render.note_file("SD-250", False), render.note_file("SD-001", False))
+        self.assertNotEqual(render.note_file("SD-250", False), render.note_file("SD-251", False))
 
     def test_secondary_recordings_keep_primary_credits(self):
         for suffix in (".md", ".zh-CN.md"):

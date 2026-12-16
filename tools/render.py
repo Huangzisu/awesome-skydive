@@ -635,10 +635,88 @@ def grouped_apps(records):
     return result
 
 
+# GitHub scrolls to hidden anchors inside closed <details> without opening them.
+# Stable numeric ranges keep links independent of topic edits and file size.
+NOTE_BATCH = 250
+
+
+def note_file(code, cn):
+    first = ((int(code[3:]) - 1) // NOTE_BATCH) * NOTE_BATCH + 1
+    suffix = ".zh-CN.md" if cn else ".md"
+    return f"CASES-{first:04d}-{first + NOTE_BATCH - 1:04d}{suffix}"
+
+
 def note_link(code, cn):
-    """A stable link to the outcome and attribution, including cases in folded groups."""
-    readme = "README.zh-CN.md" if cn else "README.md"
-    return f"[`{code}`]({readme}#{code.lower()})"
+    return f"[`{code}`](data/{note_file(code, cn)}#{code.lower()})"
+
+
+def original(r, records, videos, cn):
+    code = r["id"]
+    title = r["zh" if cn else "en"]["title"]
+    link = r["source"]["url"]
+    clip, t = clip_for(code, videos)
+    if clip not in videos:
+        return f"**[{title}]({link})**"
+    url = video_url(clip, records, videos)
+    label = clip_label(videos[clip], cn)
+    if url != link:
+        label = label or ("视频" if cn else "Watch")
+        return f"**[{title}]({link})** · [▶ {label}]({watch(url, t)})"
+    suffix = " · " + label if label else ""
+    return f"**[▶ {title}]({watch(url, t)})**" + suffix
+
+
+def related_link(code, cn):
+    item = FOLLOWUPS.get(code)
+    return f" · [{item[int(cn)]}]({item[2]})" if item else ""
+
+
+def case_notes(records, videos, cn):
+    """Chronological, always visible notes with links back to the work indexes."""
+    n = int(cn)
+    lang = "zh" if cn else "en"
+    ext = ".zh-CN.md" if cn else ".md"
+    batches = {}
+    for code in sorted(records, key=lambda x: int(x[3:]), reverse=True):
+        batches.setdefault(note_file(code, cn), []).append(code)
+
+    def p(en, zh):
+        return zh if cn else en
+
+    def span(codes):
+        return f"{codes[-1][3:]}–{codes[0][3:]}"
+
+    pages = {}
+    for name, codes in batches.items():
+        nav = " · ".join(f"**{span(group)}**" if target == name else f"[{span(group)}]({target})"
+                         for target, group in batches.items())
+        out = ['<a name="top"></a>', "", "# " + p("Case notes", "实测记录") + " · " + span(codes), "",
+               p("[← All cases](../README.md) · [Occupations](../OCCUPATIONS.md) · [Industries](../INDUSTRIES.md)",
+                 "[← 案例库](../README.zh-CN.md) · [按职业](../OCCUPATIONS.zh-CN.md) · [按行业](../INDUSTRIES.zh-CN.md)")
+               + f" · [{p('简体中文', 'English')}]({note_file(codes[0], not cn)})", "", nav, "",
+               p("Newest IDs first. Titles open the source. A job link describes the action. The author’s profession is unknown unless stated.",
+                 "按收录编号倒序，点击标题看来源。职业标签只表示对应的操作，不能用来推断作者的职业。"), ""]
+        for code in codes:
+            r = records[code]
+            cat = r["category"]
+            status = r["status"]
+            env = ENVIRONMENTS[r["environment"]][n] + " · " if "environment" in r else ""
+            tag = r.get("work", {})
+            links = [f"[{TOPICS[cat][n]}](../README{ext}#{cat})"]
+            for kind, label in [("direct", p("Task", "直接")), ("related", p("Related", "相近"))]:
+                for task in tag.get(kind, []):
+                    links.append(f"{label} [{CROSSWALK.labels[task][n]}](../OCCUPATIONS{ext}#task-{task})")
+            if "industry" in tag:
+                sector = tag["industry"]
+                links.append(f"[{CROSSWALK.industries[sector][n]}](../INDUSTRIES{ext}#industry-{sector})"
+                             f" ({work.SIDES[tag['side']][n]})")
+            out += [f'<a name="{code.lower()}"></a>', "",
+                    f"`{code}`　{original(r, records, videos, cn)} · {MEDIUM[status]} {OUTCOMES[status][n]}", "",
+                    r[lang]["summary"], "",
+                    f"{env}{r['apps']} · *{byline(r)}* · {r['source']['date']}{related_link(code, cn)}<br>"
+                    + " · ".join(links), "", "---", ""]
+        pages["data/" + name] = "\n".join(out + [nav, "", p("[↑ Top](#top)", "[↑ 回到顶部](#top)"), ""])
+    return pages
 
 
 def source_link(code, records, url, cn):
@@ -754,31 +832,21 @@ def render(records, videos, cn, reading):
     coverage = CROSSWALK.codes(records)
 
     def case_link(r):
-        code = r["id"]
-        title = r[lang]["title"]
-        link = r["source"]["url"]
-        clip, t = clip_for(code, videos)
-        if clip not in videos:
-            return f"**[{title}]({link})**"
-        url = video_url(clip, records, videos)
-        label = clip_label(videos[clip], cn)
-        if url != link:
-            return f"**[{title}]({link})** · [▶ {label or p('Watch', '视频')}]({watch(url, t)})"
-        suffix = " · " + label if label else ""
-        return f"**[▶ {title}]({watch(url, t)})**" + suffix
+        return original(r, records, videos, cn)
 
     def topic(k):
         return f"[{TOPICS[k][n]}](#{k}) · {counts[k]}"
 
-    def line(r):
+    def line(r, short=False):
         status = r["status"]
-        more = FOLLOWUPS.get(r["id"])
-        followup = f" · [{more[n]}]({more[2]})" if more else ""
-        return (
-            f'- <a name="{r["id"].lower()}"></a>{case_link(r)} · {MEDIUM[status]} {OUTCOMES[status][n]}<br>'
-            f"{r[lang]['summary']}<br>{r['apps']} · *{byline(r)}* · `{r['id']}`{followup}"
-        )
+        code = r["id"]
+        title = f"- {case_link(r)} · {MEDIUM[status]} {OUTCOMES[status][n]}"
+        if short:
+            return f"{title} · *{byline(r)}* · {note_link(code, cn)}"
+        return (f"{title}<br>{r[lang]['summary']}<br>{r['apps']} · *{byline(r)}*"
+                f" · {note_link(code, cn)}{related_link(code, cn)}")
 
+    newest = max(records, key=lambda x: int(x[3:]))
     blocked = [r for r in rows if r["status"] == "blocked"]
     out = [
         "# ![Awesome Skydive](assets/awesome-skydive.svg)",
@@ -800,8 +868,9 @@ def render(records, videos, cn, reading):
         p(
             f"**[{len(rows)} cases]({nav})** · **[{len(videos)} videos]({index})** · **[{len(reading)} reads]({articles})** · [{len(blocked)} failures](#blocked)",
             f"**[案例 {len(rows)}]({nav})** · **[视频 {len(videos)}]({index})** · **[文章 {len(reading)}]({articles})** · [遇阻 {len(blocked)}](#blocked)",
-        ) + p(" · [🤖 Robotics](#robotics) · [🔎 Search & review](#find-and-check)",
-              " · [🤖 机器人与具身智能](#robotics) · [🔎 查找与审查](#find-and-check)"),
+        ) + f" · [{p('Latest', '最新收录')}](data/{note_file(newest, cn)})"
+        + p(" · [🤖 Robotics](#robotics) · [🔎 Visual review](#find-and-check)",
+            " · [🤖 具身](#robotics) · [🔎 查图与审查](#find-and-check)"),
         "",
         *gallery(records, videos, n),
         "",
@@ -873,8 +942,8 @@ def render(records, videos, cn, reading):
         "　".join(MEDIUM[k] + " " + v[n] for k, v in OUTCOMES.items()),
         "",
         p(
-            "Outcomes come from the original authors. Open a title for the source. Expand a section for more cases.",
-            "状态依据原作者的描述。点击标题看出处，展开各类下方的列表查看更多案例。",
+            "Open a title for the source or a case ID for the outcome, caveats and job links. Expand a topic for more examples.",
+            "点标题看原帖，点编号看实际结果、证据边界和对应的职业任务。展开细分主题可查看更多案例。",
         ),
         "",
     ]
@@ -910,7 +979,7 @@ def render(records, videos, cn, reading):
                     continue
                 text = f"{labels[n]} · {len(subset)}"
                 out += ["<details>", f"<summary><strong>{escape(text)}</strong></summary>", ""]
-                out.extend(line(r) for r in subset)
+                out.extend(line(r, short=True) for r in subset)
                 out += ["", "</details>", ""]
         video_section = "#robotics" if cat == "robotics" else ""
         out += [
@@ -1177,7 +1246,7 @@ def reading_index(records, videos, cn, reading):
         if cn
         else "Also watch [interaction designer](https://x.com/Gavmn/status/2132557245913395223) Cameron Burgess’s [design reel](https://x.com/supercgeek/status/2132564401391869975). At 0:14 an arrow points to Quick Selection beside instructions for masking a cherry branch. The reel does not show the finished mask.",
         "",
-        "[对照早期 CUA 与 Skydive](README.zh-CN.md#cua) · [推荐文章](CONTRIBUTING.md)"
+        "[对照早期 CUA 与 Skydive](README.zh-CN.md#cua) · [推荐文章](CONTRIBUTING.zh-CN.md)"
         if cn
         else "[How Skydive differs from early CUA](README.md#cua) · [Suggest a read](CONTRIBUTING.md)",
         "",
@@ -1203,6 +1272,7 @@ def topic_guide():
 def pages(records, videos, reading):
     output = {"data/TOPICS.md": topic_guide()}
     for suffix, cn in [(".md", False), (".zh-CN.md", True)]:
+        output.update(case_notes(records, videos, cn))
         for prefix, renderer in [("README", render), ("VIDEOS", video_index),
                                  ("READING", reading_index), ("APPS", app_index)]:
             output[prefix + suffix] = renderer(records, videos, cn, reading)

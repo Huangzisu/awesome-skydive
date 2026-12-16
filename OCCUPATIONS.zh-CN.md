@@ -63,23 +63,29 @@
 
 ### [综合运营经理](https://www.onetonline.org/link/summary/11-1021.00) · `11-1021.00`
 
+<a name="task-20699"></a>
+
 **复盘经营指标并提出改进措施** · Task 20699
 
-- 相近 · [▶ 在 Sheets 分析营收，再到 Docs 写经营计划](https://www.youtube.com/watch?v=5lp-J5XDZ9w&t=147s) · 部分完成 · YouTube · 코드팩토리 · [`SD-726`](README.zh-CN.md#sd-726)
-- 相近 · [▶ 复盘频道播放量推荐选题](https://x.com/Ishansharma7390/status/2132717594612474016) · 结果未明 · X · Ishansharma7390 · [`SD-051`](README.zh-CN.md#sd-051)
-- 相近 · [▶ 把四项成本相加，再核一遍看板毛利](https://x.com/shotaro_hara/status/2132676220924154015) · 自述完成 · X · shotaro\_hara · [`SD-049`](README.zh-CN.md#sd-049)
+- 相近 · [▶ 在 Sheets 分析营收，再到 Docs 写经营计划](https://www.youtube.com/watch?v=5lp-J5XDZ9w&t=147s) · 部分完成 · YouTube · 코드팩토리 · [`SD-726`](data/CASES-0501-0750.zh-CN.md#sd-726)
+- 相近 · [▶ 复盘频道播放量推荐选题](https://x.com/Ishansharma7390/status/2132717594612474016) · 结果未明 · X · Ishansharma7390 · [`SD-051`](data/CASES-0001-0250.zh-CN.md#sd-051)
+- 相近 · [▶ 把四项成本相加，再核一遍看板毛利](https://x.com/shotaro_hara/status/2132676220924154015) · 自述完成 · X · shotaro\_hara · [`SD-049`](data/CASES-0001-0250.zh-CN.md#sd-049)
 
 ### [广告与推广经理](https://www.onetonline.org/link/summary/11-2011.00) · `11-2011.00`
 
+<a name="task-21218"></a>
+
 **评估广告活动的效果** · Task 21218
 
-- [▶ 按归因购买金额找出排名第一的 Meta 广告活动](https://www.youtube.com/watch?v=Y3P_zFj69wY&t=221s) · 自述完成 · YouTube · Manuel Suarez Marketing · [`SD-777`](README.zh-CN.md#sd-777)
+- [▶ 按归因购买金额找出排名第一的 Meta 广告活动](https://www.youtube.com/watch?v=Y3P_zFj69wY&t=221s) · 自述完成 · YouTube · Manuel Suarez Marketing · [`SD-777`](data/CASES-0751-1000.zh-CN.md#sd-777)
 
 ### [工程项目经理](https://www.onetonline.org/link/summary/11-9021.00) · `11-9021.00`
 
+<a name="task-3326"></a>
+
 **编制工程预算或进度报告** · Task 3326
 
-- 相近 · [▶ 量完房间，转到 Canva 挑投标方案模板](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=880s) · 自述完成 · YouTube · Rahul Vaishnav · [`SD-200`](README.zh-CN.md#sd-200)
+- 相近 · [▶ 量完房间，转到 Canva 挑投标方案模板](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=880s) · 自述完成 · YouTube · Rahul Vaishnav · [`SD-200`](data/CASES-0001-0250.zh-CN.md#sd-200)
 
 征集 · [工程项目经理](https://www.onetonline.org/link/summary/11-9021.00) · `11-9021.00` · [编制工程预算或进度报告](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=O%2ANET-SOC+11-9021.00+%C2%B7+Task+3326+%C2%B7+%E7%BC%96%E5%88%B6%E5%B7%A5%E7%A8%8B%E9%A2%84%E7%AE%97%E6%88%96%E8%BF%9B%E5%BA%A6%E6%8A%A5%E5%91%8A) · Task 3326
 
@@ -91,82 +97,106 @@
 
 ### [成本估算员](https://www.onetonline.org/link/summary/13-1051.00) · `13-1051.00`
 
+<a name="task-80"></a>
+
 **按图纸和测量结果估算成本** · Task 80
 
-- [▶ 量完房间，转到 Canva 挑投标方案模板](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=880s) · 自述完成 · YouTube · Rahul Vaishnav · [`SD-200`](README.zh-CN.md#sd-200)
-- 相近 · [▶ 根据平面图的开门弧线清点房门](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=693s) · 部分完成 · YouTube · Rahul Vaishnav · [`SD-483`](README.zh-CN.md#sd-483)
+- [▶ 量完房间，转到 Canva 挑投标方案模板](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=880s) · 自述完成 · YouTube · Rahul Vaishnav · [`SD-200`](data/CASES-0001-0250.zh-CN.md#sd-200)
+- 相近 · [▶ 根据平面图的开门弧线清点房门](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=693s) · 部分完成 · YouTube · Rahul Vaishnav · [`SD-483`](data/CASES-0251-0500.zh-CN.md#sd-483)
 
 ### [项目管理专员](https://www.onetonline.org/link/summary/13-1082.00) · `13-1082.00`
 
+<a name="task-21470"></a>
+
 **跟踪项目里程碑与交付物** · Task 21470
 
-- [▶ 直接在 Linear 页面复盘未结事项](https://x.com/theaaron/status/2132700600861417835) · 自述完成 · X · theaaron · [`SD-261`](README.zh-CN.md#sd-261)
+- [▶ 直接在 Linear 页面复盘未结事项](https://x.com/theaaron/status/2132700600861417835) · 自述完成 · X · theaaron · [`SD-261`](data/CASES-0251-0500.zh-CN.md#sd-261)
 
 ### [会展策划师](https://www.onetonline.org/link/summary/13-1121.00) · `13-1121.00`
 
+<a name="task-1213"></a>
+
 **编排活动日程和预算** · Task 1213
 
-- [培训预算临时砍两成，哪间会议室还能租？](https://note.com/lucky_fox8724/n/ncc26478345a3) · 自述完成 · note · GenLab所長 · [`SD-302`](README.zh-CN.md#sd-302)
-- 相近 · [▶ 边看 CES 活动边改行程](https://www.youtube.com/watch?v=YLgachxBf2Q&t=224s) · 部分完成 · YouTube · 晓辉博士 · [`SD-248`](README.zh-CN.md#sd-248)
+- [培训预算临时砍两成，哪间会议室还能租？](https://note.com/lucky_fox8724/n/ncc26478345a3) · 自述完成 · note · GenLab所長 · [`SD-302`](data/CASES-0251-0500.zh-CN.md#sd-302)
+- 相近 · [▶ 边看 CES 活动边改行程](https://www.youtube.com/watch?v=YLgachxBf2Q&t=224s) · 部分完成 · YouTube · 晓辉博士 · [`SD-248`](data/CASES-0001-0250.zh-CN.md#sd-248)
 
 ### [市场研究员](https://www.onetonline.org/link/summary/13-1161.00) · `13-1161.00`
 
+<a name="task-5439"></a>
+
 **调研用户意见** · Task 5439
 
-- [▶ 从 Threads 找十条反馈，汇成马来语表格](https://www.youtube.com/watch?v=o4WhkoatqiM&t=135s) · 自述完成 · YouTube · Izzat Azizi · [`SD-307`](README.zh-CN.md#sd-307)
-- 相近 · [▶ 在客厅带孩子时，让助手边翻帖边归纳设计用法](https://x.com/yuzunose/status/2132805228193796438) · 自述完成 · X · yuzunose · [`SD-427`](README.zh-CN.md#sd-427)
+- [▶ 从 Threads 找十条反馈，汇成马来语表格](https://www.youtube.com/watch?v=o4WhkoatqiM&t=135s) · 自述完成 · YouTube · Izzat Azizi · [`SD-307`](data/CASES-0251-0500.zh-CN.md#sd-307)
+- 相近 · [▶ 在客厅带孩子时，让助手边翻帖边归纳设计用法](https://x.com/yuzunose/status/2132805228193796438) · 自述完成 · X · yuzunose · [`SD-427`](data/CASES-0251-0500.zh-CN.md#sd-427)
+
+<a name="task-5441"></a>
 
 **对比竞争对手定价和销售方式** · Task 5441
 
-- 相近 · [▶ 按评论数排出八家中介，再在地图上圈位置](https://www.youtube.com/watch?v=y3-hv8zXMJg&t=491s) · 自述完成 · YouTube · 不動産会社のためのAI活用TV · [`SD-242`](README.zh-CN.md#sd-242)
+- 相近 · [▶ 按评论数排出八家中介，再在地图上圈位置](https://www.youtube.com/watch?v=y3-hv8zXMJg&t=491s) · 自述完成 · YouTube · 不動産会社のためのAI活用TV · [`SD-242`](data/CASES-0001-0250.zh-CN.md#sd-242)
 
 ### [搜索营销专员](https://www.onetonline.org/link/summary/13-1161.01) · `13-1161.01`
 
+<a name="task-16186"></a>
+
 **分析搜索与媒体热点** · Task 16186
 
-- [不碰键鼠，查看谷歌搜索趋势分析](https://es.wired.com/articulos/probamos-skydive-asi-puedes-usar-la-herramienta-de-chatgpt-que-te-permite-trabajar-en-tu-computadora-con-tu-voz) · 自述完成 · WIRED en Español · Jorge Garay · [`SD-690`](README.zh-CN.md#sd-690)
-- [▶ 分析热门 AI 视频的共同点，再整理成表](https://www.youtube.com/watch?v=uEAsMPyqwBk&t=1023s) · 自述完成 · YouTube · 社長のAI実践チャンネル -眼から鱗 長島- · [`SD-604`](README.zh-CN.md#sd-604)
-- [把 X 探索页的热门话题按帖量排成图](https://x.com/Mileson07/status/2132704898563371235) · 自述完成 · X · Mileson07 · [`SD-598`](README.zh-CN.md#sd-598)
+- [不碰键鼠，查看谷歌搜索趋势分析](https://es.wired.com/articulos/probamos-skydive-asi-puedes-usar-la-herramienta-de-chatgpt-que-te-permite-trabajar-en-tu-computadora-con-tu-voz) · 自述完成 · WIRED en Español · Jorge Garay · [`SD-690`](data/CASES-0501-0750.zh-CN.md#sd-690)
+- [▶ 分析热门 AI 视频的共同点，再整理成表](https://www.youtube.com/watch?v=uEAsMPyqwBk&t=1023s) · 自述完成 · YouTube · 社長のAI実践チャンネル -眼から鱗 長島- · [`SD-604`](data/CASES-0501-0750.zh-CN.md#sd-604)
+- [把 X 探索页的热门话题按帖量排成图](https://x.com/Mileson07/status/2132704898563371235) · 自述完成 · X · Mileson07 · [`SD-598`](data/CASES-0501-0750.zh-CN.md#sd-598)
+
+<a name="task-16191"></a>
 
 **配置在线广告活动** · Task 16191
 
-- [不到一分钟配好一个 Google Ads 广告系列](https://x.com/nasdaily/status/2132874530548826196) · 自述完成 · X · nasdaily · [`SD-475`](README.zh-CN.md#sd-475)
-- 相近 · [▶ 设置 10 条 LINE 消息，回头核对推送时间](https://www.youtube.com/watch?v=2jK2tpd9FFw&t=34s) · 自述完成 · YouTube · ひろすけ ｜ AI効率化ラボ · [`SD-753`](README.zh-CN.md#sd-753)
+- [不到一分钟配好一个 Google Ads 广告系列](https://x.com/nasdaily/status/2132874530548826196) · 自述完成 · X · nasdaily · [`SD-475`](data/CASES-0251-0500.zh-CN.md#sd-475)
+- 相近 · [▶ 设置 10 条 LINE 消息，回头核对推送时间](https://www.youtube.com/watch?v=2jK2tpd9FFw&t=34s) · 自述完成 · YouTube · ひろすけ ｜ AI効率化ラボ · [`SD-753`](data/CASES-0751-1000.zh-CN.md#sd-753)
+
+<a name="task-16192"></a>
 
 **整理和分析网站访问及内容表现数据** · Task 16192
 
-- [▶ 从 Mac 查看自己的 Instagram 视频三秒留存率](https://www.youtube.com/watch?v=AxQf3-gJwRY&t=138s) · 自述完成 · YouTube · Jack Roberts · [`SD-766`](README.zh-CN.md#sd-766)
-- [▶ 把播放量和点击率抄进 Numbers，半途追加平均观看时长](https://x.com/chatgpt_kazlily/status/2132793712828981249) · 自述完成 · X · chatgpt\_kazlily · [`SD-752`](README.zh-CN.md#sd-752)
-- [▶ 比较五条长视频的表现，决定下一步测哪种封面](https://www.youtube.com/watch?v=eDxivJuAP6k&t=249s) · 自述完成 · YouTube · Nate Herk · [`SD-508`](README.zh-CN.md#sd-508)
-- [▶ 从搜索找到落语频道，切进后台看观众年龄](https://x.com/aiclass_g2/status/2132649927335665822) · 自述完成 · X · aiclass\_g2 · [`SD-347`](README.zh-CN.md#sd-347)
-- [▶ 在留存曲线上指出观众在哪里离开](https://x.com/fumanpnp/status/2132620358641713202) · 自述完成 · X · fumanpnp · [`SD-326`](README.zh-CN.md#sd-326)
-- [▶ 按曝光量整理近 14 天的帖子](https://www.youtube.com/watch?v=2lDQHLyMngI&t=444s) · 自述完成 · YouTube · Peter Yang · [`SD-125`](README.zh-CN.md#sd-125)
-- [▶ 复盘频道播放量推荐选题](https://x.com/Ishansharma7390/status/2132717594612474016) · 结果未明 · X · Ishansharma7390 · [`SD-051`](README.zh-CN.md#sd-051)
-- 相近 · [▶ 把播放量写进文档，再换数据源](https://www.youtube.com/watch?v=XiEGjUuuzh8&t=300s) · 结果未明 · YouTube · Brock Mesarich · [`SD-158`](README.zh-CN.md#sd-158)
-- 相近 · [▶ 把最新视频的数据搬到表格](https://www.youtube.com/watch?v=2YJkQ2wXHXE) · 结果未明 · YouTube · Every · [`SD-085`](README.zh-CN.md#sd-085)
+- [▶ 从 Mac 查看自己的 Instagram 视频三秒留存率](https://www.youtube.com/watch?v=AxQf3-gJwRY&t=138s) · 自述完成 · YouTube · Jack Roberts · [`SD-766`](data/CASES-0751-1000.zh-CN.md#sd-766)
+- [▶ 把播放量和点击率抄进 Numbers，半途追加平均观看时长](https://x.com/chatgpt_kazlily/status/2132793712828981249) · 自述完成 · X · chatgpt\_kazlily · [`SD-752`](data/CASES-0751-1000.zh-CN.md#sd-752)
+- [▶ 比较五条长视频的表现，决定下一步测哪种封面](https://www.youtube.com/watch?v=eDxivJuAP6k&t=249s) · 自述完成 · YouTube · Nate Herk · [`SD-508`](data/CASES-0501-0750.zh-CN.md#sd-508)
+- [▶ 从搜索找到落语频道，切进后台看观众年龄](https://x.com/aiclass_g2/status/2132649927335665822) · 自述完成 · X · aiclass\_g2 · [`SD-347`](data/CASES-0251-0500.zh-CN.md#sd-347)
+- [▶ 在留存曲线上指出观众在哪里离开](https://x.com/fumanpnp/status/2132620358641713202) · 自述完成 · X · fumanpnp · [`SD-326`](data/CASES-0251-0500.zh-CN.md#sd-326)
+- [▶ 按曝光量整理近 14 天的帖子](https://www.youtube.com/watch?v=2lDQHLyMngI&t=444s) · 自述完成 · YouTube · Peter Yang · [`SD-125`](data/CASES-0001-0250.zh-CN.md#sd-125)
+- [▶ 复盘频道播放量推荐选题](https://x.com/Ishansharma7390/status/2132717594612474016) · 结果未明 · X · Ishansharma7390 · [`SD-051`](data/CASES-0001-0250.zh-CN.md#sd-051)
+- 相近 · [▶ 把播放量写进文档，再换数据源](https://www.youtube.com/watch?v=XiEGjUuuzh8&t=300s) · 结果未明 · YouTube · Brock Mesarich · [`SD-158`](data/CASES-0001-0250.zh-CN.md#sd-158)
+- 相近 · [▶ 把最新视频的数据搬到表格](https://www.youtube.com/watch?v=2YJkQ2wXHXE) · 结果未明 · YouTube · Every · [`SD-085`](data/CASES-0001-0250.zh-CN.md#sd-085)
+
+<a name="task-20321"></a>
 
 **制定数字媒体内容方案** · Task 20321
 
-- [▶ 给 Netsync 的 AI 服务网站起草新页面提纲](https://www.youtube.com/watch?v=s-Gtj6s0Tb4&t=214s) · 自述完成 · YouTube · Jason Fleagle · AI Tutorials · AI News · [`SD-741`](README.zh-CN.md#sd-741)
+- [▶ 给 Netsync 的 AI 服务网站起草新页面提纲](https://www.youtube.com/watch?v=s-Gtj6s0Tb4&t=214s) · 自述完成 · YouTube · Jason Fleagle · AI Tutorials · AI News · [`SD-741`](data/CASES-0501-0750.zh-CN.md#sd-741)
 
 ### [会计与审计人员](https://www.onetonline.org/link/summary/13-2011.00) · `13-2011.00`
 
+<a name="task-21514"></a>
+
 **审查会计记录** · Task 21514
 
-- [▶ 在审计底稿里追问黄色单元格](https://x.com/lindenxma/status/2132727866882466001) · 自述完成 · X · lindenxma · [`SD-130`](README.zh-CN.md#sd-130)
-- 相近 · [追查 3 美元账单](https://x.com/zhuangsmemo/status/2132687657113440597) · 自述完成 · X · zhuangsmemo · [`SD-041`](README.zh-CN.md#sd-041)
+- [▶ 在审计底稿里追问黄色单元格](https://x.com/lindenxma/status/2132727866882466001) · 自述完成 · X · lindenxma · [`SD-130`](data/CASES-0001-0250.zh-CN.md#sd-130)
+- 相近 · [追查 3 美元账单](https://x.com/zhuangsmemo/status/2132687657113440597) · 自述完成 · X · zhuangsmemo · [`SD-041`](data/CASES-0001-0250.zh-CN.md#sd-041)
 
 ### [金融与投资分析师](https://www.onetonline.org/link/summary/13-2051.00) · `13-2051.00`
 
+<a name="task-21590"></a>
+
 **用财务模型估算交易影响** · Task 21590
 
-- [▶ 做模拟收购估值并制作演示](https://x.com/murphy_rj/status/2132701306456285299) · 自述完成 · X · murphy\_rj · [`SD-050`](README.zh-CN.md#sd-050)
+- [▶ 做模拟收购估值并制作演示](https://x.com/murphy_rj/status/2132701306456285299) · 自述完成 · X · murphy\_rj · [`SD-050`](data/CASES-0001-0250.zh-CN.md#sd-050)
+
+<a name="task-21594"></a>
 
 **解读市场价格和经济因素** · Task 21594
 
-- [▶ 在 TradingView 上切换两张图，找出关键价位](https://www.youtube.com/watch?v=IgT3b2vZ-0U) · 自述完成 · YouTube · Third Cup · [`SD-469`](README.zh-CN.md#sd-469)
-- [▶ 把美联储议息结果标到比特币图上](https://www.youtube.com/watch?v=JPbP1Cq4r1A&t=60s) · 自述完成 · YouTube · Crypto Hustle · [`SD-468`](README.zh-CN.md#sd-468)
-- 相近 · [只用语音让助手在外汇图上画线、写批注](https://x.com/yyosshu/status/2132972552654073949) · 自述完成 · X · yyosshu · [`SD-474`](README.zh-CN.md#sd-474)
+- [▶ 在 TradingView 上切换两张图，找出关键价位](https://www.youtube.com/watch?v=IgT3b2vZ-0U) · 自述完成 · YouTube · Third Cup · [`SD-469`](data/CASES-0251-0500.zh-CN.md#sd-469)
+- [▶ 把美联储议息结果标到比特币图上](https://www.youtube.com/watch?v=JPbP1Cq4r1A&t=60s) · 自述完成 · YouTube · Crypto Hustle · [`SD-468`](data/CASES-0251-0500.zh-CN.md#sd-468)
+- 相近 · [只用语音让助手在外汇图上画线、写批注](https://x.com/yyosshu/status/2132972552654073949) · 自述完成 · X · yyosshu · [`SD-474`](data/CASES-0251-0500.zh-CN.md#sd-474)
 
 征集 · [理赔审核员](https://www.onetonline.org/link/summary/13-1031.00) · `13-1031.00` · [录入保险理赔或付款信息](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=O%2ANET-SOC+13-1031.00+%C2%B7+Task+21429+%C2%B7+%E5%BD%95%E5%85%A5%E4%BF%9D%E9%99%A9%E7%90%86%E8%B5%94%E6%88%96%E4%BB%98%E6%AC%BE%E4%BF%A1%E6%81%AF) · Task 21429
 
@@ -178,139 +208,175 @@
 
 ### [计算机系统分析师](https://www.onetonline.org/link/summary/15-1211.00) · `15-1211.00`
 
+<a name="task-3476"></a>
+
 **绘制系统或流程图** · Task 3476
 
-- [▶ 查完一个测试报错，把三条条件路径画出来](https://x.com/Atsushi07311/status/2132688399241036231) · 部分完成 · X · Atsushi07311 · [`SD-374`](README.zh-CN.md#sd-374)
-- [▶ 把草稿重画成流程图，检查有没有画回返工这条线](https://x.com/tonari_ai_memo/status/2132768359217315925) · 自述完成 · X · tonari\_ai\_memo · [`SD-366`](README.zh-CN.md#sd-366)
-- [▶ 边查资料边画 Skydive 流程图](https://www.youtube.com/watch?v=u8V8nS4QzQs) · 结果未明 · YouTube · Kevin Farugia AI Automation · [`SD-162`](README.zh-CN.md#sd-162)
-- [把口述需求画成架构图](https://news.ycombinator.com/item?id=50900431) · 自述完成 · Hacker News · discordance · [`SD-014`](README.zh-CN.md#sd-014)
+- [▶ 查完一个测试报错，把三条条件路径画出来](https://x.com/Atsushi07311/status/2132688399241036231) · 部分完成 · X · Atsushi07311 · [`SD-374`](data/CASES-0251-0500.zh-CN.md#sd-374)
+- [▶ 把草稿重画成流程图，检查有没有画回返工这条线](https://x.com/tonari_ai_memo/status/2132768359217315925) · 自述完成 · X · tonari\_ai\_memo · [`SD-366`](data/CASES-0251-0500.zh-CN.md#sd-366)
+- [▶ 边查资料边画 Skydive 流程图](https://www.youtube.com/watch?v=u8V8nS4QzQs) · 结果未明 · YouTube · Kevin Farugia AI Automation · [`SD-162`](data/CASES-0001-0250.zh-CN.md#sd-162)
+- [把口述需求画成架构图](https://news.ycombinator.com/item?id=50900431) · 自述完成 · Hacker News · discordance · [`SD-014`](data/CASES-0001-0250.zh-CN.md#sd-014)
 
 ### [用户技术支持专员](https://www.onetonline.org/link/summary/15-1232.00) · `15-1232.00`
 
+<a name="task-1283"></a>
+
 **执行命令并检查系统状态** · Task 1283
 
-- [▶ 让助手查自己占了多少 CPU](https://www.youtube.com/watch?v=o4WhkoatqiM&t=630s) · 自述完成 · YouTube · Izzat Azizi · [`SD-309`](README.zh-CN.md#sd-309)
-- 相近 · [点完验证按钮，再用独立回执检查提交结果](https://github.com/1510207073/skydive-bridge) · 自述完成 · GitHub · 1510207073 · [`SD-267`](README.zh-CN.md#sd-267)
+- [▶ 让助手查自己占了多少 CPU](https://www.youtube.com/watch?v=o4WhkoatqiM&t=630s) · 自述完成 · YouTube · Izzat Azizi · [`SD-309`](data/CASES-0251-0500.zh-CN.md#sd-309)
+- 相近 · [点完验证按钮，再用独立回执检查提交结果](https://github.com/1510207073/skydive-bridge) · 自述完成 · GitHub · 1510207073 · [`SD-267`](data/CASES-0251-0500.zh-CN.md#sd-267)
+
+<a name="task-1284"></a>
 
 **安装软件或外设** · Task 1284
 
-- [装好 Blender，把原有工程导进去接着建模](https://x.com/xiaohuiyuan/status/2132689288680845613) · 部分完成 · X · xiaohuiyuan · [`SD-349`](README.zh-CN.md#sd-349)
-- [远程给新装的 Pop!_OS 配浏览器和游戏平台](https://x.com/Oceanswave/status/2132628054581432600) · 自述完成 · X · Oceanswave · [`SD-340`](README.zh-CN.md#sd-340)
-- 相近 · [从 IT 工单进入远程桌面处理问题](https://www.reddit.com/r/OpenAI/comments/1yl6idp/comment/19u5udirucjya/) · 自述完成 · Reddit · Protorox08 · [`SD-286`](README.zh-CN.md#sd-286)
+- [装好 Blender，把原有工程导进去接着建模](https://x.com/xiaohuiyuan/status/2132689288680845613) · 部分完成 · X · xiaohuiyuan · [`SD-349`](data/CASES-0251-0500.zh-CN.md#sd-349)
+- [远程给新装的 Pop!_OS 配浏览器和游戏平台](https://x.com/Oceanswave/status/2132628054581432600) · 自述完成 · X · Oceanswave · [`SD-340`](data/CASES-0251-0500.zh-CN.md#sd-340)
+- 相近 · [从 IT 工单进入远程桌面处理问题](https://www.reddit.com/r/OpenAI/comments/1yl6idp/comment/19u5udirucjya/) · 自述完成 · Reddit · Protorox08 · [`SD-286`](data/CASES-0251-0500.zh-CN.md#sd-286)
+
+<a name="task-1288"></a>
 
 **排查计算机或外设故障** · Task 1288
 
-- [直接把连不上的 iPhone 镜像展示给助手](https://note.com/nobu28_tp/n/nd9cf8e2628d8) · 自述完成 · note · Nobu · [`SD-722`](README.zh-CN.md#sd-722)
-- [测速时 Chrome 卡住，换 Safari 读到结果](https://x.com/adonis_singh/status/2132567796592812177) · 自述完成 · X · adonis\_singh · [`SD-449`](README.zh-CN.md#sd-449)
-- [给打印机排障，关掉 Wi-Fi 却把自己断开了](https://x.com/watakushi_ame/status/2132630721961578642) · 部分完成 · X · watakushi\_ame · [`SD-400`](README.zh-CN.md#sd-400)
-- [从 IT 工单进入远程桌面处理问题](https://www.reddit.com/r/OpenAI/comments/1yl6idp/comment/19u5udirucjya/) · 自述完成 · Reddit · Protorox08 · [`SD-286`](README.zh-CN.md#sd-286)
-- [排查控制期间出现的连接提示](https://github.com/openai/codex/issues/68075) · 结果未明 · GitHub · iamhectorlopez · [`SD-102`](README.zh-CN.md#sd-102)
+- [直接把连不上的 iPhone 镜像展示给助手](https://note.com/nobu28_tp/n/nd9cf8e2628d8) · 自述完成 · note · Nobu · [`SD-722`](data/CASES-0501-0750.zh-CN.md#sd-722)
+- [测速时 Chrome 卡住，换 Safari 读到结果](https://x.com/adonis_singh/status/2132567796592812177) · 自述完成 · X · adonis\_singh · [`SD-449`](data/CASES-0251-0500.zh-CN.md#sd-449)
+- [给打印机排障，关掉 Wi-Fi 却把自己断开了](https://x.com/watakushi_ame/status/2132630721961578642) · 部分完成 · X · watakushi\_ame · [`SD-400`](data/CASES-0251-0500.zh-CN.md#sd-400)
+- [从 IT 工单进入远程桌面处理问题](https://www.reddit.com/r/OpenAI/comments/1yl6idp/comment/19u5udirucjya/) · 自述完成 · Reddit · Protorox08 · [`SD-286`](data/CASES-0251-0500.zh-CN.md#sd-286)
+- [排查控制期间出现的连接提示](https://github.com/openai/codex/issues/68075) · 结果未明 · GitHub · iamhectorlopez · [`SD-102`](data/CASES-0001-0250.zh-CN.md#sd-102)
+
+<a name="task-1290"></a>
 
 **向用户讲解软件操作** · Task 1290
 
-- [▶ 在 DaVinci Resolve 里试用分步指导](https://www.youtube.com/watch?v=m33aKci70LI&t=1117s) · 自述完成 · YouTube · Carlos Alarcón - AI · [`SD-788`](README.zh-CN.md#sd-788)
-- [写三项每周工作清单，再用黄圈指出加粗键](https://m.blog.naver.com/afterwork_ai/224516896779) · 自述完成 · Naver Blog · 퇴근노트 (afterwork\_ai) · [`SD-758`](README.zh-CN.md#sd-758)
-- [这次只圈出合计与提交键，再把金额带到计算器](https://m.blog.naver.com/namjoop2/224516903043) · 自述完成 · Naver Blog · 랜슬롯 (namjoop2) · [`SD-756`](README.zh-CN.md#sd-756)
-- [▶ 第一次用 Affinity，让助手标出抠图该点哪里](https://www.youtube.com/watch?v=BQhqmQjxQ48&t=370s) · 自述完成 · YouTube · Rodrigo Rojo · [`SD-669`](README.zh-CN.md#sd-669)
-- [跨应用问控件在哪儿，看它开菜单或指位置](https://www.nzz.ch/technologie/open-ai-kann-nun-auch-unsere-computer-steuern-ld.10092227) · 自述完成 · NZZ · Marie-Astrid Langer · [`SD-610`](README.zh-CN.md#sd-610)
-- [▶ 只圈下一步，等人点完再教他把 HEIC 存成 JPG](https://www.youtube.com/watch?v=Ny5PicSTNOs) · [原文](https://www.techrabbit.biz/50922/) · 自述完成 · Blog · Eason · 科技兔 · [`SD-584`](README.zh-CN.md#sd-584)
-- [▶ 初次看 Codex，先让它画四个箭头](https://www.youtube.com/watch?v=eDxivJuAP6k) · 自述完成 · YouTube · Nate Herk · [`SD-522`](README.zh-CN.md#sd-522)
-- [边学选片工具，边记录学过的功能](https://x.com/aurelcorp/status/2132885825163780182) · 自述完成 · X · aurelcorp · [`SD-489`](README.zh-CN.md#sd-489)
+- [▶ 在 DaVinci Resolve 里试用分步指导](https://www.youtube.com/watch?v=m33aKci70LI&t=1117s) · 自述完成 · YouTube · Carlos Alarcón - AI · [`SD-788`](data/CASES-0751-1000.zh-CN.md#sd-788)
+- [写三项每周工作清单，再用黄圈指出加粗键](https://m.blog.naver.com/afterwork_ai/224516896779) · 自述完成 · Naver Blog · 퇴근노트 (afterwork\_ai) · [`SD-758`](data/CASES-0751-1000.zh-CN.md#sd-758)
+- [这次只圈出合计与提交键，再把金额带到计算器](https://m.blog.naver.com/namjoop2/224516903043) · 自述完成 · Naver Blog · 랜슬롯 (namjoop2) · [`SD-756`](data/CASES-0751-1000.zh-CN.md#sd-756)
+- [▶ 第一次用 Affinity，让助手标出抠图该点哪里](https://www.youtube.com/watch?v=BQhqmQjxQ48&t=370s) · 自述完成 · YouTube · Rodrigo Rojo · [`SD-669`](data/CASES-0501-0750.zh-CN.md#sd-669)
+- [跨应用问控件在哪儿，看它开菜单或指位置](https://www.nzz.ch/technologie/open-ai-kann-nun-auch-unsere-computer-steuern-ld.10092227) · 自述完成 · NZZ · Marie-Astrid Langer · [`SD-610`](data/CASES-0501-0750.zh-CN.md#sd-610)
+- [▶ 只圈下一步，等人点完再教他把 HEIC 存成 JPG](https://www.youtube.com/watch?v=Ny5PicSTNOs) · [原文](https://www.techrabbit.biz/50922/) · 自述完成 · Blog · Eason · 科技兔 · [`SD-584`](data/CASES-0501-0750.zh-CN.md#sd-584)
+- [▶ 初次看 Codex，先让它画四个箭头](https://www.youtube.com/watch?v=eDxivJuAP6k) · 自述完成 · YouTube · Nate Herk · [`SD-522`](data/CASES-0501-0750.zh-CN.md#sd-522)
+- [边学选片工具，边记录学过的功能](https://x.com/aurelcorp/status/2132885825163780182) · 自述完成 · X · aurelcorp · [`SD-489`](data/CASES-0251-0500.zh-CN.md#sd-489)
 
 ### [软件开发人员](https://www.onetonline.org/link/summary/15-1252.00) · `15-1252.00`
 
+<a name="task-21667"></a>
+
 **用科学模型开发软件系统** · Task 21667
 
-- [把机器人控制方案搭成仿真框架](https://liorenyuhang.github.io/skydive-mac-research-workflow/) · 自述完成 · Blog · 刘宇杭 · [`SD-761`](README.zh-CN.md#sd-761)
+- [把机器人控制方案搭成仿真框架](https://liorenyuhang.github.io/skydive-mac-research-workflow/) · 自述完成 · Blog · 刘宇杭 · [`SD-761`](data/CASES-0751-1000.zh-CN.md#sd-761)
+
+<a name="task-21670"></a>
 
 **修改现有程序** · Task 21670
 
-- [▶ 把 ChatGPT 的建议带到 GitHub 修改文件](https://x.com/mustafaergisi/status/2132631802858856933) · 自述完成 · X · mustafaergisi · [`SD-134`](README.zh-CN.md#sd-134)
-- 相近 · [一小时里给 Mac 应用签名、发版、配自动更新](https://x.com/matteing/status/2132945678905254033) · 自述完成 · X · matteing · [`SD-531`](README.zh-CN.md#sd-531)
-- 相近 · [▶ 拉取 VibeBar 项目，把用量统计需求交给 Codex](https://www.bilibili.com/video/BV1vWUTzSEdb) · 自述完成 · Bilibili · 程序员阿江-Relakkes · [`SD-275`](README.zh-CN.md#sd-275)
-- 相近 · [▶ 先试用备忘录，再把需求交给 Claude Code](https://x.com/nicbstme/status/2132679570008760400) · 自述完成 · X · nicbstme · [`SD-133`](README.zh-CN.md#sd-133)
+- [▶ 把 ChatGPT 的建议带到 GitHub 修改文件](https://x.com/mustafaergisi/status/2132631802858856933) · 自述完成 · X · mustafaergisi · [`SD-134`](data/CASES-0001-0250.zh-CN.md#sd-134)
+- 相近 · [一小时里给 Mac 应用签名、发版、配自动更新](https://x.com/matteing/status/2132945678905254033) · 自述完成 · X · matteing · [`SD-531`](data/CASES-0501-0750.zh-CN.md#sd-531)
+- 相近 · [▶ 拉取 VibeBar 项目，把用量统计需求交给 Codex](https://www.bilibili.com/video/BV1vWUTzSEdb) · 自述完成 · Bilibili · 程序员阿江-Relakkes · [`SD-275`](data/CASES-0251-0500.zh-CN.md#sd-275)
+- 相近 · [▶ 先试用备忘录，再把需求交给 Claude Code](https://x.com/nicbstme/status/2132679570008760400) · 自述完成 · X · nicbstme · [`SD-133`](data/CASES-0001-0250.zh-CN.md#sd-133)
 
 ### [软件质量保证与测试人员](https://www.onetonline.org/link/summary/15-1253.00) · `15-1253.00`
 
+<a name="task-14639"></a>
+
 **复测软件改动** · Task 14639
 
-- [▶ 41 个单测都过了，倒计时响了却找不到停止键](https://x.com/VaibhavSisinty/status/2132872081692098583) · 自述完成 · X · VaibhavSisinty · [`SD-420`](README.zh-CN.md#sd-420)
-- [给 Amp 多加按钮文字和命令别名，会更好用吗？](https://x.com/sqs/status/2132768300996165922) · 自述完成 · X · sqs · [`SD-331`](README.zh-CN.md#sd-331)
-- [回归检查搜 UI 时还会不会命中 build](https://github.com/pristren/skydive-codex-workflow-library#a-search-fix-from-this-build) · 自述完成 · GitHub · pristren · [`SD-266`](README.zh-CN.md#sd-266)
+- [▶ 41 个单测都过了，倒计时响了却找不到停止键](https://x.com/VaibhavSisinty/status/2132872081692098583) · 自述完成 · X · VaibhavSisinty · [`SD-420`](data/CASES-0251-0500.zh-CN.md#sd-420)
+- [给 Amp 多加按钮文字和命令别名，会更好用吗？](https://x.com/sqs/status/2132768300996165922) · 自述完成 · X · sqs · [`SD-331`](data/CASES-0251-0500.zh-CN.md#sd-331)
+- [回归检查搜 UI 时还会不会命中 build](https://github.com/pristren/skydive-codex-workflow-library#a-search-fix-from-this-build) · 自述完成 · GitHub · pristren · [`SD-266`](data/CASES-0251-0500.zh-CN.md#sd-266)
+
+<a name="task-14642"></a>
 
 **定位并记录软件疑点** · Task 14642
 
-- [▶ 本地行情页跑起来了，中间的图表却没加载](https://www.youtube.com/watch?v=nWUYQGX5QF8&t=287s) · 部分完成 · YouTube · GlobalCobots · [`SD-315`](README.zh-CN.md#sd-315)
-- [▶ 用 iPhone 镜像检查移动端网页](https://x.com/vanveluwen/status/2132731455478563033) · 部分完成 · X · vanveluwen · [`SD-258`](README.zh-CN.md#sd-258)
-- [▶ 文件已验证 1 个，导出按钮怎么显示 0？](https://x.com/coopernusbaum/status/2132695508145590569) · 部分完成 · X · coopernusbaum · [`SD-054`](README.zh-CN.md#sd-054)
-- 相近 · [▶ 切换设置分类，怎么还停在上一页的滚动位置？](https://x.com/shinshin86/status/2132667225958158672) · 自述完成 · X · shinshin86 · [`SD-402`](README.zh-CN.md#sd-402)
+- [▶ 本地行情页跑起来了，中间的图表却没加载](https://www.youtube.com/watch?v=nWUYQGX5QF8&t=287s) · 部分完成 · YouTube · GlobalCobots · [`SD-315`](data/CASES-0251-0500.zh-CN.md#sd-315)
+- [▶ 用 iPhone 镜像检查移动端网页](https://x.com/vanveluwen/status/2132731455478563033) · 部分完成 · X · vanveluwen · [`SD-258`](data/CASES-0251-0500.zh-CN.md#sd-258)
+- [▶ 文件已验证 1 个，导出按钮怎么显示 0？](https://x.com/coopernusbaum/status/2132695508145590569) · 部分完成 · X · coopernusbaum · [`SD-054`](data/CASES-0001-0250.zh-CN.md#sd-054)
+- 相近 · [▶ 切换设置分类，怎么还停在上一页的滚动位置？](https://x.com/shinshin86/status/2132667225958158672) · 自述完成 · X · shinshin86 · [`SD-402`](data/CASES-0251-0500.zh-CN.md#sd-402)
+
+<a name="task-14653"></a>
 
 **向开发者反馈易用性问题** · Task 14653
 
-- [逐屏审查开发中的应用，列出修改建议](https://x.com/fado_dev/status/2132803670224036315) · 自述完成 · X · fado\_dev · [`SD-727`](README.zh-CN.md#sd-727)
-- [▶ 试玩新版本，角色阵亡后把改进意见留在输入框里](https://www.youtube.com/watch?v=8V-f9Eka0rM&t=766s) · 自述完成 · YouTube · Alex Finn · [`SD-539`](README.zh-CN.md#sd-539)
-- [▶ 41 个单测都过了，倒计时响了却找不到停止键](https://x.com/VaibhavSisinty/status/2132872081692098583) · 自述完成 · X · VaibhavSisinty · [`SD-420`](README.zh-CN.md#sd-420)
-- [▶ 切换设置分类，怎么还停在上一页的滚动位置？](https://x.com/shinshin86/status/2132667225958158672) · 自述完成 · X · shinshin86 · [`SD-402`](README.zh-CN.md#sd-402)
-- [用模糊目标测试产品易用性](https://x.com/arhansinghal/status/2132736592934821994) · 自述完成 · X · arhansinghal · [`SD-055`](README.zh-CN.md#sd-055)
-- 相近 · [在用户自建的网页应用里找到功能入口](https://www.mactechnews.de/news/article/OpenAI-zeigt-Skydive-Den-ganzen-Mac-per-KI-steuern-schneller-als-jeder-Mensch-190774.html#newscomment1661569) · 自述完成 · MacTechNews · JeDI · [`SD-784`](README.zh-CN.md#sd-784)
-- 相近 · [▶ 测完润色开关，回到 Claude Code 核对设置是否还原](https://x.com/EnviousLabs/status/2132688899231437136) · 自述完成 · X · EnviousLabs · [`SD-056`](README.zh-CN.md#sd-056)
+- [逐屏审查开发中的应用，列出修改建议](https://x.com/fado_dev/status/2132803670224036315) · 自述完成 · X · fado\_dev · [`SD-727`](data/CASES-0501-0750.zh-CN.md#sd-727)
+- [▶ 试玩新版本，角色阵亡后把改进意见留在输入框里](https://www.youtube.com/watch?v=8V-f9Eka0rM&t=766s) · 自述完成 · YouTube · Alex Finn · [`SD-539`](data/CASES-0501-0750.zh-CN.md#sd-539)
+- [▶ 41 个单测都过了，倒计时响了却找不到停止键](https://x.com/VaibhavSisinty/status/2132872081692098583) · 自述完成 · X · VaibhavSisinty · [`SD-420`](data/CASES-0251-0500.zh-CN.md#sd-420)
+- [▶ 切换设置分类，怎么还停在上一页的滚动位置？](https://x.com/shinshin86/status/2132667225958158672) · 自述完成 · X · shinshin86 · [`SD-402`](data/CASES-0251-0500.zh-CN.md#sd-402)
+- [用模糊目标测试产品易用性](https://x.com/arhansinghal/status/2132736592934821994) · 自述完成 · X · arhansinghal · [`SD-055`](data/CASES-0001-0250.zh-CN.md#sd-055)
+- 相近 · [在用户自建的网页应用里找到功能入口](https://www.mactechnews.de/news/article/OpenAI-zeigt-Skydive-Den-ganzen-Mac-per-KI-steuern-schneller-als-jeder-Mensch-190774.html#newscomment1661569) · 自述完成 · MacTechNews · JeDI · [`SD-784`](data/CASES-0751-1000.zh-CN.md#sd-784)
+- 相近 · [▶ 测完润色开关，回到 Claude Code 核对设置是否还原](https://x.com/EnviousLabs/status/2132688899231437136) · 自述完成 · X · EnviousLabs · [`SD-056`](data/CASES-0001-0250.zh-CN.md#sd-056)
 
 ### [网站开发人员](https://www.onetonline.org/link/summary/15-1254.00) · `15-1254.00`
 
+<a name="task-14707"></a>
+
 **编写网站代码** · Task 14707
 
-- [▶ 口述一个算法学习页，打开树结构演示再改颜色](https://x.com/arsh_goyal/status/2132847106742460514) · 自述完成 · X · arsh\_goyal · [`SD-318`](README.zh-CN.md#sd-318)
-- [把观众临时出的题做成网页](https://www.macstories.net/stories/openais-skydive-redefines-computer-use-again/) · 自述完成 · MacStories · Federico Viticci · [`SD-168`](README.zh-CN.md#sd-168)
-- [▶ 看着预览要求再加一个气球](https://www.youtube.com/watch?v=KmiMBQhGaac&t=121s) · 结果未明 · YouTube · Carol Monroe · [`SD-151`](README.zh-CN.md#sd-151)
-- [▶ 改价后核对页面和源文件](https://www.youtube.com/watch?v=91J8-553lLk&t=165s) · 部分完成 · YouTube · Beau Johnson · [`SD-082`](README.zh-CN.md#sd-082)
-- [写 HTML 并在浏览器验收](https://bluesnyaiper.com/chatgpt-skydive-guide/) · 自述完成 · Blog · ぶるすな · [`SD-060`](README.zh-CN.md#sd-060)
+- [▶ 口述一个算法学习页，打开树结构演示再改颜色](https://x.com/arsh_goyal/status/2132847106742460514) · 自述完成 · X · arsh\_goyal · [`SD-318`](data/CASES-0251-0500.zh-CN.md#sd-318)
+- [把观众临时出的题做成网页](https://www.macstories.net/stories/openais-skydive-redefines-computer-use-again/) · 自述完成 · MacStories · Federico Viticci · [`SD-168`](data/CASES-0001-0250.zh-CN.md#sd-168)
+- [▶ 看着预览要求再加一个气球](https://www.youtube.com/watch?v=KmiMBQhGaac&t=121s) · 结果未明 · YouTube · Carol Monroe · [`SD-151`](data/CASES-0001-0250.zh-CN.md#sd-151)
+- [▶ 改价后核对页面和源文件](https://www.youtube.com/watch?v=91J8-553lLk&t=165s) · 部分完成 · YouTube · Beau Johnson · [`SD-082`](data/CASES-0001-0250.zh-CN.md#sd-082)
+- [写 HTML 并在浏览器验收](https://bluesnyaiper.com/chatgpt-skydive-guide/) · 自述完成 · Blog · ぶるすな · [`SD-060`](data/CASES-0001-0250.zh-CN.md#sd-060)
 
 ### [网页与数字界面设计师](https://www.onetonline.org/link/summary/15-1255.00) · `15-1255.00`
 
+<a name="task-21694"></a>
+
 **按反馈改界面设计** · Task 21694
 
-- [▶ 边看边改物流网站首屏的斜色块](https://x.com/Tomoki_sbt/status/2132835767689056653) · 自述完成 · X · Tomoki\_sbt · [`SD-367`](README.zh-CN.md#sd-367)
-- [▶ 看着预览要求再加一个气球](https://www.youtube.com/watch?v=KmiMBQhGaac&t=121s) · 结果未明 · YouTube · Carol Monroe · [`SD-151`](README.zh-CN.md#sd-151)
-- 相近 · [▶ 在自己的落地页上直接批注修改建议](https://www.youtube.com/watch?v=Yq6-ars5k9U&t=701s) · [原文](https://note.com/kousuke_nishino/n/n2535541400fe) · 部分完成 · note · 西埜巧祐 · [`SD-304`](README.zh-CN.md#sd-304)
+- [▶ 边看边改物流网站首屏的斜色块](https://x.com/Tomoki_sbt/status/2132835767689056653) · 自述完成 · X · Tomoki\_sbt · [`SD-367`](data/CASES-0251-0500.zh-CN.md#sd-367)
+- [▶ 看着预览要求再加一个气球](https://www.youtube.com/watch?v=KmiMBQhGaac&t=121s) · 结果未明 · YouTube · Carol Monroe · [`SD-151`](data/CASES-0001-0250.zh-CN.md#sd-151)
+- 相近 · [▶ 在自己的落地页上直接批注修改建议](https://www.youtube.com/watch?v=Yq6-ars5k9U&t=701s) · [原文](https://note.com/kousuke_nishino/n/n2535541400fe) · 部分完成 · note · 西埜巧祐 · [`SD-304`](data/CASES-0251-0500.zh-CN.md#sd-304)
 
 ### [游戏设计师](https://www.onetonline.org/link/summary/15-1255.01) · `15-1255.01`
 
+<a name="task-16199"></a>
+
 **调整游戏平衡** · Task 16199
 
-- 相近 · [▶ 开发后换阵营试玩并评估平衡](https://x.com/turtleand_world/status/2132714985482530882) · 自述完成 · X · turtleand\_world · [`SD-057`](README.zh-CN.md#sd-057)
+- 相近 · [▶ 开发后换阵营试玩并评估平衡](https://x.com/turtleand_world/status/2132714985482530882) · 自述完成 · X · turtleand\_world · [`SD-057`](data/CASES-0001-0250.zh-CN.md#sd-057)
+
+<a name="task-16203"></a>
 
 **制作游戏场景三维原型** · Task 16203
 
-- [▶ 在 Roblox Studio 里搭泰式寺庙，再进游戏试玩](https://www.youtube.com/watch?v=aJzVxkvcfiM&t=311s) · 自述完成 · YouTube · 2noobs · [`SD-671`](README.zh-CN.md#sd-671)
-- 相近 · [▶ 临时做一款游戏，打开启动界面](https://www.youtube.com/watch?v=DE0oYPelM3U&t=1444s) · 部分完成 · YouTube · AKIN YILMAZ · [`SD-694`](README.zh-CN.md#sd-694)
+- [▶ 在 Roblox Studio 里搭泰式寺庙，再进游戏试玩](https://www.youtube.com/watch?v=aJzVxkvcfiM&t=311s) · 自述完成 · YouTube · 2noobs · [`SD-671`](data/CASES-0501-0750.zh-CN.md#sd-671)
+- 相近 · [▶ 临时做一款游戏，打开启动界面](https://www.youtube.com/watch?v=DE0oYPelM3U&t=1444s) · 部分完成 · YouTube · AKIN YILMAZ · [`SD-694`](data/CASES-0501-0750.zh-CN.md#sd-694)
 
 ### [网站管理员](https://www.onetonline.org/link/summary/15-1299.01) · `15-1299.01`
 
+<a name="task-14733"></a>
+
 **更新网页内容** · Task 14733
 
-- [▶ 在博客后台把一篇文章发出去](https://www.bilibili.com/video/BV1hhUNzTEK9) · 自述完成 · Bilibili · benphant聊AI · [`SD-643`](README.zh-CN.md#sd-643)
-- 相近 · [在团队的内容后台口述设计调整](https://x.com/mweinbach/status/2132558210552791353) · 自述完成 · X · mweinbach · [`SD-781`](README.zh-CN.md#sd-781)
+- [▶ 在博客后台把一篇文章发出去](https://www.bilibili.com/video/BV1hhUNzTEK9) · 自述完成 · Bilibili · benphant聊AI · [`SD-643`](data/CASES-0501-0750.zh-CN.md#sd-643)
+- 相近 · [在团队的内容后台口述设计调整](https://x.com/mweinbach/status/2132558210552791353) · 自述完成 · X · mweinbach · [`SD-781`](data/CASES-0751-1000.zh-CN.md#sd-781)
 
 ### [运筹分析师](https://www.onetonline.org/link/summary/15-2031.00) · `15-2031.00`
 
+<a name="task-23986"></a>
+
 **查阅研究文献** · Task 23986
 
-- 相近 · [刚聊完控制和强化学习，顺着话题去找论文](https://liorenyuhang.github.io/skydive-mac-research-workflow/) · 自述完成 · Blog · 刘宇杭 · [`SD-716`](README.zh-CN.md#sd-716)
+- 相近 · [刚聊完控制和强化学习，顺着话题去找论文](https://liorenyuhang.github.io/skydive-mac-research-workflow/) · 自述完成 · Blog · 刘宇杭 · [`SD-716`](data/CASES-0501-0750.zh-CN.md#sd-716)
 
 ### [数据科学家](https://www.onetonline.org/link/summary/15-2051.00) · `15-2051.00`
 
+<a name="task-21828"></a>
+
 **把分析结果画成图表** · Task 21828
 
-- [▶ 查销售合计差错，按分店汇总未收款项](https://x.com/shota7180/status/2133034442231042303) · 自述完成 · X · shota7180 · [`SD-473`](README.zh-CN.md#sd-473)
-- [▶ 口头改房价区间，地图上成片的县随之消失](https://x.com/kyle_e_walker/status/2132592022380745062) · 自述完成 · X · kyle\_e\_walker · [`SD-410`](README.zh-CN.md#sd-410)
-- [▶ 查一周天气，做图导出 PDF，再标出指定日期](https://www.bilibili.com/video/BV1HDUTzwE7p?t=257) · 自述完成 · Bilibili · Rico的AI搞钱指南 · [`SD-272`](README.zh-CN.md#sd-272)
-- [▶ 把四项成本相加，再核一遍看板毛利](https://x.com/shotaro_hara/status/2132676220924154015) · 自述完成 · X · shotaro\_hara · [`SD-049`](README.zh-CN.md#sd-049)
-- 相近 · [把幻灯片上的柱状图换成折线图](https://shift-ai.co.jp/blog/77918/) · 自述完成 · Blog · Chie Suzuki · SHIFT AI TIMES · [`SD-295`](README.zh-CN.md#sd-295)
-- 相近 · [▶ 对话中临时要求画指数图](https://www.youtube.com/watch?v=2YJkQ2wXHXE&t=79s) · 结果未明 · YouTube · Every · [`SD-087`](README.zh-CN.md#sd-087)
+- [▶ 查销售合计差错，按分店汇总未收款项](https://x.com/shota7180/status/2133034442231042303) · 自述完成 · X · shota7180 · [`SD-473`](data/CASES-0251-0500.zh-CN.md#sd-473)
+- [▶ 口头改房价区间，地图上成片的县随之消失](https://x.com/kyle_e_walker/status/2132592022380745062) · 自述完成 · X · kyle\_e\_walker · [`SD-410`](data/CASES-0251-0500.zh-CN.md#sd-410)
+- [▶ 查一周天气，做图导出 PDF，再标出指定日期](https://www.bilibili.com/video/BV1HDUTzwE7p?t=257) · 自述完成 · Bilibili · Rico的AI搞钱指南 · [`SD-272`](data/CASES-0251-0500.zh-CN.md#sd-272)
+- [▶ 把四项成本相加，再核一遍看板毛利](https://x.com/shotaro_hara/status/2132676220924154015) · 自述完成 · X · shotaro\_hara · [`SD-049`](data/CASES-0001-0250.zh-CN.md#sd-049)
+- 相近 · [把幻灯片上的柱状图换成折线图](https://shift-ai.co.jp/blog/77918/) · 自述完成 · Blog · Chie Suzuki · SHIFT AI TIMES · [`SD-295`](data/CASES-0251-0500.zh-CN.md#sd-295)
+- 相近 · [▶ 对话中临时要求画指数图](https://www.youtube.com/watch?v=2YJkQ2wXHXE&t=79s) · 结果未明 · YouTube · Every · [`SD-087`](data/CASES-0001-0250.zh-CN.md#sd-087)
+
+<a name="task-21837"></a>
 
 **测试和验证预测模型** · Task 21837
 
-- 相近 · [▶ 在网页上用测试数据拟合模型](https://x.com/jonas_eschmann/status/2132588702560117086) · 自述完成 · X · jonas\_eschmann · [`SD-250`](README.zh-CN.md#sd-250)
+- 相近 · [▶ 在网页上用测试数据拟合模型](https://x.com/jonas_eschmann/status/2132588702560117086) · 自述完成 · X · jonas\_eschmann · [`SD-250`](data/CASES-0001-0250.zh-CN.md#sd-250)
 
 征集 · [游戏设计师](https://www.onetonline.org/link/summary/15-1255.01) · `15-1255.01` · [调整游戏平衡](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=O%2ANET-SOC+15-1255.01+%C2%B7+Task+16199+%C2%B7+%E8%B0%83%E6%95%B4%E6%B8%B8%E6%88%8F%E5%B9%B3%E8%A1%A1) · Task 16199
 
@@ -322,90 +388,106 @@
 
 ### [电子工程师](https://www.onetonline.org/link/summary/17-2072.00) · `17-2072.00`
 
+<a name="task-20497"></a>
+
 **用工程软件设计或审查电子电路** · Task 20497
 
-- [▶ 审阅 PCB 并把结论发到群里](https://www.bilibili.com/video/BV1pzUczLEYN) · 部分完成 · Bilibili · CY-CHENYUE · [`SD-194`](README.zh-CN.md#sd-194)
-- [▶ 从零仿真图像传感器像素阵列](https://www.bilibili.com/video/BV1eLUAzzEhj) · 自述完成 · Bilibili · 6霉硬币CUJOH · [`SD-191`](README.zh-CN.md#sd-191)
-- [绘制 NAND2 版图](https://x.com/Dr_happymouse/status/2132723675443171469) · 自述完成 · X · Dr\_happymouse · [`SD-016`](README.zh-CN.md#sd-016)
+- [▶ 审阅 PCB 并把结论发到群里](https://www.bilibili.com/video/BV1pzUczLEYN) · 部分完成 · Bilibili · CY-CHENYUE · [`SD-194`](data/CASES-0001-0250.zh-CN.md#sd-194)
+- [▶ 从零仿真图像传感器像素阵列](https://www.bilibili.com/video/BV1eLUAzzEhj) · 自述完成 · Bilibili · 6霉硬币CUJOH · [`SD-191`](data/CASES-0001-0250.zh-CN.md#sd-191)
+- [绘制 NAND2 版图](https://x.com/Dr_happymouse/status/2132723675443171469) · 自述完成 · X · Dr\_happymouse · [`SD-016`](data/CASES-0001-0250.zh-CN.md#sd-016)
 
 ### [机械工程师](https://www.onetonline.org/link/summary/17-2141.00) · `17-2141.00`
 
+<a name="task-1420"></a>
+
 **检查机械设计中的干涉** · Task 1420
 
-- [▶ 飞轮放大一倍，红箭头标出下缘与底座的重叠](https://www.bilibili.com/video/BV1JZUTz4Egn) · 自述完成 · Bilibili · 胖虎遛二狗 · [`SD-637`](README.zh-CN.md#sd-637)
+- [▶ 飞轮放大一倍，红箭头标出下缘与底座的重叠](https://www.bilibili.com/video/BV1JZUTz4Egn) · 自述完成 · Bilibili · 胖虎遛二狗 · [`SD-637`](data/CASES-0501-0750.zh-CN.md#sd-637)
 
 ### [汽车工程师](https://www.onetonline.org/link/summary/17-2141.02) · `17-2141.02`
 
+<a name="task-16437"></a>
+
 **分析汽车系统** · Task 16437
 
-- 相近 · [▶ 按前置条件启动汽车数字孪生仿真](https://www.bilibili.com/video/BV1MZUMzjE6V) · 自述完成 · Bilibili · 搞车的曼巴 · [`SD-294`](README.zh-CN.md#sd-294)
+- 相近 · [▶ 按前置条件启动汽车数字孪生仿真](https://www.bilibili.com/video/BV1MZUMzjE6V) · 自述完成 · Bilibili · 搞车的曼巴 · [`SD-294`](data/CASES-0251-0500.zh-CN.md#sd-294)
 
 ### [机器人工程师](https://www.onetonline.org/link/summary/17-2199.08) · `17-2199.08`
 
+<a name="task-16520"></a>
+
 **操作实体机器人** · Task 16520
 
-- 真机 · [▶ 从车库门转向车道，用轮腿机器人看路](https://x.com/taylorhou/status/2132929720824041853) · 自述完成 · X · taylorhou · [`SD-563`](README.zh-CN.md#sd-563)
-- 真机 · [▶ 三路相机都开着，右手还是没能抓起黄方块](https://x.com/HaoZhe1451/status/2132894316800647406) · 遇阻 · X · HaoZhe1451 · [`SD-561`](README.zh-CN.md#sd-561)
-- 真机 · [▶ 两次没夹好，再把纸团从一个盘子移到另一个](https://x.com/xiang_rou67389/status/2132892583198347608) · 自述完成 · X · xiang\_rou67389 · [`SD-559`](README.zh-CN.md#sd-559)
-- 真机 · [▶ 把桌上的笔竖着插进笔筒，机械臂再归位](https://x.com/zhoudaquan21/status/2133024259069083917) · 自述完成 · X · zhoudaquan21 · [`SD-558`](README.zh-CN.md#sd-558)
-- 真机 · [▶ 看多路相机画面，操作 OpenArmX 双臂抓取并堆叠方块](https://www.bilibili.com/video/BV1nRUTzbEYU) · 自述完成 · Bilibili · ORIBOT原初智能 · [`SD-541`](README.zh-CN.md#sd-541)
-- 真机 · [▶ 让机械臂在纸上画象鼻](https://x.com/runtimesi/status/2132733325467082883) · 自述完成 · X · runtimesi · [`SD-227`](README.zh-CN.md#sd-227)
-- 真机 · [▶ 用两条机械臂装圣诞礼盒](https://x.com/nikhilabm/status/2132725993974743377) · 自述完成 · X · nikhilabm · [`SD-226`](README.zh-CN.md#sd-226)
-- 真机 · [▶ 松开夹爪，让橙色积木落进纸盒](https://x.com/joshgruenstein/status/2132690652102037679) · 自述完成 · X · joshgruenstein · [`SD-219`](README.zh-CN.md#sd-219)
-- 相近 · 真机 · [▶ 借助 iPhone 镜像试飞无人机](https://www.youtube.com/watch?v=LWGo6K3vrM0&t=690s) · 部分完成 · YouTube · Paul J Lipsky · [`SD-569`](README.zh-CN.md#sd-569)
+- 真机 · [▶ 从车库门转向车道，用轮腿机器人看路](https://x.com/taylorhou/status/2132929720824041853) · 自述完成 · X · taylorhou · [`SD-563`](data/CASES-0501-0750.zh-CN.md#sd-563)
+- 真机 · [▶ 三路相机都开着，右手还是没能抓起黄方块](https://x.com/HaoZhe1451/status/2132894316800647406) · 遇阻 · X · HaoZhe1451 · [`SD-561`](data/CASES-0501-0750.zh-CN.md#sd-561)
+- 真机 · [▶ 两次没夹好，再把纸团从一个盘子移到另一个](https://x.com/xiang_rou67389/status/2132892583198347608) · 自述完成 · X · xiang\_rou67389 · [`SD-559`](data/CASES-0501-0750.zh-CN.md#sd-559)
+- 真机 · [▶ 把桌上的笔竖着插进笔筒，机械臂再归位](https://x.com/zhoudaquan21/status/2133024259069083917) · 自述完成 · X · zhoudaquan21 · [`SD-558`](data/CASES-0501-0750.zh-CN.md#sd-558)
+- 真机 · [▶ 看多路相机画面，操作 OpenArmX 双臂抓取并堆叠方块](https://www.bilibili.com/video/BV1nRUTzbEYU) · 自述完成 · Bilibili · ORIBOT原初智能 · [`SD-541`](data/CASES-0501-0750.zh-CN.md#sd-541)
+- 真机 · [▶ 让机械臂在纸上画象鼻](https://x.com/runtimesi/status/2132733325467082883) · 自述完成 · X · runtimesi · [`SD-227`](data/CASES-0001-0250.zh-CN.md#sd-227)
+- 真机 · [▶ 用两条机械臂装圣诞礼盒](https://x.com/nikhilabm/status/2132725993974743377) · 自述完成 · X · nikhilabm · [`SD-226`](data/CASES-0001-0250.zh-CN.md#sd-226)
+- 真机 · [▶ 松开夹爪，让橙色积木落进纸盒](https://x.com/joshgruenstein/status/2132690652102037679) · 自述完成 · X · joshgruenstein · [`SD-219`](data/CASES-0001-0250.zh-CN.md#sd-219)
+- 相近 · 真机 · [▶ 借助 iPhone 镜像试飞无人机](https://www.youtube.com/watch?v=LWGo6K3vrM0&t=690s) · 部分完成 · YouTube · Paul J Lipsky · [`SD-569`](data/CASES-0501-0750.zh-CN.md#sd-569)
+
+<a name="task-21057"></a>
 
 **配置或测试机器人应用** · Task 21057
 
-- 相近 · 仿真 · [▶ 模拟遥控车先开到红球旁，再圈出远处的书架](https://x.com/hm0429/status/2132888993708818762) · 自述完成 · X · hm0429 · [`SD-803`](README.zh-CN.md#sd-803)
-- 相近 · 仿真 · [用空垫交换两块积木，每搬一次按键确认](https://github.com/by-luckk/skydive-robot-harness/blob/072c5001f63f32ecae0e04af49aff2e846c6b4a0/reference/swap_blocks/turns.csv) · 自述完成 · GitHub · by-luckk · [`SD-800`](README.zh-CN.md#sd-800)
-- 相近 · 仿真 · [左右臂各取一只碗，依次叠进中间那只](https://github.com/by-luckk/skydive-robot-harness/blob/072c5001f63f32ecae0e04af49aff2e846c6b4a0/reference/stack_bowls/turns.csv) · 自述完成 · GitHub · by-luckk · [`SD-799`](README.zh-CN.md#sd-799)
-- 相近 · 仿真 · [让双臂按数字敲按钮，连续九下由程序执行](https://github.com/by-luckk/skydive-robot-harness/blob/072c5001f63f32ecae0e04af49aff2e846c6b4a0/reference/press_by_number/turns.csv) · 自述完成 · GitHub · by-luckk · [`SD-798`](README.zh-CN.md#sd-798)
-- 相近 · [把机器人控制方案搭成仿真框架](https://liorenyuhang.github.io/skydive-mac-research-workflow/) · 自述完成 · Blog · 刘宇杭 · [`SD-761`](README.zh-CN.md#sd-761)
-- 相近 · 仿真 · [▶ 用四轮足机器人在仿真里试插工件](https://www.bilibili.com/video/BV1dSUgzbEgo) · 结果未明 · Bilibili · \_拉普拉斯兽\_ · [`SD-639`](README.zh-CN.md#sd-639)
-- 相近 · 仿真 · [▶ 只说清理桌面，仿真机械臂把色块放进了筐](https://www.bilibili.com/video/BV1B7UTz9EPV) · 自述完成 · Bilibili · \_拉普拉斯兽\_ · [`SD-638`](README.zh-CN.md#sd-638)
-- 相近 · 仿真 · [左臂插一根，右臂接手插两根](https://github.com/by-luckk/skydive-robot-harness/blob/072c5001f63f32ecae0e04af49aff2e846c6b4a0/reference/insert_tubes/turns.csv) · 自述完成 · GitHub · by-luckk · [`SD-568`](README.zh-CN.md#sd-568)
-- 相近 · 仿真 · [硬币到了盒顶，没进投币口](https://github.com/by-luckk/skydive-robot-harness/blob/072c5001f63f32ecae0e04af49aff2e846c6b4a0/reference/deposit_coin/turns.csv) · 部分完成 · GitHub · by-luckk · [`SD-567`](README.zh-CN.md#sd-567)
-- 相近 · 仿真 · [前两次都说完成，第三次才把 T 形件推到轮廓内](https://github.com/by-luckk/skydive-robot-harness/blob/072c5001f63f32ecae0e04af49aff2e846c6b4a0/reference/push_T/turns.csv) · 自述完成 · GitHub · by-luckk · [`SD-566`](README.zh-CN.md#sd-566)
-- 相近 · 仿真 · [同一页上，一边按颜色揭杯子，一边把数字排到最大](https://github.com/HexaFuture/SkyRUA/blob/4c8f20d9cdb4d613744b767376524b624034990c/README.md) · 自述完成 · GitHub · HexaFuture · [`SD-564`](README.zh-CN.md#sd-564)
-- 相近 · 仿真 · [▶ 橙在上、蓝在下，拆开再把顺序反过来](https://x.com/BxYunz/status/2132876895712927778) · 自述完成 · X · BxYunz · [`SD-562`](README.zh-CN.md#sd-562)
-- 相近 · 仿真 · [▶ 让十根仿真手指弹《Country Roads》](https://x.com/huxiao93612565/status/2132895861688488004) · 自述完成 · X · huxiao93612565 · [`SD-560`](README.zh-CN.md#sd-560)
-- 相近 · 仿真 · [▶ 从头部和两只手腕看抽屉，推到底才算成功](https://x.com/Nag1ovo/status/2133007888306049083) · 自述完成 · X · Nag1ovo · [`SD-557`](README.zh-CN.md#sd-557)
-- 相近 · 仿真 · [▶ 第一轮没过，后九轮都把指定颜色的积木放进了箱子](https://x.com/shw1nm/status/2133056982315946185) · 部分完成 · X · shw1nm · [`SD-555`](README.zh-CN.md#sd-555)
-- 相近 · 仿真 · [在仿真里用 G1 的双指夹爪提起物体](https://github.com/jinjjm/graspdock#使用-skydive-抓取) · 自述完成 · GitHub · jinjjm · [`SD-548`](README.zh-CN.md#sd-548)
-- 相近 · 仿真 · [▶ 可乐罐已经入屉，G1 却又想把它抓起来](https://www.bilibili.com/video/BV1mKU3zmEcN) · 部分完成 · Bilibili · AaaaAbcdefggg · [`SD-542`](README.zh-CN.md#sd-542)
-- 相近 · 仿真 · [仿真里把瓶子放进箱子，抓取子程序帮上了忙](https://github.com/Roboparty/skydive-RUA#research-context) · 部分完成 · GitHub · RoboParty · [`SD-413`](README.zh-CN.md#sd-413)
-- 相近 · 仿真 · [三路相机看右臂下降，最后有没有夹住？](https://github.com/Hooraydaydayup/skydive2robot) · 部分完成 · GitHub · Hooraydaydayup · [`SD-333`](README.zh-CN.md#sd-333)
-- 相近 · 仿真 · [▶ 挑出圆柱，放进棕色盒子](https://x.com/aravindr93/status/2132662449820336511) · 部分完成 · X · aravindr93 · [`SD-234`](README.zh-CN.md#sd-234)
-- 相近 · 仿真 · [▶ 第 3 段 拉开抽屉，再把方块放进去](https://x.com/PLUS_W8VE/status/2132810554477867477) · 部分完成 · X · PLUS\_W8VE · [`SD-233`](README.zh-CN.md#sd-233)
-- 相近 · 仿真 · [▶ 第 2 段 把杯子放在杯垫中央](https://x.com/PLUS_W8VE/status/2132810554477867477) · 自述完成 · X · PLUS\_W8VE · [`SD-232`](README.zh-CN.md#sd-232)
-- 相近 · 仿真 · [▶ 第 1 段 把绿块叠在红块上](https://x.com/PLUS_W8VE/status/2132810554477867477) · 自述完成 · X · PLUS\_W8VE · [`SD-231`](README.zh-CN.md#sd-231)
-- 相近 · 仿真 · [▶ 先放积木，再把球装进同一个盒子](https://x.com/DJiafei/status/2132760093397492181) · 自述完成 · X · DJiafei · [`SD-230`](README.zh-CN.md#sd-230)
-- 相近 · 仿真 · [▶ 装好服务器后，自检报错再重试](https://x.com/YusenTheBot/status/2132692381476753865) · 自述完成 · X · YusenTheBot · [`SD-229`](README.zh-CN.md#sd-229)
-- 相近 · 仿真 · [▶ 红块已经夹起来了，临时改口要黄色](https://x.com/aravindr93/status/2132662449820336511) · 自述完成 · X · aravindr93 · [`SD-228`](README.zh-CN.md#sd-228)
-- 相近 · 仿真 · [▶ 第 2 段 让 G1 把红瓶搬到绿色平台](https://x.com/Shi_Soul/status/2132712395860762666) · [原文](https://x.com/Shi_Soul/status/2132712541721854301) · 自述完成 · X · Shi\_Soul · [`SD-078`](README.zh-CN.md#sd-078)
+- 相近 · 仿真 · [▶ 模拟遥控车先开到红球旁，再圈出远处的书架](https://x.com/hm0429/status/2132888993708818762) · 自述完成 · X · hm0429 · [`SD-803`](data/CASES-0751-1000.zh-CN.md#sd-803)
+- 相近 · 仿真 · [用空垫交换两块积木，每搬一次按键确认](https://github.com/by-luckk/skydive-robot-harness/blob/072c5001f63f32ecae0e04af49aff2e846c6b4a0/reference/swap_blocks/turns.csv) · 自述完成 · GitHub · by-luckk · [`SD-800`](data/CASES-0751-1000.zh-CN.md#sd-800)
+- 相近 · 仿真 · [左右臂各取一只碗，依次叠进中间那只](https://github.com/by-luckk/skydive-robot-harness/blob/072c5001f63f32ecae0e04af49aff2e846c6b4a0/reference/stack_bowls/turns.csv) · 自述完成 · GitHub · by-luckk · [`SD-799`](data/CASES-0751-1000.zh-CN.md#sd-799)
+- 相近 · 仿真 · [让双臂按数字敲按钮，连续九下由程序执行](https://github.com/by-luckk/skydive-robot-harness/blob/072c5001f63f32ecae0e04af49aff2e846c6b4a0/reference/press_by_number/turns.csv) · 自述完成 · GitHub · by-luckk · [`SD-798`](data/CASES-0751-1000.zh-CN.md#sd-798)
+- 相近 · [把机器人控制方案搭成仿真框架](https://liorenyuhang.github.io/skydive-mac-research-workflow/) · 自述完成 · Blog · 刘宇杭 · [`SD-761`](data/CASES-0751-1000.zh-CN.md#sd-761)
+- 相近 · 仿真 · [▶ 用四轮足机器人在仿真里试插工件](https://www.bilibili.com/video/BV1dSUgzbEgo) · 结果未明 · Bilibili · \_拉普拉斯兽\_ · [`SD-639`](data/CASES-0501-0750.zh-CN.md#sd-639)
+- 相近 · 仿真 · [▶ 只说清理桌面，仿真机械臂把色块放进了筐](https://www.bilibili.com/video/BV1B7UTz9EPV) · 自述完成 · Bilibili · \_拉普拉斯兽\_ · [`SD-638`](data/CASES-0501-0750.zh-CN.md#sd-638)
+- 相近 · 仿真 · [左臂插一根，右臂接手插两根](https://github.com/by-luckk/skydive-robot-harness/blob/072c5001f63f32ecae0e04af49aff2e846c6b4a0/reference/insert_tubes/turns.csv) · 自述完成 · GitHub · by-luckk · [`SD-568`](data/CASES-0501-0750.zh-CN.md#sd-568)
+- 相近 · 仿真 · [硬币到了盒顶，没进投币口](https://github.com/by-luckk/skydive-robot-harness/blob/072c5001f63f32ecae0e04af49aff2e846c6b4a0/reference/deposit_coin/turns.csv) · 部分完成 · GitHub · by-luckk · [`SD-567`](data/CASES-0501-0750.zh-CN.md#sd-567)
+- 相近 · 仿真 · [前两次都说完成，第三次才把 T 形件推到轮廓内](https://github.com/by-luckk/skydive-robot-harness/blob/072c5001f63f32ecae0e04af49aff2e846c6b4a0/reference/push_T/turns.csv) · 自述完成 · GitHub · by-luckk · [`SD-566`](data/CASES-0501-0750.zh-CN.md#sd-566)
+- 相近 · 仿真 · [同一页上，一边按颜色揭杯子，一边把数字排到最大](https://github.com/HexaFuture/SkyRUA/blob/4c8f20d9cdb4d613744b767376524b624034990c/README.md) · 自述完成 · GitHub · HexaFuture · [`SD-564`](data/CASES-0501-0750.zh-CN.md#sd-564)
+- 相近 · 仿真 · [▶ 橙在上、蓝在下，拆开再把顺序反过来](https://x.com/BxYunz/status/2132876895712927778) · 自述完成 · X · BxYunz · [`SD-562`](data/CASES-0501-0750.zh-CN.md#sd-562)
+- 相近 · 仿真 · [▶ 让十根仿真手指弹《Country Roads》](https://x.com/huxiao93612565/status/2132895861688488004) · 自述完成 · X · huxiao93612565 · [`SD-560`](data/CASES-0501-0750.zh-CN.md#sd-560)
+- 相近 · 仿真 · [▶ 从头部和两只手腕看抽屉，推到底才算成功](https://x.com/Nag1ovo/status/2133007888306049083) · 自述完成 · X · Nag1ovo · [`SD-557`](data/CASES-0501-0750.zh-CN.md#sd-557)
+- 相近 · 仿真 · [▶ 第一轮没过，后九轮都把指定颜色的积木放进了箱子](https://x.com/shw1nm/status/2133056982315946185) · 部分完成 · X · shw1nm · [`SD-555`](data/CASES-0501-0750.zh-CN.md#sd-555)
+- 相近 · 仿真 · [在仿真里用 G1 的双指夹爪提起物体](https://github.com/jinjjm/graspdock#使用-skydive-抓取) · 自述完成 · GitHub · jinjjm · [`SD-548`](data/CASES-0501-0750.zh-CN.md#sd-548)
+- 相近 · 仿真 · [▶ 可乐罐已经入屉，G1 却又想把它抓起来](https://www.bilibili.com/video/BV1mKU3zmEcN) · 部分完成 · Bilibili · AaaaAbcdefggg · [`SD-542`](data/CASES-0501-0750.zh-CN.md#sd-542)
+- 相近 · 仿真 · [仿真里把瓶子放进箱子，抓取子程序帮上了忙](https://github.com/Roboparty/skydive-RUA#research-context) · 部分完成 · GitHub · RoboParty · [`SD-413`](data/CASES-0251-0500.zh-CN.md#sd-413)
+- 相近 · 仿真 · [三路相机看右臂下降，最后有没有夹住？](https://github.com/Hooraydaydayup/skydive2robot) · 部分完成 · GitHub · Hooraydaydayup · [`SD-333`](data/CASES-0251-0500.zh-CN.md#sd-333)
+- 相近 · 仿真 · [▶ 挑出圆柱，放进棕色盒子](https://x.com/aravindr93/status/2132662449820336511) · 部分完成 · X · aravindr93 · [`SD-234`](data/CASES-0001-0250.zh-CN.md#sd-234)
+- 相近 · 仿真 · [▶ 第 3 段 拉开抽屉，再把方块放进去](https://x.com/PLUS_W8VE/status/2132810554477867477) · 部分完成 · X · PLUS\_W8VE · [`SD-233`](data/CASES-0001-0250.zh-CN.md#sd-233)
+- 相近 · 仿真 · [▶ 第 2 段 把杯子放在杯垫中央](https://x.com/PLUS_W8VE/status/2132810554477867477) · 自述完成 · X · PLUS\_W8VE · [`SD-232`](data/CASES-0001-0250.zh-CN.md#sd-232)
+- 相近 · 仿真 · [▶ 第 1 段 把绿块叠在红块上](https://x.com/PLUS_W8VE/status/2132810554477867477) · 自述完成 · X · PLUS\_W8VE · [`SD-231`](data/CASES-0001-0250.zh-CN.md#sd-231)
+- 相近 · 仿真 · [▶ 先放积木，再把球装进同一个盒子](https://x.com/DJiafei/status/2132760093397492181) · 自述完成 · X · DJiafei · [`SD-230`](data/CASES-0001-0250.zh-CN.md#sd-230)
+- 相近 · 仿真 · [▶ 装好服务器后，自检报错再重试](https://x.com/YusenTheBot/status/2132692381476753865) · 自述完成 · X · YusenTheBot · [`SD-229`](data/CASES-0001-0250.zh-CN.md#sd-229)
+- 相近 · 仿真 · [▶ 红块已经夹起来了，临时改口要黄色](https://x.com/aravindr93/status/2132662449820336511) · 自述完成 · X · aravindr93 · [`SD-228`](data/CASES-0001-0250.zh-CN.md#sd-228)
+- 相近 · 仿真 · [▶ 第 2 段 让 G1 把红瓶搬到绿色平台](https://x.com/Shi_Soul/status/2132712395860762666) · [原文](https://x.com/Shi_Soul/status/2132712541721854301) · 自述完成 · X · Shi\_Soul · [`SD-078`](data/CASES-0001-0250.zh-CN.md#sd-078)
 
 ### [建筑与土木制图员](https://www.onetonline.org/link/summary/17-3011.00) · `17-3011.00`
 
+<a name="task-21917"></a>
+
 **用 CAD 绘制或修改建筑图** · Task 21917
 
-- [▶ 用 Mac 合成语音改住宅模型，重开文件再量尺寸](https://x.com/akionionio/status/2133023877047767311) · 自述完成 · X · akionionio · [`SD-751`](README.zh-CN.md#sd-751)
+- [▶ 用 Mac 合成语音改住宅模型，重开文件再量尺寸](https://x.com/akionionio/status/2133023877047767311) · 自述完成 · X · akionionio · [`SD-751`](data/CASES-0751-1000.zh-CN.md#sd-751)
 
 ### [机械制图员](https://www.onetonline.org/link/summary/17-3013.00) · `17-3013.00`
 
+<a name="task-1447"></a>
+
 **绘制机械部件图** · Task 1447
 
-- [▶ 让 AutoCAD 画自行车，画完两只轮子就催它快点](https://www.bilibili.com/video/BV167UuzaEHN?t=35) · 自述完成 · Bilibili · Token杰-自然智群 · [`SD-399`](README.zh-CN.md#sd-399)
-- 相近 · [▶ 在两页机械图上，用三种颜色圈出不同标注](https://x.com/shin1_0308/status/2132829740931449000) · 自述完成 · X · shin1\_0308 · [`SD-396`](README.zh-CN.md#sd-396)
+- [▶ 让 AutoCAD 画自行车，画完两只轮子就催它快点](https://www.bilibili.com/video/BV167UuzaEHN?t=35) · 自述完成 · Bilibili · Token杰-自然智群 · [`SD-399`](data/CASES-0251-0500.zh-CN.md#sd-399)
+- 相近 · [▶ 在两页机械图上，用三种颜色圈出不同标注](https://x.com/shin1_0308/status/2132829740931449000) · 自述完成 · X · shin1\_0308 · [`SD-396`](data/CASES-0251-0500.zh-CN.md#sd-396)
+
+<a name="task-20964"></a>
 
 **制作三维 CAD 模型** · Task 20964
 
-- [▶ 口述建模，做出两排各四个凸点的蓝色积木](https://www.youtube.com/watch?v=Jy7dAqtW1aE&t=293s) · 自述完成 · YouTube · Van Did This! and Loyal Moses · [`SD-774`](README.zh-CN.md#sd-774)
-- [▶ 在 Extrudo 中为一块乐高积木建模并讲解步骤](https://x.com/derrickcchoi/status/2132848130660196362) · 自述完成 · X · derrickcchoi · [`SD-745`](README.zh-CN.md#sd-745)
-- [▶ 用语音给底板加两排共六个凸点](https://www.youtube.com/watch?v=L64Ecj1BIdM) · 自述完成 · YouTube · Loyal Moses · [`SD-493`](README.zh-CN.md#sd-493)
-- [从口述建模到打开 Bambu Studio，启动家里的打印机](https://x.com/GOROman/status/2132682968225460295) · 自述完成 · X · GOROman · [`SD-397`](README.zh-CN.md#sd-397)
-- [▶ 边看真人量牙刷，边在 SolidCraft 里复刻外形](https://www.youtube.com/watch?v=-YaX5E6_iJQ&t=346s) · 部分完成 · YouTube · JC BuenaVentura · [`SD-395`](README.zh-CN.md#sd-395)
-- [▶ 通话中一起画双足机器人的 CAD 模型](https://x.com/kevinjosethomas/status/2132670350932545668) · 部分完成 · X · kevinjosethomas · [`SD-255`](README.zh-CN.md#sd-255)
-- [按厨房实测尺寸设计抽屉](https://x.com/phorne96/status/2132700324087603483) · 自述完成 · X · phorne96 · [`SD-013`](README.zh-CN.md#sd-013)
+- [▶ 口述建模，做出两排各四个凸点的蓝色积木](https://www.youtube.com/watch?v=Jy7dAqtW1aE&t=293s) · 自述完成 · YouTube · Van Did This! and Loyal Moses · [`SD-774`](data/CASES-0751-1000.zh-CN.md#sd-774)
+- [▶ 在 Extrudo 中为一块乐高积木建模并讲解步骤](https://x.com/derrickcchoi/status/2132848130660196362) · 自述完成 · X · derrickcchoi · [`SD-745`](data/CASES-0501-0750.zh-CN.md#sd-745)
+- [▶ 用语音给底板加两排共六个凸点](https://www.youtube.com/watch?v=L64Ecj1BIdM) · 自述完成 · YouTube · Loyal Moses · [`SD-493`](data/CASES-0251-0500.zh-CN.md#sd-493)
+- [从口述建模到打开 Bambu Studio，启动家里的打印机](https://x.com/GOROman/status/2132682968225460295) · 自述完成 · X · GOROman · [`SD-397`](data/CASES-0251-0500.zh-CN.md#sd-397)
+- [▶ 边看真人量牙刷，边在 SolidCraft 里复刻外形](https://www.youtube.com/watch?v=-YaX5E6_iJQ&t=346s) · 部分完成 · YouTube · JC BuenaVentura · [`SD-395`](data/CASES-0251-0500.zh-CN.md#sd-395)
+- [▶ 通话中一起画双足机器人的 CAD 模型](https://x.com/kevinjosethomas/status/2132670350932545668) · 部分完成 · X · kevinjosethomas · [`SD-255`](data/CASES-0251-0500.zh-CN.md#sd-255)
+- [按厨房实测尺寸设计抽屉](https://x.com/phorne96/status/2132700324087603483) · 自述完成 · X · phorne96 · [`SD-013`](data/CASES-0001-0250.zh-CN.md#sd-013)
 
 征集 · [机器人技术员](https://www.onetonline.org/link/summary/17-3024.01) · `17-3024.01` · [记录机器人测试步骤和结果](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=O%2ANET-SOC+17-3024.01+%C2%B7+Task+16581+%C2%B7+%E8%AE%B0%E5%BD%95%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%B5%8B%E8%AF%95%E6%AD%A5%E9%AA%A4%E5%92%8C%E7%BB%93%E6%9E%9C) · Task 16581
 
@@ -417,30 +499,40 @@
 
 ### [大气与空间科学家](https://www.onetonline.org/link/summary/19-2021.00) · `19-2021.00`
 
+<a name="task-9069"></a>
+
 **为预报或报告采集气象观测数据** · Task 9069
 
-- 相近 · [▶ 查一周天气，做图导出 PDF，再标出指定日期](https://www.bilibili.com/video/BV1HDUTzwE7p?t=257) · 自述完成 · Bilibili · Rico的AI搞钱指南 · [`SD-272`](README.zh-CN.md#sd-272)
-- 相近 · [▶ 在气象厅日表里用两种颜色圈出最高气温](https://www.youtube.com/watch?v=JoQ96MHe6tA&t=86s) · 自述完成 · YouTube · inforkus · fla · [`SD-244`](README.zh-CN.md#sd-244)
+- 相近 · [▶ 查一周天气，做图导出 PDF，再标出指定日期](https://www.bilibili.com/video/BV1HDUTzwE7p?t=257) · 自述完成 · Bilibili · Rico的AI搞钱指南 · [`SD-272`](data/CASES-0251-0500.zh-CN.md#sd-272)
+- 相近 · [▶ 在气象厅日表里用两种颜色圈出最高气温](https://www.youtube.com/watch?v=JoQ96MHe6tA&t=86s) · 自述完成 · YouTube · inforkus · fla · [`SD-244`](data/CASES-0001-0250.zh-CN.md#sd-244)
+
+<a name="task-20208"></a>
 
 **选择或使用气象预报模型** · Task 20208
 
-- 相近 · [为苏黎世挑选天气模型，预报到年底](https://de.linkedin.com/posts/marie-astrid-langer-91032352_manchmal-testet-man-als-tech-korrespondentin-activity-7538444330391302144-G9lp) · 结果未明 · LinkedIn · Marie-Astrid Langer · [`SD-607`](README.zh-CN.md#sd-607)
+- 相近 · [为苏黎世挑选天气模型，预报到年底](https://de.linkedin.com/posts/marie-astrid-langer-91032352_manchmal-testet-man-als-tech-korrespondentin-activity-7538444330391302144-G9lp) · 结果未明 · LinkedIn · Marie-Astrid Langer · [`SD-607`](data/CASES-0501-0750.zh-CN.md#sd-607)
 
 ### [经济学家](https://www.onetonline.org/link/summary/19-3011.00) · `19-3011.00`
 
+<a name="task-7536"></a>
+
 **查阅经济统计指标** · Task 7536
 
-- [▶ 查一年 CPI 填进 Excel 并标注](https://www.youtube.com/watch?v=w_qSAdzX8Xw&t=711s) · 自述完成 · YouTube · NiceKate AI · [`SD-213`](README.zh-CN.md#sd-213)
+- [▶ 查一年 CPI 填进 Excel 并标注](https://www.youtube.com/watch?v=w_qSAdzX8Xw&t=711s) · 自述完成 · YouTube · NiceKate AI · [`SD-213`](data/CASES-0001-0250.zh-CN.md#sd-213)
 
 ### [地理学家](https://www.onetonline.org/link/summary/19-3092.00) · `19-3092.00`
 
+<a name="task-5503"></a>
+
 **用地理信息软件制图** · Task 5503
 
-- [▶ 口头改房价区间，地图上成片的县随之消失](https://x.com/kyle_e_walker/status/2132592022380745062) · 自述完成 · X · kyle\_e\_walker · [`SD-410`](README.zh-CN.md#sd-410)
+- [▶ 口头改房价区间，地图上成片的县随之消失](https://x.com/kyle_e_walker/status/2132592022380745062) · 自述完成 · X · kyle\_e\_walker · [`SD-410`](data/CASES-0251-0500.zh-CN.md#sd-410)
+
+<a name="task-5509"></a>
 
 **汇编人口调查中的地理数据** · Task 5509
 
-- [▶ 口头改房价区间，地图上成片的县随之消失](https://x.com/kyle_e_walker/status/2132592022380745062) · 自述完成 · X · kyle\_e\_walker · [`SD-410`](README.zh-CN.md#sd-410)
+- [▶ 口头改房价区间，地图上成片的县随之消失](https://x.com/kyle_e_walker/status/2132592022380745062) · 自述完成 · X · kyle\_e\_walker · [`SD-410`](data/CASES-0251-0500.zh-CN.md#sd-410)
 
 征集 · [大气与空间科学家](https://www.onetonline.org/link/summary/19-2021.00) · `19-2021.00` · [为预报或报告采集气象观测数据](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=O%2ANET-SOC+19-2021.00+%C2%B7+Task+9069+%C2%B7+%E4%B8%BA%E9%A2%84%E6%8A%A5%E6%88%96%E6%8A%A5%E5%91%8A%E9%87%87%E9%9B%86%E6%B0%94%E8%B1%A1%E8%A7%82%E6%B5%8B%E6%95%B0%E6%8D%AE) · Task 9069
 
@@ -462,9 +554,11 @@
 
 ### [法务助理](https://www.onetonline.org/link/summary/23-2011.00) · `23-2011.00`
 
+<a name="task-21062"></a>
+
 **查找与案件有关的法律和事实** · Task 21062
 
-- 相近 · [随口嘀咕法律改过没有，助手就开始查了](https://x.com/latourpauillac/status/2132730603124703502) · 自述完成 · X · latourpauillac · [`SD-807`](README.zh-CN.md#sd-807)
+- 相近 · [随口嘀咕法律改过没有，助手就开始查了](https://x.com/latourpauillac/status/2132730603124703502) · 自述完成 · X · latourpauillac · [`SD-807`](data/CASES-0751-1000.zh-CN.md#sd-807)
 
 征集 · [法务助理](https://www.onetonline.org/link/summary/23-2011.00) · `23-2011.00` · [审阅或修订法律文件](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=O%2ANET-SOC+23-2011.00+%C2%B7+Task+23994+%C2%B7+%E5%AE%A1%E9%98%85%E6%88%96%E4%BF%AE%E8%AE%A2%E6%B3%95%E5%BE%8B%E6%96%87%E4%BB%B6) · Task 23994
 
@@ -476,43 +570,53 @@
 
 ### [小学教师](https://www.onetonline.org/link/summary/25-2021.00) · `25-2021.00`
 
+<a name="task-6538"></a>
+
 **按学生需要调整教学材料** · Task 6538
 
-- [▶ 第 1 段 把同一个通学主题做成低、中、高年级三版教材](https://x.com/lnest_p/status/2132653494448631857) · 自述完成 · X · lnest\_p · [`SD-412`](README.zh-CN.md#sd-412)
+- [▶ 第 1 段 把同一个通学主题做成低、中、高年级三版教材](https://x.com/lnest_p/status/2132653494448631857) · 自述完成 · X · lnest\_p · [`SD-412`](data/CASES-0251-0500.zh-CN.md#sd-412)
 
 ### [兴趣与技能课程教师](https://www.onetonline.org/link/summary/25-3021.00) · `25-3021.00`
 
+<a name="task-8675"></a>
+
 **安排教学目标与课时** · Task 8675
 
-- [▶ 游戏还在开发，临时给七天课程加一条要求](https://www.youtube.com/watch?v=eDxivJuAP6k&t=723s) · 自述完成 · YouTube · Nate Herk · [`SD-523`](README.zh-CN.md#sd-523)
+- [▶ 游戏还在开发，临时给七天课程加一条要求](https://www.youtube.com/watch?v=eDxivJuAP6k&t=723s) · 自述完成 · YouTube · Nate Herk · [`SD-523`](data/CASES-0501-0750.zh-CN.md#sd-523)
 
 ### [课业辅导教师](https://www.onetonline.org/link/summary/25-3041.00) · `25-3041.00`
 
+<a name="task-17026"></a>
+
 **陪学生复习课程内容** · Task 17026
 
-- 相近 · [▶ 同一张透视表，先让人跟着箭头点，再让助手自己做](https://ai-data-base.com/archives/165339) · 自述完成 · Blog · AIDB編集部 · [`SD-360`](README.zh-CN.md#sd-360)
-- 相近 · [▶ 人没折完，教程先停下来等她](https://x.com/annietma/status/2132561445179314680) · 自述完成 · X · annietma · [`SD-268`](README.zh-CN.md#sd-268)
+- 相近 · [▶ 同一张透视表，先让人跟着箭头点，再让助手自己做](https://ai-data-base.com/archives/165339) · 自述完成 · Blog · AIDB編集部 · [`SD-360`](data/CASES-0251-0500.zh-CN.md#sd-360)
+- 相近 · [▶ 人没折完，教程先停下来等她](https://x.com/annietma/status/2132561445179314680) · 自述完成 · X · annietma · [`SD-268`](data/CASES-0251-0500.zh-CN.md#sd-268)
 
 ### [图书馆与媒体馆藏专员](https://www.onetonline.org/link/summary/25-4022.00) · `25-4022.00`
 
+<a name="task-22411"></a>
+
 **查阅参考资料回答问题** · Task 22411
 
-- 相近 · [▶ 凯尔特人比赛谁得分最多？第五名有三人并列](https://www.youtube.com/watch?v=8V-f9Eka0rM&t=233s) · 自述完成 · YouTube · Alex Finn · [`SD-537`](README.zh-CN.md#sd-537)
-- 相近 · [▶ 先指给你看星云在哪，再画一张形成过程图](https://x.com/OnlyTerp/status/2132650535106789568) · 自述完成 · X · OnlyTerp · [`SD-330`](README.zh-CN.md#sd-330)
-- 相近 · [▶ 从新闻摘要指回原文的具体段落](https://x.com/OnlyTerp/status/2132650535106789568) · 自述完成 · X · OnlyTerp · [`SD-329`](README.zh-CN.md#sd-329)
-- 相近 · [▶ 在气象厅日表里用两种颜色圈出最高气温](https://www.youtube.com/watch?v=JoQ96MHe6tA&t=86s) · 自述完成 · YouTube · inforkus · fla · [`SD-244`](README.zh-CN.md#sd-244)
+- 相近 · [▶ 凯尔特人比赛谁得分最多？第五名有三人并列](https://www.youtube.com/watch?v=8V-f9Eka0rM&t=233s) · 自述完成 · YouTube · Alex Finn · [`SD-537`](data/CASES-0501-0750.zh-CN.md#sd-537)
+- 相近 · [▶ 先指给你看星云在哪，再画一张形成过程图](https://x.com/OnlyTerp/status/2132650535106789568) · 自述完成 · X · OnlyTerp · [`SD-330`](data/CASES-0251-0500.zh-CN.md#sd-330)
+- 相近 · [▶ 从新闻摘要指回原文的具体段落](https://x.com/OnlyTerp/status/2132650535106789568) · 自述完成 · X · OnlyTerp · [`SD-329`](data/CASES-0251-0500.zh-CN.md#sd-329)
+- 相近 · [▶ 在气象厅日表里用两种颜色圈出最高气温](https://www.youtube.com/watch?v=JoQ96MHe6tA&t=86s) · 自述完成 · YouTube · inforkus · fla · [`SD-244`](data/CASES-0001-0250.zh-CN.md#sd-244)
 
 ### [教学设计与协调人员](https://www.onetonline.org/link/summary/25-9031.00) · `25-9031.00`
 
+<a name="task-22442"></a>
+
 **制作教学辅助材料** · Task 22442
 
-- [▶ 把研讨会内容做成课堂讲义，却找不到保存位置](https://www.youtube.com/watch?v=Yq6-ars5k9U&t=615s) · [原文](https://note.com/kousuke_nishino/n/n2535541400fe) · 部分完成 · note · 西埜巧祐 · [`SD-595`](README.zh-CN.md#sd-595)
-- [▶ 第 1 段 把同一个通学主题做成低、中、高年级三版教材](https://x.com/lnest_p/status/2132653494448631857) · 自述完成 · X · lnest\_p · [`SD-412`](README.zh-CN.md#sd-412)
-- [做一支 Apple Log 素材处理教程，连解说选声也交给助手](https://x.com/toecheese/status/2132756788164669925) · 自述完成 · X · toecheese · [`SD-405`](README.zh-CN.md#sd-405)
-- [▶ 口述一个算法学习页，打开树结构演示再改颜色](https://x.com/arsh_goyal/status/2132847106742460514) · 自述完成 · X · arsh\_goyal · [`SD-318`](README.zh-CN.md#sd-318)
-- [▶ 给正在用的 Blender 界面写一张俄语速查图](https://www.youtube.com/watch?v=Dv8FYXFturk&t=408s) · 自述完成 · YouTube · Нейронный Калейдоскоп · [`SD-281`](README.zh-CN.md#sd-281)
-- 相近 · [▶ 讲解五个常见问题时，桌面上现场生成题卡](https://www.bilibili.com/video/BV1Yhm2zsE4g?t=21) · 自述完成 · Bilibili · Token杰-自然智群 · [`SD-650`](README.zh-CN.md#sd-650)
-- 相近 · [▶ 用多屏做一份 Skydive 使用指南](https://x.com/ario/status/2132622350202122562) · 自述完成 · X · ario · [`SD-263`](README.zh-CN.md#sd-263)
+- [▶ 把研讨会内容做成课堂讲义，却找不到保存位置](https://www.youtube.com/watch?v=Yq6-ars5k9U&t=615s) · [原文](https://note.com/kousuke_nishino/n/n2535541400fe) · 部分完成 · note · 西埜巧祐 · [`SD-595`](data/CASES-0501-0750.zh-CN.md#sd-595)
+- [▶ 第 1 段 把同一个通学主题做成低、中、高年级三版教材](https://x.com/lnest_p/status/2132653494448631857) · 自述完成 · X · lnest\_p · [`SD-412`](data/CASES-0251-0500.zh-CN.md#sd-412)
+- [做一支 Apple Log 素材处理教程，连解说选声也交给助手](https://x.com/toecheese/status/2132756788164669925) · 自述完成 · X · toecheese · [`SD-405`](data/CASES-0251-0500.zh-CN.md#sd-405)
+- [▶ 口述一个算法学习页，打开树结构演示再改颜色](https://x.com/arsh_goyal/status/2132847106742460514) · 自述完成 · X · arsh\_goyal · [`SD-318`](data/CASES-0251-0500.zh-CN.md#sd-318)
+- [▶ 给正在用的 Blender 界面写一张俄语速查图](https://www.youtube.com/watch?v=Dv8FYXFturk&t=408s) · 自述完成 · YouTube · Нейронный Калейдоскоп · [`SD-281`](data/CASES-0251-0500.zh-CN.md#sd-281)
+- 相近 · [▶ 讲解五个常见问题时，桌面上现场生成题卡](https://www.bilibili.com/video/BV1Yhm2zsE4g?t=21) · 自述完成 · Bilibili · Token杰-自然智群 · [`SD-650`](data/CASES-0501-0750.zh-CN.md#sd-650)
+- 相近 · [▶ 用多屏做一份 Skydive 使用指南](https://x.com/ario/status/2132622350202122562) · 自述完成 · X · ario · [`SD-263`](data/CASES-0251-0500.zh-CN.md#sd-263)
 
 征集 · [图书馆与媒体馆藏专员](https://www.onetonline.org/link/summary/25-4022.00) · `25-4022.00` · [编目图书与音像资料](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=O%2ANET-SOC+25-4022.00+%C2%B7+Task+22416+%C2%B7+%E7%BC%96%E7%9B%AE%E5%9B%BE%E4%B9%A6%E4%B8%8E%E9%9F%B3%E5%83%8F%E8%B5%84%E6%96%99) · Task 22416
 
@@ -524,390 +628,472 @@
 
 ### [美术创作者](https://www.onetonline.org/link/summary/27-1013.00) · `27-1013.00`
 
+<a name="task-10989"></a>
+
 **创作数字绘画** · Task 10989
 
-- [▶ 查看项目时临时改口，先画自画像再用画笔画狗](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=305s) · 自述完成 · YouTube · Theo - t3․gg · [`SD-818`](README.zh-CN.md#sd-818)
-- [用鼠标换四种颜色，画出屋顶、门把手和太阳](https://m.blog.naver.com/namjoop2/224516903043) · 自述完成 · Naver Blog · 랜슬롯 (namjoop2) · [`SD-757`](README.zh-CN.md#sd-757)
-- [▶ 猫画到一半喊停，接着改额头、鼻子和面具](https://www.youtube.com/watch?v=xnoo6TJWm2Q&t=118s) · 自述完成 · YouTube · AI超元域 · [`SD-652`](README.zh-CN.md#sd-652)
-- [▶ 在 Canva 照着照片画头像，挂到游戏广告牌上](https://www.youtube.com/watch?v=eDxivJuAP6k&t=607s) · 自述完成 · YouTube · Nate Herk · [`SD-510`](README.zh-CN.md#sd-510)
-- [▶ 让它照着画一遍，怎么两张照片一模一样？](https://x.com/maddiedreese/status/2132590953244627331) · 部分完成 · X · maddiedreese · [`SD-454`](README.zh-CN.md#sd-454)
-- [▶ 在 Kleki 空白画布上只用光标画蒙娜丽莎](https://www.youtube.com/watch?v=-YaX5E6_iJQ&t=255s) · 自述完成 · YouTube · JC BuenaVentura · [`SD-393`](README.zh-CN.md#sd-393)
-- [▶ 从网页画板切到 Pixelmator Pro，重画一版蒙娜丽莎](https://www.youtube.com/watch?v=ufDPeZyYPAo&t=1492s) · 自述完成 · YouTube · Ishan Sharma · [`SD-383`](README.zh-CN.md#sd-383)
-- [▶ 把摄像头里的自己当模特，边看边改肖像](https://www.youtube.com/watch?v=RrUdGA1XVZA) · 自述完成 · YouTube · Nikhil Malankar · [`SD-352`](README.zh-CN.md#sd-352)
-- [▶ 白色还没说完，就改口要红色](https://www.youtube.com/watch?v=Kd6LNibZPwg&t=276s) · 自述完成 · YouTube · Mehmet Eren Dikmen · [`SD-299`](README.zh-CN.md#sd-299)
-- [只给潜水艇中间的舷窗加笑脸](https://www.xiaohongshu.com/explore/6b20dad500000000130076e0) · 自述完成 · Xiaohongshu · AI拯救打工人（幻觉版） · [`SD-220`](README.zh-CN.md#sd-220)
-- [▶ 不用 AI 功能手绘小狗](https://www.youtube.com/watch?v=SHD-oLTA5EY&t=10s) · 部分完成 · YouTube · Harrison Painter · [`SD-212`](README.zh-CN.md#sd-212)
-- [▶ 手绘 Sam Altman，边画边改](https://www.youtube.com/watch?v=0Wa6txiaHvY&t=342s) · 自述完成 · YouTube · 旁白君 AI 实验室 · [`SD-211`](README.zh-CN.md#sd-211)
-- [▶ 一次说三个绘画要求](https://www.youtube.com/watch?v=v3l6L27cjy8&t=120s) · 部分完成 · YouTube · pointer pointer · [`SD-206`](README.zh-CN.md#sd-206)
-- [给手绘的猫加一顶圣诞帽](https://bsky.app/profile/gluonspring.bsky.social/post/3n4oynnnppk27) · 自述完成 · Bluesky · gluonspring.bsky.social · [`SD-183`](README.zh-CN.md#sd-183)
-- [画一只显示此刻时间的钟](https://www.techradar.com/ai-platforms-assistants/openais-skydive-is-so-much-more-than-voice-control-for-your-mac-and-its-demo-nearly-brought-me-to-tears) · 自述完成 · TechRadar · Lance Ulanoff · [`SD-169`](README.zh-CN.md#sd-169)
-- [▶ 徒手画一根戴牛仔帽的香蕉](https://www.youtube.com/watch?v=HsvhH4tyEyQ&t=168s) · 结果未明 · YouTube · Matt Johnston · [`SD-156`](README.zh-CN.md#sd-156)
-- [▶ 照着头像逐像素临摹](https://www.youtube.com/watch?v=p-o3cCNQhPc) · 结果未明 · YouTube · Lennox Saint · [`SD-149`](README.zh-CN.md#sd-149)
-- [画戴圣诞帽冲浪的小狗](https://www.reddit.com/r/OpenAI/comments/1yl6idp/comment/19u57j86oegar/) · 自述完成 · Reddit · trevorthewebdev · [`SD-110`](README.zh-CN.md#sd-110)
-- [▶ 画肖像并返工表情](https://x.com/pathikghugare/status/2132732674460815730) · 结果未明 · X · pathikghugare · [`SD-019`](README.zh-CN.md#sd-019)
+- [▶ 查看项目时临时改口，先画自画像再用画笔画狗](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=305s) · 自述完成 · YouTube · Theo - t3․gg · [`SD-818`](data/CASES-0751-1000.zh-CN.md#sd-818)
+- [用鼠标换四种颜色，画出屋顶、门把手和太阳](https://m.blog.naver.com/namjoop2/224516903043) · 自述完成 · Naver Blog · 랜슬롯 (namjoop2) · [`SD-757`](data/CASES-0751-1000.zh-CN.md#sd-757)
+- [▶ 猫画到一半喊停，接着改额头、鼻子和面具](https://www.youtube.com/watch?v=xnoo6TJWm2Q&t=118s) · 自述完成 · YouTube · AI超元域 · [`SD-652`](data/CASES-0501-0750.zh-CN.md#sd-652)
+- [▶ 在 Canva 照着照片画头像，挂到游戏广告牌上](https://www.youtube.com/watch?v=eDxivJuAP6k&t=607s) · 自述完成 · YouTube · Nate Herk · [`SD-510`](data/CASES-0501-0750.zh-CN.md#sd-510)
+- [▶ 让它照着画一遍，怎么两张照片一模一样？](https://x.com/maddiedreese/status/2132590953244627331) · 部分完成 · X · maddiedreese · [`SD-454`](data/CASES-0251-0500.zh-CN.md#sd-454)
+- [▶ 在 Kleki 空白画布上只用光标画蒙娜丽莎](https://www.youtube.com/watch?v=-YaX5E6_iJQ&t=255s) · 自述完成 · YouTube · JC BuenaVentura · [`SD-393`](data/CASES-0251-0500.zh-CN.md#sd-393)
+- [▶ 从网页画板切到 Pixelmator Pro，重画一版蒙娜丽莎](https://www.youtube.com/watch?v=ufDPeZyYPAo&t=1492s) · 自述完成 · YouTube · Ishan Sharma · [`SD-383`](data/CASES-0251-0500.zh-CN.md#sd-383)
+- [▶ 把摄像头里的自己当模特，边看边改肖像](https://www.youtube.com/watch?v=RrUdGA1XVZA) · 自述完成 · YouTube · Nikhil Malankar · [`SD-352`](data/CASES-0251-0500.zh-CN.md#sd-352)
+- [▶ 白色还没说完，就改口要红色](https://www.youtube.com/watch?v=Kd6LNibZPwg&t=276s) · 自述完成 · YouTube · Mehmet Eren Dikmen · [`SD-299`](data/CASES-0251-0500.zh-CN.md#sd-299)
+- [只给潜水艇中间的舷窗加笑脸](https://www.xiaohongshu.com/explore/6b20dad500000000130076e0) · 自述完成 · Xiaohongshu · AI拯救打工人（幻觉版） · [`SD-220`](data/CASES-0001-0250.zh-CN.md#sd-220)
+- [▶ 不用 AI 功能手绘小狗](https://www.youtube.com/watch?v=SHD-oLTA5EY&t=10s) · 部分完成 · YouTube · Harrison Painter · [`SD-212`](data/CASES-0001-0250.zh-CN.md#sd-212)
+- [▶ 手绘 Sam Altman，边画边改](https://www.youtube.com/watch?v=0Wa6txiaHvY&t=342s) · 自述完成 · YouTube · 旁白君 AI 实验室 · [`SD-211`](data/CASES-0001-0250.zh-CN.md#sd-211)
+- [▶ 一次说三个绘画要求](https://www.youtube.com/watch?v=v3l6L27cjy8&t=120s) · 部分完成 · YouTube · pointer pointer · [`SD-206`](data/CASES-0001-0250.zh-CN.md#sd-206)
+- [给手绘的猫加一顶圣诞帽](https://bsky.app/profile/gluonspring.bsky.social/post/3n4oynnnppk27) · 自述完成 · Bluesky · gluonspring.bsky.social · [`SD-183`](data/CASES-0001-0250.zh-CN.md#sd-183)
+- [画一只显示此刻时间的钟](https://www.techradar.com/ai-platforms-assistants/openais-skydive-is-so-much-more-than-voice-control-for-your-mac-and-its-demo-nearly-brought-me-to-tears) · 自述完成 · TechRadar · Lance Ulanoff · [`SD-169`](data/CASES-0001-0250.zh-CN.md#sd-169)
+- [▶ 徒手画一根戴牛仔帽的香蕉](https://www.youtube.com/watch?v=HsvhH4tyEyQ&t=168s) · 结果未明 · YouTube · Matt Johnston · [`SD-156`](data/CASES-0001-0250.zh-CN.md#sd-156)
+- [▶ 照着头像逐像素临摹](https://www.youtube.com/watch?v=p-o3cCNQhPc) · 结果未明 · YouTube · Lennox Saint · [`SD-149`](data/CASES-0001-0250.zh-CN.md#sd-149)
+- [画戴圣诞帽冲浪的小狗](https://www.reddit.com/r/OpenAI/comments/1yl6idp/comment/19u57j86oegar/) · 自述完成 · Reddit · trevorthewebdev · [`SD-110`](data/CASES-0001-0250.zh-CN.md#sd-110)
+- [▶ 画肖像并返工表情](https://x.com/pathikghugare/status/2132732674460815730) · 结果未明 · X · pathikghugare · [`SD-019`](data/CASES-0001-0250.zh-CN.md#sd-019)
 
 ### [特效与动画师](https://www.onetonline.org/link/summary/27-1014.00) · `27-1014.00`
 
+<a name="task-6882"></a>
+
 **制作计算机图形或动画** · Task 6882
 
-- [让助手在 Blender 雕人像，约十分钟后叫停](https://x.com/ryantsai_16/status/2132824941582287103) · 部分完成 · X · ryantsai\_16 · [`SD-743`](README.zh-CN.md#sd-743)
-- [从打开 Blender 到建好简易房屋模型用了多久？](https://x.com/licoycn/status/2132678976883863664) · 自述完成 · X · licoycn · [`SD-737`](README.zh-CN.md#sd-737)
-- [▶ 靠口述把球体雕成头骨，再加骨骼纹理](https://www.youtube.com/watch?v=AQF18LX_Nts&t=64s) · 自述完成 · YouTube · Lawl Games · [`SD-680`](README.zh-CN.md#sd-680)
-- [▶ 用两个球体试雕龙头，后来换上预先做好的模型](https://www.youtube.com/watch?v=OjzyWGZms_0&t=73s) · 部分完成 · YouTube · Stefan 3D AI · [`SD-655`](README.zh-CN.md#sd-655)
-- [照着同一张奶蛙图建模，再在备忘录里给自己打分](https://reader.mx/p/17973504009257) · 自述完成 · WeChat via ReaderMX · 早起、四号（差评 X.PIN） · [`SD-551`](README.zh-CN.md#sd-551)
-- [一边在 Blender 网格里移动视角，一边口述要修的地方](https://x.com/emmanuel_2m/status/2132853217385955786) · 自述完成 · X · emmanuel\_2m · [`SD-486`](README.zh-CN.md#sd-486)
-- [▶ 给一张参考图，在 Blender 里做小屋](https://www.youtube.com/watch?v=B0ORCHd6VBM&t=430s) · 自述完成 · YouTube · Vaibhav Sisinty · [`SD-439`](README.zh-CN.md#sd-439)
-- [播放动画时说改这里，助手发现抬手会扯破衣服就停了](https://x.com/tokiwa_app_jp/status/2132772316195201065) · 部分完成 · X · tokiwa\_app\_jp · [`SD-403`](README.zh-CN.md#sd-403)
-- [▶ 给五个已经绑好骨骼的动物配上参考动作](https://www.youtube.com/watch?v=-YaX5E6_iJQ&t=36s) · 自述完成 · YouTube · JC BuenaVentura · [`SD-392`](README.zh-CN.md#sd-392)
-- [▶ 把个人简介排进 Blender 片头场景](https://www.youtube.com/watch?v=o4WhkoatqiM&t=885s) · 部分完成 · YouTube · Izzat Azizi · [`SD-353`](README.zh-CN.md#sd-353)
-- [▶ 隔着远程桌面搭 Unreal 场景，再把角色跑起来](https://www.youtube.com/watch?v=eKB8LNV_Qdk&t=138s) · 自述完成 · YouTube · CuriAWEsity - The Awe in Curiosity · [`SD-342`](README.zh-CN.md#sd-342)
-- [▶ 从灰色体块搭出一座小城](https://x.com/Ricburton/status/2132614854410428482) · 自述完成 · X · Ricburton · [`SD-262`](README.zh-CN.md#sd-262)
-- [▶ 照着照片给自家猫建模](https://www.bilibili.com/video/BV1GdUczeEYm) · 部分完成 · Bilibili · 酒念你么 · [`SD-195`](README.zh-CN.md#sd-195)
-- [▶ 从建模到给企鹅上材质](https://www.youtube.com/watch?v=HsvhH4tyEyQ&t=964s) · 自述完成 · YouTube · Matt Johnston · [`SD-155`](README.zh-CN.md#sd-155)
-- [▶ 给虚构咖啡店建一个陶杯模型](https://www.youtube.com/watch?v=91J8-553lLk&t=446s) · 自述完成 · YouTube · Beau Johnson · [`SD-084`](README.zh-CN.md#sd-084)
-- [▶ 为机械蝎模型绑定骨骼](https://x.com/emmanuel_2m/status/2132738801915105691) · 自述完成 · X · emmanuel\_2m · [`SD-017`](README.zh-CN.md#sd-017)
-- 相近 · [网页和三维作品越改越偏](https://x.com/korodesign/status/2132681149717815441) · 部分完成 · X · korodesign · [`SD-772`](README.zh-CN.md#sd-772)
-- 相近 · [口头要求 Codex 重画拖拽引导图](https://x.com/Mileson07/status/2132704898563371235) · 部分完成 · X · Mileson07 · [`SD-599`](README.zh-CN.md#sd-599)
-- 相近 · [演示机没装 Blender，临时改用 Numbers 画猫耳头像](https://x.com/takakka_mk3/status/2132823733408784389) · 自述完成 · X · takakka\_mk3 · [`SD-404`](README.zh-CN.md#sd-404)
+- [让助手在 Blender 雕人像，约十分钟后叫停](https://x.com/ryantsai_16/status/2132824941582287103) · 部分完成 · X · ryantsai\_16 · [`SD-743`](data/CASES-0501-0750.zh-CN.md#sd-743)
+- [从打开 Blender 到建好简易房屋模型用了多久？](https://x.com/licoycn/status/2132678976883863664) · 自述完成 · X · licoycn · [`SD-737`](data/CASES-0501-0750.zh-CN.md#sd-737)
+- [▶ 靠口述把球体雕成头骨，再加骨骼纹理](https://www.youtube.com/watch?v=AQF18LX_Nts&t=64s) · 自述完成 · YouTube · Lawl Games · [`SD-680`](data/CASES-0501-0750.zh-CN.md#sd-680)
+- [▶ 用两个球体试雕龙头，后来换上预先做好的模型](https://www.youtube.com/watch?v=OjzyWGZms_0&t=73s) · 部分完成 · YouTube · Stefan 3D AI · [`SD-655`](data/CASES-0501-0750.zh-CN.md#sd-655)
+- [照着同一张奶蛙图建模，再在备忘录里给自己打分](https://reader.mx/p/17973504009257) · 自述完成 · WeChat via ReaderMX · 早起、四号（差评 X.PIN） · [`SD-551`](data/CASES-0501-0750.zh-CN.md#sd-551)
+- [一边在 Blender 网格里移动视角，一边口述要修的地方](https://x.com/emmanuel_2m/status/2132853217385955786) · 自述完成 · X · emmanuel\_2m · [`SD-486`](data/CASES-0251-0500.zh-CN.md#sd-486)
+- [▶ 给一张参考图，在 Blender 里做小屋](https://www.youtube.com/watch?v=B0ORCHd6VBM&t=430s) · 自述完成 · YouTube · Vaibhav Sisinty · [`SD-439`](data/CASES-0251-0500.zh-CN.md#sd-439)
+- [播放动画时说改这里，助手发现抬手会扯破衣服就停了](https://x.com/tokiwa_app_jp/status/2132772316195201065) · 部分完成 · X · tokiwa\_app\_jp · [`SD-403`](data/CASES-0251-0500.zh-CN.md#sd-403)
+- [▶ 给五个已经绑好骨骼的动物配上参考动作](https://www.youtube.com/watch?v=-YaX5E6_iJQ&t=36s) · 自述完成 · YouTube · JC BuenaVentura · [`SD-392`](data/CASES-0251-0500.zh-CN.md#sd-392)
+- [▶ 把个人简介排进 Blender 片头场景](https://www.youtube.com/watch?v=o4WhkoatqiM&t=885s) · 部分完成 · YouTube · Izzat Azizi · [`SD-353`](data/CASES-0251-0500.zh-CN.md#sd-353)
+- [▶ 隔着远程桌面搭 Unreal 场景，再把角色跑起来](https://www.youtube.com/watch?v=eKB8LNV_Qdk&t=138s) · 自述完成 · YouTube · CuriAWEsity - The Awe in Curiosity · [`SD-342`](data/CASES-0251-0500.zh-CN.md#sd-342)
+- [▶ 从灰色体块搭出一座小城](https://x.com/Ricburton/status/2132614854410428482) · 自述完成 · X · Ricburton · [`SD-262`](data/CASES-0251-0500.zh-CN.md#sd-262)
+- [▶ 照着照片给自家猫建模](https://www.bilibili.com/video/BV1GdUczeEYm) · 部分完成 · Bilibili · 酒念你么 · [`SD-195`](data/CASES-0001-0250.zh-CN.md#sd-195)
+- [▶ 从建模到给企鹅上材质](https://www.youtube.com/watch?v=HsvhH4tyEyQ&t=964s) · 自述完成 · YouTube · Matt Johnston · [`SD-155`](data/CASES-0001-0250.zh-CN.md#sd-155)
+- [▶ 给虚构咖啡店建一个陶杯模型](https://www.youtube.com/watch?v=91J8-553lLk&t=446s) · 自述完成 · YouTube · Beau Johnson · [`SD-084`](data/CASES-0001-0250.zh-CN.md#sd-084)
+- [▶ 为机械蝎模型绑定骨骼](https://x.com/emmanuel_2m/status/2132738801915105691) · 自述完成 · X · emmanuel\_2m · [`SD-017`](data/CASES-0001-0250.zh-CN.md#sd-017)
+- 相近 · [网页和三维作品越改越偏](https://x.com/korodesign/status/2132681149717815441) · 部分完成 · X · korodesign · [`SD-772`](data/CASES-0751-1000.zh-CN.md#sd-772)
+- 相近 · [口头要求 Codex 重画拖拽引导图](https://x.com/Mileson07/status/2132704898563371235) · 部分完成 · X · Mileson07 · [`SD-599`](data/CASES-0501-0750.zh-CN.md#sd-599)
+- 相近 · [演示机没装 Blender，临时改用 Numbers 画猫耳头像](https://x.com/takakka_mk3/status/2132823733408784389) · 自述完成 · X · takakka\_mk3 · [`SD-404`](data/CASES-0251-0500.zh-CN.md#sd-404)
+
+<a name="task-6883"></a>
 
 **制作二维或三维角色动画** · Task 6883
 
-- [▶ 把一张手绘草图交给 Higgsfield 做成视频](https://www.youtube.com/watch?v=RVffp6RyYsY&t=504s) · 自述完成 · YouTube · Brock Mesarich · [`SD-792`](README.zh-CN.md#sd-792)
-- [▶ 把一段舞蹈变成卡通骑士表演](https://www.youtube.com/watch?v=RVffp6RyYsY&t=291s) · 自述完成 · YouTube · Brock Mesarich · [`SD-791`](README.zh-CN.md#sd-791)
-- [▶ 让 Blender 里的角色走起来](https://www.youtube.com/watch?v=OjzyWGZms_0&t=698s) · 自述完成 · YouTube · Stefan 3D AI · [`SD-678`](README.zh-CN.md#sd-678)
+- [▶ 把一张手绘草图交给 Higgsfield 做成视频](https://www.youtube.com/watch?v=RVffp6RyYsY&t=504s) · 自述完成 · YouTube · Brock Mesarich · [`SD-792`](data/CASES-0751-1000.zh-CN.md#sd-792)
+- [▶ 把一段舞蹈变成卡通骑士表演](https://www.youtube.com/watch?v=RVffp6RyYsY&t=291s) · 自述完成 · YouTube · Brock Mesarich · [`SD-791`](data/CASES-0751-1000.zh-CN.md#sd-791)
+- [▶ 让 Blender 里的角色走起来](https://www.youtube.com/watch?v=OjzyWGZms_0&t=698s) · 自述完成 · YouTube · Stefan 3D AI · [`SD-678`](data/CASES-0501-0750.zh-CN.md#sd-678)
+
+<a name="task-6884"></a>
 
 **为角色绘制贴图或调整光影** · Task 6884
 
-- [▶ 给三维角色的胸甲上色，再调到合身](https://www.youtube.com/watch?v=OjzyWGZms_0&t=323s) · 部分完成 · YouTube · Stefan 3D AI · [`SD-677`](README.zh-CN.md#sd-677)
+- [▶ 给三维角色的胸甲上色，再调到合身](https://www.youtube.com/watch?v=OjzyWGZms_0&t=323s) · 部分完成 · YouTube · Stefan 3D AI · [`SD-677`](data/CASES-0501-0750.zh-CN.md#sd-677)
 
 ### [平面设计师](https://www.onetonline.org/link/summary/27-1024.00) · `27-1024.00`
 
+<a name="task-300"></a>
+
 **选定版式与字体** · Task 300
 
-- [▶ 在剪映里反复口述修改封面字号](https://www.youtube.com/watch?v=YLgachxBf2Q&t=129s) · 部分完成 · YouTube · 晓辉博士 · [`SD-613`](README.zh-CN.md#sd-613)
-- [▶ 用语音改 Canva 对比页的颜色和字体](https://www.youtube.com/watch?v=y3-hv8zXMJg&t=155s) · 自述完成 · YouTube · 不動産会社のためのAI活用TV · [`SD-484`](README.zh-CN.md#sd-484)
+- [▶ 在剪映里反复口述修改封面字号](https://www.youtube.com/watch?v=YLgachxBf2Q&t=129s) · 部分完成 · YouTube · 晓辉博士 · [`SD-613`](data/CASES-0501-0750.zh-CN.md#sd-613)
+- [▶ 用语音改 Canva 对比页的颜色和字体](https://www.youtube.com/watch?v=y3-hv8zXMJg&t=155s) · 自述完成 · YouTube · 不動産会社のためのAI活用TV · [`SD-484`](data/CASES-0251-0500.zh-CN.md#sd-484)
+
+<a name="task-301"></a>
 
 **用软件生成或绘制新图** · Task 301
 
-- [厨房漫画效果不对，叫停后改用 Firefly](https://www.techradar.com/ai-platforms-assistants/chatgpt/i-gave-chatgpt-skydive-control-of-my-mac-and-used-photoshop-without-touching-my-keyboard-it-was-as-wild-as-it-sounds) · 部分完成 · TechRadar · Lance Ulanoff · [`SD-703`](README.zh-CN.md#sd-703)
-- [▶ 三张猫图分别裁成脸部居中的方形头像](https://www.youtube.com/watch?v=Hw-r6TkfZ0g&t=981s) · [原文](https://ktlog.net/posts/chatgpt-skydive-guide) · 自述完成 · Blog · KEITO（三浦圭人） · [`SD-577`](README.zh-CN.md#sd-577)
-- 相近 · [让新版和经典版 ChatGPT 做缩略图](https://note.com/kinu885/n/n6d2d2c62f433) · 部分完成 · note · Kinu｜AIイラストとAI副業 · [`SD-573`](README.zh-CN.md#sd-573)
+- [厨房漫画效果不对，叫停后改用 Firefly](https://www.techradar.com/ai-platforms-assistants/chatgpt/i-gave-chatgpt-skydive-control-of-my-mac-and-used-photoshop-without-touching-my-keyboard-it-was-as-wild-as-it-sounds) · 部分完成 · TechRadar · Lance Ulanoff · [`SD-703`](data/CASES-0501-0750.zh-CN.md#sd-703)
+- [▶ 三张猫图分别裁成脸部居中的方形头像](https://www.youtube.com/watch?v=Hw-r6TkfZ0g&t=981s) · [原文](https://ktlog.net/posts/chatgpt-skydive-guide) · 自述完成 · Blog · KEITO（三浦圭人） · [`SD-577`](data/CASES-0501-0750.zh-CN.md#sd-577)
+- 相近 · [让新版和经典版 ChatGPT 做缩略图](https://note.com/kinu885/n/n6d2d2c62f433) · 部分完成 · note · Kinu｜AIイラストとAI副業 · [`SD-573`](data/CASES-0501-0750.zh-CN.md#sd-573)
+
+<a name="task-303"></a>
 
 **绘制图表或插图** · Task 303
 
-- [▶ 在 Excalidraw 画工作原理图，按原速看操作](https://www.youtube.com/watch?v=w_qSAdzX8Xw&t=292s) · 结果未明 · YouTube · NiceKate AI · [`SD-740`](README.zh-CN.md#sd-740)
-- [换到 Freeform，重画刚才那艘船的带标注示意图](https://www.pcworld.com/article/3314025/i-asked-skydive-to-build-the-millenium-falcon-in-minecraft-it-was-done-in-minutes.html) · 自述完成 · PCWorld · Ben Patterson · [`SD-698`](README.zh-CN.md#sd-698)
-- [▶ 先在屏幕上画对比，再听口述画智能体结构图](https://www.youtube.com/watch?v=NA3fpe_JQAU&t=408s) · 自述完成 · YouTube · Maksim Lukashevich · [`SD-675`](README.zh-CN.md#sd-675)
-- [话还没说完，助手已经在找白板做自我介绍](https://reader.mx/p/17973504009257) · 自述完成 · WeChat via ReaderMX · 早起、四号（差评 X.PIN） · [`SD-662`](README.zh-CN.md#sd-662)
-- [▶ 把每天从收片到发布的工作画成流程图](https://www.bilibili.com/video/BV1DhUNzTEEy) · 自述完成 · Bilibili · AI刀客寒哥 · [`SD-642`](README.zh-CN.md#sd-642)
-- [▶ 查大阪天气，直接画在屏幕上](https://www.youtube.com/watch?v=uEAsMPyqwBk&t=891s) · 自述完成 · YouTube · 社長のAI実践チャンネル -眼から鱗 長島- · [`SD-602`](README.zh-CN.md#sd-602)
-- [把 X 探索页的热门话题按帖量排成图](https://x.com/Mileson07/status/2132704898563371235) · 自述完成 · X · Mileson07 · [`SD-598`](README.zh-CN.md#sd-598)
-- [把东京当天的天气画在桌面上](https://x.com/Mileson07/status/2132704898563371235) · 自述完成 · X · Mileson07 · [`SD-597`](README.zh-CN.md#sd-597)
-- [▶ 边讲 Skydive 的原理，边让它在白板上画](https://www.youtube.com/watch?v=MBM7soMfkBs&t=805s) · 部分完成 · YouTube · AI with Amit · [`SD-519`](README.zh-CN.md#sd-519)
-- [▶ 把五天徒步行程画在海拔曲线上，再放进回信](https://x.com/OpenAI/status/2132557293476823050) · 自述完成 · X · OpenAI · [`SD-433`](README.zh-CN.md#sd-433)
-- [▶ 先指给你看星云在哪，再画一张形成过程图](https://x.com/OnlyTerp/status/2132650535106789568) · 自述完成 · X · OnlyTerp · [`SD-330`](README.zh-CN.md#sd-330)
-- [把幻灯片上的柱状图换成折线图](https://shift-ai.co.jp/blog/77918/) · 自述完成 · Blog · Chie Suzuki · SHIFT AI TIMES · [`SD-295`](README.zh-CN.md#sd-295)
-- [一边介绍产品，一边把讲解变成图](https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/) · 自述完成 · TechCrunch · Tim Fernholz · [`SD-170`](README.zh-CN.md#sd-170)
-- [▶ 口述时一边记文字，一边画图](https://x.com/oguzsai/status/2132606925095252092) · 自述完成 · X · oguzsai · [`SD-135`](README.zh-CN.md#sd-135)
-- [▶ 写 SVG 图解并放进幻灯片](https://www.youtube.com/watch?v=TJ3qG4S9fY0&t=289s) · 自述完成 · YouTube · AI共創イノベーション · [`SD-093`](README.zh-CN.md#sd-093)
-- [▶ 调整手绘说明图并补充图源](https://www.youtube.com/watch?v=yBtDKj2aCD0&t=87s) · [原文](https://note.com/masa_wunder/n/n178768645602) · 部分完成 · note · まさお · [`SD-015`](README.zh-CN.md#sd-015)
+- [▶ 在 Excalidraw 画工作原理图，按原速看操作](https://www.youtube.com/watch?v=w_qSAdzX8Xw&t=292s) · 结果未明 · YouTube · NiceKate AI · [`SD-740`](data/CASES-0501-0750.zh-CN.md#sd-740)
+- [换到 Freeform，重画刚才那艘船的带标注示意图](https://www.pcworld.com/article/3314025/i-asked-skydive-to-build-the-millenium-falcon-in-minecraft-it-was-done-in-minutes.html) · 自述完成 · PCWorld · Ben Patterson · [`SD-698`](data/CASES-0501-0750.zh-CN.md#sd-698)
+- [▶ 先在屏幕上画对比，再听口述画智能体结构图](https://www.youtube.com/watch?v=NA3fpe_JQAU&t=408s) · 自述完成 · YouTube · Maksim Lukashevich · [`SD-675`](data/CASES-0501-0750.zh-CN.md#sd-675)
+- [话还没说完，助手已经在找白板做自我介绍](https://reader.mx/p/17973504009257) · 自述完成 · WeChat via ReaderMX · 早起、四号（差评 X.PIN） · [`SD-662`](data/CASES-0501-0750.zh-CN.md#sd-662)
+- [▶ 把每天从收片到发布的工作画成流程图](https://www.bilibili.com/video/BV1DhUNzTEEy) · 自述完成 · Bilibili · AI刀客寒哥 · [`SD-642`](data/CASES-0501-0750.zh-CN.md#sd-642)
+- [▶ 查大阪天气，直接画在屏幕上](https://www.youtube.com/watch?v=uEAsMPyqwBk&t=891s) · 自述完成 · YouTube · 社長のAI実践チャンネル -眼から鱗 長島- · [`SD-602`](data/CASES-0501-0750.zh-CN.md#sd-602)
+- [把 X 探索页的热门话题按帖量排成图](https://x.com/Mileson07/status/2132704898563371235) · 自述完成 · X · Mileson07 · [`SD-598`](data/CASES-0501-0750.zh-CN.md#sd-598)
+- [把东京当天的天气画在桌面上](https://x.com/Mileson07/status/2132704898563371235) · 自述完成 · X · Mileson07 · [`SD-597`](data/CASES-0501-0750.zh-CN.md#sd-597)
+- [▶ 边讲 Skydive 的原理，边让它在白板上画](https://www.youtube.com/watch?v=MBM7soMfkBs&t=805s) · 部分完成 · YouTube · AI with Amit · [`SD-519`](data/CASES-0501-0750.zh-CN.md#sd-519)
+- [▶ 把五天徒步行程画在海拔曲线上，再放进回信](https://x.com/OpenAI/status/2132557293476823050) · 自述完成 · X · OpenAI · [`SD-433`](data/CASES-0251-0500.zh-CN.md#sd-433)
+- [▶ 先指给你看星云在哪，再画一张形成过程图](https://x.com/OnlyTerp/status/2132650535106789568) · 自述完成 · X · OnlyTerp · [`SD-330`](data/CASES-0251-0500.zh-CN.md#sd-330)
+- [把幻灯片上的柱状图换成折线图](https://shift-ai.co.jp/blog/77918/) · 自述完成 · Blog · Chie Suzuki · SHIFT AI TIMES · [`SD-295`](data/CASES-0251-0500.zh-CN.md#sd-295)
+- [一边介绍产品，一边把讲解变成图](https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/) · 自述完成 · TechCrunch · Tim Fernholz · [`SD-170`](data/CASES-0001-0250.zh-CN.md#sd-170)
+- [▶ 口述时一边记文字，一边画图](https://x.com/oguzsai/status/2132606925095252092) · 自述完成 · X · oguzsai · [`SD-135`](data/CASES-0001-0250.zh-CN.md#sd-135)
+- [▶ 写 SVG 图解并放进幻灯片](https://www.youtube.com/watch?v=TJ3qG4S9fY0&t=289s) · 自述完成 · YouTube · AI共創イノベーション · [`SD-093`](data/CASES-0001-0250.zh-CN.md#sd-093)
+- [▶ 调整手绘说明图并补充图源](https://www.youtube.com/watch?v=yBtDKj2aCD0&t=87s) · [原文](https://note.com/masa_wunder/n/n178768645602) · 部分完成 · note · まさお · [`SD-015`](data/CASES-0001-0250.zh-CN.md#sd-015)
+
+<a name="task-304"></a>
 
 **审查定稿版式并提出修改建议** · Task 304
 
-- [对着本地预览改文案，边看插图排版边指着段落改](https://liorenyuhang.github.io/skydive-mac-research-workflow/) · 部分完成 · Blog · 刘宇杭 · [`SD-717`](README.zh-CN.md#sd-717)
-- [▶ 只放大 AI 两个字母，A 出界以后谁提了修改？](https://x.com/shinoko0000/status/2132775461696811310) · 自述完成 · X · shinoko0000 · [`SD-365`](README.zh-CN.md#sd-365)
-- [▶ 封面够醒目，能看出产品做什么吗？](https://x.com/arsh_goyal/status/2132847106742460514) · 自述完成 · X · arsh\_goyal · [`SD-319`](README.zh-CN.md#sd-319)
-- 相近 · [▶ 让狗缩小 30%，对照改前改后检查是否达标](https://www.youtube.com/watch?v=BKqxazDdDeo&t=760s) · 部分完成 · YouTube · 감자나라ai · [`SD-310`](README.zh-CN.md#sd-310)
+- [对着本地预览改文案，边看插图排版边指着段落改](https://liorenyuhang.github.io/skydive-mac-research-workflow/) · 部分完成 · Blog · 刘宇杭 · [`SD-717`](data/CASES-0501-0750.zh-CN.md#sd-717)
+- [▶ 只放大 AI 两个字母，A 出界以后谁提了修改？](https://x.com/shinoko0000/status/2132775461696811310) · 自述完成 · X · shinoko0000 · [`SD-365`](data/CASES-0251-0500.zh-CN.md#sd-365)
+- [▶ 封面够醒目，能看出产品做什么吗？](https://x.com/arsh_goyal/status/2132847106742460514) · 自述完成 · X · arsh\_goyal · [`SD-319`](data/CASES-0251-0500.zh-CN.md#sd-319)
+- 相近 · [▶ 让狗缩小 30%，对照改前改后检查是否达标](https://www.youtube.com/watch?v=BKqxazDdDeo&t=760s) · 部分完成 · YouTube · 감자나라ai · [`SD-310`](data/CASES-0251-0500.zh-CN.md#sd-310)
+
+<a name="task-306"></a>
 
 **设计图形和版式** · Task 306
 
-- [▶ 在 Excalidraw 里画出 ChatGPT 的界面草图](https://x.com/TheMoustafa_/status/2132682993068016069) · 自述完成 · X · TheMoustafa\_ · [`SD-797`](README.zh-CN.md#sd-797)
-- [把旧汽车插画排成错位印花，改底色时保留车身](https://www.clien.net/service/board/park/19308953) · 自述完成 · Clien · Lenzing · [`SD-711`](README.zh-CN.md#sd-711)
-- [只说想做名片，助手自己选了 Pages 并保存文件](https://es.wired.com/articulos/probamos-skydive-asi-puedes-usar-la-herramienta-de-chatgpt-que-te-permite-trabajar-en-tu-computadora-con-tu-voz) · 自述完成 · WIRED en Español · Jorge Garay · [`SD-686`](README.zh-CN.md#sd-686)
-- [▶ 用 Canva 重做这期视频封面](https://www.youtube.com/watch?v=aJzVxkvcfiM&t=510s) · 自述完成 · YouTube · 2noobs · [`SD-672`](README.zh-CN.md#sd-672)
-- [▶ 玩《三国杀》，再让助手做封面、上传视频](https://www.bilibili.com/video/BV1B5UTzdELZ) · 自述完成 · Bilibili · 城猫 · [`SD-660`](README.zh-CN.md#sd-660)
-- [▶ 设计好频道头图，准备替换时被作者叫停](https://www.youtube.com/watch?v=iwrjSkTQ2-w&t=463s) · 部分完成 · YouTube · Muratcan Safyürek · [`SD-617`](README.zh-CN.md#sd-617)
-- [▶ 封面想要活泼一点，又别太刺眼](https://www.youtube.com/watch?v=TJ3qG4S9fY0&t=167s) · [原文](https://note.com/mbbs/n/n311d100b9775) · 自述完成 · note · 佐藤源彦@MBBS · [`SD-591`](README.zh-CN.md#sd-591)
-- [▶ 把聊天里的常用回复做成一套表情贴纸](https://x.com/take_pla/status/2132846611525247461) · 自述完成 · X · take\_pla · [`SD-444`](README.zh-CN.md#sd-444)
-- [▶ 在 Canva 里改缩略图文字的字号和颜色](https://www.youtube.com/watch?v=h9cjkIrU-CA&t=228s) · 自述完成 · YouTube · JM · [`SD-436`](README.zh-CN.md#sd-436)
-- [在日本印刷网站设计贺年卡，放进购物车就停了](https://x.com/TaKaMaSa_33/status/2132836774871523416) · 部分完成 · X · TaKaMaSa\_33 · [`SD-432`](README.zh-CN.md#sd-432)
-- [▶ 嫌第一版不像，重新指定封面的参考图和字体](https://www.youtube.com/watch?v=ufDPeZyYPAo&t=713s) · 部分完成 · YouTube · Ishan Sharma · [`SD-385`](README.zh-CN.md#sd-385)
-- [把大阪章鱼烧照片改成派对海报再发帖](https://x.com/f_uto/status/2132812757305319614) · 自述完成 · X · f\_uto · [`SD-370`](README.zh-CN.md#sd-370)
-- [▶ 在 Canva 里改标题、找标志、合成封面](https://www.youtube.com/watch?v=4nPTr3YXRB8&t=217s) · 自述完成 · YouTube · ZELDOgiq · [`SD-351`](README.zh-CN.md#sd-351)
-- [▶ 暂停自己的视频，挑一帧做电影海报](https://x.com/arsh_goyal/status/2132730073371546066) · 自述完成 · X · arsh\_goyal · [`SD-317`](README.zh-CN.md#sd-317)
-- [▶ 边说边换应用商店预览图和配文](https://x.com/helloitsaustin/status/2132560434498834496) · 自述完成 · X · helloitsaustin · [`SD-259`](README.zh-CN.md#sd-259)
-- [▶ 做海报时换成卡纳达语指挥](https://www.youtube.com/watch?v=nZ7w6HxRoNU&t=321s) · 自述完成 · YouTube · Varun Mayya · [`SD-253`](README.zh-CN.md#sd-253)
-- [▶ 海报做到一半，改成夜场加弯月](https://www.youtube.com/watch?v=m5YPCq76aUQ&t=139s) · 自述完成 · YouTube · AGIラボ · [`SD-240`](README.zh-CN.md#sd-240)
-- [▶ 从本期素材挑一帧做封面](https://www.youtube.com/watch?v=Hw-r6TkfZ0g&t=1725s) · 自述完成 · YouTube · KEITO【AI&WEB ch】 · [`SD-236`](README.zh-CN.md#sd-236)
-- [两张同名封面只改右边一张](https://www.xiaohongshu.com/explore/6b20dad500000000130076e0) · 自述完成 · Xiaohongshu · AI拯救打工人（幻觉版） · [`SD-221`](README.zh-CN.md#sd-221)
-- [▶ 用书法字和旧照片做明信片](https://www.youtube.com/watch?v=qQ_fy13uMpI&t=1256s) · 自述完成 · YouTube · じゅりん│AIビジネス活用塾 · [`SD-205`](README.zh-CN.md#sd-205)
-- [▶ 让助手操作 Claude Code 做直播封面](https://www.youtube.com/watch?v=NrH3L3r-aTo&t=12565s) · 结果未明 · YouTube · Ray Fernando · [`SD-161`](README.zh-CN.md#sd-161)
-- [▶ 设计做到一半，改口要求先看草图](https://www.youtube.com/watch?v=1vI-rvDVx7o&t=2996s) · 部分完成 · YouTube · DLO Brands · [`SD-147`](README.zh-CN.md#sd-147)
-- [▶ 边做新闻简报边换风格](https://www.youtube.com/watch?v=w_qSAdzX8Xw&t=84s) · [原文](https://x.com/nicekate8888/status/2132674477700071797) · 自述完成 · X · nicekate8888 · [`SD-012`](README.zh-CN.md#sd-012)
-- 相近 · [▶ 等封面时切到 Skool，口述一条社区回复](https://www.youtube.com/watch?v=9FVsNFxLh-E&t=196s) · 部分完成 · YouTube · Taha El Harti · Making AI Useful · [`SD-628`](README.zh-CN.md#sd-628)
+- [▶ 在 Excalidraw 里画出 ChatGPT 的界面草图](https://x.com/TheMoustafa_/status/2132682993068016069) · 自述完成 · X · TheMoustafa\_ · [`SD-797`](data/CASES-0751-1000.zh-CN.md#sd-797)
+- [把旧汽车插画排成错位印花，改底色时保留车身](https://www.clien.net/service/board/park/19308953) · 自述完成 · Clien · Lenzing · [`SD-711`](data/CASES-0501-0750.zh-CN.md#sd-711)
+- [只说想做名片，助手自己选了 Pages 并保存文件](https://es.wired.com/articulos/probamos-skydive-asi-puedes-usar-la-herramienta-de-chatgpt-que-te-permite-trabajar-en-tu-computadora-con-tu-voz) · 自述完成 · WIRED en Español · Jorge Garay · [`SD-686`](data/CASES-0501-0750.zh-CN.md#sd-686)
+- [▶ 用 Canva 重做这期视频封面](https://www.youtube.com/watch?v=aJzVxkvcfiM&t=510s) · 自述完成 · YouTube · 2noobs · [`SD-672`](data/CASES-0501-0750.zh-CN.md#sd-672)
+- [▶ 玩《三国杀》，再让助手做封面、上传视频](https://www.bilibili.com/video/BV1B5UTzdELZ) · 自述完成 · Bilibili · 城猫 · [`SD-660`](data/CASES-0501-0750.zh-CN.md#sd-660)
+- [▶ 设计好频道头图，准备替换时被作者叫停](https://www.youtube.com/watch?v=iwrjSkTQ2-w&t=463s) · 部分完成 · YouTube · Muratcan Safyürek · [`SD-617`](data/CASES-0501-0750.zh-CN.md#sd-617)
+- [▶ 封面想要活泼一点，又别太刺眼](https://www.youtube.com/watch?v=TJ3qG4S9fY0&t=167s) · [原文](https://note.com/mbbs/n/n311d100b9775) · 自述完成 · note · 佐藤源彦@MBBS · [`SD-591`](data/CASES-0501-0750.zh-CN.md#sd-591)
+- [▶ 把聊天里的常用回复做成一套表情贴纸](https://x.com/take_pla/status/2132846611525247461) · 自述完成 · X · take\_pla · [`SD-444`](data/CASES-0251-0500.zh-CN.md#sd-444)
+- [▶ 在 Canva 里改缩略图文字的字号和颜色](https://www.youtube.com/watch?v=h9cjkIrU-CA&t=228s) · 自述完成 · YouTube · JM · [`SD-436`](data/CASES-0251-0500.zh-CN.md#sd-436)
+- [在日本印刷网站设计贺年卡，放进购物车就停了](https://x.com/TaKaMaSa_33/status/2132836774871523416) · 部分完成 · X · TaKaMaSa\_33 · [`SD-432`](data/CASES-0251-0500.zh-CN.md#sd-432)
+- [▶ 嫌第一版不像，重新指定封面的参考图和字体](https://www.youtube.com/watch?v=ufDPeZyYPAo&t=713s) · 部分完成 · YouTube · Ishan Sharma · [`SD-385`](data/CASES-0251-0500.zh-CN.md#sd-385)
+- [把大阪章鱼烧照片改成派对海报再发帖](https://x.com/f_uto/status/2132812757305319614) · 自述完成 · X · f\_uto · [`SD-370`](data/CASES-0251-0500.zh-CN.md#sd-370)
+- [▶ 在 Canva 里改标题、找标志、合成封面](https://www.youtube.com/watch?v=4nPTr3YXRB8&t=217s) · 自述完成 · YouTube · ZELDOgiq · [`SD-351`](data/CASES-0251-0500.zh-CN.md#sd-351)
+- [▶ 暂停自己的视频，挑一帧做电影海报](https://x.com/arsh_goyal/status/2132730073371546066) · 自述完成 · X · arsh\_goyal · [`SD-317`](data/CASES-0251-0500.zh-CN.md#sd-317)
+- [▶ 边说边换应用商店预览图和配文](https://x.com/helloitsaustin/status/2132560434498834496) · 自述完成 · X · helloitsaustin · [`SD-259`](data/CASES-0251-0500.zh-CN.md#sd-259)
+- [▶ 做海报时换成卡纳达语指挥](https://www.youtube.com/watch?v=nZ7w6HxRoNU&t=321s) · 自述完成 · YouTube · Varun Mayya · [`SD-253`](data/CASES-0251-0500.zh-CN.md#sd-253)
+- [▶ 海报做到一半，改成夜场加弯月](https://www.youtube.com/watch?v=m5YPCq76aUQ&t=139s) · 自述完成 · YouTube · AGIラボ · [`SD-240`](data/CASES-0001-0250.zh-CN.md#sd-240)
+- [▶ 从本期素材挑一帧做封面](https://www.youtube.com/watch?v=Hw-r6TkfZ0g&t=1725s) · 自述完成 · YouTube · KEITO【AI&WEB ch】 · [`SD-236`](data/CASES-0001-0250.zh-CN.md#sd-236)
+- [两张同名封面只改右边一张](https://www.xiaohongshu.com/explore/6b20dad500000000130076e0) · 自述完成 · Xiaohongshu · AI拯救打工人（幻觉版） · [`SD-221`](data/CASES-0001-0250.zh-CN.md#sd-221)
+- [▶ 用书法字和旧照片做明信片](https://www.youtube.com/watch?v=qQ_fy13uMpI&t=1256s) · 自述完成 · YouTube · じゅりん│AIビジネス活用塾 · [`SD-205`](data/CASES-0001-0250.zh-CN.md#sd-205)
+- [▶ 让助手操作 Claude Code 做直播封面](https://www.youtube.com/watch?v=NrH3L3r-aTo&t=12565s) · 结果未明 · YouTube · Ray Fernando · [`SD-161`](data/CASES-0001-0250.zh-CN.md#sd-161)
+- [▶ 设计做到一半，改口要求先看草图](https://www.youtube.com/watch?v=1vI-rvDVx7o&t=2996s) · 部分完成 · YouTube · DLO Brands · [`SD-147`](data/CASES-0001-0250.zh-CN.md#sd-147)
+- [▶ 边做新闻简报边换风格](https://www.youtube.com/watch?v=w_qSAdzX8Xw&t=84s) · [原文](https://x.com/nicekate8888/status/2132674477700071797) · 自述完成 · X · nicekate8888 · [`SD-012`](data/CASES-0001-0250.zh-CN.md#sd-012)
+- 相近 · [▶ 等封面时切到 Skool，口述一条社区回复](https://www.youtube.com/watch?v=9FVsNFxLh-E&t=196s) · 部分完成 · YouTube · Taha El Harti · Making AI Useful · [`SD-628`](data/CASES-0501-0750.zh-CN.md#sd-628)
 
 ### [制片人与导演](https://www.onetonline.org/link/summary/27-2012.00) · `27-2012.00`
 
+<a name="task-22522"></a>
+
 **为制作节目调研素材** · Task 22522
 
-- [▶ 准备对照 GitHub 补充视频提纲，11 秒后改口](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=289s) · 结果未明 · YouTube · Theo - t3․gg · [`SD-832`](README.zh-CN.md#sd-832)
-- [录到第 877 期，现场让助手找出第 500 期](https://podcasts.apple.com/us/podcast/openai-skydive-takes-over-your-mac/id1707077660?i=1000807717971) · 自述完成 · Apple Podcasts · Gareth Hood · The Daily AI Show · [`SD-521`](README.zh-CN.md#sd-521)
-- [▶ 用群聊给四个助手分工，做一条一分钟的短片](https://www.youtube.com/watch?v=LG134x00LiI) · 自述完成 · YouTube · AgentMsgr · [`SD-477`](README.zh-CN.md#sd-477)
+- [▶ 准备对照 GitHub 补充视频提纲，11 秒后改口](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=289s) · 结果未明 · YouTube · Theo - t3․gg · [`SD-832`](data/CASES-0751-1000.zh-CN.md#sd-832)
+- [录到第 877 期，现场让助手找出第 500 期](https://podcasts.apple.com/us/podcast/openai-skydive-takes-over-your-mac/id1707077660?i=1000807717971) · 自述完成 · Apple Podcasts · Gareth Hood · The Daily AI Show · [`SD-521`](data/CASES-0501-0750.zh-CN.md#sd-521)
+- [▶ 用群聊给四个助手分工，做一条一分钟的短片](https://www.youtube.com/watch?v=LG134x00LiI) · 自述完成 · YouTube · AgentMsgr · [`SD-477`](data/CASES-0251-0500.zh-CN.md#sd-477)
+
+<a name="task-22523"></a>
 
 **按制作要求审看样片** · Task 22523
 
-- [▶ 看剪辑师交来的样片，回到 Slack 跟进反馈](https://www.youtube.com/watch?v=IHfHkJvXhY8&t=57s) · 部分完成 · YouTube · WhatAboutSaaS · [`SD-778`](README.zh-CN.md#sd-778)
+- [▶ 看剪辑师交来的样片，回到 Slack 跟进反馈](https://www.youtube.com/watch?v=IHfHkJvXhY8&t=57s) · 部分完成 · YouTube · WhatAboutSaaS · [`SD-778`](data/CASES-0751-1000.zh-CN.md#sd-778)
 
 ### [教练与球探](https://www.onetonline.org/link/summary/27-2022.00) · `27-2022.00`
 
+<a name="task-20114"></a>
+
 **复盘比赛录像与队伍表现** · Task 20114
 
-- [▶ 边放美式橄榄球录像，边标注阵型和攻防](https://www.youtube.com/watch?v=8V-f9Eka0rM&t=1301s) · 自述完成 · YouTube · Alex Finn · [`SD-536`](README.zh-CN.md#sd-536)
+- [▶ 边放美式橄榄球录像，边标注阵型和攻防](https://www.youtube.com/watch?v=8V-f9Eka0rM&t=1301s) · 自述完成 · YouTube · Alex Finn · [`SD-536`](data/CASES-0501-0750.zh-CN.md#sd-536)
 
 ### [音乐总监与作曲家](https://www.onetonline.org/link/summary/27-2041.00) · `27-2041.00`
 
+<a name="task-22549"></a>
+
 **选配乐器、节奏与和声** · Task 22549
 
-- [▶ 加完效果器，又回头修旋律音色](https://www.youtube.com/watch?v=QycO3W4Vlto&t=262s) · 部分完成 · YouTube · Busy Works Beats · [`SD-526`](README.zh-CN.md#sd-526)
+- [▶ 加完效果器，又回头修旋律音色](https://www.youtube.com/watch?v=QycO3W4Vlto&t=262s) · 部分完成 · YouTube · Busy Works Beats · [`SD-526`](data/CASES-0501-0750.zh-CN.md#sd-526)
+
+<a name="task-22568"></a>
 
 **创作乐曲** · Task 22568
 
-- [▶ 先口述鼓点，再编一条 808 贝斯线](https://www.youtube.com/watch?v=QycO3W4Vlto&t=848s) · 自述完成 · YouTube · Busy Works Beats · [`SD-527`](README.zh-CN.md#sd-527)
-- [▶ 从底鼓开始编节拍，打开钢琴卷帘加音符](https://x.com/stefan_rem/status/2132625650066641139) · 自述完成 · X · stefan\_rem · [`SD-373`](README.zh-CN.md#sd-373)
-- [在 Ableton 里换一版风格提示，比较两次起稿](https://www.reddit.com/r/OpenAI/comments/1yl6idp/comment/19u5xa4vqlslg/) · 部分完成 · Reddit · brutally\_frank · [`SD-288`](README.zh-CN.md#sd-288)
-- [▶ 口述编曲时，怎么描述凭手感做的动作](https://x.com/jadenarthurgray/status/2132615112842436676) · 部分完成 · X · jadenarthurgray · [`SD-136`](README.zh-CN.md#sd-136)
-- [▶ 从空工程开始做音乐](https://x.com/davenotik/status/2132613836007981367) · 部分完成 · X · davenotik · [`SD-026`](README.zh-CN.md#sd-026)
+- [▶ 先口述鼓点，再编一条 808 贝斯线](https://www.youtube.com/watch?v=QycO3W4Vlto&t=848s) · 自述完成 · YouTube · Busy Works Beats · [`SD-527`](data/CASES-0501-0750.zh-CN.md#sd-527)
+- [▶ 从底鼓开始编节拍，打开钢琴卷帘加音符](https://x.com/stefan_rem/status/2132625650066641139) · 自述完成 · X · stefan\_rem · [`SD-373`](data/CASES-0251-0500.zh-CN.md#sd-373)
+- [在 Ableton 里换一版风格提示，比较两次起稿](https://www.reddit.com/r/OpenAI/comments/1yl6idp/comment/19u5xa4vqlslg/) · 部分完成 · Reddit · brutally\_frank · [`SD-288`](data/CASES-0251-0500.zh-CN.md#sd-288)
+- [▶ 口述编曲时，怎么描述凭手感做的动作](https://x.com/jadenarthurgray/status/2132615112842436676) · 部分完成 · X · jadenarthurgray · [`SD-136`](data/CASES-0001-0250.zh-CN.md#sd-136)
+- [▶ 从空工程开始做音乐](https://x.com/davenotik/status/2132613836007981367) · 部分完成 · X · davenotik · [`SD-026`](data/CASES-0001-0250.zh-CN.md#sd-026)
 
 ### [音乐家与歌手](https://www.onetonline.org/link/summary/27-2042.00) · `27-2042.00`
 
+<a name="task-22581"></a>
+
 **演奏乐器** · Task 22581
 
-- [▶ 在网页钢琴上实时逐音演奏](https://x.com/juberti/status/2132647769919848808) · 自述完成 · X · juberti · [`SD-556`](README.zh-CN.md#sd-556)
-- [▶ 对着五线谱，在 GarageBand 弹一段进行曲](https://x.com/mustafaergisi/status/2132645539233824996) · 部分完成 · X · mustafaergisi · [`SD-324`](README.zh-CN.md#sd-324)
-- [▶ 弹《铃儿响叮当》时临时换吉他风格](https://x.com/daniel_mac8/status/2132631545164755007) · 自述完成 · X · daniel\_mac8 · [`SD-256`](README.zh-CN.md#sd-256)
-- [▶ 弹到一半临时加速](https://x.com/altryne/status/2132623118292443409) · 结果未明 · X · altryne · [`SD-027`](README.zh-CN.md#sd-027)
-- 相近 · 仿真 · [▶ 让十根仿真手指弹《Country Roads》](https://x.com/huxiao93612565/status/2132895861688488004) · 自述完成 · X · huxiao93612565 · [`SD-560`](README.zh-CN.md#sd-560)
+- [▶ 在网页钢琴上实时逐音演奏](https://x.com/juberti/status/2132647769919848808) · 自述完成 · X · juberti · [`SD-556`](data/CASES-0501-0750.zh-CN.md#sd-556)
+- [▶ 对着五线谱，在 GarageBand 弹一段进行曲](https://x.com/mustafaergisi/status/2132645539233824996) · 部分完成 · X · mustafaergisi · [`SD-324`](data/CASES-0251-0500.zh-CN.md#sd-324)
+- [▶ 弹《铃儿响叮当》时临时换吉他风格](https://x.com/daniel_mac8/status/2132631545164755007) · 自述完成 · X · daniel\_mac8 · [`SD-256`](data/CASES-0251-0500.zh-CN.md#sd-256)
+- [▶ 弹到一半临时加速](https://x.com/altryne/status/2132623118292443409) · 结果未明 · X · altryne · [`SD-027`](data/CASES-0001-0250.zh-CN.md#sd-027)
+- 相近 · 仿真 · [▶ 让十根仿真手指弹《Country Roads》](https://x.com/huxiao93612565/status/2132895861688488004) · 自述完成 · X · huxiao93612565 · [`SD-560`](data/CASES-0501-0750.zh-CN.md#sd-560)
 
 ### [现场DJ](https://www.onetonline.org/link/summary/27-2091.00) · `27-2091.00`
 
+<a name="task-22618"></a>
+
 **在 DJ 台混合已有曲目** · Task 22618
 
-- [▶ 和 Skydive 一起打碟](https://x.com/_julianschiavo/status/2132605618137727013) · 自述完成 · X · \_julianschiavo · [`SD-127`](README.zh-CN.md#sd-127)
+- [▶ 和 Skydive 一起打碟](https://x.com/_julianschiavo/status/2132605618137727013) · 自述完成 · X · \_julianschiavo · [`SD-127`](data/CASES-0001-0250.zh-CN.md#sd-127)
 
 ### [广播电视播音员与电台主持人](https://www.onetonline.org/link/summary/27-3011.00) · `27-3011.00`
 
+<a name="task-3942"></a>
+
 **为比赛或活动作现场解说** · Task 3942
 
-- 相近 · [▶ 看着迷你高尔夫比赛，给画面配现场音效](https://x.com/TheMoustafa_/status/2132682993068016069) · 部分完成 · X · TheMoustafa\_ · [`SD-790`](README.zh-CN.md#sd-790)
+- 相近 · [▶ 看着迷你高尔夫比赛，给画面配现场音效](https://x.com/TheMoustafa_/status/2132682993068016069) · 部分完成 · X · TheMoustafa\_ · [`SD-790`](data/CASES-0751-1000.zh-CN.md#sd-790)
+
+<a name="task-20889"></a>
 
 **撰写播出稿件** · Task 20889
 
-- [▶ 还在录节目，现场请助手写结束语](https://www.youtube.com/watch?v=MBM7soMfkBs&t=1502s) · 自述完成 · YouTube · AI with Amit · [`SD-520`](README.zh-CN.md#sd-520)
+- [▶ 还在录节目，现场请助手写结束语](https://www.youtube.com/watch?v=MBM7soMfkBs&t=1502s) · 自述完成 · YouTube · AI with Amit · [`SD-520`](data/CASES-0501-0750.zh-CN.md#sd-520)
 
 ### [新闻记者与分析人员](https://www.onetonline.org/link/summary/27-3023.00) · `27-3023.00`
 
+<a name="task-22642"></a>
+
 **为报道核查资料** · Task 22642
 
-- [▶ 扫完四家媒体头版，再追同一条 G20 新闻](https://x.com/fdaudens/status/2132574771564929112) · 自述完成 · X · fdaudens · [`SD-411`](README.zh-CN.md#sd-411)
-- 相近 · [▶ 从新闻摘要指回原文的具体段落](https://x.com/OnlyTerp/status/2132650535106789568) · 自述完成 · X · OnlyTerp · [`SD-329`](README.zh-CN.md#sd-329)
+- [▶ 扫完四家媒体头版，再追同一条 G20 新闻](https://x.com/fdaudens/status/2132574771564929112) · 自述完成 · X · fdaudens · [`SD-411`](data/CASES-0251-0500.zh-CN.md#sd-411)
+- 相近 · [▶ 从新闻摘要指回原文的具体段落](https://x.com/OnlyTerp/status/2132650535106789568) · 自述完成 · X · OnlyTerp · [`SD-329`](data/CASES-0251-0500.zh-CN.md#sd-329)
+
+<a name="task-22646"></a>
 
 **为报道处理配图** · Task 22646
 
-- 相近 · [在编辑器里替记者填写配图元数据](https://es.wired.com/articulos/probamos-skydive-asi-puedes-usar-la-herramienta-de-chatgpt-que-te-permite-trabajar-en-tu-computadora-con-tu-voz) · 自述完成 · WIRED en Español · Jorge Garay · [`SD-687`](README.zh-CN.md#sd-687)
+- 相近 · [在编辑器里替记者填写配图元数据](https://es.wired.com/articulos/probamos-skydive-asi-puedes-usar-la-herramienta-de-chatgpt-que-te-permite-trabajar-en-tu-computadora-con-tu-voz) · 自述完成 · WIRED en Español · Jorge Garay · [`SD-687`](data/CASES-0501-0750.zh-CN.md#sd-687)
 
 ### [公关专员](https://www.onetonline.org/link/summary/27-3031.00) · `27-3031.00`
 
+<a name="task-23951"></a>
+
 **为机构的社交账号准备更新** · Task 23951
 
-- [同事刚发出合写的报道，就取回链接拟几条推广帖](https://www.axios.com/2026/12/15/openai-skydive-review-future-computing) · 自述完成 · Axios · Ina Fried · [`SD-379`](README.zh-CN.md#sd-379)
-- 相近 · [▶ 直播中发帖早了一步，下一版才补上股票代码](https://finance.yahoo.com/video/openais-skydive-wows-users-watch-the-yf-demo-212301839.html) · 自述完成 · Yahoo Finance · Deirdre Bosa · [`SD-696`](README.zh-CN.md#sd-696)
-- 相近 · [▶ 玩割草游戏时更换正在直播的封面](https://www.youtube.com/watch?v=xPQhHj4Gprw&t=244s) · 自述完成 · YouTube · Max Blade · [`SD-606`](README.zh-CN.md#sd-606)
-- 相近 · [▶ 一段连续录屏里切换多个平台发帖](https://x.com/rileybrown/status/2132604277881176326) · 部分完成 · X · rileybrown · [`SD-534`](README.zh-CN.md#sd-534)
-- 相近 · [▶ 只改第二句，听到发布口令后再发出去](https://x.com/KCG3D/status/2132619506459787302) · 自述完成 · X · KCG3D · [`SD-409`](README.zh-CN.md#sd-409)
-- 相近 · [▶ 刚搭好 AlgoLab，就把它介绍给 X 上的读者](https://x.com/arsh_goyal/status/2132847106742460514) · 自述完成 · X · arsh\_goyal · [`SD-322`](README.zh-CN.md#sd-322)
-- 相近 · [▶ 给视频草稿补上对应带货链接](https://www.youtube.com/watch?v=dRMOgEB-HiA&t=222s) · 自述完成 · YouTube · WhatAboutSaaS · [`SD-207`](README.zh-CN.md#sd-207)
-- 相近 · [▶ 上传视频并配标题、简介与封面](https://x.com/danielvoTech/status/2132723418479067563) · 结果未明 · X · danielvoTech · [`SD-023`](README.zh-CN.md#sd-023)
+- [同事刚发出合写的报道，就取回链接拟几条推广帖](https://www.axios.com/2026/12/15/openai-skydive-review-future-computing) · 自述完成 · Axios · Ina Fried · [`SD-379`](data/CASES-0251-0500.zh-CN.md#sd-379)
+- 相近 · [▶ 直播中发帖早了一步，下一版才补上股票代码](https://finance.yahoo.com/video/openais-skydive-wows-users-watch-the-yf-demo-212301839.html) · 自述完成 · Yahoo Finance · Deirdre Bosa · [`SD-696`](data/CASES-0501-0750.zh-CN.md#sd-696)
+- 相近 · [▶ 玩割草游戏时更换正在直播的封面](https://www.youtube.com/watch?v=xPQhHj4Gprw&t=244s) · 自述完成 · YouTube · Max Blade · [`SD-606`](data/CASES-0501-0750.zh-CN.md#sd-606)
+- 相近 · [▶ 一段连续录屏里切换多个平台发帖](https://x.com/rileybrown/status/2132604277881176326) · 部分完成 · X · rileybrown · [`SD-534`](data/CASES-0501-0750.zh-CN.md#sd-534)
+- 相近 · [▶ 只改第二句，听到发布口令后再发出去](https://x.com/KCG3D/status/2132619506459787302) · 自述完成 · X · KCG3D · [`SD-409`](data/CASES-0251-0500.zh-CN.md#sd-409)
+- 相近 · [▶ 刚搭好 AlgoLab，就把它介绍给 X 上的读者](https://x.com/arsh_goyal/status/2132847106742460514) · 自述完成 · X · arsh\_goyal · [`SD-322`](data/CASES-0251-0500.zh-CN.md#sd-322)
+- 相近 · [▶ 给视频草稿补上对应带货链接](https://www.youtube.com/watch?v=dRMOgEB-HiA&t=222s) · 自述完成 · YouTube · WhatAboutSaaS · [`SD-207`](data/CASES-0001-0250.zh-CN.md#sd-207)
+- 相近 · [▶ 上传视频并配标题、简介与封面](https://x.com/danielvoTech/status/2132723418479067563) · 结果未明 · X · danielvoTech · [`SD-023`](data/CASES-0001-0250.zh-CN.md#sd-023)
 
 ### [编辑](https://www.onetonline.org/link/summary/27-3041.00) · `27-3041.00`
 
+<a name="task-1776"></a>
+
 **润色并校订稿件** · Task 1776
 
-- [对着本地预览改文案，边看插图排版边指着段落改](https://liorenyuhang.github.io/skydive-mac-research-workflow/) · 部分完成 · Blog · 刘宇杭 · [`SD-717`](README.zh-CN.md#sd-717)
-- [▶ 给小红书改半句话，后来又遇到断线](https://www.bilibili.com/video/BV1HDUTzwE9q?t=43) · 部分完成 · Bilibili · 一个话剧爱好者 · [`SD-651`](README.zh-CN.md#sd-651)
-- [自己滚到问题句，边解释边按上下文改稿](https://x.com/cupcakevicyrhd/status/2132805545069576471) · 自述完成 · X · cupcakevicyrhd · [`SD-401`](README.zh-CN.md#sd-401)
-- [嫌葡语初稿不像自己，要求先看写作习惯再重写](https://x.com/binhara/status/2132635979341328570) · 自述完成 · X · binhara · [`SD-372`](README.zh-CN.md#sd-372)
-- [初稿漏掉了第一步，作者口述补回，开头就能核对](https://feelflow.net/blog/2026-12-openai-skydive/) · 自述完成 · Blog · 岡崎 太 · FeelFlow · [`SD-364`](README.zh-CN.md#sd-364)
-- [校对外稿时先对照连载风格，再录入后台发布](https://x.com/mazzo/status/2132640484355096682) · 自述完成 · X · mazzo · [`SD-363`](README.zh-CN.md#sd-363)
+- [对着本地预览改文案，边看插图排版边指着段落改](https://liorenyuhang.github.io/skydive-mac-research-workflow/) · 部分完成 · Blog · 刘宇杭 · [`SD-717`](data/CASES-0501-0750.zh-CN.md#sd-717)
+- [▶ 给小红书改半句话，后来又遇到断线](https://www.bilibili.com/video/BV1HDUTzwE9q?t=43) · 部分完成 · Bilibili · 一个话剧爱好者 · [`SD-651`](data/CASES-0501-0750.zh-CN.md#sd-651)
+- [自己滚到问题句，边解释边按上下文改稿](https://x.com/cupcakevicyrhd/status/2132805545069576471) · 自述完成 · X · cupcakevicyrhd · [`SD-401`](data/CASES-0251-0500.zh-CN.md#sd-401)
+- [嫌葡语初稿不像自己，要求先看写作习惯再重写](https://x.com/binhara/status/2132635979341328570) · 自述完成 · X · binhara · [`SD-372`](data/CASES-0251-0500.zh-CN.md#sd-372)
+- [初稿漏掉了第一步，作者口述补回，开头就能核对](https://feelflow.net/blog/2026-12-openai-skydive/) · 自述完成 · Blog · 岡崎 太 · FeelFlow · [`SD-364`](data/CASES-0251-0500.zh-CN.md#sd-364)
+- [校对外稿时先对照连载风格，再录入后台发布](https://x.com/mazzo/status/2132640484355096682) · 自述完成 · X · mazzo · [`SD-363`](data/CASES-0251-0500.zh-CN.md#sd-363)
 
 ### [技术文档作者](https://www.onetonline.org/link/summary/27-3042.00) · `27-3042.00`
 
+<a name="task-3967"></a>
+
 **记录工作过程和修订** · Task 3967
 
-- [▶ 把课件制作和剪辑过程留成工作笔记](https://www.youtube.com/watch?v=TJ3qG4S9fY0&t=1025s) · 自述完成 · YouTube · AI共創イノベーション · [`SD-487`](README.zh-CN.md#sd-487)
+- [▶ 把课件制作和剪辑过程留成工作笔记](https://www.youtube.com/watch?v=TJ3qG4S9fY0&t=1025s) · 自述完成 · YouTube · AI共創イノベーション · [`SD-487`](data/CASES-0251-0500.zh-CN.md#sd-487)
+
+<a name="task-3971"></a>
 
 **为文字材料挑选插图** · Task 3971
 
-- 相近 · [在 Getty Images 换词找图，最后明确报失败](https://www.techradar.com/ai-platforms-assistants/chatgpt/i-gave-chatgpt-skydive-control-of-my-mac-and-used-photoshop-without-touching-my-keyboard-it-was-as-wild-as-it-sounds) · 遇阻 · TechRadar · Lance Ulanoff · [`SD-692`](README.zh-CN.md#sd-692)
+- 相近 · [在 Getty Images 换词找图，最后明确报失败](https://www.techradar.com/ai-platforms-assistants/chatgpt/i-gave-chatgpt-skydive-control-of-my-mac-and-used-photoshop-without-touching-my-keyboard-it-was-as-wild-as-it-sounds) · 遇阻 · TechRadar · Lance Ulanoff · [`SD-692`](data/CASES-0501-0750.zh-CN.md#sd-692)
+
+<a name="task-20243"></a>
 
 **制作在线帮助文档** · Task 20243
 
-- [做一支 Apple Log 素材处理教程，连解说选声也交给助手](https://x.com/toecheese/status/2132756788164669925) · 自述完成 · X · toecheese · [`SD-405`](README.zh-CN.md#sd-405)
-- [▶ 给正在用的 Blender 界面写一张俄语速查图](https://www.youtube.com/watch?v=Dv8FYXFturk&t=408s) · 自述完成 · YouTube · Нейронный Калейдоскоп · [`SD-281`](README.zh-CN.md#sd-281)
-- [▶ 用多屏做一份 Skydive 使用指南](https://x.com/ario/status/2132622350202122562) · 自述完成 · X · ario · [`SD-263`](README.zh-CN.md#sd-263)
-- 相近 · [▶ 把 Antigravity 教程从 Word 带到 Gemini Notebook](https://x.com/omercoskun_tech/status/2132593884941181094) · 自述完成 · X · omercoskun\_tech · [`SD-462`](README.zh-CN.md#sd-462)
+- [做一支 Apple Log 素材处理教程，连解说选声也交给助手](https://x.com/toecheese/status/2132756788164669925) · 自述完成 · X · toecheese · [`SD-405`](data/CASES-0251-0500.zh-CN.md#sd-405)
+- [▶ 给正在用的 Blender 界面写一张俄语速查图](https://www.youtube.com/watch?v=Dv8FYXFturk&t=408s) · 自述完成 · YouTube · Нейронный Калейдоскоп · [`SD-281`](data/CASES-0251-0500.zh-CN.md#sd-281)
+- [▶ 用多屏做一份 Skydive 使用指南](https://x.com/ario/status/2132622350202122562) · 自述完成 · X · ario · [`SD-263`](data/CASES-0251-0500.zh-CN.md#sd-263)
+- 相近 · [▶ 把 Antigravity 教程从 Word 带到 Gemini Notebook](https://x.com/omercoskun_tech/status/2132593884941181094) · 自述完成 · X · omercoskun\_tech · [`SD-462`](data/CASES-0251-0500.zh-CN.md#sd-462)
 
 ### [作家与撰稿人](https://www.onetonline.org/link/summary/27-3043.00) · `27-3043.00`
 
+<a name="task-22657"></a>
+
 **撰写文章或公告** · Task 22657
 
-- [把口头想法转给 OrcaBot 的团队，拟视频标题和简介](https://note.com/joyous_otter67/n/n701a86f29a9f) · 自述完成 · note · クイナ · [`SD-596`](README.zh-CN.md#sd-596)
-- [▶ 把一则发布公告改成三个平台的发帖素材](https://www.youtube.com/watch?v=MBM7soMfkBs&t=391s) · 部分完成 · YouTube · AI with Amit · [`SD-501`](README.zh-CN.md#sd-501)
-- 相近 · [找新闻、做摘要，发到 Discord 私信](https://x.com/yuzunose/status/2132757076397195678) · 自述完成 · X · yuzunose · [`SD-506`](README.zh-CN.md#sd-506)
+- [把口头想法转给 OrcaBot 的团队，拟视频标题和简介](https://note.com/joyous_otter67/n/n701a86f29a9f) · 自述完成 · note · クイナ · [`SD-596`](data/CASES-0501-0750.zh-CN.md#sd-596)
+- [▶ 把一则发布公告改成三个平台的发帖素材](https://www.youtube.com/watch?v=MBM7soMfkBs&t=391s) · 部分完成 · YouTube · AI with Amit · [`SD-501`](data/CASES-0501-0750.zh-CN.md#sd-501)
+- 相近 · [找新闻、做摘要，发到 Discord 私信](https://x.com/yuzunose/status/2132757076397195678) · 自述完成 · X · yuzunose · [`SD-506`](data/CASES-0501-0750.zh-CN.md#sd-506)
+
+<a name="task-22671"></a>
 
 **撰写文章** · Task 22671
 
-- [口述文章需求，通过 Discord 交给另一台 Mac](https://note.com/samurai_worker/n/n3826b1752ac3) · 自述完成 · note · 森本 洋平 · [`SD-488`](README.zh-CN.md#sd-488)
-- [从播客选题本一路写进编辑部后台](https://www.techno-edge.net/article/2026/12/15/6014.html) · 自述完成 · Blog · 松尾公也 · TechnoEdge · [`SD-362`](README.zh-CN.md#sd-362)
-- [口述专栏时，分清正文、指令和身边的闲聊](https://www.axios.com/2026/12/15/openai-skydive-review-future-computing) · 自述完成 · Axios · Ina Fried · [`SD-251`](README.zh-CN.md#sd-251)
+- [口述文章需求，通过 Discord 交给另一台 Mac](https://note.com/samurai_worker/n/n3826b1752ac3) · 自述完成 · note · 森本 洋平 · [`SD-488`](data/CASES-0251-0500.zh-CN.md#sd-488)
+- [从播客选题本一路写进编辑部后台](https://www.techno-edge.net/article/2026/12/15/6014.html) · 自述完成 · Blog · 松尾公也 · TechnoEdge · [`SD-362`](data/CASES-0251-0500.zh-CN.md#sd-362)
+- [口述专栏时，分清正文、指令和身边的闲聊](https://www.axios.com/2026/12/15/openai-skydive-review-future-computing) · 自述完成 · Axios · Ina Fried · [`SD-251`](data/CASES-0251-0500.zh-CN.md#sd-251)
 
 ### [口笔译人员](https://www.onetonline.org/link/summary/27-3091.00) · `27-3091.00`
 
+<a name="task-9328"></a>
+
 **口译对话** · Task 9328
 
-- [▶ 日语对话翻到一半，再给两位说话人分别计词](https://www.youtube.com/watch?v=8V-f9Eka0rM&t=301s) · 自述完成 · YouTube · Alex Finn · [`SD-538`](README.zh-CN.md#sd-538)
+- [▶ 日语对话翻到一半，再给两位说话人分别计词](https://www.youtube.com/watch?v=8V-f9Eka0rM&t=301s) · 自述完成 · YouTube · Alex Finn · [`SD-538`](data/CASES-0501-0750.zh-CN.md#sd-538)
+
+<a name="task-9331"></a>
 
 **翻译书面资料** · Task 9331
 
-- 相近 · [▶ 用英文和 Claude 聊新闻，再用中文弹窗总结](https://www.youtube.com/watch?v=xnoo6TJWm2Q&t=412s) · 自述完成 · YouTube · AI超元域 · [`SD-653`](README.zh-CN.md#sd-653)
-- 相近 · [在 LINE 用日语口述，回复自动写成英语](https://x.com/MizumotoAtsushi/status/2133013978502889939) · 自述完成 · X · MizumotoAtsushi · [`SD-479`](README.zh-CN.md#sd-479)
-- 相近 · [▶ 翻译官网并在屏幕上划重点](https://www.youtube.com/watch?v=w_qSAdzX8Xw&t=845s) · 自述完成 · YouTube · NiceKate AI · [`SD-214`](README.zh-CN.md#sd-214)
+- 相近 · [▶ 用英文和 Claude 聊新闻，再用中文弹窗总结](https://www.youtube.com/watch?v=xnoo6TJWm2Q&t=412s) · 自述完成 · YouTube · AI超元域 · [`SD-653`](data/CASES-0501-0750.zh-CN.md#sd-653)
+- 相近 · [在 LINE 用日语口述，回复自动写成英语](https://x.com/MizumotoAtsushi/status/2133013978502889939) · 自述完成 · X · MizumotoAtsushi · [`SD-479`](data/CASES-0251-0500.zh-CN.md#sd-479)
+- 相近 · [▶ 翻译官网并在屏幕上划重点](https://www.youtube.com/watch?v=w_qSAdzX8Xw&t=845s) · 自述完成 · YouTube · NiceKate AI · [`SD-214`](data/CASES-0001-0250.zh-CN.md#sd-214)
+
+<a name="task-9335"></a>
 
 **听取发言并准备译文** · Task 9335
 
-- [▶ 两人聊火锅，画面两侧分别出现中英文字幕](https://x.com/mosesxu/status/2132764943862911130) · 自述完成 · X · mosesxu · [`SD-789`](README.zh-CN.md#sd-789)
+- [▶ 两人聊火锅，画面两侧分别出现中英文字幕](https://x.com/mosesxu/status/2132764943862911130) · 自述完成 · X · mosesxu · [`SD-789`](data/CASES-0751-1000.zh-CN.md#sd-789)
 
 ### [音视频技术员](https://www.onetonline.org/link/summary/27-4011.00) · `27-4011.00`
 
+<a name="task-18649"></a>
+
 **操作音视频录制设备** · Task 18649
 
-- [▶ 扫雷不好指挥，录屏到上传却只用了语音](https://www.bilibili.com/video/BV1LBUPzCEMB) · 自述完成 · Bilibili · chaostang · [`SD-659`](README.zh-CN.md#sd-659)
-- [▶ 在 Gemini 录下点香蕉的过程，剪好配音再发到 B 站](https://www.bilibili.com/video/BV1nRUTzbEvG) · 自述完成 · Bilibili · OK鼠仔 · [`SD-640`](README.zh-CN.md#sd-640)
-- [▶ 做网页小游戏，再把录屏导进剪映](https://www.bilibili.com/video/BV1pQUTzaE8E) · 自述完成 · Bilibili · WisdomScience · [`SD-459`](README.zh-CN.md#sd-459)
-- [▶ 接上相机，录屏写稿再剪成健身竖屏短片](https://x.com/greybtc/status/2132756191449338010) · 自述完成 · X · greybtc · [`SD-292`](README.zh-CN.md#sd-292)
-- [录制并裁剪自己的测试过程](https://www.xiaohongshu.com/explore/6b20e051000000000d00574b) · 自述完成 · Xiaohongshu · Rain. · [`SD-218`](README.zh-CN.md#sd-218)
-- [▶ 自己停止 OBS 录制来结束视频](https://www.youtube.com/watch?v=mldRfElO4dA&t=126s) · 自述完成 · YouTube · Terp Tech · [`SD-201`](README.zh-CN.md#sd-201)
-- 相近 · [▶ 口头调度画中画、背景和台标](https://www.youtube.com/watch?v=bdaJIZwkqR8&t=478s) · 部分完成 · YouTube · Shanee Moret · [`SD-636`](README.zh-CN.md#sd-636)
+- [▶ 扫雷不好指挥，录屏到上传却只用了语音](https://www.bilibili.com/video/BV1LBUPzCEMB) · 自述完成 · Bilibili · chaostang · [`SD-659`](data/CASES-0501-0750.zh-CN.md#sd-659)
+- [▶ 在 Gemini 录下点香蕉的过程，剪好配音再发到 B 站](https://www.bilibili.com/video/BV1nRUTzbEvG) · 自述完成 · Bilibili · OK鼠仔 · [`SD-640`](data/CASES-0501-0750.zh-CN.md#sd-640)
+- [▶ 做网页小游戏，再把录屏导进剪映](https://www.bilibili.com/video/BV1pQUTzaE8E) · 自述完成 · Bilibili · WisdomScience · [`SD-459`](data/CASES-0251-0500.zh-CN.md#sd-459)
+- [▶ 接上相机，录屏写稿再剪成健身竖屏短片](https://x.com/greybtc/status/2132756191449338010) · 自述完成 · X · greybtc · [`SD-292`](data/CASES-0251-0500.zh-CN.md#sd-292)
+- [录制并裁剪自己的测试过程](https://www.xiaohongshu.com/explore/6b20e051000000000d00574b) · 自述完成 · Xiaohongshu · Rain. · [`SD-218`](data/CASES-0001-0250.zh-CN.md#sd-218)
+- [▶ 自己停止 OBS 录制来结束视频](https://www.youtube.com/watch?v=mldRfElO4dA&t=126s) · 自述完成 · YouTube · Terp Tech · [`SD-201`](data/CASES-0001-0250.zh-CN.md#sd-201)
+- 相近 · [▶ 口头调度画中画、背景和台标](https://www.youtube.com/watch?v=bdaJIZwkqR8&t=478s) · 部分完成 · YouTube · Shanee Moret · [`SD-636`](data/CASES-0501-0750.zh-CN.md#sd-636)
 
 ### [录音工程技术员](https://www.onetonline.org/link/summary/27-4014.00) · `27-4014.00`
 
+<a name="task-7725"></a>
+
 **混录和编辑音轨** · Task 7725
 
-- [▶ 用语音逐个配置母带处理器](https://www.youtube.com/watch?v=QycO3W4Vlto&t=1253s) · 自述完成 · YouTube · Busy Works Beats · [`SD-528`](README.zh-CN.md#sd-528)
-- [从指定小节播放，独听一轨，再把歌词贴进去](https://www.techno-edge.net/article/2026/12/15/6014.html) · 自述完成 · Blog · 松尾公也 · TechnoEdge · [`SD-361`](README.zh-CN.md#sd-361)
-- [在 Logic Pro 里协助混音](https://www.reddit.com/r/singularity/comments/1yl2rsv/comment/19u5bczrwvshv/) · 结果未明 · Reddit · Imaginary\_Hedgehog39 · [`SD-175`](README.zh-CN.md#sd-175)
-- 相近 · [▶ 在 Ableton 里选底鼓采样，再打开钢琴卷帘](https://www.youtube.com/watch?v=MprxfycipD4&t=123s) · 部分完成 · YouTube · Gleb Kolyada · [`SD-438`](README.zh-CN.md#sd-438)
+- [▶ 用语音逐个配置母带处理器](https://www.youtube.com/watch?v=QycO3W4Vlto&t=1253s) · 自述完成 · YouTube · Busy Works Beats · [`SD-528`](data/CASES-0501-0750.zh-CN.md#sd-528)
+- [从指定小节播放，独听一轨，再把歌词贴进去](https://www.techno-edge.net/article/2026/12/15/6014.html) · 自述完成 · Blog · 松尾公也 · TechnoEdge · [`SD-361`](data/CASES-0251-0500.zh-CN.md#sd-361)
+- [在 Logic Pro 里协助混音](https://www.reddit.com/r/singularity/comments/1yl2rsv/comment/19u5bczrwvshv/) · 结果未明 · Reddit · Imaginary\_Hedgehog39 · [`SD-175`](data/CASES-0001-0250.zh-CN.md#sd-175)
+- 相近 · [▶ 在 Ableton 里选底鼓采样，再打开钢琴卷帘](https://www.youtube.com/watch?v=MprxfycipD4&t=123s) · 部分完成 · YouTube · Gleb Kolyada · [`SD-438`](data/CASES-0251-0500.zh-CN.md#sd-438)
+
+<a name="task-7726"></a>
 
 **让音频与画面对齐** · Task 7726
 
-- [▶ 看着迷你高尔夫比赛，给画面配现场音效](https://x.com/TheMoustafa_/status/2132682993068016069) · 部分完成 · X · TheMoustafa\_ · [`SD-790`](README.zh-CN.md#sd-790)
-- [直播录屏漏掉了辩论声，回原视频找对应片段补轨](https://x.com/AlexFinn/status/2132625461582901475) · 结果未明 · X · AlexFinn · [`SD-339`](README.zh-CN.md#sd-339)
-- 相近 · [▶ 用成片镜头对齐分镜，检查声音从哪来](https://www.youtube.com/watch?v=nZ7w6HxRoNU&t=796s) · 部分完成 · YouTube · Varun Mayya · [`SD-254`](README.zh-CN.md#sd-254)
+- [▶ 看着迷你高尔夫比赛，给画面配现场音效](https://x.com/TheMoustafa_/status/2132682993068016069) · 部分完成 · X · TheMoustafa\_ · [`SD-790`](data/CASES-0751-1000.zh-CN.md#sd-790)
+- [直播录屏漏掉了辩论声，回原视频找对应片段补轨](https://x.com/AlexFinn/status/2132625461582901475) · 结果未明 · X · AlexFinn · [`SD-339`](data/CASES-0251-0500.zh-CN.md#sd-339)
+- 相近 · [▶ 用成片镜头对齐分镜，检查声音从哪来](https://www.youtube.com/watch?v=nZ7w6HxRoNU&t=796s) · 部分完成 · YouTube · Varun Mayya · [`SD-254`](data/CASES-0251-0500.zh-CN.md#sd-254)
+
+<a name="task-7731"></a>
 
 **在音乐工程里编写 MIDI** · Task 7731
 
-- [▶ 把摇摆节奏唱给助手，让它编成 MIDI 鼓轨](https://www.youtube.com/watch?v=DwIkADNk6Uo&t=221s) · 自述完成 · YouTube · Tim Maines · [`SD-529`](README.zh-CN.md#sd-529)
-- [▶ 从底鼓开始编节拍，打开钢琴卷帘加音符](https://x.com/stefan_rem/status/2132625650066641139) · 自述完成 · X · stefan\_rem · [`SD-373`](README.zh-CN.md#sd-373)
-- 相近 · [▶ 对着五线谱，在 GarageBand 弹一段进行曲](https://x.com/mustafaergisi/status/2132645539233824996) · 部分完成 · X · mustafaergisi · [`SD-324`](README.zh-CN.md#sd-324)
+- [▶ 把摇摆节奏唱给助手，让它编成 MIDI 鼓轨](https://www.youtube.com/watch?v=DwIkADNk6Uo&t=221s) · 自述完成 · YouTube · Tim Maines · [`SD-529`](data/CASES-0501-0750.zh-CN.md#sd-529)
+- [▶ 从底鼓开始编节拍，打开钢琴卷帘加音符](https://x.com/stefan_rem/status/2132625650066641139) · 自述完成 · X · stefan\_rem · [`SD-373`](data/CASES-0251-0500.zh-CN.md#sd-373)
+- 相近 · [▶ 对着五线谱，在 GarageBand 弹一段进行曲](https://x.com/mustafaergisi/status/2132645539233824996) · 部分完成 · X · mustafaergisi · [`SD-324`](data/CASES-0251-0500.zh-CN.md#sd-324)
+
+<a name="task-18662"></a>
 
 **调试录音设备** · Task 18662
 
-- [▶ 录长号、改耳机路由，再试现场循环](https://www.youtube.com/watch?v=DwIkADNk6Uo&t=285s) · 部分完成 · YouTube · Tim Maines · [`SD-530`](README.zh-CN.md#sd-530)
+- [▶ 录长号、改耳机路由，再试现场循环](https://www.youtube.com/watch?v=DwIkADNk6Uo&t=285s) · 部分完成 · YouTube · Tim Maines · [`SD-530`](data/CASES-0501-0750.zh-CN.md#sd-530)
 
 ### [摄影师](https://www.onetonline.org/link/summary/27-4021.00) · `27-4021.00`
 
+<a name="task-9352"></a>
+
 **编辑数码照片** · Task 9352
 
-- [▶ 从 ChatGPT 生图转到 Photoshop，登录时本人接手](https://www.youtube.com/watch?v=tTJOMX8Z2hs&t=110s) · 部分完成 · YouTube · AI 겸임교수 이종범 · [`SD-760`](README.zh-CN.md#sd-760)
-- [用三张图库照片合成电池主图，交付 PSD 和 JPEG](https://www.techradar.com/ai-platforms-assistants/chatgpt/i-gave-chatgpt-skydive-control-of-my-mac-and-used-photoshop-without-touching-my-keyboard-it-was-as-wild-as-it-sounds) · 自述完成 · TechRadar · Lance Ulanoff · [`SD-702`](README.zh-CN.md#sd-702)
-- [▶ 给 VLOOKUP 教程换首图，滚动方式也临时改了](https://www.youtube.com/watch?v=J4BQbeN6U7k) · 自述完成 · YouTube · 천추의 IT 이야기 · [`SD-587`](README.zh-CN.md#sd-587)
-- [▶ 三张猫图分别裁成脸部居中的方形头像](https://www.youtube.com/watch?v=Hw-r6TkfZ0g&t=981s) · [原文](https://ktlog.net/posts/chatgpt-skydive-guide) · 自述完成 · Blog · KEITO（三浦圭人） · [`SD-577`](README.zh-CN.md#sd-577)
-- [▶ 第一张裁框往下挪一点，余下 12 张照着裁](https://www.youtube.com/watch?v=Hw-r6TkfZ0g&t=162s) · [原文](https://ktlog.net/posts/chatgpt-skydive-guide) · 自述完成 · Blog · KEITO（三浦圭人） · [`SD-574`](README.zh-CN.md#sd-574)
-- [放大肖像，用修复工具逐根去掉脸颊上的胡茬](https://finance.yahoo.com/technology/article/openai-goes-big-on-voice-controlled-ai-with-skydive-app-195018085.html) · 自述完成 · Yahoo Finance · Daniel Howley · [`SD-544`](README.zh-CN.md#sd-544)
-- [▶ 在 iPhone Duo 上远程处理文章配图](https://x.com/xeno_twit/status/2132812754436419889) · [原文](https://mobilelaby.com/blog-entry-iphone-duo-remote-desktop-impact-with-chatgpt-skydive.html) · 自述完成 · 携帯総合研究所 · Yusuke Sakakura · [`SD-492`](README.zh-CN.md#sd-492)
-- [▶ 把顾客的方图做成圆形水晶挂饰的印刷文件](https://x.com/cybrgalaxy/status/2132882874785251557) · 部分完成 · X · cybrgalaxy · [`SD-421`](README.zh-CN.md#sd-421)
-- [▶ 让照片里的驼鹿更显眼，按原始分辨率导出](https://www.youtube.com/watch?v=pBHuXs3txJE&t=470s) · 自述完成 · YouTube · Tim Hildesheim · [`SD-390`](README.zh-CN.md#sd-390)
-- [从空桌面开始，选片、显影、导出再带图发帖](https://x.com/fatherlog/status/2132636925966323763) · 自述完成 · X · fatherlog · [`SD-371`](README.zh-CN.md#sd-371)
-- [▶ 让狗缩小 30%，对照改前改后检查是否达标](https://www.youtube.com/watch?v=BKqxazDdDeo&t=760s) · 部分完成 · YouTube · 감자나라ai · [`SD-310`](README.zh-CN.md#sd-310)
-- [不说菜单路径，直接去掉幻灯片照片背景](https://shift-ai.co.jp/blog/77918/) · 自述完成 · Blog · Chie Suzuki · SHIFT AI TIMES · [`SD-296`](README.zh-CN.md#sd-296)
-- [抠图后补全缺失的腿部](https://www.v2ex.com/t/1264890) · 自述完成 · V2EX · JimLee0921 · [`SD-172`](README.zh-CN.md#sd-172)
-- [▶ 对着修图结果说猫还得再橘一点](https://x.com/CarolMonroe/status/2132719276532412538) · 自述完成 · X · CarolMonroe · [`SD-128`](README.zh-CN.md#sd-128)
-- [▶ 修图、排版再上传](https://x.com/kajikent/status/2132665504099876877) · 自述完成 · X · kajikent · [`SD-018`](README.zh-CN.md#sd-018)
-- [改口换对象并局部撤销](https://x.com/mocchalera/status/2132645852724469818) · 自述完成 · X · mocchalera · [`SD-011`](README.zh-CN.md#sd-011)
-- 相近 · [处理卡住工作的图层问题](https://www.reddit.com/r/OpenAI/comments/1ykvcc8/meet_skydive_use_your_computer_at_the_speed_of/) · 自述完成 · Reddit · comment · Illustrator · [`SD-166`](README.zh-CN.md#sd-166)
-- 相近 · [裁剪对局结果并传到手机](https://x.com/dnk115wtk/status/2132735128762036677) · 自述完成 · X · dnk115wtk · [`SD-020`](README.zh-CN.md#sd-020)
+- [▶ 从 ChatGPT 生图转到 Photoshop，登录时本人接手](https://www.youtube.com/watch?v=tTJOMX8Z2hs&t=110s) · 部分完成 · YouTube · AI 겸임교수 이종범 · [`SD-760`](data/CASES-0751-1000.zh-CN.md#sd-760)
+- [用三张图库照片合成电池主图，交付 PSD 和 JPEG](https://www.techradar.com/ai-platforms-assistants/chatgpt/i-gave-chatgpt-skydive-control-of-my-mac-and-used-photoshop-without-touching-my-keyboard-it-was-as-wild-as-it-sounds) · 自述完成 · TechRadar · Lance Ulanoff · [`SD-702`](data/CASES-0501-0750.zh-CN.md#sd-702)
+- [▶ 给 VLOOKUP 教程换首图，滚动方式也临时改了](https://www.youtube.com/watch?v=J4BQbeN6U7k) · 自述完成 · YouTube · 천추의 IT 이야기 · [`SD-587`](data/CASES-0501-0750.zh-CN.md#sd-587)
+- [▶ 三张猫图分别裁成脸部居中的方形头像](https://www.youtube.com/watch?v=Hw-r6TkfZ0g&t=981s) · [原文](https://ktlog.net/posts/chatgpt-skydive-guide) · 自述完成 · Blog · KEITO（三浦圭人） · [`SD-577`](data/CASES-0501-0750.zh-CN.md#sd-577)
+- [▶ 第一张裁框往下挪一点，余下 12 张照着裁](https://www.youtube.com/watch?v=Hw-r6TkfZ0g&t=162s) · [原文](https://ktlog.net/posts/chatgpt-skydive-guide) · 自述完成 · Blog · KEITO（三浦圭人） · [`SD-574`](data/CASES-0501-0750.zh-CN.md#sd-574)
+- [放大肖像，用修复工具逐根去掉脸颊上的胡茬](https://finance.yahoo.com/technology/article/openai-goes-big-on-voice-controlled-ai-with-skydive-app-195018085.html) · 自述完成 · Yahoo Finance · Daniel Howley · [`SD-544`](data/CASES-0501-0750.zh-CN.md#sd-544)
+- [▶ 在 iPhone Duo 上远程处理文章配图](https://x.com/xeno_twit/status/2132812754436419889) · [原文](https://mobilelaby.com/blog-entry-iphone-duo-remote-desktop-impact-with-chatgpt-skydive.html) · 自述完成 · 携帯総合研究所 · Yusuke Sakakura · [`SD-492`](data/CASES-0251-0500.zh-CN.md#sd-492)
+- [▶ 把顾客的方图做成圆形水晶挂饰的印刷文件](https://x.com/cybrgalaxy/status/2132882874785251557) · 部分完成 · X · cybrgalaxy · [`SD-421`](data/CASES-0251-0500.zh-CN.md#sd-421)
+- [▶ 让照片里的驼鹿更显眼，按原始分辨率导出](https://www.youtube.com/watch?v=pBHuXs3txJE&t=470s) · 自述完成 · YouTube · Tim Hildesheim · [`SD-390`](data/CASES-0251-0500.zh-CN.md#sd-390)
+- [从空桌面开始，选片、显影、导出再带图发帖](https://x.com/fatherlog/status/2132636925966323763) · 自述完成 · X · fatherlog · [`SD-371`](data/CASES-0251-0500.zh-CN.md#sd-371)
+- [▶ 让狗缩小 30%，对照改前改后检查是否达标](https://www.youtube.com/watch?v=BKqxazDdDeo&t=760s) · 部分完成 · YouTube · 감자나라ai · [`SD-310`](data/CASES-0251-0500.zh-CN.md#sd-310)
+- [不说菜单路径，直接去掉幻灯片照片背景](https://shift-ai.co.jp/blog/77918/) · 自述完成 · Blog · Chie Suzuki · SHIFT AI TIMES · [`SD-296`](data/CASES-0251-0500.zh-CN.md#sd-296)
+- [抠图后补全缺失的腿部](https://www.v2ex.com/t/1264890) · 自述完成 · V2EX · JimLee0921 · [`SD-172`](data/CASES-0001-0250.zh-CN.md#sd-172)
+- [▶ 对着修图结果说猫还得再橘一点](https://x.com/CarolMonroe/status/2132719276532412538) · 自述完成 · X · CarolMonroe · [`SD-128`](data/CASES-0001-0250.zh-CN.md#sd-128)
+- [▶ 修图、排版再上传](https://x.com/kajikent/status/2132665504099876877) · 自述完成 · X · kajikent · [`SD-018`](data/CASES-0001-0250.zh-CN.md#sd-018)
+- [改口换对象并局部撤销](https://x.com/mocchalera/status/2132645852724469818) · 自述完成 · X · mocchalera · [`SD-011`](data/CASES-0001-0250.zh-CN.md#sd-011)
+- 相近 · [处理卡住工作的图层问题](https://www.reddit.com/r/OpenAI/comments/1ykvcc8/meet_skydive_use_your_computer_at_the_speed_of/) · 自述完成 · Reddit · comment · Illustrator · [`SD-166`](data/CASES-0001-0250.zh-CN.md#sd-166)
+- 相近 · [裁剪对局结果并传到手机](https://x.com/dnk115wtk/status/2132735128762036677) · 自述完成 · X · dnk115wtk · [`SD-020`](data/CASES-0001-0250.zh-CN.md#sd-020)
 
 ### [影视剪辑师](https://www.onetonline.org/link/summary/27-4032.00) · `27-4032.00`
 
+<a name="task-4052"></a>
+
 **为剪辑补对白或配乐** · Task 4052
 
-- [▶ 在 iPhone 的 Edits 里加好字幕和配乐，回放时声音出问题](https://www.youtube.com/watch?v=xAqJqvHyglI&t=628s) · 部分完成 · YouTube · Copfy (Lucas Bernardes) · [`SD-780`](README.zh-CN.md#sd-780)
-- [▶ 查完 Premiere Pro 手册，给检索录屏加字幕和音效](https://x.com/akira_papa_IT/status/2132960288781766717) · 自述完成 · X · akira\_papa\_IT · [`SD-729`](README.zh-CN.md#sd-729)
-- [▶ 先备好工具和流程，再用一句话启动短片制作](https://www.youtube.com/watch?v=MO4bKTw0JUo&t=74s) · 自述完成 · YouTube · チャピコのゼロからはじめるAI倶楽部 · [`SD-582`](README.zh-CN.md#sd-582)
-- [直播录屏漏掉了辩论声，回原视频找对应片段补轨](https://x.com/AlexFinn/status/2132625461582901475) · 结果未明 · X · AlexFinn · [`SD-339`](README.zh-CN.md#sd-339)
-- [照片转视频时边说边遮脸、配乐](https://note.com/toki_kobutsu/n/nb7f17665c138) · 自述完成 · note · 時｜暮らしと、好きなもの · [`SD-306`](README.zh-CN.md#sd-306)
-- [▶ 打完炉石，按对局情绪配乐再剪成片](https://www.bilibili.com/video/BV1TrUTzuExK) · 自述完成 · Bilibili · AtomsBits · [`SD-277`](README.zh-CN.md#sd-277)
-- 相近 · [▶ 为口播从两首纯音乐里挑一首](https://www.youtube.com/watch?v=BKqxazDdDeo&t=1311s) · 自述完成 · YouTube · 감자나라ai · [`SD-311`](README.zh-CN.md#sd-311)
+- [▶ 在 iPhone 的 Edits 里加好字幕和配乐，回放时声音出问题](https://www.youtube.com/watch?v=xAqJqvHyglI&t=628s) · 部分完成 · YouTube · Copfy (Lucas Bernardes) · [`SD-780`](data/CASES-0751-1000.zh-CN.md#sd-780)
+- [▶ 查完 Premiere Pro 手册，给检索录屏加字幕和音效](https://x.com/akira_papa_IT/status/2132960288781766717) · 自述完成 · X · akira\_papa\_IT · [`SD-729`](data/CASES-0501-0750.zh-CN.md#sd-729)
+- [▶ 先备好工具和流程，再用一句话启动短片制作](https://www.youtube.com/watch?v=MO4bKTw0JUo&t=74s) · 自述完成 · YouTube · チャピコのゼロからはじめるAI倶楽部 · [`SD-582`](data/CASES-0501-0750.zh-CN.md#sd-582)
+- [直播录屏漏掉了辩论声，回原视频找对应片段补轨](https://x.com/AlexFinn/status/2132625461582901475) · 结果未明 · X · AlexFinn · [`SD-339`](data/CASES-0251-0500.zh-CN.md#sd-339)
+- [照片转视频时边说边遮脸、配乐](https://note.com/toki_kobutsu/n/nb7f17665c138) · 自述完成 · note · 時｜暮らしと、好きなもの · [`SD-306`](data/CASES-0251-0500.zh-CN.md#sd-306)
+- [▶ 打完炉石，按对局情绪配乐再剪成片](https://www.bilibili.com/video/BV1TrUTzuExK) · 自述完成 · Bilibili · AtomsBits · [`SD-277`](data/CASES-0251-0500.zh-CN.md#sd-277)
+- 相近 · [▶ 为口播从两首纯音乐里挑一首](https://www.youtube.com/watch?v=BKqxazDdDeo&t=1311s) · 自述完成 · YouTube · 감자나라ai · [`SD-311`](data/CASES-0251-0500.zh-CN.md#sd-311)
+
+<a name="task-4053"></a>
 
 **选镜头并编排顺序** · Task 4053
 
-- [▶ 在游戏录像中找出险些失误的瞬间，剪成集锦](https://x.com/jxnlco/status/2132916897314488359) · 自述完成 · X · jxnlco · [`SD-532`](README.zh-CN.md#sd-532)
-- [▶ 接上相机，录屏写稿再剪成健身竖屏短片](https://x.com/greybtc/status/2132756191449338010) · 自述完成 · X · greybtc · [`SD-292`](README.zh-CN.md#sd-292)
-- [带助手走一遍每周讲道视频的剪辑和封面流程](https://www.reddit.com/r/OpenAI/comments/1yl6idp/comment/19u5vu8zvj1mo/) · 部分完成 · Reddit · Firebirdflame · [`SD-285`](README.zh-CN.md#sd-285)
-- [▶ 把查资料过程剪成视频](https://x.com/ytaro_re/status/2132637634711421017) · 自述完成 · X · ytaro\_re · [`SD-028`](README.zh-CN.md#sd-028)
-- [▶ 从录屏到成片](https://x.com/KCG3D/status/2132619506459787302) · 自述完成 · X · KCG3D · [`SD-024`](README.zh-CN.md#sd-024)
-- 相近 · [▶ 在 Frame.io 里替剪辑团队看一遍版本](https://www.youtube.com/watch?v=B0ORCHd6VBM&t=715s) · 自述完成 · YouTube · Vaibhav Sisinty · [`SD-441`](README.zh-CN.md#sd-441)
-- 相近 · [从聊天里的链接找到视频，送进 Premiere 剪辑](https://www.reddit.com/r/singularity/comments/1ylbew2/comment/19u5hgtosc10i/) · 自述完成 · Reddit · charnwoodian · [`SD-284`](README.zh-CN.md#sd-284)
-- 相近 · [▶ 用成片镜头对齐分镜，检查声音从哪来](https://www.youtube.com/watch?v=nZ7w6HxRoNU&t=796s) · 部分完成 · YouTube · Varun Mayya · [`SD-254`](README.zh-CN.md#sd-254)
+- [▶ 在游戏录像中找出险些失误的瞬间，剪成集锦](https://x.com/jxnlco/status/2132916897314488359) · 自述完成 · X · jxnlco · [`SD-532`](data/CASES-0501-0750.zh-CN.md#sd-532)
+- [▶ 接上相机，录屏写稿再剪成健身竖屏短片](https://x.com/greybtc/status/2132756191449338010) · 自述完成 · X · greybtc · [`SD-292`](data/CASES-0251-0500.zh-CN.md#sd-292)
+- [带助手走一遍每周讲道视频的剪辑和封面流程](https://www.reddit.com/r/OpenAI/comments/1yl6idp/comment/19u5vu8zvj1mo/) · 部分完成 · Reddit · Firebirdflame · [`SD-285`](data/CASES-0251-0500.zh-CN.md#sd-285)
+- [▶ 把查资料过程剪成视频](https://x.com/ytaro_re/status/2132637634711421017) · 自述完成 · X · ytaro\_re · [`SD-028`](data/CASES-0001-0250.zh-CN.md#sd-028)
+- [▶ 从录屏到成片](https://x.com/KCG3D/status/2132619506459787302) · 自述完成 · X · KCG3D · [`SD-024`](data/CASES-0001-0250.zh-CN.md#sd-024)
+- 相近 · [▶ 在 Frame.io 里替剪辑团队看一遍版本](https://www.youtube.com/watch?v=B0ORCHd6VBM&t=715s) · 自述完成 · YouTube · Vaibhav Sisinty · [`SD-441`](data/CASES-0251-0500.zh-CN.md#sd-441)
+- 相近 · [从聊天里的链接找到视频，送进 Premiere 剪辑](https://www.reddit.com/r/singularity/comments/1ylbew2/comment/19u5hgtosc10i/) · 自述完成 · Reddit · charnwoodian · [`SD-284`](data/CASES-0251-0500.zh-CN.md#sd-284)
+- 相近 · [▶ 用成片镜头对齐分镜，检查声音从哪来](https://www.youtube.com/watch?v=nZ7w6HxRoNU&t=796s) · 部分完成 · YouTube · Varun Mayya · [`SD-254`](data/CASES-0251-0500.zh-CN.md#sd-254)
+
+<a name="task-4057"></a>
 
 **按要求把素材拼成初剪** · Task 4057
 
-- [▶ 导入五段素材，作者在剪完前停下](https://www.youtube.com/watch?v=FOan91D-_eg&t=109s) · 部分完成 · YouTube · Raúl Ordóñez · [`SD-666`](README.zh-CN.md#sd-666)
-- [▶ 录屏剪成初版，导出回看才发现遗漏](https://www.youtube.com/watch?v=NATGVf0tPcI&t=110s) · 自述完成 · YouTube · Orbix · [`SD-626`](README.zh-CN.md#sd-626)
-- [▶ 先备好工具和流程，再用一句话启动短片制作](https://www.youtube.com/watch?v=MO4bKTw0JUo&t=74s) · 自述完成 · YouTube · チャピコのゼロからはじめるAI倶楽部 · [`SD-582`](README.zh-CN.md#sd-582)
+- [▶ 导入五段素材，作者在剪完前停下](https://www.youtube.com/watch?v=FOan91D-_eg&t=109s) · 部分完成 · YouTube · Raúl Ordóñez · [`SD-666`](data/CASES-0501-0750.zh-CN.md#sd-666)
+- [▶ 录屏剪成初版，导出回看才发现遗漏](https://www.youtube.com/watch?v=NATGVf0tPcI&t=110s) · 自述完成 · YouTube · Orbix · [`SD-626`](data/CASES-0501-0750.zh-CN.md#sd-626)
+- [▶ 先备好工具和流程，再用一句话启动短片制作](https://www.youtube.com/watch?v=MO4bKTw0JUo&t=74s) · 自述完成 · YouTube · チャピコのゼロからはじめるAI倶楽部 · [`SD-582`](data/CASES-0501-0750.zh-CN.md#sd-582)
+
+<a name="task-4061"></a>
 
 **配置视频剪辑系统** · Task 4061
 
-- [▶ 给刚录的操作视频加标题，中途改小标题底色](https://www.youtube.com/watch?v=2jK2tpd9FFw&t=244s) · 自述完成 · YouTube · ひろすけ ｜ AI効率化ラボ · [`SD-754`](README.zh-CN.md#sd-754)
-- [只说希望画面有什么感觉，让它挑效果拖进去](https://www.clien.net/service/board/park/19308527) · 自述完成 · Clien · 빈느 · [`SD-715`](README.zh-CN.md#sd-715)
-- [▶ 剪辑时能不能改口保留一段？](https://www.youtube.com/watch?v=nWUYQGX5QF8&t=406s) · 结果未明 · YouTube · GlobalCobots · [`SD-683`](README.zh-CN.md#sd-683)
-- [▶ 在 Premiere 找到调色设置，再去 YouTube 准备上传](https://www.youtube.com/watch?v=IFKAdIEoC4A) · 自述完成 · YouTube · Python Arabic Community · [`SD-664`](README.zh-CN.md#sd-664)
-- [▶ 同一段素材加美颜，核对 14 项结果](https://m.weibo.cn/2/detail/5376679832979431) · 自述完成 · Weibo · 小王同学\_DrEV · [`SD-648`](README.zh-CN.md#sd-648)
-- [▶ 指着剪映里的两段素材说要在中间加转场](https://www.bilibili.com/video/BV1wYUMzYEzV) · 部分完成 · Bilibili · iceleelikejay · [`SD-641`](README.zh-CN.md#sd-641)
-- [▶ 给自己的视频改字幕、调速度、放大画面](https://www.bilibili.com/video/BV1JAUGzzEnG?t=351) · 部分完成 · Bilibili · Mike\_AI · [`SD-590`](README.zh-CN.md#sd-590)
-- [▶ 找回 Premiere Pro 更新后丢失的波纹删除快捷键](https://www.youtube.com/watch?v=Hw-r6TkfZ0g&t=2249s) · [原文](https://ktlog.net/posts/chatgpt-skydive-guide) · 自述完成 · Blog · KEITO（三浦圭人） · [`SD-580`](README.zh-CN.md#sd-580)
-- 相近 · [▶ 用语音把正在录的这期视频交给 HyperFrames 剪辑](https://www.youtube.com/watch?v=NA3fpe_JQAU&t=851s) · 自述完成 · YouTube · Maksim Lukashevich · [`SD-676`](README.zh-CN.md#sd-676)
+- [▶ 给刚录的操作视频加标题，中途改小标题底色](https://www.youtube.com/watch?v=2jK2tpd9FFw&t=244s) · 自述完成 · YouTube · ひろすけ ｜ AI効率化ラボ · [`SD-754`](data/CASES-0751-1000.zh-CN.md#sd-754)
+- [只说希望画面有什么感觉，让它挑效果拖进去](https://www.clien.net/service/board/park/19308527) · 自述完成 · Clien · 빈느 · [`SD-715`](data/CASES-0501-0750.zh-CN.md#sd-715)
+- [▶ 剪辑时能不能改口保留一段？](https://www.youtube.com/watch?v=nWUYQGX5QF8&t=406s) · 结果未明 · YouTube · GlobalCobots · [`SD-683`](data/CASES-0501-0750.zh-CN.md#sd-683)
+- [▶ 在 Premiere 找到调色设置，再去 YouTube 准备上传](https://www.youtube.com/watch?v=IFKAdIEoC4A) · 自述完成 · YouTube · Python Arabic Community · [`SD-664`](data/CASES-0501-0750.zh-CN.md#sd-664)
+- [▶ 同一段素材加美颜，核对 14 项结果](https://m.weibo.cn/2/detail/5376679832979431) · 自述完成 · Weibo · 小王同学\_DrEV · [`SD-648`](data/CASES-0501-0750.zh-CN.md#sd-648)
+- [▶ 指着剪映里的两段素材说要在中间加转场](https://www.bilibili.com/video/BV1wYUMzYEzV) · 部分完成 · Bilibili · iceleelikejay · [`SD-641`](data/CASES-0501-0750.zh-CN.md#sd-641)
+- [▶ 给自己的视频改字幕、调速度、放大画面](https://www.bilibili.com/video/BV1JAUGzzEnG?t=351) · 部分完成 · Bilibili · Mike\_AI · [`SD-590`](data/CASES-0501-0750.zh-CN.md#sd-590)
+- [▶ 找回 Premiere Pro 更新后丢失的波纹删除快捷键](https://www.youtube.com/watch?v=Hw-r6TkfZ0g&t=2249s) · [原文](https://ktlog.net/posts/chatgpt-skydive-guide) · 自述完成 · Blog · KEITO（三浦圭人） · [`SD-580`](data/CASES-0501-0750.zh-CN.md#sd-580)
+- 相近 · [▶ 用语音把正在录的这期视频交给 HyperFrames 剪辑](https://www.youtube.com/watch?v=NA3fpe_JQAU&t=851s) · 自述完成 · YouTube · Maksim Lukashevich · [`SD-676`](data/CASES-0501-0750.zh-CN.md#sd-676)
+
+<a name="task-4066"></a>
 
 **裁切并重新拼接视频片段** · Task 4066
 
-- [三倍速审婚礼素材，中途追问现在是哪一幕](https://note.com/toecheese6486/n/n7399cb6fac07) · 自述完成 · note · Cheese · [`SD-712`](README.zh-CN.md#sd-712)
-- [让 Skydive 剪短自己的天气查询演示](https://de.linkedin.com/posts/marie-astrid-langer-91032352_manchmal-testet-man-als-tech-korrespondentin-activity-7538444330391302144-G9lp) · 自述完成 · LinkedIn · Marie-Astrid Langer · [`SD-608`](README.zh-CN.md#sd-608)
-- [把 Muse 生成的舞蹈素材放进 Filmora 剪辑](https://note.com/kinu885/n/n6d2d2c62f433) · 自述完成 · note · Kinu｜AIイラストとAI副業 · [`SD-571`](README.zh-CN.md#sd-571)
-- [▶ 删掉口播停顿，八分钟素材剪到五分钟](https://www.youtube.com/watch?v=8V-f9Eka0rM&t=1177s) · 部分完成 · YouTube · Alex Finn · [`SD-540`](README.zh-CN.md#sd-540)
-- [▶ 公寓短片粗剪好，回头试听音频剪点](https://www.youtube.com/watch?v=4HxFxhn-Y0g&t=172s) · 部分完成 · YouTube · Jeremy Pop Jones · [`SD-437`](README.zh-CN.md#sd-437)
-- [▶ 把 iPhone 拍的 Apple Log 素材剪成旅行短片](https://x.com/toecheese/status/2132756397737853277) · 自述完成 · X · toecheese · [`SD-429`](README.zh-CN.md#sd-429)
-- [▶ 去掉口头填充词，给视频加上日文字幕](https://x.com/kenyu0501_/status/2132842678039847175) · 自述完成 · X · kenyu0501\_ · [`SD-368`](README.zh-CN.md#sd-368)
-- [▶ 先示范一段剪法，让助手在另一段照做](https://www.youtube.com/watch?v=MBM7soMfkBs&t=1421s) · 部分完成 · YouTube · AI with Amit · [`SD-354`](README.zh-CN.md#sd-354)
-- [▶ 删掉第一个镜头，看后面两段有没有一起前移](https://www.youtube.com/watch?v=PMIqurhGkOI&t=115s) · 自述完成 · YouTube · Nimrod · [`SD-344`](README.zh-CN.md#sd-344)
-- [▶ 把混剪里的跑车片段单独存成视频](https://www.youtube.com/watch?v=Kd6LNibZPwg&t=368s) · 自述完成 · YouTube · Mehmet Eren Dikmen · [`SD-300`](README.zh-CN.md#sd-300)
-- [录制并裁剪自己的测试过程](https://www.xiaohongshu.com/explore/6b20e051000000000d00574b) · 自述完成 · Xiaohongshu · Rain. · [`SD-218`](README.zh-CN.md#sd-218)
-- [▶ 口述调整剪映国际版时间线](https://www.youtube.com/watch?v=XiEGjUuuzh8&t=239s) · 结果未明 · YouTube · Brock Mesarich · [`SD-157`](README.zh-CN.md#sd-157)
-- [▶ 剪辑时故意动鼠标，看怎么接着做](https://www.youtube.com/watch?v=p-o3cCNQhPc&t=449s) · 部分完成 · YouTube · Lennox Saint · [`SD-148`](README.zh-CN.md#sd-148)
-- [▶ 用语音参与剪辑，再看影片里的对话切换](https://www.youtube.com/watch?v=HyCI00V-rDA) · 自述完成 · YouTube · OpenAI · [`SD-097`](README.zh-CN.md#sd-097)
-- [▶ 剪掉静音段并补章节标题](https://www.youtube.com/watch?v=TJ3qG4S9fY0&t=613s) · 部分完成 · YouTube · AI共創イノベーション · [`SD-094`](README.zh-CN.md#sd-094)
-- [▶ 在视频副本上裁去六秒](https://www.youtube.com/watch?v=91J8-553lLk&t=369s) · 部分完成 · YouTube · Beau Johnson · [`SD-083`](README.zh-CN.md#sd-083)
-- [▶ 语音修改已有视频](https://www.youtube.com/watch?v=SHD-oLTA5EY&t=87s) · [原文](https://x.com/HarrisonPainter/status/2132648032617320547) · 自述完成 · X · HarrisonPainter · [`SD-025`](README.zh-CN.md#sd-025)
-- [▶ 从下载目录找素材并剪辑导出](https://x.com/Ishansharma7390/status/2132717848091132293) · 自述完成 · X · Ishansharma7390 · [`SD-021`](README.zh-CN.md#sd-021)
-- 相近 · [▶ 预览觉得太小，从 70% 改口要 85%](https://www.youtube.com/watch?v=_AuKt0fi4e0&t=446s) · 部分完成 · YouTube · 丹妮tech · [`SD-249`](README.zh-CN.md#sd-249)
+- [三倍速审婚礼素材，中途追问现在是哪一幕](https://note.com/toecheese6486/n/n7399cb6fac07) · 自述完成 · note · Cheese · [`SD-712`](data/CASES-0501-0750.zh-CN.md#sd-712)
+- [让 Skydive 剪短自己的天气查询演示](https://de.linkedin.com/posts/marie-astrid-langer-91032352_manchmal-testet-man-als-tech-korrespondentin-activity-7538444330391302144-G9lp) · 自述完成 · LinkedIn · Marie-Astrid Langer · [`SD-608`](data/CASES-0501-0750.zh-CN.md#sd-608)
+- [把 Muse 生成的舞蹈素材放进 Filmora 剪辑](https://note.com/kinu885/n/n6d2d2c62f433) · 自述完成 · note · Kinu｜AIイラストとAI副業 · [`SD-571`](data/CASES-0501-0750.zh-CN.md#sd-571)
+- [▶ 删掉口播停顿，八分钟素材剪到五分钟](https://www.youtube.com/watch?v=8V-f9Eka0rM&t=1177s) · 部分完成 · YouTube · Alex Finn · [`SD-540`](data/CASES-0501-0750.zh-CN.md#sd-540)
+- [▶ 公寓短片粗剪好，回头试听音频剪点](https://www.youtube.com/watch?v=4HxFxhn-Y0g&t=172s) · 部分完成 · YouTube · Jeremy Pop Jones · [`SD-437`](data/CASES-0251-0500.zh-CN.md#sd-437)
+- [▶ 把 iPhone 拍的 Apple Log 素材剪成旅行短片](https://x.com/toecheese/status/2132756397737853277) · 自述完成 · X · toecheese · [`SD-429`](data/CASES-0251-0500.zh-CN.md#sd-429)
+- [▶ 去掉口头填充词，给视频加上日文字幕](https://x.com/kenyu0501_/status/2132842678039847175) · 自述完成 · X · kenyu0501\_ · [`SD-368`](data/CASES-0251-0500.zh-CN.md#sd-368)
+- [▶ 先示范一段剪法，让助手在另一段照做](https://www.youtube.com/watch?v=MBM7soMfkBs&t=1421s) · 部分完成 · YouTube · AI with Amit · [`SD-354`](data/CASES-0251-0500.zh-CN.md#sd-354)
+- [▶ 删掉第一个镜头，看后面两段有没有一起前移](https://www.youtube.com/watch?v=PMIqurhGkOI&t=115s) · 自述完成 · YouTube · Nimrod · [`SD-344`](data/CASES-0251-0500.zh-CN.md#sd-344)
+- [▶ 把混剪里的跑车片段单独存成视频](https://www.youtube.com/watch?v=Kd6LNibZPwg&t=368s) · 自述完成 · YouTube · Mehmet Eren Dikmen · [`SD-300`](data/CASES-0251-0500.zh-CN.md#sd-300)
+- [录制并裁剪自己的测试过程](https://www.xiaohongshu.com/explore/6b20e051000000000d00574b) · 自述完成 · Xiaohongshu · Rain. · [`SD-218`](data/CASES-0001-0250.zh-CN.md#sd-218)
+- [▶ 口述调整剪映国际版时间线](https://www.youtube.com/watch?v=XiEGjUuuzh8&t=239s) · 结果未明 · YouTube · Brock Mesarich · [`SD-157`](data/CASES-0001-0250.zh-CN.md#sd-157)
+- [▶ 剪辑时故意动鼠标，看怎么接着做](https://www.youtube.com/watch?v=p-o3cCNQhPc&t=449s) · 部分完成 · YouTube · Lennox Saint · [`SD-148`](data/CASES-0001-0250.zh-CN.md#sd-148)
+- [▶ 用语音参与剪辑，再看影片里的对话切换](https://www.youtube.com/watch?v=HyCI00V-rDA) · 自述完成 · YouTube · OpenAI · [`SD-097`](data/CASES-0001-0250.zh-CN.md#sd-097)
+- [▶ 剪掉静音段并补章节标题](https://www.youtube.com/watch?v=TJ3qG4S9fY0&t=613s) · 部分完成 · YouTube · AI共創イノベーション · [`SD-094`](data/CASES-0001-0250.zh-CN.md#sd-094)
+- [▶ 在视频副本上裁去六秒](https://www.youtube.com/watch?v=91J8-553lLk&t=369s) · 部分完成 · YouTube · Beau Johnson · [`SD-083`](data/CASES-0001-0250.zh-CN.md#sd-083)
+- [▶ 语音修改已有视频](https://www.youtube.com/watch?v=SHD-oLTA5EY&t=87s) · [原文](https://x.com/HarrisonPainter/status/2132648032617320547) · 自述完成 · X · HarrisonPainter · [`SD-025`](data/CASES-0001-0250.zh-CN.md#sd-025)
+- [▶ 从下载目录找素材并剪辑导出](https://x.com/Ishansharma7390/status/2132717848091132293) · 自述完成 · X · Ishansharma7390 · [`SD-021`](data/CASES-0001-0250.zh-CN.md#sd-021)
+- 相近 · [▶ 预览觉得太小，从 70% 改口要 85%](https://www.youtube.com/watch?v=_AuKt0fi4e0&t=446s) · 部分完成 · YouTube · 丹妮tech · [`SD-249`](data/CASES-0001-0250.zh-CN.md#sd-249)
 
 征集 · [口笔译人员](https://www.onetonline.org/link/summary/27-3091.00) · `27-3091.00` · [翻译书面资料](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=O%2ANET-SOC+27-3091.00+%C2%B7+Task+9331+%C2%B7+%E7%BF%BB%E8%AF%91%E4%B9%A6%E9%9D%A2%E8%B5%84%E6%96%99) · Task 9331
 
@@ -959,9 +1145,11 @@
 
 ### [园林与场地养护工](https://www.onetonline.org/link/summary/37-3011.00) · `37-3011.00`
 
+<a name="task-20761"></a>
+
 **操作园林养护设备** · Task 20761
 
-- 相近 · [▶ 在游戏里把割草机开向池塘](https://www.youtube.com/watch?v=xPQhHj4Gprw&t=366s) · 自述完成 · YouTube · Max Blade · [`SD-605`](README.zh-CN.md#sd-605)
+- 相近 · [▶ 在游戏里把割草机开向池塘](https://www.youtube.com/watch?v=xPQhHj4Gprw&t=366s) · 自述完成 · YouTube · Max Blade · [`SD-605`](data/CASES-0501-0750.zh-CN.md#sd-605)
 
 征集 · [保洁主管](https://www.onetonline.org/link/summary/37-1011.00) · `37-1011.00` · [编排保洁班次](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=O%2ANET-SOC+37-1011.00+%C2%B7+Task+9514+%C2%B7+%E7%BC%96%E6%8E%92%E4%BF%9D%E6%B4%81%E7%8F%AD%E6%AC%A1) · Task 9514
 
@@ -973,17 +1161,21 @@
 
 ### [礼宾员](https://www.onetonline.org/link/summary/39-6012.00) · `39-6012.00`
 
+<a name="task-4530"></a>
+
 **安排游客的观光行程** · Task 4530
 
-- 相近 · [▶ 把五天徒步行程画在海拔曲线上，再放进回信](https://x.com/OpenAI/status/2132557293476823050) · 自述完成 · X · OpenAI · [`SD-433`](README.zh-CN.md#sd-433)
-- 相近 · [▶ 在移动的地图上给镰仓一日游编号](https://www.youtube.com/watch?v=Yq6-ars5k9U&t=443s) · [原文](https://note.com/kousuke_nishino/n/n2535541400fe) · 自述完成 · note · 西埜巧祐 · [`SD-303`](README.zh-CN.md#sd-303)
+- 相近 · [▶ 把五天徒步行程画在海拔曲线上，再放进回信](https://x.com/OpenAI/status/2132557293476823050) · 自述完成 · X · OpenAI · [`SD-433`](data/CASES-0251-0500.zh-CN.md#sd-433)
+- 相近 · [▶ 在移动的地图上给镰仓一日游编号](https://www.youtube.com/watch?v=Yq6-ars5k9U&t=443s) · [原文](https://note.com/kousuke_nishino/n/n2535541400fe) · 自述完成 · note · 西埜巧祐 · [`SD-303`](data/CASES-0251-0500.zh-CN.md#sd-303)
+
+<a name="task-24009"></a>
 
 **替住客安排交通** · Task 24009
 
-- 相近 · [给一次出差订交通、住宿和租车，验证码由本人填](https://x.com/yusukeohtaki/status/2132853398462681137) · 自述完成 · X · yusukeohtaki · [`SD-428`](README.zh-CN.md#sd-428)
-- 相近 · [▶ 查去迈索尔的火车，出发地是车站还是机场？](https://x.com/arsh_goyal/status/2132847106742460514) · 部分完成 · X · arsh\_goyal · [`SD-320`](README.zh-CN.md#sd-320)
-- 相近 · [▶ 租车比价时查到结算页的含税总价](https://www.youtube.com/watch?v=MBM7soMfkBs&t=1251s) · 自述完成 · YouTube · AI with Amit · [`SD-314`](README.zh-CN.md#sd-314)
-- 相近 · [▶ 从马德里订火车去塞维利亚](https://x.com/DotCSV/status/2132616647961985437) · 遇阻 · X · DotCSV · [`SD-269`](README.zh-CN.md#sd-269)
+- 相近 · [给一次出差订交通、住宿和租车，验证码由本人填](https://x.com/yusukeohtaki/status/2132853398462681137) · 自述完成 · X · yusukeohtaki · [`SD-428`](data/CASES-0251-0500.zh-CN.md#sd-428)
+- 相近 · [▶ 查去迈索尔的火车，出发地是车站还是机场？](https://x.com/arsh_goyal/status/2132847106742460514) · 部分完成 · X · arsh\_goyal · [`SD-320`](data/CASES-0251-0500.zh-CN.md#sd-320)
+- 相近 · [▶ 租车比价时查到结算页的含税总价](https://www.youtube.com/watch?v=MBM7soMfkBs&t=1251s) · 自述完成 · YouTube · AI with Amit · [`SD-314`](data/CASES-0251-0500.zh-CN.md#sd-314)
+- 相近 · [▶ 从马德里订火车去塞维利亚](https://x.com/DotCSV/status/2132616647961985437) · 遇阻 · X · DotCSV · [`SD-269`](data/CASES-0251-0500.zh-CN.md#sd-269)
 
 征集 · [礼宾员](https://www.onetonline.org/link/summary/39-6012.00) · `39-6012.00` · [替住客安排交通](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=O%2ANET-SOC+39-6012.00+%C2%B7+Task+24009+%C2%B7+%E6%9B%BF%E4%BD%8F%E5%AE%A2%E5%AE%89%E6%8E%92%E4%BA%A4%E9%80%9A) · Task 24009
 
@@ -995,54 +1187,70 @@
 
 ### [零售店员](https://www.onetonline.org/link/summary/41-2031.00) · `41-2031.00`
 
+<a name="task-700"></a>
+
 **按顾客需要挑选商品** · Task 700
 
-- 相近 · [根据刚买的空气净化器，找配套加湿滤芯](https://x.com/xengt/status/2132853400631181766) · 自述完成 · X · xengt · [`SD-369`](README.zh-CN.md#sd-369)
+- 相近 · [根据刚买的空气净化器，找配套加湿滤芯](https://x.com/xengt/status/2132853400631181766) · 自述完成 · X · xengt · [`SD-369`](data/CASES-0251-0500.zh-CN.md#sd-369)
 
 ### [旅行顾问](https://www.onetonline.org/link/summary/41-3041.00) · `41-3041.00`
 
+<a name="task-739"></a>
+
 **估算交通和住宿成本** · Task 739
 
-- [▶ 六口人去冲绳，30 万日元够吗？](https://www.youtube.com/watch?v=Hw-r6TkfZ0g&t=769s) · [原文](https://ktlog.net/posts/chatgpt-skydive-guide) · 自述完成 · Blog · KEITO（三浦圭人） · [`SD-576`](README.zh-CN.md#sd-576)
-- [▶ 算一家四口去圣迭戈的总预算，把餐费也算上](https://www.youtube.com/watch?v=MBM7soMfkBs&t=1396s) · 自述完成 · YouTube · AI with Amit · [`SD-467`](README.zh-CN.md#sd-467)
+- [▶ 六口人去冲绳，30 万日元够吗？](https://www.youtube.com/watch?v=Hw-r6TkfZ0g&t=769s) · [原文](https://ktlog.net/posts/chatgpt-skydive-guide) · 自述完成 · Blog · KEITO（三浦圭人） · [`SD-576`](data/CASES-0501-0750.zh-CN.md#sd-576)
+- [▶ 算一家四口去圣迭戈的总预算，把餐费也算上](https://www.youtube.com/watch?v=MBM7soMfkBs&t=1396s) · 自述完成 · YouTube · AI with Amit · [`SD-467`](data/CASES-0251-0500.zh-CN.md#sd-467)
+
+<a name="task-740"></a>
 
 **替旅客预订交通和住宿** · Task 740
 
-- 相近 · [用 Eki-net 订新干线车票](https://x.com/satococoa/status/2132757934803468428) · 自述完成 · X · satococoa · [`SD-771`](README.zh-CN.md#sd-771)
-- 相近 · [▶ 用虚构的大阪出差安排查新干线时刻](https://www.youtube.com/watch?v=tV4o_U_132I&t=547s) · 自述完成 · YouTube · fussa AI ch · [`SD-632`](README.zh-CN.md#sd-632)
-- 相近 · [▶ 查去曼谷的机票，临时加上下午起飞和伊斯坦布尔短转机](https://www.youtube.com/watch?v=jB8fcxVpEc0) · 自述完成 · YouTube · AI Tool Drop · [`SD-631`](README.zh-CN.md#sd-631)
-- 相近 · [▶ 用无声输入列完年末清单，再开始订机票](https://x.com/TacitAI/status/2132642356461756795) · 部分完成 · X · TacitAI · [`SD-629`](README.zh-CN.md#sd-629)
-- 相近 · [▶ 同一天从仁川到成田，大韩航空和济州航空差多少？](https://www.youtube.com/watch?v=h9cjkIrU-CA) · 自述完成 · YouTube · JM · [`SD-434`](README.zh-CN.md#sd-434)
-- 相近 · [给一次出差订交通、住宿和租车，验证码由本人填](https://x.com/yusukeohtaki/status/2132853398462681137) · 自述完成 · X · yusukeohtaki · [`SD-428`](README.zh-CN.md#sd-428)
-- 相近 · [▶ 模拟订房和订机票，两个确认页用了同一编号](https://x.com/usutaku_channel/status/2132627904240755132) · 自述完成 · X · usutaku\_channel · [`SD-415`](README.zh-CN.md#sd-415)
+- 相近 · [用 Eki-net 订新干线车票](https://x.com/satococoa/status/2132757934803468428) · 自述完成 · X · satococoa · [`SD-771`](data/CASES-0751-1000.zh-CN.md#sd-771)
+- 相近 · [▶ 用虚构的大阪出差安排查新干线时刻](https://www.youtube.com/watch?v=tV4o_U_132I&t=547s) · 自述完成 · YouTube · fussa AI ch · [`SD-632`](data/CASES-0501-0750.zh-CN.md#sd-632)
+- 相近 · [▶ 查去曼谷的机票，临时加上下午起飞和伊斯坦布尔短转机](https://www.youtube.com/watch?v=jB8fcxVpEc0) · 自述完成 · YouTube · AI Tool Drop · [`SD-631`](data/CASES-0501-0750.zh-CN.md#sd-631)
+- 相近 · [▶ 用无声输入列完年末清单，再开始订机票](https://x.com/TacitAI/status/2132642356461756795) · 部分完成 · X · TacitAI · [`SD-629`](data/CASES-0501-0750.zh-CN.md#sd-629)
+- 相近 · [▶ 同一天从仁川到成田，大韩航空和济州航空差多少？](https://www.youtube.com/watch?v=h9cjkIrU-CA) · 自述完成 · YouTube · JM · [`SD-434`](data/CASES-0251-0500.zh-CN.md#sd-434)
+- 相近 · [给一次出差订交通、住宿和租车，验证码由本人填](https://x.com/yusukeohtaki/status/2132853398462681137) · 自述完成 · X · yusukeohtaki · [`SD-428`](data/CASES-0251-0500.zh-CN.md#sd-428)
+- 相近 · [▶ 模拟订房和订机票，两个确认页用了同一编号](https://x.com/usutaku_channel/status/2132627904240755132) · 自述完成 · X · usutaku\_channel · [`SD-415`](data/CASES-0251-0500.zh-CN.md#sd-415)
+
+<a name="task-741"></a>
 
 **为客户规划旅行行程** · Task 741
 
-- 相近 · [▶ 在地图上规划看圣诞灯饰的路线](https://www.youtube.com/watch?v=bz5M6_j4hdk&t=537s) · 自述完成 · YouTube · Teku AI · [`SD-630`](README.zh-CN.md#sd-630)
-- 相近 · [▶ 挑旧金山酒店前，先看街区情况](https://www.youtube.com/watch?v=YLgachxBf2Q&t=361s) · 部分完成 · YouTube · 晓辉博士 · [`SD-611`](README.zh-CN.md#sd-611)
-- 相近 · [▶ 带孩子去冲绳，把亲子活动排成图文行程](https://www.youtube.com/watch?v=kZaRPOocdck&t=1775s) · 自述完成 · YouTube · neco.🐈‍⬛　焚き火をみながらAIの話 · [`SD-588`](README.zh-CN.md#sd-588)
-- 相近 · [▶ 六口人去冲绳，30 万日元够吗？](https://www.youtube.com/watch?v=Hw-r6TkfZ0g&t=769s) · [原文](https://ktlog.net/posts/chatgpt-skydive-guide) · 自述完成 · Blog · KEITO（三浦圭人） · [`SD-576`](README.zh-CN.md#sd-576)
+- 相近 · [▶ 在地图上规划看圣诞灯饰的路线](https://www.youtube.com/watch?v=bz5M6_j4hdk&t=537s) · 自述完成 · YouTube · Teku AI · [`SD-630`](data/CASES-0501-0750.zh-CN.md#sd-630)
+- 相近 · [▶ 挑旧金山酒店前，先看街区情况](https://www.youtube.com/watch?v=YLgachxBf2Q&t=361s) · 部分完成 · YouTube · 晓辉博士 · [`SD-611`](data/CASES-0501-0750.zh-CN.md#sd-611)
+- 相近 · [▶ 带孩子去冲绳，把亲子活动排成图文行程](https://www.youtube.com/watch?v=kZaRPOocdck&t=1775s) · 自述完成 · YouTube · neco.🐈‍⬛　焚き火をみながらAIの話 · [`SD-588`](data/CASES-0501-0750.zh-CN.md#sd-588)
+- 相近 · [▶ 六口人去冲绳，30 万日元够吗？](https://www.youtube.com/watch?v=Hw-r6TkfZ0g&t=769s) · [原文](https://ktlog.net/posts/chatgpt-skydive-guide) · 自述完成 · Blog · KEITO（三浦圭人） · [`SD-576`](data/CASES-0501-0750.zh-CN.md#sd-576)
 
 ### [服务销售代表](https://www.onetonline.org/link/summary/41-3091.00) · `41-3091.00`
 
+<a name="task-23231"></a>
+
 **查找潜在客户** · Task 23231
 
-- [▶ 在塔尔萨寻找有意尝试 AI 的潜在客户](https://www.youtube.com/watch?v=s-Gtj6s0Tb4&t=468s) · 自述完成 · YouTube · Jason Fleagle · AI Tutorials · AI News · [`SD-742`](README.zh-CN.md#sd-742)
+- [▶ 在塔尔萨寻找有意尝试 AI 的潜在客户](https://www.youtube.com/watch?v=s-Gtj6s0Tb4&t=468s) · 自述完成 · YouTube · Jason Fleagle · AI Tutorials · AI News · [`SD-742`](data/CASES-0501-0750.zh-CN.md#sd-742)
+
+<a name="task-23236"></a>
 
 **向客户报价并说明交易条款和交付日期** · Task 23236
 
-- [▶ 口述委托报价，删掉多余的末句再发信](https://www.youtube.com/watch?v=Hw-r6TkfZ0g&t=649s) · [原文](https://ktlog.net/posts/chatgpt-skydive-guide) · 自述完成 · Blog · KEITO（三浦圭人） · [`SD-575`](README.zh-CN.md#sd-575)
+- [▶ 口述委托报价，删掉多余的末句再发信](https://www.youtube.com/watch?v=Hw-r6TkfZ0g&t=649s) · [原文](https://ktlog.net/posts/chatgpt-skydive-guide) · 自述完成 · Blog · KEITO（三浦圭人） · [`SD-575`](data/CASES-0501-0750.zh-CN.md#sd-575)
 
 ### [房产经纪人](https://www.onetonline.org/link/summary/41-9022.00) · `41-9022.00`
 
+<a name="task-2449"></a>
+
 **按买方需求筛选房源** · Task 2449
 
-- [▶ 筛出博多区近三天新上的二手公寓](https://www.youtube.com/watch?v=y3-hv8zXMJg&t=331s) · 部分完成 · YouTube · 不動産会社のためのAI活用TV · [`SD-241`](README.zh-CN.md#sd-241)
-- 相近 · [▶ 在伊兹密尔找离海边约 300 米的在售房源](https://www.youtube.com/watch?v=iwrjSkTQ2-w&t=731s) · 自述完成 · YouTube · Muratcan Safyürek · [`SD-620`](README.zh-CN.md#sd-620)
+- [▶ 筛出博多区近三天新上的二手公寓](https://www.youtube.com/watch?v=y3-hv8zXMJg&t=331s) · 部分完成 · YouTube · 不動産会社のためのAI活用TV · [`SD-241`](data/CASES-0001-0250.zh-CN.md#sd-241)
+- 相近 · [▶ 在伊兹密尔找离海边约 300 米的在售房源](https://www.youtube.com/watch?v=iwrjSkTQ2-w&t=731s) · 自述完成 · YouTube · Muratcan Safyürek · [`SD-620`](data/CASES-0501-0750.zh-CN.md#sd-620)
+
+<a name="task-2460"></a>
 
 **查阅房源以跟踪当地市场** · Task 2460
 
-- [▶ 地图查完，回头看卖方调查有没有进展](https://www.youtube.com/watch?v=y3-hv8zXMJg&t=676s) · 遇阻 · YouTube · 不動産会社のためのAI活用TV · [`SD-243`](README.zh-CN.md#sd-243)
+- [▶ 地图查完，回头看卖方调查有没有进展](https://www.youtube.com/watch?v=y3-hv8zXMJg&t=676s) · 遇阻 · YouTube · 不動産会社のためのAI活用TV · [`SD-243`](data/CASES-0001-0250.zh-CN.md#sd-243)
 
 征集 · [零售店员](https://www.onetonline.org/link/summary/41-2031.00) · `41-2031.00` · [按顾客需要挑选商品](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=O%2ANET-SOC+41-2031.00+%C2%B7+Task+700+%C2%B7+%E6%8C%89%E9%A1%BE%E5%AE%A2%E9%9C%80%E8%A6%81%E6%8C%91%E9%80%89%E5%95%86%E5%93%81) · Task 700
 
@@ -1054,222 +1262,282 @@
 
 ### [开单员](https://www.onetonline.org/link/summary/43-3021.00) · `43-3021.00`
 
+<a name="task-23240"></a>
+
 **制作请款单或发票** · Task 23240
 
-- [第一次用 PayPal 给海外客户开账单](https://listen.style/p/shupeiman/d7teprir) · 结果未明 · LISTEN · しゅうへい · [`SD-465`](README.zh-CN.md#sd-465)
+- [第一次用 PayPal 给海外客户开账单](https://listen.style/p/shupeiman/d7teprir) · 结果未明 · LISTEN · しゅうへい · [`SD-465`](data/CASES-0251-0500.zh-CN.md#sd-465)
+
+<a name="task-23246"></a>
 
 **保存票据和证明文件** · Task 23246
 
-- 相近 · [归拢收据并转交](https://www.reddit.com/r/OpenAI/comments/1ykvcc8/comment/19u4r5niddojk/) · 自述完成 · Reddit · frandromedo · [`SD-032`](README.zh-CN.md#sd-032)
+- 相近 · [归拢收据并转交](https://www.reddit.com/r/OpenAI/comments/1ykvcc8/comment/19u4r5niddojk/) · 自述完成 · Reddit · frandromedo · [`SD-032`](data/CASES-0001-0250.zh-CN.md#sd-032)
 
 ### [记账与审计文员](https://www.onetonline.org/link/summary/43-3031.00) · `43-3031.00`
 
+<a name="task-2486"></a>
+
 **对照凭证核验金额和录入内容** · Task 2486
 
-- [三张收据，既有日本年号，又有两种税率](https://ai-data-base.com/archives/165339) · 自述完成 · Blog · AIDB編集部 · [`SD-359`](README.zh-CN.md#sd-359)
-- [▶ 找发票和付款截图，照旧单填报销](https://www.bilibili.com/video/BV1cVUuzKEjZ) · 自述完成 · Bilibili · 问问黑哥 · [`SD-270`](README.zh-CN.md#sd-270)
-- [▶ 查 ADP 单号，核对四笔费用是否合计 782 美元](https://www.youtube.com/watch?v=mbeRalPfjo8) · 自述完成 · YouTube · Hector Garcia CPA · [`SD-247`](README.zh-CN.md#sd-247)
-- [▶ 两笔车费一样，靠票号辨重复](https://www.youtube.com/watch?v=m5YPCq76aUQ&t=87s) · 自述完成 · YouTube · AGIラボ · [`SD-237`](README.zh-CN.md#sd-237)
-- [▶ 把四项成本相加，再核一遍看板毛利](https://x.com/shotaro_hara/status/2132676220924154015) · 自述完成 · X · shotaro\_hara · [`SD-049`](README.zh-CN.md#sd-049)
-- 相近 · [看左边三张收据，填完右边 15 个报销栏位](https://m.blog.naver.com/namjoop2/224516903043) · 自述完成 · Naver Blog · 랜슬롯 (namjoop2) · [`SD-755`](README.zh-CN.md#sd-755)
+- [三张收据，既有日本年号，又有两种税率](https://ai-data-base.com/archives/165339) · 自述完成 · Blog · AIDB編集部 · [`SD-359`](data/CASES-0251-0500.zh-CN.md#sd-359)
+- [▶ 找发票和付款截图，照旧单填报销](https://www.bilibili.com/video/BV1cVUuzKEjZ) · 自述完成 · Bilibili · 问问黑哥 · [`SD-270`](data/CASES-0251-0500.zh-CN.md#sd-270)
+- [▶ 查 ADP 单号，核对四笔费用是否合计 782 美元](https://www.youtube.com/watch?v=mbeRalPfjo8) · 自述完成 · YouTube · Hector Garcia CPA · [`SD-247`](data/CASES-0001-0250.zh-CN.md#sd-247)
+- [▶ 两笔车费一样，靠票号辨重复](https://www.youtube.com/watch?v=m5YPCq76aUQ&t=87s) · 自述完成 · YouTube · AGIラボ · [`SD-237`](data/CASES-0001-0250.zh-CN.md#sd-237)
+- [▶ 把四项成本相加，再核一遍看板毛利](https://x.com/shotaro_hara/status/2132676220924154015) · 自述完成 · X · shotaro\_hara · [`SD-049`](data/CASES-0001-0250.zh-CN.md#sd-049)
+- 相近 · [看左边三张收据，填完右边 15 个报销栏位](https://m.blog.naver.com/namjoop2/224516903043) · 自述完成 · Naver Blog · 랜슬롯 (namjoop2) · [`SD-755`](data/CASES-0751-1000.zh-CN.md#sd-755)
+
+<a name="task-2487"></a>
 
 **在会计软件中记账** · Task 2487
 
-- [▶ 查 ADP 单号，核对四笔费用是否合计 782 美元](https://www.youtube.com/watch?v=mbeRalPfjo8) · 自述完成 · YouTube · Hector Garcia CPA · [`SD-247`](README.zh-CN.md#sd-247)
-- 相近 · [从公司内部系统找出待核对的费用并填好信息](https://finance.yahoo.com/technology/article/openai-goes-big-on-voice-controlled-ai-with-skydive-app-195018085.html) · 部分完成 · Yahoo Finance · Daniel Howley · [`SD-546`](README.zh-CN.md#sd-546)
+- [▶ 查 ADP 单号，核对四笔费用是否合计 782 美元](https://www.youtube.com/watch?v=mbeRalPfjo8) · 自述完成 · YouTube · Hector Garcia CPA · [`SD-247`](data/CASES-0001-0250.zh-CN.md#sd-247)
+- 相近 · [从公司内部系统找出待核对的费用并填好信息](https://finance.yahoo.com/technology/article/openai-goes-big-on-voice-controlled-ai-with-skydive-app-195018085.html) · 部分完成 · Yahoo Finance · Daniel Howley · [`SD-546`](data/CASES-0501-0750.zh-CN.md#sd-546)
+
+<a name="task-2490"></a>
 
 **归类和登记财务数据** · Task 2490
 
-- [做账中途被问到时限，打开官网后又回来继续](https://x.com/hisatonbo/status/2132670106333540718) · 部分完成 · X · hisatonbo · [`SD-472`](README.zh-CN.md#sd-472)
+- [做账中途被问到时限，打开官网后又回来继续](https://x.com/hisatonbo/status/2132670106333540718) · 部分完成 · X · hisatonbo · [`SD-472`](data/CASES-0251-0500.zh-CN.md#sd-472)
+
+<a name="task-2492"></a>
 
 **编制财务报表** · Task 2492
 
-- [▶ 查销售合计差错，按分店汇总未收款项](https://x.com/shota7180/status/2133034442231042303) · 自述完成 · X · shota7180 · [`SD-473`](README.zh-CN.md#sd-473)
-- 相近 · [▶ 远程操作 Windows 上的 TKC，导出整套申报表](https://x.com/sabaaji0113/status/2132777120263016641) · 自述完成 · X · sabaaji0113 · [`SD-496`](README.zh-CN.md#sd-496)
+- [▶ 查销售合计差错，按分店汇总未收款项](https://x.com/shota7180/status/2133034442231042303) · 自述完成 · X · shota7180 · [`SD-473`](data/CASES-0251-0500.zh-CN.md#sd-473)
+- 相近 · [▶ 远程操作 Windows 上的 TKC，导出整套申报表](https://x.com/sabaaji0113/status/2132777120263016641) · 自述完成 · X · sabaaji0113 · [`SD-496`](data/CASES-0251-0500.zh-CN.md#sd-496)
+
+<a name="task-2494"></a>
 
 **调取账务记录** · Task 2494
 
-- [想看 freee 账簿，停在两步验证](https://x.com/araiyusuke_vb/status/2133012861161234537) · 遇阻 · X · araiyusuke\_vb · [`SD-470`](README.zh-CN.md#sd-470)
+- [想看 freee 账簿，停在两步验证](https://x.com/araiyusuke_vb/status/2133012861161234537) · 遇阻 · X · araiyusuke\_vb · [`SD-470`](data/CASES-0251-0500.zh-CN.md#sd-470)
+
+<a name="task-2496"></a>
 
 **核对账目并找出差异** · Task 2496
 
-- [▶ 查销售合计差错，按分店汇总未收款项](https://x.com/shota7180/status/2133034442231042303) · 自述完成 · X · shota7180 · [`SD-473`](README.zh-CN.md#sd-473)
-- [下载收据、改文件名，再跟账务记录核对](https://x.com/mkbunkai/status/2133008139582874078) · 自述完成 · X · mkbunkai · [`SD-471`](README.zh-CN.md#sd-471)
+- [▶ 查销售合计差错，按分店汇总未收款项](https://x.com/shota7180/status/2133034442231042303) · 自述完成 · X · shota7180 · [`SD-473`](data/CASES-0251-0500.zh-CN.md#sd-473)
+- [下载收据、改文件名，再跟账务记录核对](https://x.com/mkbunkai/status/2133008139582874078) · 自述完成 · X · mkbunkai · [`SD-471`](data/CASES-0251-0500.zh-CN.md#sd-471)
+
+<a name="task-2497"></a>
 
 **计算折扣、应付金额或余额** · Task 2497
 
-- [▶ 查出金额为 77,520 的订单适用哪档折扣](https://www.youtube.com/watch?v=fcrek1lgrFI&t=578s) · 部分完成 · YouTube · Avenox · [`SD-786`](README.zh-CN.md#sd-786)
+- [▶ 查出金额为 77,520 的订单适用哪档折扣](https://www.youtube.com/watch?v=fcrek1lgrFI&t=578s) · 部分完成 · YouTube · Avenox · [`SD-786`](data/CASES-0751-1000.zh-CN.md#sd-786)
 
 ### [薪资与考勤文员](https://www.onetonline.org/link/summary/43-3051.00) · `43-3051.00`
 
+<a name="task-2519"></a>
+
 **核验并登记工时** · Task 2519
 
-- 相近 · [▶ 施工日志里有 8 小时常规工时，另 1 小时怎么算？](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=264s) · 自述完成 · YouTube · Rahul Vaishnav · [`SD-481`](README.zh-CN.md#sd-481)
-- 相近 · [口述两周工时，复用旧模板交表](https://www.reddit.com/r/OpenAI/comments/1yl2aei/comment/19u4wa92r5n43/) · 自述完成 · Reddit · britjumper · [`SD-104`](README.zh-CN.md#sd-104)
+- 相近 · [▶ 施工日志里有 8 小时常规工时，另 1 小时怎么算？](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=264s) · 自述完成 · YouTube · Rahul Vaishnav · [`SD-481`](data/CASES-0251-0500.zh-CN.md#sd-481)
+- 相近 · [口述两周工时，复用旧模板交表](https://www.reddit.com/r/OpenAI/comments/1yl2aei/comment/19u4wa92r5n43/) · 自述完成 · Reddit · britjumper · [`SD-104`](data/CASES-0001-0250.zh-CN.md#sd-104)
 
 ### [档案文员](https://www.onetonline.org/link/summary/43-4071.00) · `43-4071.00`
 
+<a name="task-2597"></a>
+
 **分类整理文件** · Task 2597
 
-- [把桌面散落文件收进一个按月命名的目录](https://www.techradar.com/ai-platforms-assistants/chatgpt/i-gave-chatgpt-skydive-control-of-my-mac-and-used-photoshop-without-touching-my-keyboard-it-was-as-wild-as-it-sounds) · 自述完成 · TechRadar · Lance Ulanoff · [`SD-706`](README.zh-CN.md#sd-706)
-- [▶ 文件归好了，边整理边讲的说明跑到哪块屏幕了？](https://x.com/reach_vb/status/2132561200055787682) · 自述完成 · X · reach\_vb · [`SD-348`](README.zh-CN.md#sd-348)
-- [通过远程桌面整理 Windows 下载文件](https://bsky.app/profile/bergmayer.net/post/3n4odwvpfac2b) · 自述完成 · Bluesky · bergmayer.net · [`SD-184`](README.zh-CN.md#sd-184)
-- [▶ 当面整理满屏散落的文件](https://x.com/mustafaergisi/status/2132601841338790333) · 自述完成 · X · mustafaergisi · [`SD-141`](README.zh-CN.md#sd-141)
-- 相近 · [压缩数千个 iCloud 文件时遇到权限报错](https://x.com/_simonsmith/status/2132640095610053048) · 部分完成 · X · \_simonsmith · [`SD-357`](README.zh-CN.md#sd-357)
+- [把桌面散落文件收进一个按月命名的目录](https://www.techradar.com/ai-platforms-assistants/chatgpt/i-gave-chatgpt-skydive-control-of-my-mac-and-used-photoshop-without-touching-my-keyboard-it-was-as-wild-as-it-sounds) · 自述完成 · TechRadar · Lance Ulanoff · [`SD-706`](data/CASES-0501-0750.zh-CN.md#sd-706)
+- [▶ 文件归好了，边整理边讲的说明跑到哪块屏幕了？](https://x.com/reach_vb/status/2132561200055787682) · 自述完成 · X · reach\_vb · [`SD-348`](data/CASES-0251-0500.zh-CN.md#sd-348)
+- [通过远程桌面整理 Windows 下载文件](https://bsky.app/profile/bergmayer.net/post/3n4odwvpfac2b) · 自述完成 · Bluesky · bergmayer.net · [`SD-184`](data/CASES-0001-0250.zh-CN.md#sd-184)
+- [▶ 当面整理满屏散落的文件](https://x.com/mustafaergisi/status/2132601841338790333) · 自述完成 · X · mustafaergisi · [`SD-141`](data/CASES-0001-0250.zh-CN.md#sd-141)
+- 相近 · [压缩数千个 iCloud 文件时遇到权限报错](https://x.com/_simonsmith/status/2132640095610053048) · 部分完成 · X · \_simonsmith · [`SD-357`](data/CASES-0251-0500.zh-CN.md#sd-357)
+
+<a name="task-20630"></a>
 
 **从文件中找回指定信息** · Task 20630
 
-- [检索范围太宽，改成只找本人参与的项目](https://www.techradar.com/ai-platforms-assistants/chatgpt/i-gave-chatgpt-skydive-control-of-my-mac-and-used-photoshop-without-touching-my-keyboard-it-was-as-wild-as-it-sounds) · 自述完成 · TechRadar · Lance Ulanoff · [`SD-701`](README.zh-CN.md#sd-701)
-- [▶ Gmail 和网盘都找不到，助手转向人要直链](https://prettycreativecompany.substack.com/p/chatgpt-now-drives-your-computer) · 部分完成 · Substack · Shane · Pretty Creative Company · [`SD-453`](README.zh-CN.md#sd-453)
-- [只说“刚才那份文档”，调回几小时前看的文件](https://x.com/benhylak/status/2132600574671818980) · 自述完成 · X · benhylak · [`SD-338`](README.zh-CN.md#sd-338)
-- [Excel 打不开，转去邮件找文件](https://www.reddit.com/r/OpenAI/comments/1ykvcc8/comment/19u4rygjj24jm/) · 自述完成 · Reddit · Mental-Attempt-3020 · [`SD-174`](README.zh-CN.md#sd-174)
-- [从历史会话取文件交叉复核](https://x.com/jkubicki/status/2132604862269378727) · 自述完成 · X · jkubicki · [`SD-043`](README.zh-CN.md#sd-043)
-- [▶ 识别找不齐的文件](https://x.com/xixi122098/status/2132656397666103351) · 结果未明 · X · xixi122098 · [`SD-042`](README.zh-CN.md#sd-042)
-- 相近 · [在 Discord 里往回翻财务负责人的发言](https://listen.style/p/shupeiman/d7teprir) · 自述完成 · LISTEN · しゅうへい · [`SD-466`](README.zh-CN.md#sd-466)
+- [检索范围太宽，改成只找本人参与的项目](https://www.techradar.com/ai-platforms-assistants/chatgpt/i-gave-chatgpt-skydive-control-of-my-mac-and-used-photoshop-without-touching-my-keyboard-it-was-as-wild-as-it-sounds) · 自述完成 · TechRadar · Lance Ulanoff · [`SD-701`](data/CASES-0501-0750.zh-CN.md#sd-701)
+- [▶ Gmail 和网盘都找不到，助手转向人要直链](https://prettycreativecompany.substack.com/p/chatgpt-now-drives-your-computer) · 部分完成 · Substack · Shane · Pretty Creative Company · [`SD-453`](data/CASES-0251-0500.zh-CN.md#sd-453)
+- [只说“刚才那份文档”，调回几小时前看的文件](https://x.com/benhylak/status/2132600574671818980) · 自述完成 · X · benhylak · [`SD-338`](data/CASES-0251-0500.zh-CN.md#sd-338)
+- [Excel 打不开，转去邮件找文件](https://www.reddit.com/r/OpenAI/comments/1ykvcc8/comment/19u4rygjj24jm/) · 自述完成 · Reddit · Mental-Attempt-3020 · [`SD-174`](data/CASES-0001-0250.zh-CN.md#sd-174)
+- [从历史会话取文件交叉复核](https://x.com/jkubicki/status/2132604862269378727) · 自述完成 · X · jkubicki · [`SD-043`](data/CASES-0001-0250.zh-CN.md#sd-043)
+- [▶ 识别找不齐的文件](https://x.com/xixi122098/status/2132656397666103351) · 结果未明 · X · xixi122098 · [`SD-042`](data/CASES-0001-0250.zh-CN.md#sd-042)
+- 相近 · [在 Discord 里往回翻财务负责人的发言](https://listen.style/p/shupeiman/d7teprir) · 自述完成 · LISTEN · しゅうへい · [`SD-466`](data/CASES-0251-0500.zh-CN.md#sd-466)
 
 ### [人力资源助理](https://www.onetonline.org/link/summary/43-4161.00) · `43-4161.00`
 
+<a name="task-2701"></a>
+
 **发布招聘信息** · Task 2701
 
-- [用语音在领英发布 OpenAI 韩国团队的招聘帖](https://kr.linkedin.com/posts/yongwoo-kevin-kim-3875836a_manager-applied-ai-architects-activity-7538579728664870912-K2bj) · 自述完成 · LinkedIn · Yongwoo (Kevin) Kim · [`SD-748`](README.zh-CN.md#sd-748)
+- [用语音在领英发布 OpenAI 韩国团队的招聘帖](https://kr.linkedin.com/posts/yongwoo-kevin-kim-3875836a_manager-applied-ai-architects-activity-7538579728664870912-K2bj) · 自述完成 · LinkedIn · Yongwoo (Kevin) Kim · [`SD-748`](data/CASES-0501-0750.zh-CN.md#sd-748)
 
 ### [高管秘书与行政助理](https://www.onetonline.org/link/summary/43-6011.00) · `43-6011.00`
 
+<a name="task-2771"></a>
+
 **制作商务文档与演示材料** · Task 2771
 
-- [▶ 在 Sheets 分析营收，再到 Docs 写经营计划](https://www.youtube.com/watch?v=5lp-J5XDZ9w&t=147s) · 部分完成 · YouTube · 코드팩토리 · [`SD-726`](README.zh-CN.md#sd-726)
-- [▶ 把新的 Gemini 智能体补进 Keynote 幻灯片](https://www.youtube.com/watch?v=FOan91D-_eg&t=176s) · 自述完成 · YouTube · Raúl Ordóñez · [`SD-667`](README.zh-CN.md#sd-667)
-- [会议室提案只让助手填第一页](https://note.com/lucky_fox8724/n/ncc26478345a3) · 自述完成 · note · GenLab所長 · [`SD-614`](README.zh-CN.md#sd-614)
-- [▶ 口述五页幻灯片，中途改成橙色](https://www.youtube.com/watch?v=wbpD0UOTMvE&t=37s) · 自述完成 · YouTube · グローバルYSインテリジェンス(合同会社) · [`SD-513`](README.zh-CN.md#sd-513)
+- [▶ 在 Sheets 分析营收，再到 Docs 写经营计划](https://www.youtube.com/watch?v=5lp-J5XDZ9w&t=147s) · 部分完成 · YouTube · 코드팩토리 · [`SD-726`](data/CASES-0501-0750.zh-CN.md#sd-726)
+- [▶ 把新的 Gemini 智能体补进 Keynote 幻灯片](https://www.youtube.com/watch?v=FOan91D-_eg&t=176s) · 自述完成 · YouTube · Raúl Ordóñez · [`SD-667`](data/CASES-0501-0750.zh-CN.md#sd-667)
+- [会议室提案只让助手填第一页](https://note.com/lucky_fox8724/n/ncc26478345a3) · 自述完成 · note · GenLab所長 · [`SD-614`](data/CASES-0501-0750.zh-CN.md#sd-614)
+- [▶ 口述五页幻灯片，中途改成橙色](https://www.youtube.com/watch?v=wbpD0UOTMvE&t=37s) · 自述完成 · YouTube · グローバルYSインテリジェンス(合同会社) · [`SD-513`](data/CASES-0501-0750.zh-CN.md#sd-513)
+
+<a name="task-2773"></a>
 
 **分拣收到的信件** · Task 2773
 
-- [▶ 在模拟收件箱里给八封邮件排优先级](https://www.youtube.com/watch?v=fcrek1lgrFI&t=186s) · 自述完成 · YouTube · Avenox · [`SD-785`](README.zh-CN.md#sd-785)
-- [▶ 从未读邮件列出待回复事项，笔记却放错文件夹](https://www.youtube.com/watch?v=s-Gtj6s0Tb4&t=355s) · 部分完成 · YouTube · Jason Fleagle · AI Tutorials · AI News · [`SD-762`](README.zh-CN.md#sd-762)
+- [▶ 在模拟收件箱里给八封邮件排优先级](https://www.youtube.com/watch?v=fcrek1lgrFI&t=186s) · 自述完成 · YouTube · Avenox · [`SD-785`](data/CASES-0751-1000.zh-CN.md#sd-785)
+- [▶ 从未读邮件列出待回复事项，笔记却放错文件夹](https://www.youtube.com/watch?v=s-Gtj6s0Tb4&t=355s) · 部分完成 · YouTube · Jason Fleagle · AI Tutorials · AI News · [`SD-762`](data/CASES-0751-1000.zh-CN.md#sd-762)
 
 ### [行政助理](https://www.onetonline.org/link/summary/43-6014.00) · `43-6014.00`
 
+<a name="task-2793"></a>
+
 **查找并附上所需文件** · Task 2793
 
-- [▶ 把网页上的产品截图放进邮件](https://www.bilibili.com/video/BV1HDUTzwE7p?t=92) · 自述完成 · Bilibili · Rico的AI搞钱指南 · [`SD-271`](README.zh-CN.md#sd-271)
-- [核对教材压缩包，校订姓名后发送](https://note.com/samurai_worker/n/n3826b1752ac3) · 自述完成 · note · 森本 洋平 · [`SD-121`](README.zh-CN.md#sd-121)
+- [▶ 把网页上的产品截图放进邮件](https://www.bilibili.com/video/BV1HDUTzwE7p?t=92) · 自述完成 · Bilibili · Rico的AI搞钱指南 · [`SD-271`](data/CASES-0251-0500.zh-CN.md#sd-271)
+- [核对教材压缩包，校订姓名后发送](https://note.com/samurai_worker/n/n3826b1752ac3) · 自述完成 · note · 森本 洋平 · [`SD-121`](data/CASES-0001-0250.zh-CN.md#sd-121)
+
+<a name="task-2795"></a>
 
 **填写行政或业务表单** · Task 2795
 
-- [▶ 用 Numbers 填 Excel 格式的供应商评估问卷](https://www.youtube.com/watch?v=m33aKci70LI&t=1345s) · 部分完成 · YouTube · Carlos Alarcón - AI · [`SD-787`](README.zh-CN.md#sd-787)
-- [按日历里的安排回填工作报表](https://note.com/ludicmind/n/n6813bbf4ad97) · 自述完成 · note · ludicmind · [`SD-719`](README.zh-CN.md#sd-719)
-- [从公司内部系统找出待核对的费用并填好信息](https://finance.yahoo.com/technology/article/openai-goes-big-on-voice-controlled-ai-with-skydive-app-195018085.html) · 部分完成 · Yahoo Finance · Daniel Howley · [`SD-546`](README.zh-CN.md#sd-546)
-- [▶ 找发票和付款截图，照旧单填报销](https://www.bilibili.com/video/BV1cVUuzKEjZ) · 自述完成 · Bilibili · 问问黑哥 · [`SD-270`](README.zh-CN.md#sd-270)
-- [▶ 在 Procore 练习项目里给图纸没标的管线写询问单](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=130s) · 自述完成 · YouTube · Rahul Vaishnav · [`SD-199`](README.zh-CN.md#sd-199)
-- [口述两周工时，复用旧模板交表](https://www.reddit.com/r/OpenAI/comments/1yl2aei/comment/19u4wa92r5n43/) · 自述完成 · Reddit · britjumper · [`SD-104`](README.zh-CN.md#sd-104)
-- [▶ 从单据录入费用](https://x.com/posi_posi8/status/2132684845482655897) · 结果未明 · X · posi\_posi8 · [`SD-035`](README.zh-CN.md#sd-035)
-- 相近 · [办理入境二维码时，Skydive 多次停下等确认](https://x.com/GOROman/status/2133050927569584615) · 部分完成 · X · GOROman · [`SD-499`](README.zh-CN.md#sd-499)
-- 相近 · [在日本政务网站找申报入口，按日期和事项归档副本](https://x.com/GPT_EJ/status/2133032255870451942) · 结果未明 · X · GPT\_EJ · [`SD-498`](README.zh-CN.md#sd-498)
-- 相近 · [▶ 在一组测试网站间切换，最后填完看房咨询](https://x.com/usutaku_channel/status/2132627904240755132) · 自述完成 · X · usutaku\_channel · [`SD-346`](README.zh-CN.md#sd-346)
-- 相近 · [▶ 照订单卡填退货表，哪一项还空着？](https://www.youtube.com/watch?v=PMIqurhGkOI&t=96s) · 部分完成 · YouTube · Nimrod · [`SD-343`](README.zh-CN.md#sd-343)
-- 相近 · [▶ 填写印度 PAN 申请，最后一步留给申请人](https://www.youtube.com/watch?v=MBM7soMfkBs&t=28s) · 部分完成 · YouTube · AI with Amit · [`SD-312`](README.zh-CN.md#sd-312)
+- [▶ 用 Numbers 填 Excel 格式的供应商评估问卷](https://www.youtube.com/watch?v=m33aKci70LI&t=1345s) · 部分完成 · YouTube · Carlos Alarcón - AI · [`SD-787`](data/CASES-0751-1000.zh-CN.md#sd-787)
+- [按日历里的安排回填工作报表](https://note.com/ludicmind/n/n6813bbf4ad97) · 自述完成 · note · ludicmind · [`SD-719`](data/CASES-0501-0750.zh-CN.md#sd-719)
+- [从公司内部系统找出待核对的费用并填好信息](https://finance.yahoo.com/technology/article/openai-goes-big-on-voice-controlled-ai-with-skydive-app-195018085.html) · 部分完成 · Yahoo Finance · Daniel Howley · [`SD-546`](data/CASES-0501-0750.zh-CN.md#sd-546)
+- [▶ 找发票和付款截图，照旧单填报销](https://www.bilibili.com/video/BV1cVUuzKEjZ) · 自述完成 · Bilibili · 问问黑哥 · [`SD-270`](data/CASES-0251-0500.zh-CN.md#sd-270)
+- [▶ 在 Procore 练习项目里给图纸没标的管线写询问单](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=130s) · 自述完成 · YouTube · Rahul Vaishnav · [`SD-199`](data/CASES-0001-0250.zh-CN.md#sd-199)
+- [口述两周工时，复用旧模板交表](https://www.reddit.com/r/OpenAI/comments/1yl2aei/comment/19u4wa92r5n43/) · 自述完成 · Reddit · britjumper · [`SD-104`](data/CASES-0001-0250.zh-CN.md#sd-104)
+- [▶ 从单据录入费用](https://x.com/posi_posi8/status/2132684845482655897) · 结果未明 · X · posi\_posi8 · [`SD-035`](data/CASES-0001-0250.zh-CN.md#sd-035)
+- 相近 · [办理入境二维码时，Skydive 多次停下等确认](https://x.com/GOROman/status/2133050927569584615) · 部分完成 · X · GOROman · [`SD-499`](data/CASES-0251-0500.zh-CN.md#sd-499)
+- 相近 · [在日本政务网站找申报入口，按日期和事项归档副本](https://x.com/GPT_EJ/status/2133032255870451942) · 结果未明 · X · GPT\_EJ · [`SD-498`](data/CASES-0251-0500.zh-CN.md#sd-498)
+- 相近 · [▶ 在一组测试网站间切换，最后填完看房咨询](https://x.com/usutaku_channel/status/2132627904240755132) · 自述完成 · X · usutaku\_channel · [`SD-346`](data/CASES-0251-0500.zh-CN.md#sd-346)
+- 相近 · [▶ 照订单卡填退货表，哪一项还空着？](https://www.youtube.com/watch?v=PMIqurhGkOI&t=96s) · 部分完成 · YouTube · Nimrod · [`SD-343`](data/CASES-0251-0500.zh-CN.md#sd-343)
+- 相近 · [▶ 填写印度 PAN 申请，最后一步留给申请人](https://www.youtube.com/watch?v=MBM7soMfkBs&t=28s) · 部分完成 · YouTube · AI with Amit · [`SD-312`](data/CASES-0251-0500.zh-CN.md#sd-312)
+
+<a name="task-2800"></a>
 
 **维护日程表** · Task 2800
 
-- [▶ 唤起助手，口述添加一条 Google 日历日程](https://www.youtube.com/watch?v=w_qSAdzX8Xw&t=21s) · 结果未明 · YouTube · NiceKate AI · [`SD-739`](README.zh-CN.md#sd-739)
-- [记下随后几天的待办并排日程](https://x.com/xiaohuiyuan/status/2132689288680845613) · 自述完成 · X · xiaohuiyuan · [`SD-634`](README.zh-CN.md#sd-634)
-- [▶ 用虚构的大阪出差安排查新干线时刻](https://www.youtube.com/watch?v=tV4o_U_132I&t=547s) · 自述完成 · YouTube · fussa AI ch · [`SD-632`](README.zh-CN.md#sd-632)
-- [从邮件里读出时间，核对日程后安排会议并回信](https://finance.yahoo.com/technology/article/openai-goes-big-on-voice-controlled-ai-with-skydive-app-195018085.html) · 自述完成 · Yahoo Finance · Daniel Howley · [`SD-545`](README.zh-CN.md#sd-545)
-- [查公司日历，给半小时会议找空档并起草回复](https://x.com/yoshienagatomo/status/2132621891974410490) · 自述完成 · X · yoshienagatomo · [`SD-480`](README.zh-CN.md#sd-480)
-- [按主题找邮件，把候选日期先占到日历里](https://shift-ai.co.jp/blog/77918/) · 自述完成 · Blog · Chie Suzuki · SHIFT AI TIMES · [`SD-297`](README.zh-CN.md#sd-297)
-- [查新赛季赛程，按主客场写进日历](https://www.axios.com/2026/12/15/openai-skydive-review-future-computing) · 自述完成 · Axios · Ina Fried · [`SD-252`](README.zh-CN.md#sd-252)
-- [▶ 在日历安排一小时滑雪](https://www.youtube.com/watch?v=dR-TKhsj-Cw) · 自述完成 · YouTube · 學習玩家😊樂尼老師 · [`SD-091`](README.zh-CN.md#sd-091)
-- [补上漏掉的下月安排](https://www.reddit.com/r/OpenAI/comments/1yl6idp/comment/19u55f9fwd8u9/) · 自述完成 · Reddit · Sir-Spork · [`SD-031`](README.zh-CN.md#sd-031)
-- [汇总今天要做的事](https://x.com/razvanilin/status/2132725862923461010) · 自述完成 · X · razvanilin · [`SD-030`](README.zh-CN.md#sd-030)
-- [▶ 会议纪要转邮件草稿和日程](https://x.com/shota7180/status/2132650935478628674) · 自述完成 · X · shota7180 · [`SD-029`](README.zh-CN.md#sd-029)
+- [▶ 唤起助手，口述添加一条 Google 日历日程](https://www.youtube.com/watch?v=w_qSAdzX8Xw&t=21s) · 结果未明 · YouTube · NiceKate AI · [`SD-739`](data/CASES-0501-0750.zh-CN.md#sd-739)
+- [记下随后几天的待办并排日程](https://x.com/xiaohuiyuan/status/2132689288680845613) · 自述完成 · X · xiaohuiyuan · [`SD-634`](data/CASES-0501-0750.zh-CN.md#sd-634)
+- [▶ 用虚构的大阪出差安排查新干线时刻](https://www.youtube.com/watch?v=tV4o_U_132I&t=547s) · 自述完成 · YouTube · fussa AI ch · [`SD-632`](data/CASES-0501-0750.zh-CN.md#sd-632)
+- [从邮件里读出时间，核对日程后安排会议并回信](https://finance.yahoo.com/technology/article/openai-goes-big-on-voice-controlled-ai-with-skydive-app-195018085.html) · 自述完成 · Yahoo Finance · Daniel Howley · [`SD-545`](data/CASES-0501-0750.zh-CN.md#sd-545)
+- [查公司日历，给半小时会议找空档并起草回复](https://x.com/yoshienagatomo/status/2132621891974410490) · 自述完成 · X · yoshienagatomo · [`SD-480`](data/CASES-0251-0500.zh-CN.md#sd-480)
+- [按主题找邮件，把候选日期先占到日历里](https://shift-ai.co.jp/blog/77918/) · 自述完成 · Blog · Chie Suzuki · SHIFT AI TIMES · [`SD-297`](data/CASES-0251-0500.zh-CN.md#sd-297)
+- [查新赛季赛程，按主客场写进日历](https://www.axios.com/2026/12/15/openai-skydive-review-future-computing) · 自述完成 · Axios · Ina Fried · [`SD-252`](data/CASES-0251-0500.zh-CN.md#sd-252)
+- [▶ 在日历安排一小时滑雪](https://www.youtube.com/watch?v=dR-TKhsj-Cw) · 自述完成 · YouTube · 學習玩家😊樂尼老師 · [`SD-091`](data/CASES-0001-0250.zh-CN.md#sd-091)
+- [补上漏掉的下月安排](https://www.reddit.com/r/OpenAI/comments/1yl6idp/comment/19u55f9fwd8u9/) · 自述完成 · Reddit · Sir-Spork · [`SD-031`](data/CASES-0001-0250.zh-CN.md#sd-031)
+- [汇总今天要做的事](https://x.com/razvanilin/status/2132725862923461010) · 自述完成 · X · razvanilin · [`SD-030`](data/CASES-0001-0250.zh-CN.md#sd-030)
+- [▶ 会议纪要转邮件草稿和日程](https://x.com/shota7180/status/2132650935478628674) · 自述完成 · X · shota7180 · [`SD-029`](data/CASES-0001-0250.zh-CN.md#sd-029)
+
+<a name="task-2813"></a>
 
 **管理邮箱与分发邮件** · Task 2813
 
-- [邮箱开错了，直接说换到工作 Gmail](https://www.techradar.com/ai-platforms-assistants/chatgpt/i-gave-chatgpt-skydive-control-of-my-mac-and-used-photoshop-without-touching-my-keyboard-it-was-as-wild-as-it-sounds) · 部分完成 · TechRadar · Lance Ulanoff · [`SD-700`](README.zh-CN.md#sd-700)
-- [用筛选器找最早一封未读邮件](https://note.com/ludicmind/n/n6813bbf4ad97) · 自述完成 · note · ludicmind · [`SD-594`](README.zh-CN.md#sd-594)
-- [▶ 为同一个发件人的邮件建过滤规则](https://www.youtube.com/watch?v=yHxK3k6es6Y&t=85s) · 自述完成 · YouTube · Rushi Shukla · [`SD-386`](README.zh-CN.md#sd-386)
-- [好几个窗口里开着三套邮箱，先找到正确收件箱](https://x.com/dee_bosa/status/2132660721871884400) · 自述完成 · X · dee\_bosa · [`SD-337`](README.zh-CN.md#sd-337)
-- [发完一封邮件查看额度](https://www.reddit.com/r/OpenAI/comments/1yl6idp/comment/19u53wk6jn30i/) · 自述完成 · Reddit · Caliguy10000 · [`SD-120`](README.zh-CN.md#sd-120)
-- [▶ 用响指尝试确认邮件发送](https://www.youtube.com/watch?v=2o0pDll1Z3U&t=464s) · 自述完成 · YouTube · Copfy · Lucas Bernardes · [`SD-119`](README.zh-CN.md#sd-119)
-- [离开键盘后梳理邮件和群聊](https://www.reddit.com/r/OpenAI/comments/1yl6idp/comment/19u547o4hmfpg/) · 自述完成 · Reddit · Karmuhhhh · [`SD-105`](README.zh-CN.md#sd-105)
+- [邮箱开错了，直接说换到工作 Gmail](https://www.techradar.com/ai-platforms-assistants/chatgpt/i-gave-chatgpt-skydive-control-of-my-mac-and-used-photoshop-without-touching-my-keyboard-it-was-as-wild-as-it-sounds) · 部分完成 · TechRadar · Lance Ulanoff · [`SD-700`](data/CASES-0501-0750.zh-CN.md#sd-700)
+- [用筛选器找最早一封未读邮件](https://note.com/ludicmind/n/n6813bbf4ad97) · 自述完成 · note · ludicmind · [`SD-594`](data/CASES-0501-0750.zh-CN.md#sd-594)
+- [▶ 为同一个发件人的邮件建过滤规则](https://www.youtube.com/watch?v=yHxK3k6es6Y&t=85s) · 自述完成 · YouTube · Rushi Shukla · [`SD-386`](data/CASES-0251-0500.zh-CN.md#sd-386)
+- [好几个窗口里开着三套邮箱，先找到正确收件箱](https://x.com/dee_bosa/status/2132660721871884400) · 自述完成 · X · dee\_bosa · [`SD-337`](data/CASES-0251-0500.zh-CN.md#sd-337)
+- [发完一封邮件查看额度](https://www.reddit.com/r/OpenAI/comments/1yl6idp/comment/19u53wk6jn30i/) · 自述完成 · Reddit · Caliguy10000 · [`SD-120`](data/CASES-0001-0250.zh-CN.md#sd-120)
+- [▶ 用响指尝试确认邮件发送](https://www.youtube.com/watch?v=2o0pDll1Z3U&t=464s) · 自述完成 · YouTube · Copfy · Lucas Bernardes · [`SD-119`](data/CASES-0001-0250.zh-CN.md#sd-119)
+- [离开键盘后梳理邮件和群聊](https://www.reddit.com/r/OpenAI/comments/1yl6idp/comment/19u547o4hmfpg/) · 自述完成 · Reddit · Karmuhhhh · [`SD-105`](data/CASES-0001-0250.zh-CN.md#sd-105)
+
+<a name="task-20284"></a>
 
 **撰写会议纪要或往来信函** · Task 20284
 
-- [▶ 用虚构的大阪出差安排查新干线时刻](https://www.youtube.com/watch?v=tV4o_U_132I&t=547s) · 自述完成 · YouTube · fussa AI ch · [`SD-632`](README.zh-CN.md#sd-632)
-- [▶ 口述委托报价，删掉多余的末句再发信](https://www.youtube.com/watch?v=Hw-r6TkfZ0g&t=649s) · [原文](https://ktlog.net/posts/chatgpt-skydive-guide) · 自述完成 · Blog · KEITO（三浦圭人） · [`SD-575`](README.zh-CN.md#sd-575)
-- [在 LINE 用日语口述，回复自动写成英语](https://x.com/MizumotoAtsushi/status/2133013978502889939) · 自述完成 · X · MizumotoAtsushi · [`SD-479`](README.zh-CN.md#sd-479)
-- [Claude 还在审两份 PDF，人又追加了回信要求](https://www.learnwithmeai.com/p/skydive-and-claude-i-worked-on-a) · 自述完成 · Substack · Gencay · LearnAIWithMe · [`SD-445`](README.zh-CN.md#sd-445)
-- [▶ 正文还没说完，Gmail 已经弹出发送提示](https://www.youtube.com/watch?v=Sp0hJxc1OcQ&t=118s) · 部分完成 · YouTube · Elber Domingos · IMPACTUS Academy · [`SD-442`](README.zh-CN.md#sd-442)
-- [▶ 询问韩语支持，临时在邮件里加一项请求](https://www.youtube.com/watch?v=ZqoYKtcrWRM&t=935s) · 自述完成 · YouTube · 개발동생 · [`SD-280`](README.zh-CN.md#sd-280)
-- [给多位客户发短信，实际没发出](https://www.reddit.com/r/ChatGPT/comments/1yl6mb1/questions_about_skydive/) · 遇阻 · Reddit · Bubbly\_Sort849 · [`SD-179`](README.zh-CN.md#sd-179)
-- [边听口述边改邮件正文](https://www.macstories.net/stories/openais-skydive-redefines-computer-use-again/) · 自述完成 · MacStories · Federico Viticci · [`SD-116`](README.zh-CN.md#sd-116)
-- [查邮件并回复](https://x.com/lawery_rolin/status/2132739471351366059) · 自述完成 · X · lawery\_rolin · [`SD-033`](README.zh-CN.md#sd-033)
-- [▶ 会议纪要转邮件草稿和日程](https://x.com/shota7180/status/2132650935478628674) · 自述完成 · X · shota7180 · [`SD-029`](README.zh-CN.md#sd-029)
+- [▶ 用虚构的大阪出差安排查新干线时刻](https://www.youtube.com/watch?v=tV4o_U_132I&t=547s) · 自述完成 · YouTube · fussa AI ch · [`SD-632`](data/CASES-0501-0750.zh-CN.md#sd-632)
+- [▶ 口述委托报价，删掉多余的末句再发信](https://www.youtube.com/watch?v=Hw-r6TkfZ0g&t=649s) · [原文](https://ktlog.net/posts/chatgpt-skydive-guide) · 自述完成 · Blog · KEITO（三浦圭人） · [`SD-575`](data/CASES-0501-0750.zh-CN.md#sd-575)
+- [在 LINE 用日语口述，回复自动写成英语](https://x.com/MizumotoAtsushi/status/2133013978502889939) · 自述完成 · X · MizumotoAtsushi · [`SD-479`](data/CASES-0251-0500.zh-CN.md#sd-479)
+- [Claude 还在审两份 PDF，人又追加了回信要求](https://www.learnwithmeai.com/p/skydive-and-claude-i-worked-on-a) · 自述完成 · Substack · Gencay · LearnAIWithMe · [`SD-445`](data/CASES-0251-0500.zh-CN.md#sd-445)
+- [▶ 正文还没说完，Gmail 已经弹出发送提示](https://www.youtube.com/watch?v=Sp0hJxc1OcQ&t=118s) · 部分完成 · YouTube · Elber Domingos · IMPACTUS Academy · [`SD-442`](data/CASES-0251-0500.zh-CN.md#sd-442)
+- [▶ 询问韩语支持，临时在邮件里加一项请求](https://www.youtube.com/watch?v=ZqoYKtcrWRM&t=935s) · 自述完成 · YouTube · 개발동생 · [`SD-280`](data/CASES-0251-0500.zh-CN.md#sd-280)
+- [给多位客户发短信，实际没发出](https://www.reddit.com/r/ChatGPT/comments/1yl6mb1/questions_about_skydive/) · 遇阻 · Reddit · Bubbly\_Sort849 · [`SD-179`](data/CASES-0001-0250.zh-CN.md#sd-179)
+- [边听口述边改邮件正文](https://www.macstories.net/stories/openais-skydive-redefines-computer-use-again/) · 自述完成 · MacStories · Federico Viticci · [`SD-116`](data/CASES-0001-0250.zh-CN.md#sd-116)
+- [查邮件并回复](https://x.com/lawery_rolin/status/2132739471351366059) · 自述完成 · X · lawery\_rolin · [`SD-033`](data/CASES-0001-0250.zh-CN.md#sd-033)
+- [▶ 会议纪要转邮件草稿和日程](https://x.com/shota7180/status/2132650935478628674) · 自述完成 · X · shota7180 · [`SD-029`](data/CASES-0001-0250.zh-CN.md#sd-029)
+
+<a name="task-20287"></a>
 
 **协调会议** · Task 20287
 
-- [给付费学员约工作坊，最后由讲师按下发送](https://note.com/mana2518/n/n8589554efe5d) · 部分完成 · note · マナミ｜LINEスタンプ×AIで月100万 · [`SD-709`](README.zh-CN.md#sd-709)
-- [▶ 约两名同事开会，登录时由本人接手](https://www.youtube.com/watch?v=eDxivJuAP6k&t=214s) · 部分完成 · YouTube · Nate Herk · [`SD-507`](README.zh-CN.md#sd-507)
-- [查公司日历，给半小时会议找空档并起草回复](https://x.com/yoshienagatomo/status/2132621891974410490) · 自述完成 · X · yoshienagatomo · [`SD-480`](README.zh-CN.md#sd-480)
-- [▶ 把 Zoom 链接贴回原邮件，再发日历邀请](https://www.youtube.com/watch?v=ufDPeZyYPAo&t=102s) · 部分完成 · YouTube · Ishan Sharma · [`SD-380`](README.zh-CN.md#sd-380)
-- [按主题找邮件，把候选日期先占到日历里](https://shift-ai.co.jp/blog/77918/) · 自述完成 · Blog · Chie Suzuki · SHIFT AI TIMES · [`SD-297`](README.zh-CN.md#sd-297)
+- [给付费学员约工作坊，最后由讲师按下发送](https://note.com/mana2518/n/n8589554efe5d) · 部分完成 · note · マナミ｜LINEスタンプ×AIで月100万 · [`SD-709`](data/CASES-0501-0750.zh-CN.md#sd-709)
+- [▶ 约两名同事开会，登录时由本人接手](https://www.youtube.com/watch?v=eDxivJuAP6k&t=214s) · 部分完成 · YouTube · Nate Herk · [`SD-507`](data/CASES-0501-0750.zh-CN.md#sd-507)
+- [查公司日历，给半小时会议找空档并起草回复](https://x.com/yoshienagatomo/status/2132621891974410490) · 自述完成 · X · yoshienagatomo · [`SD-480`](data/CASES-0251-0500.zh-CN.md#sd-480)
+- [▶ 把 Zoom 链接贴回原邮件，再发日历邀请](https://www.youtube.com/watch?v=ufDPeZyYPAo&t=102s) · 部分完成 · YouTube · Ishan Sharma · [`SD-380`](data/CASES-0251-0500.zh-CN.md#sd-380)
+- [按主题找邮件，把候选日期先占到日历里](https://shift-ai.co.jp/blog/77918/) · 自述完成 · Blog · Chie Suzuki · SHIFT AI TIMES · [`SD-297`](data/CASES-0251-0500.zh-CN.md#sd-297)
+
+<a name="task-20290"></a>
 
 **准备会议材料** · Task 20290
 
-- 相近 · [制作讲解 JEPA 的幻灯片](https://www.xiaohongshu.com/explore/6b20d460000000000401b6c6) · 自述完成 · Xiaohongshu · Zager · [`SD-224`](README.zh-CN.md#sd-224)
+- 相近 · [制作讲解 JEPA 的幻灯片](https://www.xiaohongshu.com/explore/6b20d460000000000401b6c6) · 自述完成 · Xiaohongshu · Zager · [`SD-224`](data/CASES-0001-0250.zh-CN.md#sd-224)
 
 ### [数据录入员](https://www.onetonline.org/link/summary/43-9021.00) · `43-9021.00`
 
+<a name="task-11401"></a>
+
 **对照原始单据录入字段** · Task 11401
 
-- [看左边三张收据，填完右边 15 个报销栏位](https://m.blog.naver.com/namjoop2/224516903043) · 自述完成 · Naver Blog · 랜슬롯 (namjoop2) · [`SD-755`](README.zh-CN.md#sd-755)
-- [▶ 把播放量和点击率抄进 Numbers，半途追加平均观看时长](https://x.com/chatgpt_kazlily/status/2132793712828981249) · 自述完成 · X · chatgpt\_kazlily · [`SD-752`](README.zh-CN.md#sd-752)
+- [看左边三张收据，填完右边 15 个报销栏位](https://m.blog.naver.com/namjoop2/224516903043) · 自述完成 · Naver Blog · 랜슬롯 (namjoop2) · [`SD-755`](data/CASES-0751-1000.zh-CN.md#sd-755)
+- [▶ 把播放量和点击率抄进 Numbers，半途追加平均观看时长](https://x.com/chatgpt_kazlily/status/2132793712828981249) · 自述完成 · X · chatgpt\_kazlily · [`SD-752`](data/CASES-0751-1000.zh-CN.md#sd-752)
 
 ### [文字处理员](https://www.onetonline.org/link/summary/43-9022.00) · `43-9022.00`
 
+<a name="task-790"></a>
+
 **检查文档格式** · Task 790
 
-- [▶ 让它排好一页文章，行距改了吗？](https://www.youtube.com/watch?v=cfagCgoDsCE&t=92s) · 部分完成 · YouTube · oil-oil · [`SD-457`](README.zh-CN.md#sd-457)
+- [▶ 让它排好一页文章，行距改了吗？](https://www.youtube.com/watch?v=cfagCgoDsCE&t=92s) · 部分完成 · YouTube · oil-oil · [`SD-457`](data/CASES-0251-0500.zh-CN.md#sd-457)
+
+<a name="task-802"></a>
 
 **调整版式、行距和样式** · Task 802
 
-- [在 Pages 复盘刚才做过的事，自己选了存放位置](https://www.pcworld.com/article/3314025/i-asked-skydive-to-build-the-millenium-falcon-in-minecraft-it-was-done-in-minutes.html) · 自述完成 · PCWorld · Ben Patterson · [`SD-699`](README.zh-CN.md#sd-699)
-- [▶ 让它排好一页文章，行距改了吗？](https://www.youtube.com/watch?v=cfagCgoDsCE&t=92s) · 部分完成 · YouTube · oil-oil · [`SD-457`](README.zh-CN.md#sd-457)
-- [▶ 口述修改现有文档格式](https://www.youtube.com/watch?v=8J3sla7ouzI&t=293s) · 结果未明 · YouTube · 喵懂 AI · [`SD-088`](README.zh-CN.md#sd-088)
+- [在 Pages 复盘刚才做过的事，自己选了存放位置](https://www.pcworld.com/article/3314025/i-asked-skydive-to-build-the-millenium-falcon-in-minecraft-it-was-done-in-minutes.html) · 自述完成 · PCWorld · Ben Patterson · [`SD-699`](data/CASES-0501-0750.zh-CN.md#sd-699)
+- [▶ 让它排好一页文章，行距改了吗？](https://www.youtube.com/watch?v=cfagCgoDsCE&t=92s) · 部分完成 · YouTube · oil-oil · [`SD-457`](data/CASES-0251-0500.zh-CN.md#sd-457)
+- [▶ 口述修改现有文档格式](https://www.youtube.com/watch?v=8J3sla7ouzI&t=293s) · 结果未明 · YouTube · 喵懂 AI · [`SD-088`](data/CASES-0001-0250.zh-CN.md#sd-088)
 
 ### [桌面出版人员](https://www.onetonline.org/link/summary/43-9031.00) · `43-9031.00`
 
+<a name="task-2816"></a>
+
 **用桌面出版工具排版** · Task 2816
 
-- [把配了大量图片的现成稿件搬进 note](https://x.com/mnishi41/status/2132711533448958138) · 自述完成 · X · mnishi41 · [`SD-376`](README.zh-CN.md#sd-376)
-- [▶ 对齐两个标志，选中了却没移到位](https://www.youtube.com/watch?v=GFub9hY_0Uo&t=112s) · 部分完成 · YouTube · Cesar Zayas · Under the Hood · [`SD-316`](README.zh-CN.md#sd-316)
+- [把配了大量图片的现成稿件搬进 note](https://x.com/mnishi41/status/2132711533448958138) · 自述完成 · X · mnishi41 · [`SD-376`](data/CASES-0251-0500.zh-CN.md#sd-376)
+- [▶ 对齐两个标志，选中了却没移到位](https://www.youtube.com/watch?v=GFub9hY_0Uo&t=112s) · 部分完成 · YouTube · Cesar Zayas · Under the Hood · [`SD-316`](data/CASES-0251-0500.zh-CN.md#sd-316)
+
+<a name="task-2827"></a>
 
 **为出版或网络发布转换文件** · Task 2827
 
-- [把 Canva 设计导出成 PDF，再交给 Muse](https://x.com/yuzunose/status/2132757076397195678) · 自述完成 · X · yuzunose · [`SD-505`](README.zh-CN.md#sd-505)
-- [▶ 在 iPhone Duo 上远程处理文章配图](https://x.com/xeno_twit/status/2132812754436419889) · [原文](https://mobilelaby.com/blog-entry-iphone-duo-remote-desktop-impact-with-chatgpt-skydive.html) · 自述完成 · 携帯総合研究所 · Yusuke Sakakura · [`SD-492`](README.zh-CN.md#sd-492)
+- [把 Canva 设计导出成 PDF，再交给 Muse](https://x.com/yuzunose/status/2132757076397195678) · 自述完成 · X · yuzunose · [`SD-505`](data/CASES-0501-0750.zh-CN.md#sd-505)
+- [▶ 在 iPhone Duo 上远程处理文章配图](https://x.com/xeno_twit/status/2132812754436419889) · [原文](https://mobilelaby.com/blog-entry-iphone-duo-remote-desktop-impact-with-chatgpt-skydive.html) · 自述完成 · 携帯総合研究所 · Yusuke Sakakura · [`SD-492`](data/CASES-0251-0500.zh-CN.md#sd-492)
 
 ### [综合办公文员](https://www.onetonline.org/link/summary/43-9061.00) · `43-9061.00`
 
+<a name="task-833"></a>
+
 **收发和处理往来信件** · Task 833
 
-- [在测试机上生成 PDF，再用邮件发出去](https://www.mactechnews.de/news/article/OpenAI-zeigt-Skydive-Den-ganzen-Mac-per-KI-steuern-schneller-als-jeder-Mensch-190774.html#newscomment1661569) · 自述完成 · MacTechNews · JeDI · [`SD-783`](README.zh-CN.md#sd-783)
-- [▶ 口述写信并发送，作者觉得 Gmail 跟不上](https://www.youtube.com/watch?v=pBHuXs3txJE&t=385s) · 自述完成 · YouTube · Tim Hildesheim · [`SD-684`](README.zh-CN.md#sd-684)
-- [从邮件里读出时间，核对日程后安排会议并回信](https://finance.yahoo.com/technology/article/openai-goes-big-on-voice-controlled-ai-with-skydive-app-195018085.html) · 自述完成 · Yahoo Finance · Daniel Howley · [`SD-545`](README.zh-CN.md#sd-545)
-- [把终端结果交给 Codex 核对，同时口述回信](https://x.com/TJ_Yasbee/status/2133038740859961722) · 自述完成 · X · TJ\_Yasbee · [`SD-478`](README.zh-CN.md#sd-478)
+- [在测试机上生成 PDF，再用邮件发出去](https://www.mactechnews.de/news/article/OpenAI-zeigt-Skydive-Den-ganzen-Mac-per-KI-steuern-schneller-als-jeder-Mensch-190774.html#newscomment1661569) · 自述完成 · MacTechNews · JeDI · [`SD-783`](data/CASES-0751-1000.zh-CN.md#sd-783)
+- [▶ 口述写信并发送，作者觉得 Gmail 跟不上](https://www.youtube.com/watch?v=pBHuXs3txJE&t=385s) · 自述完成 · YouTube · Tim Hildesheim · [`SD-684`](data/CASES-0501-0750.zh-CN.md#sd-684)
+- [从邮件里读出时间，核对日程后安排会议并回信](https://finance.yahoo.com/technology/article/openai-goes-big-on-voice-controlled-ai-with-skydive-app-195018085.html) · 自述完成 · Yahoo Finance · Daniel Howley · [`SD-545`](data/CASES-0501-0750.zh-CN.md#sd-545)
+- [把终端结果交给 Codex 核对，同时口述回信](https://x.com/TJ_Yasbee/status/2133038740859961722) · 自述完成 · X · TJ\_Yasbee · [`SD-478`](data/CASES-0251-0500.zh-CN.md#sd-478)
+
+<a name="task-840"></a>
 
 **根据口述或笔记排版文档** · Task 840
 
-- [▶ 口述进草稿，再搬到节目流程表里加粗](https://www.youtube.com/watch?v=hi9qzouwN4s&t=495s) · 自述完成 · YouTube · Tom Merritt · Daily Tech News Show · [`SD-814`](README.zh-CN.md#sd-814)
-- [写三项每周工作清单，再用黄圈指出加粗键](https://m.blog.naver.com/afterwork_ai/224516896779) · 自述完成 · Naver Blog · 퇴근노트 (afterwork\_ai) · [`SD-758`](README.zh-CN.md#sd-758)
+- [▶ 口述进草稿，再搬到节目流程表里加粗](https://www.youtube.com/watch?v=hi9qzouwN4s&t=495s) · 自述完成 · YouTube · Tom Merritt · Daily Tech News Show · [`SD-814`](data/CASES-0751-1000.zh-CN.md#sd-814)
+- [写三项每周工作清单，再用黄圈指出加粗键](https://m.blog.naver.com/afterwork_ai/224516896779) · 自述完成 · Naver Blog · 퇴근노트 (afterwork\_ai) · [`SD-758`](data/CASES-0751-1000.zh-CN.md#sd-758)
 
 ### [校对员](https://www.onetonline.org/link/summary/43-9081.00) · `43-9081.00`
 
+<a name="task-5159"></a>
+
 **标记并校正稿件错误** · Task 5159
 
-- [自己滚到问题句，边解释边按上下文改稿](https://x.com/cupcakevicyrhd/status/2132805545069576471) · 自述完成 · X · cupcakevicyrhd · [`SD-401`](README.zh-CN.md#sd-401)
-- [校对外稿时先对照连载风格，再录入后台发布](https://x.com/mazzo/status/2132640484355096682) · 自述完成 · X · mazzo · [`SD-363`](README.zh-CN.md#sd-363)
-- 相近 · [▶ 只放大 AI 两个字母，A 出界以后谁提了修改？](https://x.com/shinoko0000/status/2132775461696811310) · 自述完成 · X · shinoko0000 · [`SD-365`](README.zh-CN.md#sd-365)
+- [自己滚到问题句，边解释边按上下文改稿](https://x.com/cupcakevicyrhd/status/2132805545069576471) · 自述完成 · X · cupcakevicyrhd · [`SD-401`](data/CASES-0251-0500.zh-CN.md#sd-401)
+- [校对外稿时先对照连载风格，再录入后台发布](https://x.com/mazzo/status/2132640484355096682) · 自述完成 · X · mazzo · [`SD-363`](data/CASES-0251-0500.zh-CN.md#sd-363)
+- 相近 · [▶ 只放大 AI 两个字母，A 出界以后谁提了修改？](https://x.com/shinoko0000/status/2132775461696811310) · 自述完成 · X · shinoko0000 · [`SD-365`](data/CASES-0251-0500.zh-CN.md#sd-365)
 
 征集 · [客服代表](https://www.onetonline.org/link/summary/43-4051.00) · `43-4051.00` · [记录客服沟通过程](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=O%2ANET-SOC+43-4051.00+%C2%B7+Task+2578+%C2%B7+%E8%AE%B0%E5%BD%95%E5%AE%A2%E6%9C%8D%E6%B2%9F%E9%80%9A%E8%BF%87%E7%A8%8B) · Task 2578
 
@@ -1291,20 +1559,26 @@
 
 ### [施工与采掘一线主管](https://www.onetonline.org/link/summary/47-1011.00) · `47-1011.00`
 
+<a name="task-11424"></a>
+
 **据图判断施工要求** · Task 11424
 
-- [▶ 根据平面图的开门弧线清点房门](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=693s) · 部分完成 · YouTube · Rahul Vaishnav · [`SD-483`](README.zh-CN.md#sd-483)
-- 相近 · [▶ 在配电盘明细表上圈出一行，关联工程询问单](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=493s) · 自述完成 · YouTube · Rahul Vaishnav · [`SD-482`](README.zh-CN.md#sd-482)
-- 相近 · [▶ 量完房间，转到 Canva 挑投标方案模板](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=880s) · 自述完成 · YouTube · Rahul Vaishnav · [`SD-200`](README.zh-CN.md#sd-200)
+- [▶ 根据平面图的开门弧线清点房门](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=693s) · 部分完成 · YouTube · Rahul Vaishnav · [`SD-483`](data/CASES-0251-0500.zh-CN.md#sd-483)
+- 相近 · [▶ 在配电盘明细表上圈出一行，关联工程询问单](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=493s) · 自述完成 · YouTube · Rahul Vaishnav · [`SD-482`](data/CASES-0251-0500.zh-CN.md#sd-482)
+- 相近 · [▶ 量完房间，转到 Canva 挑投标方案模板](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=880s) · 自述完成 · YouTube · Rahul Vaishnav · [`SD-200`](data/CASES-0001-0250.zh-CN.md#sd-200)
+
+<a name="task-11427"></a>
 
 **就施工问题向项目相关人员询问** · Task 11427
 
-- [▶ 在 Procore 练习项目里给图纸没标的管线写询问单](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=130s) · 自述完成 · YouTube · Rahul Vaishnav · [`SD-199`](README.zh-CN.md#sd-199)
-- 相近 · [▶ 在配电盘明细表上圈出一行，关联工程询问单](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=493s) · 自述完成 · YouTube · Rahul Vaishnav · [`SD-482`](README.zh-CN.md#sd-482)
+- [▶ 在 Procore 练习项目里给图纸没标的管线写询问单](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=130s) · 自述完成 · YouTube · Rahul Vaishnav · [`SD-199`](data/CASES-0001-0250.zh-CN.md#sd-199)
+- 相近 · [▶ 在配电盘明细表上圈出一行，关联工程询问单](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=493s) · 自述完成 · YouTube · Rahul Vaishnav · [`SD-482`](data/CASES-0251-0500.zh-CN.md#sd-482)
+
+<a name="task-11431"></a>
 
 **填写现场活动与人员记录** · Task 11431
 
-- [▶ 施工日志里有 8 小时常规工时，另 1 小时怎么算？](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=264s) · 自述完成 · YouTube · Rahul Vaishnav · [`SD-481`](README.zh-CN.md#sd-481)
+- [▶ 施工日志里有 8 小时常规工时，另 1 小时怎么算？](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=264s) · 自述完成 · YouTube · Rahul Vaishnav · [`SD-481`](data/CASES-0251-0500.zh-CN.md#sd-481)
 
 征集 · [施工与采掘一线主管](https://www.onetonline.org/link/summary/47-1011.00) · `47-1011.00` · [据图判断施工要求](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=O%2ANET-SOC+47-1011.00+%C2%B7+Task+11424+%C2%B7+%E6%8D%AE%E5%9B%BE%E5%88%A4%E6%96%AD%E6%96%BD%E5%B7%A5%E8%A6%81%E6%B1%82) · Task 11424
 
@@ -1316,10 +1590,12 @@
 
 ### [计算机与办公设备维修人员](https://www.onetonline.org/link/summary/49-2011.00) · `49-2011.00`
 
+<a name="task-11630"></a>
+
 **测试办公设备功能** · Task 11630
 
-- 相近 · [给打印机排障，关掉 Wi-Fi 却把自己断开了](https://x.com/watakushi_ame/status/2132630721961578642) · 部分完成 · X · watakushi\_ame · [`SD-400`](README.zh-CN.md#sd-400)
-- 相近 · 仿真 · [▶ 装好服务器后，自检报错再重试](https://x.com/YusenTheBot/status/2132692381476753865) · 自述完成 · X · YusenTheBot · [`SD-229`](README.zh-CN.md#sd-229)
+- 相近 · [给打印机排障，关掉 Wi-Fi 却把自己断开了](https://x.com/watakushi_ame/status/2132630721961578642) · 部分完成 · X · watakushi\_ame · [`SD-400`](data/CASES-0251-0500.zh-CN.md#sd-400)
+- 相近 · 仿真 · [▶ 装好服务器后，自检报错再重试](https://x.com/YusenTheBot/status/2132692381476753865) · 自述完成 · X · YusenTheBot · [`SD-229`](data/CASES-0001-0250.zh-CN.md#sd-229)
 
 征集 · [计算机与办公设备维修人员](https://www.onetonline.org/link/summary/49-2011.00) · `49-2011.00` · [维护设备检修记录](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=O%2ANET-SOC+49-2011.00+%C2%B7+Task+11631+%C2%B7+%E7%BB%B4%E6%8A%A4%E8%AE%BE%E5%A4%87%E6%A3%80%E4%BF%AE%E8%AE%B0%E5%BD%95) · Task 11631
 
@@ -1331,18 +1607,22 @@
 
 ### [印前技术员](https://www.onetonline.org/link/summary/51-5111.00) · `51-5111.00`
 
+<a name="task-20928"></a>
+
 **印刷前核对文字和图像** · Task 20928
 
-- 相近 · [在日本印刷网站设计贺年卡，放进购物车就停了](https://x.com/TaKaMaSa_33/status/2132836774871523416) · 部分完成 · X · TaKaMaSa\_33 · [`SD-432`](README.zh-CN.md#sd-432)
-- 相近 · [▶ 把顾客的方图做成圆形水晶挂饰的印刷文件](https://x.com/cybrgalaxy/status/2132882874785251557) · 部分完成 · X · cybrgalaxy · [`SD-421`](README.zh-CN.md#sd-421)
+- 相近 · [在日本印刷网站设计贺年卡，放进购物车就停了](https://x.com/TaKaMaSa_33/status/2132836774871523416) · 部分完成 · X · TaKaMaSa\_33 · [`SD-432`](data/CASES-0251-0500.zh-CN.md#sd-432)
+- 相近 · [▶ 把顾客的方图做成圆形水晶挂饰的印刷文件](https://x.com/cybrgalaxy/status/2132882874785251557) · 部分完成 · X · cybrgalaxy · [`SD-421`](data/CASES-0251-0500.zh-CN.md#sd-421)
 
 ### [质检与测量人员](https://www.onetonline.org/link/summary/51-9061.00) · `51-9061.00`
 
+<a name="task-12474"></a>
+
 **对照规格检查成品** · Task 12474
 
-- 相近 · [▶ 在两页机械图上，用三种颜色圈出不同标注](https://x.com/shin1_0308/status/2132829740931449000) · 自述完成 · X · shin1\_0308 · [`SD-396`](README.zh-CN.md#sd-396)
-- 相近 · [▶ 边看真人量牙刷，边在 SolidCraft 里复刻外形](https://www.youtube.com/watch?v=-YaX5E6_iJQ&t=346s) · 部分完成 · YouTube · JC BuenaVentura · [`SD-395`](README.zh-CN.md#sd-395)
-- 相近 · [▶ 审阅 PCB 并把结论发到群里](https://www.bilibili.com/video/BV1pzUczLEYN) · 部分完成 · Bilibili · CY-CHENYUE · [`SD-194`](README.zh-CN.md#sd-194)
+- 相近 · [▶ 在两页机械图上，用三种颜色圈出不同标注](https://x.com/shin1_0308/status/2132829740931449000) · 自述完成 · X · shin1\_0308 · [`SD-396`](data/CASES-0251-0500.zh-CN.md#sd-396)
+- 相近 · [▶ 边看真人量牙刷，边在 SolidCraft 里复刻外形](https://www.youtube.com/watch?v=-YaX5E6_iJQ&t=346s) · 部分完成 · YouTube · JC BuenaVentura · [`SD-395`](data/CASES-0251-0500.zh-CN.md#sd-395)
+- 相近 · [▶ 审阅 PCB 并把结论发到群里](https://www.bilibili.com/video/BV1pzUczLEYN) · 部分完成 · Bilibili · CY-CHENYUE · [`SD-194`](data/CASES-0001-0250.zh-CN.md#sd-194)
 
 征集 · [印前技术员](https://www.onetonline.org/link/summary/51-5111.00) · `51-5111.00` · [制作印刷校样](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=O%2ANET-SOC+51-5111.00+%C2%B7+Task+20927+%C2%B7+%E5%88%B6%E4%BD%9C%E5%8D%B0%E5%88%B7%E6%A0%A1%E6%A0%B7) · Task 20927
 
@@ -1354,14 +1634,18 @@
 
 ### [手工包装人员](https://www.onetonline.org/link/summary/53-7064.00) · `53-7064.00`
 
+<a name="task-3221"></a>
+
 **把产品装进容器** · Task 3221
 
-- 相近 · 仿真 · [▶ 先放积木，再把球装进同一个盒子](https://x.com/DJiafei/status/2132760093397492181) · 自述完成 · X · DJiafei · [`SD-230`](README.zh-CN.md#sd-230)
-- 相近 · 真机 · [▶ 用两条机械臂装圣诞礼盒](https://x.com/nikhilabm/status/2132725993974743377) · 自述完成 · X · nikhilabm · [`SD-226`](README.zh-CN.md#sd-226)
+- 相近 · 仿真 · [▶ 先放积木，再把球装进同一个盒子](https://x.com/DJiafei/status/2132760093397492181) · 自述完成 · X · DJiafei · [`SD-230`](data/CASES-0001-0250.zh-CN.md#sd-230)
+- 相近 · 真机 · [▶ 用两条机械臂装圣诞礼盒](https://x.com/nikhilabm/status/2132725993974743377) · 自述完成 · X · nikhilabm · [`SD-226`](data/CASES-0001-0250.zh-CN.md#sd-226)
+
+<a name="task-3222"></a>
 
 **为包装分拣、搬运物品** · Task 3222
 
-- 相近 · 仿真 · [▶ 挑出圆柱，放进棕色盒子](https://x.com/aravindr93/status/2132662449820336511) · 部分完成 · X · aravindr93 · [`SD-234`](README.zh-CN.md#sd-234)
+- 相近 · 仿真 · [▶ 挑出圆柱，放进棕色盒子](https://x.com/aravindr93/status/2132662449820336511) · 部分完成 · X · aravindr93 · [`SD-234`](data/CASES-0001-0250.zh-CN.md#sd-234)
 
 征集 · [理货与配货人员](https://www.onetonline.org/link/summary/53-7065.00) · `53-7065.00` · [清点并登记入库物料](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=O%2ANET-SOC+53-7065.00+%C2%B7+Task+23878+%C2%B7+%E6%B8%85%E7%82%B9%E5%B9%B6%E7%99%BB%E8%AE%B0%E5%85%A5%E5%BA%93%E7%89%A9%E6%96%99) · Task 23878
 

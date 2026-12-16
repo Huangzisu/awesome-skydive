@@ -112,8 +112,10 @@ def commit_files(paths, old, records, videos, added, output):
     }
     for path in writes:
         work.require(not path.is_symlink(), f"Refusing to replace symlink {path}")
+        if path != cases and path != ROOT / "data/videos.json" and str(path.relative_to(ROOT)) not in old:
+            work.require(not path.exists(), f"Unexpected file at {path}")
     for path, text in writes.items():
-        if path.read_text(encoding="utf-8") != text:
+        if not path.exists() or path.read_text(encoding="utf-8") != text:
             path.write_text(text, encoding="utf-8")
     for path in paths:
         path.unlink()

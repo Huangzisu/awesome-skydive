@@ -324,7 +324,7 @@ class Coverage:
                     if last != soc:
                         out += ["### " + role(tid), ""]
                         last = soc
-                    out += [f"**{self.ref.labels[tid][n]}** · Task {tid}", ""]
+                    out += [f'<a name="task-{tid}"></a>', "", f"**{self.ref.labels[tid][n]}** · Task {tid}", ""]
                     for kind, badge in [("direct", ""), ("related", p("Related · ", "相近 · "))]:
                         out += ["- " + badge + entry(c) for c in reversed(self.by_task[tid].get(kind, ()))]
                     out += [""]
