@@ -3,6 +3,8 @@
   const $ = id => document.getElementById(id);
   const data = JSON.parse($("dataset").textContent);
   const idx = Library.index(data);
+  const proposing = new URLSearchParams(location.search).get("submit") === "pr";
+  let translateProposal;
   const toast = $("toast");
   const repo = "https://github.com/Wanli-Lee/awesome-skydive";
   const locale = navigator.language?.startsWith("zh") ? "zh" : "en";
@@ -66,8 +68,9 @@
     document.querySelectorAll("[data-en]").forEach(el => { el.textContent = el.dataset[state.lang]; });
     $("language").textContent = t("中文", "EN");
     $("reading").href = $("reads").href = file("READING");
-    $("repo").href = repo;
-    $("contribute").href = $("submit").href = data.issue;
+    $("repo").href = $("github-footer").href = repo;
+    $("contribute").href = $("submit").href = `?lang=${state.lang}&submit=pr`;
+    buttonLabel($("contribute"), t("Submit via PR", "通过 PR 投稿"));
     $("method").href = file("README") + "#method";
     $("home").href = "?lang=" + state.lang;
     $("share").innerHTML = icon("link");
@@ -312,7 +315,8 @@
       ? `<span class="muted">${posted(row)}</span>`
       : video?.url === row.source.url ? "" :
         `<a class="${video ? "text" : "primary"}" ${sourceLink(row.source.url)}>${t("Original post", "原始记录")} ${icon("jump")}</a>`;
-    const ref = row.reference ? `<a class="text" ${sourceLink(row.reference[2])}>${txt(t(row.reference[0], row.reference[1]))} ↗</a>` : "";
+    const reference = row.reference || row.replay;
+    const ref = reference ? `<a class="text" ${sourceLink(reference[2])}>${txt(t(reference[0], reference[1]))} ↗</a>` : "";
     const videoBy = video && video.url !== row.source.url ? `<p class="muted">${t("Recording by", "录屏作者")} ${txt(video.credit)}</p>` : "";
     const topic = label(data.categories[row.category].topics[row.topic]);
     const timing = video ? [time(video.seconds), cue(row)].filter(Boolean).join(" · ") : "";
@@ -438,7 +442,13 @@
     if (["prev", "next"].includes(target.id)) changeSlide(target.id);
     if (target.id === "language") {
       state.lang = t("zh", "en");
-      translate(); featured(); update({});
+      translate();
+      if (proposing) {
+        if (location.protocol !== "file:") history.replaceState(null, "", $("contribute").href);
+        translateProposal();
+      } else {
+        featured(); update({});
+      }
     }
     if (target.id === "theme") {
       dark = !dark;
@@ -455,6 +465,11 @@
     }
   });
 
+  translate();
+  if (proposing) {
+    translateProposal = mountProposal({$, data, idx, t, label, repo, file, state, option, txt});
+    return;
+  }
   for (const key of ["category", "topic", "env", "outcome", "platform", "source", "order", "collection"]) {
     $(key).addEventListener("change", event => {
       const change = {[key]: event.target.value};
@@ -501,7 +516,6 @@
       translate(); featured(); controls(); refresh();
     }
   });
-  translate();
   featured();
   controls();
   refresh();

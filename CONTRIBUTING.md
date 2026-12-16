@@ -1,8 +1,14 @@
 # Contributing to Awesome Skydive
 
-[简体中文](CONTRIBUTING.zh-CN.md) · [Share a case](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml) · [Report a correction](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=correction.yml)
+[简体中文](CONTRIBUTING.zh-CN.md) · **[Submit via PR](https://wanli-lee.github.io/awesome-skydive/?lang=en&submit=pr)** · [Compare branches](https://github.com/Wanli-Lee/awesome-skydive/compare) · [Report a correction](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=correction.yml)
 
-**A link and a few sentences are enough.** Use the issue form in English or Chinese. Include the goal, the software and what actually happened. A failed attempt or a human correction can make a great example.
+**One case, one file, one pull request.** The [web form](https://wanli-lee.github.io/awesome-skydive/?lang=en&submit=pr) prepares a proposal in your browser. You can also use the command line below.
+
+1. Paste the public link. Check related tasks, pick the app and describe what happened in English and Chinese. Failures and human corrections are welcome.
+2. Choose **Prepare PR file**. Copy the JSON and open the GitHub editor. Check the file path matches `submissions/<name>.json`, then paste the content.
+3. Fork if prompted, commit on a new branch, then choose **Create pull request** against `Wanli-Lee/awesome-skydive` → `main`. A maintainer reviews the evidence and assigns the ID.
+
+Only have a link or notes in one language? [Share a lead by Issue](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml).
 
 Before submitting, [search all cases](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases) for the video ID or creator, then check the [app directory](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&pick=apps). The Videos tab groups matching tasks under each recording. The Cases tab includes written accounts. To correct an entry, open **Case notes** and use the correction link at the bottom.
 
@@ -22,7 +28,7 @@ Describe the user's goal in one sentence. Choose a `category` and a matching `to
 
 If a task doesn't fit, describe it in an issue. A maintainer can add a category once there is a real example.
 
-## Open a one-file PR
+## Prepare the PR locally
 
 This path keeps concurrent contributions independent. Python 3.9+ with the standard library is enough. Run from the repository root. The tools work offline.
 
@@ -56,7 +62,7 @@ git add submissions/your-short-slug.json
 git commit -m "data(services): document the ticket selection and the manual handoff"
 ```
 
-Use a subject describing your own change. In the PR, give the original source, key moment and any limits. **Leave out case IDs, edited indexes and generated pages for this path.** Preview numbers may change. A maintainer assigns stable IDs after reviewing the evidence.
+Push your branch to your fork and [open a PR](https://github.com/Wanli-Lee/awesome-skydive/compare). In the PR, give the original source, key moment and any limits. **Leave out case IDs, edited indexes and generated pages for this path.** Preview numbers may change. A maintainer assigns stable IDs after reviewing the evidence.
 
 ## Record a video
 
@@ -111,4 +117,4 @@ npm --prefix tests ci --ignore-scripts
 npm --prefix tests test
 ```
 
-Pull requests run checks only. A successful push to `main` in the upstream repository publishes the tested page to GitHub Pages. Posters and full recordings stay on their original hosts.
+Pull requests run checks only. A file in `submissions/` stays out of the public catalog until a maintainer runs `accept` and commits the generated pages. Each successful push to `main` in the upstream repository publishes the tested page to GitHub Pages. Posters and full recordings stay on their original hosts.

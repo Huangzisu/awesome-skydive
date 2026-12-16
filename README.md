@@ -1,6 +1,6 @@
 # [![Awesome Skydive](assets/awesome-skydive.svg)](https://wanli-lee.github.io/awesome-skydive/?lang=en)
 
-**[▶ Browse demos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en)** · [简体中文](README.zh-CN.md) · [By task](#topics) · [At work](#work) · [Apps](APPS.md) · [Submit a case](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml) · [Data](data/cases.jsonl) · [Contribute](CONTRIBUTING.md)
+**[▶ Browse demos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en)** · [简体中文](README.zh-CN.md) · [By task](#topics) · [At work](#work) · [Apps](APPS.md) · [Submit via PR](https://wanli-lee.github.io/awesome-skydive/?lang=en&submit=pr) · [Data](data/cases.jsonl) · [Contribute](CONTRIBUTING.md)
 
 Community examples of [OpenAI Skydive](https://openai.com/index/meet-skydive/). Browse original demos and firsthand accounts by app, task and outcome. See where people stepped in and what happened next.
 
@@ -2021,6 +2021,6 @@ A source can cover several tasks. The same video counts once, even if it has sev
 
 ## Contribute
 
-[Share a case](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml) with the source and the outcome, or [send a pull request](CONTRIBUTING.md). Failed attempts and corrections are especially useful.
+**[Submit a case via PR](https://wanli-lee.github.io/awesome-skydive/?lang=en&submit=pr)** with one file. Include the original source, what the user tried and the outcome. [Contribution guide](CONTRIBUTING.md) · [Share a lead by Issue](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml)
 
 Independent community project, unaffiliated with OpenAI. The [MIT license](LICENSE) covers original code and editorial material. Linked posts and media belong to their authors.

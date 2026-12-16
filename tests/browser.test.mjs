@@ -99,6 +99,47 @@ for (const width of [390, 1366]) {
     await find(".card-title").first().click();
     assert.equal(await find("#details .primary").innerText(), "Watch in the original post");
     assert.equal(await find("#details .primary").getAttribute("href"), await find(".card .art").first().getAttribute("href"));
+    await page.keyboard.press("Escape");
+    await find("#contribute").click();
+    await find("#proposal").waitFor();
+    assert.equal(param("submit"), "pr");
+    assert.ok(await find("#library").isHidden());
+    assert.match(await find("#compare").getAttribute("href"), /\/awesome-skydive\/compare$/);
+    assert.match(await find("#suggest").getAttribute("href"), /\/issues\/new/);
+    const field = key => find(`#draft [name="${key}"]`);
+    await field("url").fill("https://youtu.be/YLgachxBf2Q?t=6m1s");
+    assert.equal(await field("platform").inputValue(), "YouTube");
+    assert.equal(await field("start").inputValue(), "361");
+    assert.ok(await field("duration").isHidden());
+    assert.ok(await find("#related a").count() >= 2);
+    await field("category").selectOption("travel");
+    await field("topic").selectOption("itinerary");
+    await field("closest").selectOption("SD-611");
+    for (const [key, value] of Object.entries({
+      credit: "晓辉博士", date: "2026-12-15", apps: "Google Maps + Chrome", distinct: "Local form test",
+      enTitle: "Verify a draft", enSummary: "Private draft text", zhTitle: "验证草稿", zhSummary: "仅用于测试"
+    })) await field(key).fill(value);
+    await find("#language").click();
+    assert.equal(await field("topic").inputValue(), "itinerary");
+    await find("#draft [type=submit]").click();
+    await find("#ready").waitFor();
+    await fits();
+    const draft = await find("#draft-json").inputValue();
+    assert.deepEqual(JSON.parse(draft).video, {of:"SD-248", start:361});
+    assert.match(JSON.parse(draft).distinct, /^SD-611 /);
+    assert.equal(JSON.parse(draft).id, undefined);
+    const edit = new URL(await find("#new-file").getAttribute("href"));
+    assert.equal(edit.origin + edit.pathname, "https://github.com/Wanli-Lee/awesome-skydive/new/main/submissions");
+    assert.match(edit.search, /^\?filename=travel-itinerary-[0-9a-f]{8}\.json$/);
+    assert.equal(edit.searchParams.get("filename"), await find("#download-file").getAttribute("download"));
+    assert.equal(param("submit"), "pr");
+    assert.ok(!page.url().includes("Private"));
+    await find("#copy-file").click();
+    await page.waitForFunction(() => document.getElementById("copy-status").textContent);
+    assert.equal(await page.evaluate(() => navigator.clipboard.readText()), draft);
+    await field("zhTitle").fill("新版本");
+    assert.ok(await find("#ready").isHidden());
+    assert.equal(await find("#new-file").getAttribute("href"), null);
     assert.deepEqual(errors, []);
   });
 }

@@ -1,6 +1,6 @@
 # [![Awesome Skydive](assets/awesome-skydive.svg)](https://wanli-lee.github.io/awesome-skydive/?lang=zh)
 
-**[▶ 打开演示筛选器 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh)** · [English](README.md) · [按场景](#topics) · [工作实例](#work) · [按应用](APPS.zh-CN.md) · [提交案例](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml) · [数据](data/cases.jsonl) · [贡献指南](CONTRIBUTING.zh-CN.md)
+**[▶ 打开演示筛选器 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh)** · [English](README.md) · [按场景](#topics) · [工作实例](#work) · [按应用](APPS.zh-CN.md) · [通过 PR 投稿](https://wanli-lee.github.io/awesome-skydive/?lang=zh&submit=pr) · [数据](data/cases.jsonl) · [贡献指南](CONTRIBUTING.zh-CN.md)
 
 [OpenAI Skydive](https://openai.com/index/meet-skydive/) 社区案例库。按应用、场景和结果筛选原片与一手记录，看大家尝试了什么、何时接手、最后做到了哪一步。
 
@@ -2021,6 +2021,6 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 ## 参与贡献
 
-欢迎[提交案例](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml)或[发起 Pull Request](CONTRIBUTING.zh-CN.md)。请附公开来源与实际结果，尤其欢迎失败案例和勘误。
+**[通过 PR 投稿](https://wanli-lee.github.io/awesome-skydive/?lang=zh&submit=pr)**，只需新增一个文件。请附上原始来源、操作过程和实际结果。[贡献指南](CONTRIBUTING.zh-CN.md) · [用 Issue 提供线索](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml)
 
 本项目由社区独立维护，与 OpenAI 无隶属关系。[MIT 许可证](LICENSE)适用于仓库内的原创代码和编辑内容。外链原帖与媒体归原作者所有。

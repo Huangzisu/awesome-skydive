@@ -867,7 +867,7 @@ def render(records, videos, cn, reading):
     def p(en, zh):
         return zh if cn else en
 
-    issue = catalog.ISSUE
+    submit_pr = browser_url(cn, submit="pr")
 
     def case_link(r):
         return original(r, records, videos, cn)
@@ -891,8 +891,8 @@ def render(records, videos, cn, reading):
         + p(" · [By task](#topics) · [At work](#work) · [Apps](APPS.md)",
             " · [按场景](#topics) · [工作实例](#work) · [按应用](APPS.zh-CN.md)")
         + " · "
-        + p("[Submit a case]", "[提交案例]")
-        + f"({issue}) · "
+        + p("[Submit via PR]", "[通过 PR 投稿]")
+        + f"({submit_pr}) · "
         + p("[Data]", "[数据]")
         + "(data/cases.jsonl)" + p(" · [Contribute](CONTRIBUTING.md)", " · [贡献指南](CONTRIBUTING.zh-CN.md)"),
         "",
@@ -1034,8 +1034,8 @@ def render(records, videos, cn, reading):
         p("## Contribute", "## 参与贡献"),
         "",
         p(
-            f"[Share a case]({issue}) with the source and the outcome, or [send a pull request](CONTRIBUTING.md). Failed attempts and corrections are especially useful.",
-            f"欢迎[提交案例]({issue})或[发起 Pull Request](CONTRIBUTING.zh-CN.md)。请附公开来源与实际结果，尤其欢迎失败案例和勘误。",
+            f"**[Submit a case via PR]({submit_pr})** with one file. Include the original source, what the user tried and the outcome. [Contribution guide](CONTRIBUTING.md) · [Share a lead by Issue]({catalog.ISSUE})",
+            f"**[通过 PR 投稿]({submit_pr})**，只需新增一个文件。请附上原始来源、操作过程和实际结果。[贡献指南](CONTRIBUTING.zh-CN.md) · [用 Issue 提供线索]({catalog.ISSUE})",
         ),
         "",
         p(

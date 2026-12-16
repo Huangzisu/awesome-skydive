@@ -1,6 +1,7 @@
 ## What changed · 改动
 
-<!-- For a new case, one submissions/<slug>.json is enough. 新案例只需一个独立文件。 -->
+<!-- One submission per file in submissions/. No SD number or generated indexes needed.
+每个案例在 submissions/ 新增一个 JSON 文件即可，无需自编编号或修改索引。 -->
 
 ## Evidence · 证据
 

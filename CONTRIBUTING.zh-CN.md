@@ -1,8 +1,14 @@
 # 参与 Awesome Skydive
 
-[English](CONTRIBUTING.md) · [提交案例](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml) · [勘误或请求移除](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=correction.yml)
+[English](CONTRIBUTING.md) · **[通过 PR 投稿](https://wanli-lee.github.io/awesome-skydive/?lang=zh&submit=pr)** · [比较分支](https://github.com/Wanli-Lee/awesome-skydive/compare) · [勘误或请求移除](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=correction.yml)
 
-**有原始链接和几句话就能投稿。** 直接用中文或英文填 Issue，写明用什么软件、想做什么、实际做到哪一步。失败、人工接手和意外恢复都欢迎。
+**一条案例只需新增一个文件，发起一个 PR。** 可以用[网页版投稿表单](https://wanli-lee.github.io/awesome-skydive/?lang=zh&submit=pr)在浏览器里准备文件，也可以用下方的命令行工具。
+
+1. 粘贴公开链接，核对相近任务，填写应用和中英文实测说明。失败、人工接手和意外恢复都欢迎。
+2. 点“生成 PR 文件”，复制 JSON，打开 GitHub 编辑器。核对文件路径为 `submissions/<文件名>.json`，再粘贴内容。
+3. 按 GitHub 提示 Fork，将改动提交到新分支。选择 **Create pull request**，目标为 `Wanli-Lee/awesome-skydive` 的 `main`。维护者核实来源后分配编号。
+
+只有原片链接或单语记录时，可以[用 Issue 提供线索](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml)。
 
 投稿前，先在[全部案例](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases)搜视频 ID 或作者，再按[应用与界面](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&pick=apps)查相似任务。“视频”按原片去重，“案例”还包含文字记录。要更正已有条目，点“看结果”，用底部的勘误链接提交。
 
@@ -22,7 +28,7 @@
 
 找不到合适场景时，直接用 Issue 描述目标。维护者可以据此补分类。
 
-## 只改一个文件提交 PR
+## 在本地准备 PR
 
 在仓库根目录运行，Python 3.9 及以上即可，无需联网或安装依赖。下面用库里已有的 CES 视频示范查重。
 
@@ -56,7 +62,7 @@ git add submissions/your-short-slug.json
 git commit -m "data(services): document the ticket selection and the manual handoff"
 ```
 
-提交标题换成这次实际改动。PR 里注明原始链接、关键时间点和证据边界。**无需占用编号，也不用同时修改首页和索引。** 预览编号会随合入顺序变化，维护者复核原帖后再分配稳定编号。
+提交标题换成这次实际改动。把分支推送到自己的 Fork 后[发起 PR](https://github.com/Wanli-Lee/awesome-skydive/compare)，注明原始链接、关键时间点和证据边界。**无需占用编号，也不用同时修改首页和索引。** 预览编号会随合入顺序变化，维护者复核原帖后再分配稳定编号。
 
 ## 视频怎么填
 
@@ -111,4 +117,4 @@ npm --prefix tests ci --ignore-scripts
 npm --prefix tests test
 ```
 
-PR 只运行检查。主仓库的 `main` 分支更新且检查通过后，GitHub Pages 会自动发布已测试的页面。封面和原片都由原平台托管。
+PR 只运行检查。`submissions/` 中的投稿须由维护者运行 `accept` 并提交生成的页面后才进入案例库。主仓库的 `main` 分支更新且检查通过后，GitHub Pages 会自动发布已测试的页面。封面和原片都由原平台托管。

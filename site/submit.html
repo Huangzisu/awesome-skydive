@@ -1,0 +1,109 @@
+<section id="proposal" hidden>
+  <div class="pr-head">
+    <a id="browse" class="text" data-en="← Browse demos" data-zh="← 返回演示库"></a>
+    <h1 data-en="Submit a case via PR" data-zh="通过 PR 投稿"></h1>
+    <p data-en="Turn a public demo or firsthand report into a single file. You’ll review and submit it on GitHub." data-zh="用一条公开演示或亲历记录生成一个文件。最后由你在 GitHub 核对并发起 Pull Request。"></p>
+  </div>
+  <div class="pr-layout">
+    <form id="draft" tabindex="-1" autocomplete="off">
+      <section class="pr-box">
+        <h2><span>1</span> <b data-en="Original source" data-zh="原始来源"></b></h2>
+        <label><span data-en="Public link" data-zh="原片或原帖链接"></span>
+          <input required type="url" name="url" placeholder="https://…">
+        </label>
+        <div id="related" class="pr-note" aria-live="polite" hidden></div>
+        <div class="pr-row">
+          <label><span data-en="Platform" data-zh="平台"></span>
+            <input required name="platform" placeholder="YouTube, X, Reddit…" list="platform-list">
+            <datalist id="platform-list"></datalist>
+          </label>
+          <label><span data-en="Creator" data-zh="原作者"></span><input required name="credit" placeholder="@…"></label>
+          <label><span data-en="Publication date" data-zh="发布日期"></span><input required type="date" name="date"></label>
+        </div>
+        <label class="pr-check" id="has-video"><input type="checkbox" name="video">
+          <span data-en="This post includes an original recording" data-zh="原帖包含操作录屏"></span>
+        </label>
+        <div id="clip" hidden>
+          <div class="pr-row">
+            <label id="clip-number"><span data-en="Clip number" data-zh="第几段视频"></span>
+              <input name="attachment" type="number" min="1" step="1" value="1">
+            </label>
+            <label id="clip-length"><span data-en="Full duration" data-zh="原片时长"></span>
+              <input name="duration" placeholder="7:41">
+            </label>
+            <label id="clip-start"><span data-en="Start time" data-zh="任务起点"></span>
+              <input name="start" placeholder="0:00">
+            </label>
+          </div>
+          <p class="pr-help" id="clip-hint"></p>
+          <label class="pr-check" id="observed"><input type="checkbox" name="observed">
+            <span data-en="I checked this time in the footage" data-zh="我已对照画面核实起点"></span>
+          </label>
+        </div>
+      </section>
+
+      <section class="pr-box">
+        <h2><span>2</span> <b data-en="What the user tried" data-zh="任务和结果"></b></h2>
+        <div class="pr-row">
+          <label><span data-en="Category" data-zh="场景"></span><select required name="category"></select></label>
+          <label><span data-en="Task" data-zh="子主题"></span><select required name="topic"></select></label>
+        </div>
+        <label id="robot-kind" hidden><span data-en="Robot environment" data-zh="机器人环境"></span>
+          <select name="environment"></select>
+        </label>
+        <div class="pr-row">
+          <label><span data-en="Apps and interfaces" data-zh="应用与界面"></span>
+            <input required name="apps" list="app-list" placeholder="Chrome + Google Maps">
+            <datalist id="app-list"></datalist>
+          </label>
+          <label><span data-en="Reported outcome" data-zh="作者报告的结果"></span><select required name="status"></select></label>
+        </div>
+        <div id="difference" hidden>
+          <label><span data-en="Closest case from this source" data-zh="同一来源中最相近的案例"></span><select name="closest"></select></label>
+          <label><span data-en="How does the new goal differ?" data-zh="这次的任务目标有何不同？"></span><input name="distinct"></label>
+        </div>
+      </section>
+
+      <section class="pr-box">
+        <h2><span>3</span> <b data-en="Bilingual case notes" data-zh="双语案例说明"></b></h2>
+        <p class="pr-help" data-en="Use your own words. Mention a timestamp or paragraph, what happened and any human help. Failures are welcome." data-zh="用自己的话写清时间点或段落、实际结果和人工介入。失败的尝试也欢迎。"></p>
+        <label><span data-en="English title" data-zh="英文标题"></span><input name="enTitle" required lang="en"></label>
+        <label><span data-en="English summary" data-zh="英文实测摘要"></span><textarea name="enSummary" rows="3" required lang="en"></textarea></label>
+        <label><span data-en="Chinese title" data-zh="中文标题"></span><input name="zhTitle" required lang="zh-CN"></label>
+        <label><span data-en="Chinese summary" data-zh="中文实测摘要"></span><textarea name="zhSummary" rows="3" required lang="zh-CN"></textarea></label>
+        <p role="alert" id="pr-error" hidden></p>
+        <button class="primary" type="submit" data-en="Prepare PR file →" data-zh="生成 PR 文件 →"></button>
+      </section>
+    </form>
+
+    <aside>
+      <section class="pr-box" id="ready" tabindex="-1" hidden>
+        <h2 data-en="Your file is ready" data-zh="文件已生成"></h2>
+        <code id="draft-path"></code>
+        <textarea readonly rows="7" id="draft-json" aria-label="JSON"></textarea>
+        <div class="pr-actions">
+          <button type="button" class="text" id="copy-file" data-en="Copy JSON" data-zh="复制 JSON"></button>
+          <a class="text" id="download-file" data-en="Download file" data-zh="下载文件"></a>
+        </div>
+        <p id="copy-status" role="status"></p>
+        <a class="primary" id="new-file" target="_blank" rel="noopener noreferrer" data-en="Create file on GitHub ↗" data-zh="去 GitHub 新建文件 ↗"></a>
+        <p class="pr-help" data-en="Copy the JSON first. Paste it in the GitHub editor and check the filename above. No PR has been submitted yet." data-zh="先复制 JSON，再粘贴到 GitHub 编辑器，核对上方文件路径。此时还没有发出 PR。"></p>
+      </section>
+      <section class="pr-box pr-guide">
+        <h2 data-en="How to open your PR" data-zh="怎样发起 PR"></h2>
+        <ol>
+          <li data-en="Fill in the form. It checks the source against the catalog and prepares one JSON file locally." data-zh="填写表单。网页会在本地查找相同来源，并生成一份 JSON 文件。"></li>
+          <li data-en="Copy it into the GitHub editor under submissions/. Fork if prompted. Commit to a new branch." data-zh="把内容粘贴到 GitHub 的 submissions/ 目录。按提示 Fork，提交到新分支。"></li>
+          <li data-en="Choose Create pull request against the original repository’s main branch. Add a short note about the evidence." data-zh="以原仓库的 main 为目标，选择 Create pull request，附上证据说明。"></li>
+        </ol>
+        <p class="pr-help" data-en="No ID or README edits needed. Keep private details and credentials out of public files." data-zh="无需分配编号或改 README。公开文件中请勿包含隐私信息或登录凭证。"></p>
+        <a class="text" id="compare" target="_blank" rel="noopener noreferrer" data-en="Already committed? Compare branches ↗" data-zh="已有提交？比较分支并发起 PR ↗"></a>
+        <a class="text" id="pr-docs" target="_blank" rel="noopener noreferrer" data-en="Contributor guide ↗" data-zh="贡献指南 ↗"></a>
+      </section>
+      <p class="pr-help pr-lead">
+        <span data-en="Just a link or notes in one language?" data-zh="只有原链接或单语记录？"></span>
+        <a class="text" id="suggest" target="_blank" rel="noopener noreferrer" data-en="Share a lead by Issue ↗" data-zh="用 Issue 提供线索 ↗"></a>
+      </p>
+    </aside>
+  </div>
+</section>

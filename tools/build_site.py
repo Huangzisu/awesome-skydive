@@ -41,7 +41,8 @@ def data():
         if code in render.FOLLOWUPS:
             item["reference"] = render.FOLLOWUPS[code]
         if code == "SD-113":
-            item["reference"] = render.launch_replay(records, videos)
+            # Related footage of another event, not the source of this press report.
+            item["replay"] = render.launch_replay(records, videos)
         cards.append(item)
     sections = [{**group, "id": key, "categories": list(group["categories"])}
                 for key, group in render.NAVIGATION.items()]
@@ -93,10 +94,11 @@ def build():
     def read(name):
         return (SOURCE / name).read_text(encoding="utf-8")
 
-    js = "\n".join(read(name) for name in ("filters.js", "app.js"))
+    js = "\n".join(read(name) for name in ("filters.js", "proposal.js", "submit.js", "app.js"))
     digest = base64.b64encode(hashlib.sha256(js.encode()).digest()).decode()
     template = read("index.html")
-    for name, value in (("HASH", digest), ("STYLES", read("style.css")), ("JAVASCRIPT", js),
+    for name, value in (("HASH", digest), ("STYLES", read("style.css") + "\n" + read("submit.css")),
+                        ("PROPOSAL", read("submit.html")), ("JAVASCRIPT", js),
                         ("CATALOG", script_data(data()))):
         token = f"<!--{name}-->"
         catalog.require(template.count(token) == 1, f"Missing or repeated {token}")

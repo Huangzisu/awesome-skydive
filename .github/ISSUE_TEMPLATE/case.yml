@@ -1,10 +1,13 @@
-name: "Share a case · 提交案例"
-description: "Share a public Skydive workflow, failure or correction. 欢迎真实案例、失败经历与勘误。"
-title: "[Case] "
+name: "Suggest a lead · 提供线索"
+description: "Have a link but no submission file yet? 只有原片或初步观察时可在这里留线索。"
+title: "[Lead] "
 body:
   - type: markdown
     attributes:
-      value: "English or 中文. Please leave out personal details, private screenshots and credentials. 请勿提交隐私信息、私密截图或登录凭证。"
+      value: |
+        For a full case, [submit a PR](https://wanli-lee.github.io/awesome-skydive/?lang=en&submit=pr). 正式投稿请[提交 PR](https://wanli-lee.github.io/awesome-skydive/?lang=zh&submit=pr)。
+
+        Leave out personal details, private screenshots and credentials. 请勿提交隐私信息、私密截图或登录凭证。
   - type: input
     id: source
     attributes:

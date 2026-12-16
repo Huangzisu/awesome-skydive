@@ -119,7 +119,7 @@ test("curated views seek to the demonstrated moment without changing the full ca
   assert.match(windows.watch, /[?&]t=1315s$/);
   const briefing = idx.byID.get("SD-113");
   assert.equal(briefing.parent, undefined);
-  assert.match(briefing.reference[2], /[?&]t=787s$/);
+  assert.match(briefing.replay[2], /[?&]t=787s$/);
 });
 
 test("all website links in both languages open existing selections", () => {
@@ -135,10 +135,60 @@ test("all website links in both languages open existing selections", () => {
         assert.equal(state.lang, lang);
         for (const [key, value] of params) {
           if (key === "pick") assert.equal(value, "apps");
+          else if (key === "submit") assert.equal(value, "pr");
           else assert.equal(state[key], value, target);
         }
         assert.ok(Library.filter(idx, state).cards.length > 0, target);
       }
     }
   }
+});
+
+const Proposal = require("../site/proposal.js");
+const lookup = Proposal.index(data);
+
+test("the PR form recognizes all primary sources and recording links", () => {
+  for (const row of data.cases) {
+    const urls = [row.source.url];
+    if (row.parent) urls.push(data.videos[row.parent].url);
+    if (row.reference) urls.push(row.reference[2]);
+    for (const url of urls) {
+      assert.ok(Proposal.inspect(url, lookup).matches.includes(row.id), row.id + " " + url);
+    }
+  }
+  const inspect = url => Proposal.inspect(url, lookup);
+  assert.ok(inspect("https://twitter.com/AlchainHust/status/2132725733269348396/video/1?s=20").matches.includes("SD-547"));
+  assert.equal(inspect("https://youtu.be/YLgachxBf2Q?t=6m1s").start, "361");
+  assert.notEqual(inspect("https://www.bilibili.com/video/BV1zzzzzzzzz?p=2").key,
+    inspect("https://www.bilibili.com/video/BV1zzzzzzzzz").key);
+  for (const url of ["http://example.org", "https://user:pass@example.org", "https://x.com/foo", "https://t.co/a"]) {
+    assert.throws(() => inspect(url));
+  }
+});
+
+test("PR drafts pass the same validation used for a real submission, without writing files", () => {
+  const fields = {
+    url:"https://youtu.be/YLgachxBf2Q?t=361", credit:"晓辉博士", date:"2026-12-15",
+    start:"6:01", apps:"Google Maps", category:"travel", topic:"itinerary", status:"unknown",
+    closest:"SD-611", distinct:"Local form check", enTitle:"Verify a sample draft",
+    enSummary:"A local test", zhTitle:"校验投稿", zhSummary:"本地表单测试"
+  };
+  const create = changes => JSON.parse(Proposal.prepare({...fields, ...changes}, idx, lookup).body);
+  for (const [change, reason] of [
+    [{start:"0:70"}, /time/], [{start:"99:59:59"}, /start/], [{closest:"SD-000"}, /distinct/],
+    [{date:"2026-02-30"}, /date/], [{enTitle:"<a>"}, /plain/], [{topic:"other-topic"}, /category/],
+    [{enTitle:idx.byID.get("SD-611").en.title}, /duplicate/]
+  ]) assert.throws(() => create(change), reason);
+  const chapter = create({});
+  const fresh = create({url:"https://example.org/demo", platform:"Blog", start:"", video:true, duration:"1:15"});
+  assert.deepEqual(chapter.video, {of:"SD-248", start:361});
+  assert.deepEqual(fresh.video, {seconds:75, embedded:true});
+  assert.ok(!("distinct" in fresh));
+  const {execFileSync} = require("node:child_process");
+  execFileSync("python3", ["-c", `
+import json, sys
+from tools import render, submit
+records = render.load()
+submit.stage(records, render.load_videos(records), json.load(sys.stdin))
+`], {cwd:join(__dirname, ".."), input:JSON.stringify({chapter, fresh})});
 });
