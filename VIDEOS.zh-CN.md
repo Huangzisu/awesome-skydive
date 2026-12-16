@@ -315,7 +315,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 ### [Izzat Azizi](https://www.youtube.com/watch?v=o4WhkoatqiM) · 17:06
 
-- [▶ 2:15　从 Threads 找十条反馈，汇成马来语表格](https://www.youtube.com/watch?v=o4WhkoatqiM&t=135s) · Threads + Excel · 🟢 自述完成 · [`SD-307`](data/CASES-0251-0500.zh-CN.md#sd-307)
+- [▶ 2:15　整理十条 Threads 帖子和马来语摘要](https://www.youtube.com/watch?v=o4WhkoatqiM&t=135s) · Threads + Excel · 🟢 自述完成 · [`SD-307`](data/CASES-0251-0500.zh-CN.md#sd-307)
 - [▶ 8:30　把纸质海报举到摄像头前，挪近后再读](https://www.youtube.com/watch?v=o4WhkoatqiM&t=510s) · Photo Booth + Printed poster · 🟢 自述完成 · [`SD-308`](data/CASES-0251-0500.zh-CN.md#sd-308)
 - [▶ 10:30　让助手查自己占了多少 CPU](https://www.youtube.com/watch?v=o4WhkoatqiM&t=630s) · Activity Monitor · 🟢 自述完成 · [`SD-309`](data/CASES-0251-0500.zh-CN.md#sd-309)
 - [▶ 14:45　把个人简介排进 Blender 片头场景](https://www.youtube.com/watch?v=o4WhkoatqiM&t=885s) · Blender · 🟡 部分完成 · [`SD-353`](data/CASES-0251-0500.zh-CN.md#sd-353)

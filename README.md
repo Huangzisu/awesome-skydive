@@ -49,7 +49,7 @@ Community examples of [OpenAI Skydive](https://openai.com/index/meet-skydive/). 
 
 ## Find a demo by job or industry
 
-**[O*NET® occupations](OCCUPATIONS.md)** · 373 cases match tasks in 77 occupations across 13 of 22 job families. [Find a gap to fill](OCCUPATIONS.md#gaps).
+**[O*NET® occupations](OCCUPATIONS.md)** · 381 cases match tasks in 80 occupations across 13 of 22 job families. [Find a gap to fill](OCCUPATIONS.md#gaps).
 
 | O*NET | Firsthand example |
 |---|---|
@@ -581,7 +581,7 @@ Open a title for the source or a case ID for the outcome, caveats and job links.
 - **[Find the comment and post the reply you are reading](https://www.reddit.com/r/OpenAI/comments/1ykvcc8/comment/19u4r5niddojk/)** · 🟢 Reported done · *Reddit · frandromedo* · [`SD-283`](data/CASES-0251-0500.md#sd-283)
 - **[▶ Pick one link from two days of Slack messages](https://x.com/danshipper/status/2132552072709206345)** · 🟢 Reported done · *X · danshipper* · [`SD-245`](data/CASES-0001-0250.md#sd-245)
 - **[▶ Read a launch discussion before writing](https://x.com/dhruvprad/status/2132737772356243653)** · 🟡 Partial · *X · dhruvprad* · [`SD-044`](data/CASES-0001-0250.md#sd-044)
-- **[Hand a document to a second reviewer](https://x.com/jkubicki/status/2132604862269378727)** · 🟢 Reported done · *X · jkubicki* · [`SD-043`](data/CASES-0001-0250.md#sd-043)
+- **[Pass a Big Law reference document to Gemini for review](https://x.com/jkubicki/status/2132604862269378727)** · 🟢 Reported done · *X · jkubicki* · [`SD-043`](data/CASES-0001-0250.md#sd-043)
 - **[▶ Find four files in a trick task](https://x.com/xixi122098/status/2132656397666103351)** · ⚪ Unclear · *X · xixi122098* · [`SD-042`](data/CASES-0001-0250.md#sd-042)
 
 </details>
@@ -927,7 +927,7 @@ Open a title for the source or a case ID for the outcome, caveats and job links.
 </details>
 
 <details>
-<summary><strong>Drawing and illustration · 24</strong></summary>
+<summary><strong>Drawing and illustration · 23</strong></summary>
 
 - **[▶ Interrupt an issue review to draw a self-portrait and a dog](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=305s)** · 🟢 Reported done · *YouTube · Theo - t3․gg* · [`SD-818`](data/CASES-0751-1000.md#sd-818)
 - **[Switch palette colors to draw a house by mouse](https://m.blog.naver.com/namjoop2/224516903043)** · 🟢 Reported done · *Naver Blog · 랜슬롯 (namjoop2)* · [`SD-757`](data/CASES-0751-1000.md#sd-757)
@@ -942,7 +942,6 @@ Open a title for the source or a case ID for the outcome, caveats and job links.
 - **[▶ Redraw the Mona Lisa after switching tools](https://www.youtube.com/watch?v=ufDPeZyYPAo&t=1492s)** · 🟢 Reported done · *YouTube · Ishan Sharma* · [`SD-383`](data/CASES-0251-0500.md#sd-383)
 - **[▶ Use a camera frame as a portrait reference](https://www.youtube.com/watch?v=RrUdGA1XVZA)** · 🟢 Reported done · *YouTube · Nikhil Malankar* · [`SD-352`](data/CASES-0251-0500.md#sd-352)
 - **[▶ Switch from typing to hand-lettering in Windows Paint](https://www.youtube.com/watch?v=eKB8LNV_Qdk)** · 🟢 Reported done · *YouTube · CuriAWEsity - The Awe in Curiosity* · [`SD-341`](data/CASES-0251-0500.md#sd-341)
-- **[▶ Change the color request mid-sentence](https://www.youtube.com/watch?v=Kd6LNibZPwg&t=276s)** · 🟢 Reported done · *YouTube · Mehmet Eren Dikmen* · [`SD-299`](data/CASES-0251-0500.md#sd-299)
 - **[Add a smile to just one porthole](https://www.xiaohongshu.com/explore/6b20dad500000000130076e0)** · 🟢 Reported done · *Xiaohongshu · AI拯救打工人（幻觉版）* · [`SD-220`](data/CASES-0001-0250.md#sd-220)
 - **[▶ Paint a dog without AI tools](https://www.youtube.com/watch?v=SHD-oLTA5EY&t=10s)** · 🟡 Partial · *YouTube · Harrison Painter* · [`SD-212`](data/CASES-0001-0250.md#sd-212)
 - **[▶ Draw Sam Altman and revise while drawing](https://www.youtube.com/watch?v=0Wa6txiaHvY&t=342s)** · 🟢 Reported done · *YouTube · 旁白君 AI 实验室* · [`SD-211`](data/CASES-0001-0250.md#sd-211)
@@ -1017,7 +1016,7 @@ Open a title for the source or a case ID for the outcome, caveats and job links.
 </details>
 
 <details>
-<summary><strong>3D art and animation · 20</strong></summary>
+<summary><strong>3D art and animation · 21</strong></summary>
 
 - **[Watch web and 3D edits drift from the brief](https://x.com/korodesign/status/2132681149717815441)** · 🟡 Partial · *X · korodesign* · [`SD-772`](data/CASES-0751-1000.md#sd-772)
 - **[Stop a Blender portrait sculpt after about ten minutes](https://x.com/ryantsai_16/status/2132824941582287103)** · 🟡 Partial · *X · ryantsai\_16* · [`SD-743`](data/CASES-0501-0750.md#sd-743)
@@ -1034,6 +1033,7 @@ Open a title for the source or a case ID for the outcome, caveats and job links.
 - **[▶ Use reference clips to animate five pre-rigged animals](https://www.youtube.com/watch?v=-YaX5E6_iJQ&t=36s)** · 🟢 Reported done · *YouTube · JC BuenaVentura* · [`SD-392`](data/CASES-0251-0500.md#sd-392)
 - **[▶ Build a title scene with 3D text](https://www.youtube.com/watch?v=o4WhkoatqiM&t=885s)** · 🟡 Partial · *YouTube · Izzat Azizi* · [`SD-353`](data/CASES-0251-0500.md#sd-353)
 - **[Pick up a previous project in a newly installed 3D editor](https://x.com/xiaohuiyuan/status/2132689288680845613)** · 🟡 Partial · *X · xiaohuiyuan* · [`SD-349`](data/CASES-0251-0500.md#sd-349)
+- **[▶ Change the color request mid-sentence](https://www.youtube.com/watch?v=Kd6LNibZPwg&t=276s)** · 🟢 Reported done · *YouTube · Mehmet Eren Dikmen* · [`SD-299`](data/CASES-0251-0500.md#sd-299)
 - **[▶ Build a miniature city from gray blocks](https://x.com/Ricburton/status/2132614854410428482)** · 🟢 Reported done · *X · Ricburton* · [`SD-262`](data/CASES-0251-0500.md#sd-262)
 - **[▶ Model a pet cat from a photo](https://www.bilibili.com/video/BV1GdUczeEYm)** · 🟡 Partial · *Bilibili · 酒念你么* · [`SD-195`](data/CASES-0001-0250.md#sd-195)
 - **[▶ Sculpt and texture a penguin](https://www.youtube.com/watch?v=HsvhH4tyEyQ&t=964s)** · 🟢 Reported done · *YouTube · Matt Johnston* · [`SD-155`](data/CASES-0001-0250.md#sd-155)

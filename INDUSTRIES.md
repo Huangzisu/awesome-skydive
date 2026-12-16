@@ -18,7 +18,7 @@ Each case with a clear industry context appears once here. Work means a task on 
 | [42 · Wholesale Trade](#industry-42) | **0** | 0 / 0 |
 | [44 · Retail Trade](#industry-44) | **0** | 17 / 2 |
 | [48 · Transportation and Warehousing](#industry-48) | **0** | 10 / 2 |
-| [51 · Information](#industry-51) | **62** | 3 / 3 |
+| [51 · Information](#industry-51) | **64** | 4 / 3 |
 | [52 · Finance and Insurance](#industry-52) | **0** | 1 / 6 |
 | [53 · Real Estate and Rental and Leasing](#industry-53) | **3** | 2 / 2 |
 | [54 · Professional, Scientific, and Technical Services](#industry-54) | **2** | 0 / 7 |
@@ -30,7 +30,7 @@ Each case with a clear industry context appears once here. Work means a task on 
 | [72 · Accommodation and Food Services](#industry-72) | **0** | 7 / 3 |
 | [81 · Other Services (Except Public Administration)](#industry-81) | **1** | 0 / 0 |
 | [93 · Government](#industry-93) | **0** | 5 / 0 |
-| **Total** | **73** | 51 / 48 |
+| **Total** | **75** | 52 / 48 |
 
 <a name="gaps"></a>
 
@@ -205,7 +205,7 @@ Wanted · [Reschedule a delivery after a route change](https://github.com/Wanli-
 
 ## 51 · Information
 
-**Work or provider side · 62**
+**Work or provider side · 64**
 
 - [▶ Mute the mic to address viewers and continue by typing](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=332s) · Reported done · YouTube · Theo - t3․gg · [`SD-833`](data/CASES-0751-1000.md#sd-833)
 - [▶ Drop an issue review before the assistant gives suggestions](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=289s) · Unclear · YouTube · Theo - t3․gg · [`SD-832`](data/CASES-0751-1000.md#sd-832)
@@ -263,17 +263,20 @@ Wanted · [Reschedule a delivery after a route change](https://github.com/Wanli-
 - [Do extra button labels help Skydive use Amp?](https://x.com/sqs/status/2132768300996165922) · Reported done · X · sqs · [`SD-331`](data/CASES-0251-0500.md#sd-331)
 - [▶ Point to the drop in a viewer retention curve](https://x.com/fumanpnp/status/2132620358641713202) · Reported done · X · fumanpnp · [`SD-326`](data/CASES-0251-0500.md#sd-326)
 - [Dictate a column while talking to someone else](https://www.axios.com/2026/12/15/openai-skydive-review-future-computing) · Reported done · Axios · Ina Fried · [`SD-251`](data/CASES-0251-0500.md#sd-251)
+- [▶ Turn a frame from this recording into its thumbnail](https://www.youtube.com/watch?v=Hw-r6TkfZ0g&t=1725s) · Reported done · YouTube · KEITO【AI&WEB ch】 · [`SD-236`](data/CASES-0001-0250.md#sd-236)
 - [▶ Add matching affiliate links to video drafts](https://www.youtube.com/watch?v=dRMOgEB-HiA&t=222s) · Reported done · YouTube · WhatAboutSaaS · [`SD-207`](data/CASES-0001-0250.md#sd-207)
+- [▶ Rename a broadcast while it is still live](https://www.youtube.com/watch?v=NrH3L3r-aTo&t=10090s) · Reported done · YouTube · Ray Fernando · [`SD-159`](data/CASES-0001-0250.md#sd-159)
 - [▶ Transfer channel views to a document](https://www.youtube.com/watch?v=XiEGjUuuzh8&t=300s) · Unclear · YouTube · Brock Mesarich · [`SD-158`](data/CASES-0001-0250.md#sd-158)
 - [▶ Sort two weeks of post analytics](https://www.youtube.com/watch?v=2lDQHLyMngI&t=444s) · Reported done · YouTube · Peter Yang · [`SD-125`](data/CASES-0001-0250.md#sd-125)
 - [▶ Move the latest video's metrics into Sheets](https://www.youtube.com/watch?v=2YJkQ2wXHXE) · Unclear · YouTube · Every · [`SD-085`](data/CASES-0001-0250.md#sd-085)
 - [▶ One verified file. Why does Export show zero?](https://x.com/coopernusbaum/status/2132695508145590569) · Partial · X · coopernusbaum · [`SD-054`](data/CASES-0001-0250.md#sd-054)
 - [▶ Use recent views to pick the next topic](https://x.com/Ishansharma7390/status/2132717594612474016) · Unclear · X · Ishansharma7390 · [`SD-051`](data/CASES-0001-0250.md#sd-051)
 
-**Customer or public side · 3**
+**Customer or public side · 4**
 
 - [Email GitHub about regaining access](https://x.com/xiaohuiyuan/status/2132689288680845613) · Partial · X · xiaohuiyuan · [`SD-633`](data/CASES-0501-0750.md#sd-633)
 - [Claim a Gemini API credit offer spotted on X](https://x.com/shupeiman/status/2133039648956154236) · Reported done · X · shupeiman · [`SD-500`](data/CASES-0251-0500.md#sd-500)
+- [Flag 50% weekly usage during a website migration](https://x.com/taromatsumura/status/2132769714489434292) · Partial · X · taromatsumura · [`SD-443`](data/CASES-0251-0500.md#sd-443)
 - [Migrate a show and end the old subscription](https://x.com/MSFMorahan/status/2132712850993131785) · Reported done · X · MSFMorahan · [`SD-070`](data/CASES-0001-0250.md#sd-070)
 
 **Practice or simulation · 3**

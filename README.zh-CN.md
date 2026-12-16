@@ -49,7 +49,7 @@
 
 ## 按职业或行业找演示
 
-**[O*NET® 职业目录](OCCUPATIONS.zh-CN.md)** · 373 条案例直接对应 77 个职业的任务，覆盖有任务说明的 22 个大类中的 13 类。[查看还缺哪些实测](OCCUPATIONS.zh-CN.md#gaps)。
+**[O*NET® 职业目录](OCCUPATIONS.zh-CN.md)** · 381 条案例直接对应 80 个职业的任务，覆盖有任务说明的 22 个大类中的 13 类。[查看还缺哪些实测](OCCUPATIONS.zh-CN.md#gaps)。
 
 | O*NET | 原始案例 |
 |---|---|
@@ -577,11 +577,11 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 - **[▶ 在客厅带孩子时，让助手边翻帖边归纳设计用法](https://x.com/yuzunose/status/2132805228193796438)** · 🟢 自述完成 · *X · yuzunose* · [`SD-427`](data/CASES-0251-0500.zh-CN.md#sd-427)
 - **[▶ 在 YouTube 检索，把链接一起留在 Excel 表里](https://www.youtube.com/watch?v=yHxK3k6es6Y&t=113s)** · 🟢 自述完成 · *YouTube · Rushi Shukla* · [`SD-387`](data/CASES-0251-0500.zh-CN.md#sd-387)
 - **[只说“刚才那份文档”，调回几小时前看的文件](https://x.com/benhylak/status/2132600574671818980)** · 🟢 自述完成 · *X · benhylak* · [`SD-338`](data/CASES-0251-0500.zh-CN.md#sd-338)
-- **[▶ 从 Threads 找十条反馈，汇成马来语表格](https://www.youtube.com/watch?v=o4WhkoatqiM&t=135s)** · 🟢 自述完成 · *YouTube · Izzat Azizi* · [`SD-307`](data/CASES-0251-0500.zh-CN.md#sd-307)
+- **[▶ 整理十条 Threads 帖子和马来语摘要](https://www.youtube.com/watch?v=o4WhkoatqiM&t=135s)** · 🟢 自述完成 · *YouTube · Izzat Azizi* · [`SD-307`](data/CASES-0251-0500.zh-CN.md#sd-307)
 - **[搜到指定评论，再把这条回复发出来](https://www.reddit.com/r/OpenAI/comments/1ykvcc8/comment/19u4r5niddojk/)** · 🟢 自述完成 · *Reddit · frandromedo* · [`SD-283`](data/CASES-0251-0500.zh-CN.md#sd-283)
 - **[▶ 在两天的 Slack 消息里挑一条值得看的链接](https://x.com/danshipper/status/2132552072709206345)** · 🟢 自述完成 · *X · danshipper* · [`SD-245`](data/CASES-0001-0250.zh-CN.md#sd-245)
 - **[▶ 读发布讨论后起草点评](https://x.com/dhruvprad/status/2132737772356243653)** · 🟡 部分完成 · *X · dhruvprad* · [`SD-044`](data/CASES-0001-0250.zh-CN.md#sd-044)
-- **[从历史会话取文件交叉复核](https://x.com/jkubicki/status/2132604862269378727)** · 🟢 自述完成 · *X · jkubicki* · [`SD-043`](data/CASES-0001-0250.zh-CN.md#sd-043)
+- **[从历史会话取出 Big Law 百科资料，交给 Gemini 复核](https://x.com/jkubicki/status/2132604862269378727)** · 🟢 自述完成 · *X · jkubicki* · [`SD-043`](data/CASES-0001-0250.zh-CN.md#sd-043)
 - **[▶ 识别找不齐的文件](https://x.com/xixi122098/status/2132656397666103351)** · ⚪ 结果未明 · *X · xixi122098* · [`SD-042`](data/CASES-0001-0250.zh-CN.md#sd-042)
 
 </details>
@@ -927,7 +927,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 </details>
 
 <details>
-<summary><strong>手绘与插图 · 24</strong></summary>
+<summary><strong>手绘与插图 · 23</strong></summary>
 
 - **[▶ 查看项目时临时改口，先画自画像再用画笔画狗](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=305s)** · 🟢 自述完成 · *YouTube · Theo - t3․gg* · [`SD-818`](data/CASES-0751-1000.zh-CN.md#sd-818)
 - **[用鼠标换四种颜色，画出屋顶、门把手和太阳](https://m.blog.naver.com/namjoop2/224516903043)** · 🟢 自述完成 · *Naver Blog · 랜슬롯 (namjoop2)* · [`SD-757`](data/CASES-0751-1000.zh-CN.md#sd-757)
@@ -942,7 +942,6 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 - **[▶ 从网页画板切到 Pixelmator Pro，重画一版蒙娜丽莎](https://www.youtube.com/watch?v=ufDPeZyYPAo&t=1492s)** · 🟢 自述完成 · *YouTube · Ishan Sharma* · [`SD-383`](data/CASES-0251-0500.zh-CN.md#sd-383)
 - **[▶ 把摄像头里的自己当模特，边看边改肖像](https://www.youtube.com/watch?v=RrUdGA1XVZA)** · 🟢 自述完成 · *YouTube · Nikhil Malankar* · [`SD-352`](data/CASES-0251-0500.zh-CN.md#sd-352)
 - **[▶ 让它在 Windows 画图里手写，别用文本框](https://www.youtube.com/watch?v=eKB8LNV_Qdk)** · 🟢 自述完成 · *YouTube · CuriAWEsity - The Awe in Curiosity* · [`SD-341`](data/CASES-0251-0500.zh-CN.md#sd-341)
-- **[▶ 白色还没说完，就改口要红色](https://www.youtube.com/watch?v=Kd6LNibZPwg&t=276s)** · 🟢 自述完成 · *YouTube · Mehmet Eren Dikmen* · [`SD-299`](data/CASES-0251-0500.zh-CN.md#sd-299)
 - **[只给潜水艇中间的舷窗加笑脸](https://www.xiaohongshu.com/explore/6b20dad500000000130076e0)** · 🟢 自述完成 · *Xiaohongshu · AI拯救打工人（幻觉版）* · [`SD-220`](data/CASES-0001-0250.zh-CN.md#sd-220)
 - **[▶ 不用 AI 功能手绘小狗](https://www.youtube.com/watch?v=SHD-oLTA5EY&t=10s)** · 🟡 部分完成 · *YouTube · Harrison Painter* · [`SD-212`](data/CASES-0001-0250.zh-CN.md#sd-212)
 - **[▶ 手绘 Sam Altman，边画边改](https://www.youtube.com/watch?v=0Wa6txiaHvY&t=342s)** · 🟢 自述完成 · *YouTube · 旁白君 AI 实验室* · [`SD-211`](data/CASES-0001-0250.zh-CN.md#sd-211)
@@ -1017,7 +1016,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 </details>
 
 <details>
-<summary><strong>三维与动画 · 20</strong></summary>
+<summary><strong>三维与动画 · 21</strong></summary>
 
 - **[网页和三维作品越改越偏](https://x.com/korodesign/status/2132681149717815441)** · 🟡 部分完成 · *X · korodesign* · [`SD-772`](data/CASES-0751-1000.zh-CN.md#sd-772)
 - **[让助手在 Blender 雕人像，约十分钟后叫停](https://x.com/ryantsai_16/status/2132824941582287103)** · 🟡 部分完成 · *X · ryantsai\_16* · [`SD-743`](data/CASES-0501-0750.zh-CN.md#sd-743)
@@ -1034,6 +1033,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 - **[▶ 给五个已经绑好骨骼的动物配上参考动作](https://www.youtube.com/watch?v=-YaX5E6_iJQ&t=36s)** · 🟢 自述完成 · *YouTube · JC BuenaVentura* · [`SD-392`](data/CASES-0251-0500.zh-CN.md#sd-392)
 - **[▶ 把个人简介排进 Blender 片头场景](https://www.youtube.com/watch?v=o4WhkoatqiM&t=885s)** · 🟡 部分完成 · *YouTube · Izzat Azizi* · [`SD-353`](data/CASES-0251-0500.zh-CN.md#sd-353)
 - **[装好 Blender，把原有工程导进去接着建模](https://x.com/xiaohuiyuan/status/2132689288680845613)** · 🟡 部分完成 · *X · xiaohuiyuan* · [`SD-349`](data/CASES-0251-0500.zh-CN.md#sd-349)
+- **[▶ 白色还没说完，就改口要红色](https://www.youtube.com/watch?v=Kd6LNibZPwg&t=276s)** · 🟢 自述完成 · *YouTube · Mehmet Eren Dikmen* · [`SD-299`](data/CASES-0251-0500.zh-CN.md#sd-299)
 - **[▶ 从灰色体块搭出一座小城](https://x.com/Ricburton/status/2132614854410428482)** · 🟢 自述完成 · *X · Ricburton* · [`SD-262`](data/CASES-0251-0500.zh-CN.md#sd-262)
 - **[▶ 照着照片给自家猫建模](https://www.bilibili.com/video/BV1GdUczeEYm)** · 🟡 部分完成 · *Bilibili · 酒念你么* · [`SD-195`](data/CASES-0001-0250.zh-CN.md#sd-195)
 - **[▶ 从建模到给企鹅上材质](https://www.youtube.com/watch?v=HsvhH4tyEyQ&t=964s)** · 🟢 自述完成 · *YouTube · Matt Johnston* · [`SD-155`](data/CASES-0001-0250.zh-CN.md#sd-155)

@@ -18,7 +18,7 @@
 | [42 · 批发](#industry-42) | **0** | 0 / 0 |
 | [44 · 零售](#industry-44) | **0** | 17 / 2 |
 | [48 · 运输与仓储](#industry-48) | **0** | 10 / 2 |
-| [51 · 信息与传媒](#industry-51) | **62** | 3 / 3 |
+| [51 · 信息与传媒](#industry-51) | **64** | 4 / 3 |
 | [52 · 金融与保险](#industry-52) | **0** | 1 / 6 |
 | [53 · 房地产与租赁](#industry-53) | **3** | 2 / 2 |
 | [54 · 专业、科学与技术服务](#industry-54) | **2** | 0 / 7 |
@@ -30,7 +30,7 @@
 | [72 · 住宿与餐饮](#industry-72) | **0** | 7 / 3 |
 | [81 · 其他服务（公共管理除外）](#industry-81) | **1** | 0 / 0 |
 | [93 · 政府](#industry-93) | **0** | 5 / 0 |
-| **合计** | **73** | 51 / 48 |
+| **合计** | **75** | 52 / 48 |
 
 <a name="gaps"></a>
 
@@ -205,7 +205,7 @@
 
 ## 51 · 信息与传媒
 
-**从业侧 · 62**
+**从业侧 · 64**
 
 - [▶ 关麦跟观众说话，游戏中途再用文字给指令](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=332s) · 自述完成 · YouTube · Theo - t3․gg · [`SD-833`](data/CASES-0751-1000.zh-CN.md#sd-833)
 - [▶ 准备对照 GitHub 补充视频提纲，11 秒后改口](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=289s) · 结果未明 · YouTube · Theo - t3․gg · [`SD-832`](data/CASES-0751-1000.zh-CN.md#sd-832)
@@ -263,17 +263,20 @@
 - [给 Amp 多加按钮文字和命令别名，会更好用吗？](https://x.com/sqs/status/2132768300996165922) · 自述完成 · X · sqs · [`SD-331`](data/CASES-0251-0500.zh-CN.md#sd-331)
 - [▶ 在留存曲线上指出观众在哪里离开](https://x.com/fumanpnp/status/2132620358641713202) · 自述完成 · X · fumanpnp · [`SD-326`](data/CASES-0251-0500.zh-CN.md#sd-326)
 - [口述专栏时，分清正文、指令和身边的闲聊](https://www.axios.com/2026/12/15/openai-skydive-review-future-computing) · 自述完成 · Axios · Ina Fried · [`SD-251`](data/CASES-0251-0500.zh-CN.md#sd-251)
+- [▶ 从本期素材挑一帧做封面](https://www.youtube.com/watch?v=Hw-r6TkfZ0g&t=1725s) · 自述完成 · YouTube · KEITO【AI&WEB ch】 · [`SD-236`](data/CASES-0001-0250.zh-CN.md#sd-236)
 - [▶ 给视频草稿补上对应带货链接](https://www.youtube.com/watch?v=dRMOgEB-HiA&t=222s) · 自述完成 · YouTube · WhatAboutSaaS · [`SD-207`](data/CASES-0001-0250.zh-CN.md#sd-207)
+- [▶ 直播还没结束就改直播标题](https://www.youtube.com/watch?v=NrH3L3r-aTo&t=10090s) · 自述完成 · YouTube · Ray Fernando · [`SD-159`](data/CASES-0001-0250.zh-CN.md#sd-159)
 - [▶ 把播放量写进文档，再换数据源](https://www.youtube.com/watch?v=XiEGjUuuzh8&t=300s) · 结果未明 · YouTube · Brock Mesarich · [`SD-158`](data/CASES-0001-0250.zh-CN.md#sd-158)
 - [▶ 按曝光量整理近 14 天的帖子](https://www.youtube.com/watch?v=2lDQHLyMngI&t=444s) · 自述完成 · YouTube · Peter Yang · [`SD-125`](data/CASES-0001-0250.zh-CN.md#sd-125)
 - [▶ 把最新视频的数据搬到表格](https://www.youtube.com/watch?v=2YJkQ2wXHXE) · 结果未明 · YouTube · Every · [`SD-085`](data/CASES-0001-0250.zh-CN.md#sd-085)
 - [▶ 文件已验证 1 个，导出按钮怎么显示 0？](https://x.com/coopernusbaum/status/2132695508145590569) · 部分完成 · X · coopernusbaum · [`SD-054`](data/CASES-0001-0250.zh-CN.md#sd-054)
 - [▶ 复盘频道播放量推荐选题](https://x.com/Ishansharma7390/status/2132717594612474016) · 结果未明 · X · Ishansharma7390 · [`SD-051`](data/CASES-0001-0250.zh-CN.md#sd-051)
 
-**用户侧 · 3**
+**用户侧 · 4**
 
 - [给 GitHub 写求助邮件，尝试找回账号](https://x.com/xiaohuiyuan/status/2132689288680845613) · 部分完成 · X · xiaohuiyuan · [`SD-633`](data/CASES-0501-0750.zh-CN.md#sd-633)
 - [把在 X 上看到的 Gemini API 优惠领到账户里](https://x.com/shupeiman/status/2133039648956154236) · 自述完成 · X · shupeiman · [`SD-500`](data/CASES-0251-0500.zh-CN.md#sd-500)
+- [迁移网站时，助手提醒周用量已到一半](https://x.com/taromatsumura/status/2132769714489434292) · 部分完成 · X · taromatsumura · [`SD-443`](data/CASES-0251-0500.zh-CN.md#sd-443)
 - [迁移节目并终止旧订阅](https://x.com/MSFMorahan/status/2132712850993131785) · 自述完成 · X · MSFMorahan · [`SD-070`](data/CASES-0001-0250.zh-CN.md#sd-070)
 
 **练习与模拟 · 3**
