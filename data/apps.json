@@ -92,7 +92,8 @@
         "YouTube Music",
         "VOICEVOX",
         "Qwen3-TTS",
-        "Aqua Voice"
+        "Aqua Voice",
+        "RallyFM"
       ]
     ],
     "work": [
@@ -227,7 +228,10 @@
         "Alexa",
         "Uniqlo",
         "Eki-net",
-        "OLX"
+        "OLX",
+        "Vinted",
+        "H&M",
+        "Zara"
       ]
     ],
     "coding": [
@@ -267,7 +271,8 @@
         "Roblox Studio",
         "Tormie",
         "AGY",
-        "Herdr"
+        "Herdr",
+        "Lovable"
       ]
     ],
     "machines": [
@@ -312,7 +317,8 @@
         "Drone app",
         "MotrixSim",
         "S0",
-        "Extrudo"
+        "Extrudo",
+        "RoomPilot"
       ]
     ],
     "assist": [
@@ -328,7 +334,8 @@
         "VoiceOver",
         "WeChat Input",
         "EnviousWispr Local",
-        "Tacit"
+        "Tacit",
+        "OASIS 1"
       ]
     ],
     "desktop": [
@@ -370,7 +377,11 @@
         "Bluetooth keyboard",
         "1Password",
         "Homebrew",
-        "M4 Mac mini"
+        "M4 Mac mini",
+        "Android Auto",
+        "Apple TV",
+        "Ghostty",
+        "Tailscale"
       ]
     ],
     "play": [
@@ -449,7 +460,11 @@
         "Age of Empires IV",
         "Civilization VII",
         "P0NIC",
-        "Control Resonant"
+        "Control Resonant",
+        "Slop QWOP",
+        "ARC-AGI",
+        "Tic-tac-toe",
+        "Minecraft Classic"
       ]
     ]
   },

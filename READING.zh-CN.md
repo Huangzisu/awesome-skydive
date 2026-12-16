@@ -2,7 +2,7 @@
 
 [按职业](OCCUPATIONS.zh-CN.md) · [按行业](INDUSTRIES.zh-CN.md) · [← 案例库](README.zh-CN.md) · [按应用查找](APPS.zh-CN.md) · [视频](VIDEOS.zh-CN.md) · [English](READING.md)
 
-**35 篇英文原文**。下方标题概括各篇看点。多家媒体可能报道了同一场演示，分析文章和未实测的教程不计入案例数。
+**36 篇英文原文**。下方标题概括各篇看点。多家媒体可能报道了同一场演示，分析文章和未实测的教程不计入案例数。
 
 [亲历记录与媒体演示](#field) / [交互方式与技术分析](#analysis) / [开发记录与使用指南](#practice)
 
@@ -47,6 +47,8 @@
 **[从查论文到搭仿真框架](https://liorenyuhang.github.io/skydive-mac-research-workflow/)** · 刘宇杭 · Blog<br>作者记录了检索论文、审阅本地页面和搭建仿真框架的过程。换台电脑复现仍是设想。
 
 **[讲师在哪一步接手](https://note.com/mana2518/n/n8589554efe5d)** · マナミ · note<br>作者先在 Discord 的付费频道准备 Zoom 邀请，又对照 Alexa 清单买菜，写明自己亲手确认了哪些步骤。
+
+**[麦克风还开着，复述指令会再执行一次吗？](https://shows.acast.com/dtns/episodes/openai-launches-voice-control-for-the-mac-dtns-5414)** · Tom Merritt · Daily Tech News Show<br>约 7:26，Merritt 回忆如何让助手把 Discord 私信改到节目频道。到 8:54，他才提到复述时一直留意着助手有没有重复执行。
 
 <a name="analysis"></a>
 

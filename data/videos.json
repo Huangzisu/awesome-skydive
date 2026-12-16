@@ -482,6 +482,8 @@
   "SD-208": {
     "seconds": 788,
     "chapters": {
+      "SD-785": 186,
+      "SD-786": 578,
       "SD-208": 641
     },
     "poster": "https://i.ytimg.com/vi/fcrek1lgrFI/mqdefault.jpg"
@@ -917,7 +919,8 @@
       "SD-381": 1049,
       "SD-382": 1176,
       "SD-383": 1492,
-      "SD-384": 1704
+      "SD-384": 1704,
+      "SD-834": 1768
     }
   },
   "SD-386": {
@@ -1022,7 +1025,11 @@
     "seconds": 30
   },
   "SD-433": {
-    "seconds": 140
+    "seconds": 140,
+    "chapters": {
+      "SD-801": 24,
+      "SD-433": 61
+    }
   },
   "SD-437": {
     "seconds": 453,
@@ -1543,6 +1550,7 @@
     "seconds": 4348,
     "chapters": {
       "SD-693": 621,
+      "SD-811": 724,
       "SD-694": 1444
     }
   },
@@ -1672,6 +1680,94 @@
     "chapters": {
       "SD-779": 545,
       "SD-780": 628
+    }
+  },
+  "SD-787": {
+    "seconds": 1627,
+    "chapters": {
+      "SD-788": 1117,
+      "SD-787": 1345
+    }
+  },
+  "SD-789": {
+    "seconds": 189,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132745145552637953/img/HH2VldjrS0hpoklC.jpg",
+    "chapters": {
+      "SD-789": 52
+    }
+  },
+  "SD-790": {
+    "seconds": 150,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132682288282357760/img/YTwfNb6nS8TAw5jA.jpg",
+    "chapters": {
+      "SD-797": 28,
+      "SD-790": 69,
+      "SD-796": 135
+    }
+  },
+  "SD-791": {
+    "seconds": 920,
+    "chapters": {
+      "SD-791": 291,
+      "SD-792": 504
+    }
+  },
+  "SD-793": {
+    "seconds": 82,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132794170184265728/img/TvoIoUM0d45HRM_I.jpg"
+  },
+  "SD-794": {
+    "seconds": 93,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132670990014701568/img/i3jj9oVSikiBRyNC.jpg"
+  },
+  "SD-795": {
+    "seconds": 107,
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132590304268324864/img/Ehw-udMVS7j-yMu1.jpg"
+  },
+  "SD-803": {
+    "seconds": 100
+  },
+  "SD-804": {
+    "seconds": 140,
+    "chapters": {
+      "SD-804": 23
+    }
+  },
+  "SD-806": {
+    "seconds": 37
+  },
+  "SD-810": {
+    "seconds": 23
+  },
+  "SD-813": {
+    "seconds": 2071,
+    "chapters": {
+      "SD-813": 446,
+      "SD-814": 495,
+      "SD-815": 534
+    }
+  },
+  "SD-816": {
+    "seconds": 1509,
+    "chapters": {
+      "SD-816": 218,
+      "SD-817": 259,
+      "SD-832": 289,
+      "SD-818": 305,
+      "SD-833": 332,
+      "SD-819": 376,
+      "SD-820": 453,
+      "SD-826": 477,
+      "SD-821": 692,
+      "SD-827": 709,
+      "SD-828": 862,
+      "SD-822": 912,
+      "SD-829": 945,
+      "SD-830": 1038,
+      "SD-823": 1088,
+      "SD-824": 1281,
+      "SD-831": 1302,
+      "SD-825": 1382
     }
   }
 }

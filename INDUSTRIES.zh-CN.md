@@ -16,9 +16,9 @@
 | [23 · 建筑施工](#industry-23) | **0** | 0 / 6 |
 | [31 · 制造业](#industry-31) | **1** | 0 / 10 |
 | [42 · 批发](#industry-42) | **0** | 0 / 0 |
-| [44 · 零售](#industry-44) | **1** | 18 / 0 |
+| [44 · 零售](#industry-44) | **1** | 18 / 1 |
 | [48 · 运输与仓储](#industry-48) | **0** | 9 / 2 |
-| [51 · 信息与传媒](#industry-51) | **54** | 3 / 1 |
+| [51 · 信息与传媒](#industry-51) | **61** | 3 / 1 |
 | [52 · 金融与保险](#industry-52) | **0** | 1 / 6 |
 | [53 · 房地产与租赁](#industry-53) | **3** | 2 / 2 |
 | [54 · 专业、科学与技术服务](#industry-54) | **2** | 0 / 7 |
@@ -26,11 +26,11 @@
 | [56 · 行政与支持服务](#industry-56) | **0** | 0 / 1 |
 | [61 · 教育服务](#industry-61) | **5** | 0 / 2 |
 | [62 · 医疗与社会援助](#industry-62) | **0** | 2 / 0 |
-| [71 · 艺术、娱乐与休闲](#industry-71) | **1** | 3 / 2 |
-| [72 · 住宿与餐饮](#industry-72) | **0** | 6 / 1 |
+| [71 · 艺术、娱乐与休闲](#industry-71) | **1** | 3 / 3 |
+| [72 · 住宿与餐饮](#industry-72) | **0** | 7 / 1 |
 | [81 · 其他服务（公共管理除外）](#industry-81) | **1** | 0 / 0 |
 | [93 · 政府](#industry-93) | **0** | 5 / 0 |
-| **合计** | **68** | 49 / 40 |
+| **合计** | **75** | 50 / 42 |
 
 <a name="gaps"></a>
 
@@ -164,6 +164,10 @@
 - [按口述要求准备购物车](https://www.macstories.net/stories/openais-skydive-redefines-computer-use-again/) · 自述完成 · MacStories · Federico Viticci · `SD-115`
 - [▶ 边查笔记本报价边补充制表要求](https://www.youtube.com/watch?v=8J3sla7ouzI&t=359s) · 结果未明 · YouTube · 喵懂 AI · `SD-089`
 
+**练习与模拟 · 1**
+
+- [▶ 在一组手机上切换服装购物应用](https://x.com/nielsmdt99/status/2132671132281303453) · 部分完成 · X · nielsmdt99 · `SD-794`
+
 征集 · [在商家后台核对退货和库存变动](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+44+%C2%B7+%E9%9B%B6%E5%94%AE)
 
 [↑ 返回目录](#directory) · [官方目录](https://www.onetonline.org/find/industry?i=44)
@@ -197,8 +201,15 @@
 
 ## 51 · 信息与传媒
 
-**从业侧 · 54**
+**从业侧 · 61**
 
+- [▶ 准备对照 GitHub 补充视频提纲，11 秒后改口](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=289s) · 结果未明 · YouTube · Theo - t3․gg · `SD-832`
+- [▶ 在 Twitch 后台先提编辑权限，再补充首席版主](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=1302s) · 结果未明 · YouTube · Theo - t3․gg · `SD-831`
+- [▶ 游戏旁边只留聊天，缩窄窗口再藏起管理图标](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=453s) · 自述完成 · YouTube · Theo - t3․gg · `SD-820`
+- [▶ 从滚动的 Twitch 聊天里找 T3 Code 留言](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=218s) · 自述完成 · YouTube · Theo - t3․gg · `SD-816`
+- [▶ 录节目时复述刚才的指令，助手没有再做一遍](https://www.youtube.com/watch?v=hi9qzouwN4s&t=534s) · 自述完成 · YouTube · Tom Merritt · Daily Tech News Show · `SD-815`
+- [▶ 口述进草稿，再搬到节目流程表里加粗](https://www.youtube.com/watch?v=hi9qzouwN4s&t=495s) · 自述完成 · YouTube · Tom Merritt · Daily Tech News Show · `SD-814`
+- [▶ 先选中私信，听到节目频道名又换了地方](https://www.youtube.com/watch?v=hi9qzouwN4s&t=446s) · 自述完成 · YouTube · Tom Merritt · Daily Tech News Show · `SD-813`
 - [▶ 在 iPhone 的 Edits 里加好字幕和配乐，回放时声音出问题](https://www.youtube.com/watch?v=xAqJqvHyglI&t=628s) · 部分完成 · YouTube · Copfy (Lucas Bernardes) · `SD-780`
 - [▶ 看剪辑师交来的样片，回到 Slack 跟进反馈](https://www.youtube.com/watch?v=IHfHkJvXhY8&t=57s) · 部分完成 · YouTube · WhatAboutSaaS · `SD-778`
 - [▶ 从 Mac 查看自己的 Instagram 视频三秒留存率](https://www.youtube.com/watch?v=AxQf3-gJwRY&t=138s) · 自述完成 · YouTube · Jack Roberts · `SD-766`
@@ -406,8 +417,9 @@
 - [▶ 带孩子看演出，边选票边说清需求](https://www.youtube.com/watch?v=YLgachxBf2Q&t=20s) · 结果未明 · YouTube · 晓辉博士 · `SD-612`
 - [在纽伦堡歌剧院网站操作座位图](https://x.com/FlorianGallwitz/status/2132606146938913227) · 自述完成 · X · FlorianGallwitz · `SD-291`
 
-**练习与模拟 · 2**
+**练习与模拟 · 3**
 
+- [▶ 看着迷你高尔夫比赛，给画面配现场音效](https://x.com/TheMoustafa_/status/2132682993068016069) · 部分完成 · X · TheMoustafa\_ · `SD-790`
 - [▶ 边放美式橄榄球录像，边标注阵型和攻防](https://www.youtube.com/watch?v=8V-f9Eka0rM&t=1301s) · 自述完成 · YouTube · Alex Finn · `SD-536`
 - [▶ 三连座中间被抢，换排重选](https://www.youtube.com/watch?v=m5YPCq76aUQ&t=65s) · 自述完成 · YouTube · AGIラボ · `SD-238`
 
@@ -419,8 +431,9 @@
 
 ## 72 · 住宿与餐饮
 
-**用户侧 · 6**
+**用户侧 · 7**
 
+- [▶ 在 DoorDash 查芝士汉堡，看到购物车中的餐品](https://x.com/TheMoustafa_/status/2132682993068016069) · 自述完成 · X · TheMoustafa\_ · `SD-796`
 - [▶ 在西班牙卢戈找能坐四人的意大利餐厅](https://www.youtube.com/watch?v=FOan91D-_eg&t=495s) · 部分完成 · YouTube · Raúl Ordóñez · `SD-668`
 - [▶ 挑旧金山酒店前，先看街区情况](https://www.youtube.com/watch?v=YLgachxBf2Q&t=361s) · 部分完成 · YouTube · 晓辉博士 · `SD-611`
 - [▶ 带孩子去冲绳，把亲子活动排成图文行程](https://www.youtube.com/watch?v=kZaRPOocdck&t=1775s) · 自述完成 · YouTube · neco.🐈‍⬛　焚き火をみながらAIの話 · `SD-588`

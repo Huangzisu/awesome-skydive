@@ -4,7 +4,7 @@
 
 [← 全部案例](README.zh-CN.md) · [行业](INDUSTRIES.zh-CN.md) · [应用](APPS.zh-CN.md) · [征集方向](#gaps) · [English](OCCUPATIONS.md)
 
-有任务说明的 22 个职业大类里，**10 类有直接案例**。去重后共 **341 条案例**，对应 61 个职业的 109 项任务。
+有任务说明的 22 个职业大类里，**10 类有直接案例**。去重后共 **354 条案例**，对应 61 个职业的 111 项任务。
 
 [O*NET® 31.1](data/onet/README.md) 中 923 个职业有任务说明，共 18,838 项。[官方目录](https://www.onetonline.org/find/family)另列 55 类，该版无对应任务说明。
 
@@ -14,13 +14,13 @@
 |---|---:|---:|
 | [11 · 管理](#soc-11)<br>直接覆盖 1 / 56 个职业 | **1** | 4 |
 | [13 · 商业与财务](#soc-13)<br>直接覆盖 7 / 48 个职业 | **20** | 9 |
-| [15 · 计算机与数学](#soc-15)<br>直接覆盖 9 / 36 个职业 | **43** | 13 |
-| [17 · 建筑与工程](#soc-17)<br>直接覆盖 5 / 56 个职业 | **21** | 26 |
+| [15 · 计算机与数学](#soc-15)<br>直接覆盖 9 / 36 个职业 | **44** | 14 |
+| [17 · 建筑与工程](#soc-17)<br>直接覆盖 5 / 56 个职业 | **21** | 30 |
 | [19 · 自然与社会科学](#soc-19)<br>直接覆盖 2 / 60 个职业 | **2** | 3 |
 | [21 · 社区与社会服务](#soc-21)<br>直接覆盖 0 / 14 个职业 | **0** | 0 |
-| [23 · 法律](#soc-23)<br>直接覆盖 0 / 7 个职业 | **0** | 0 |
+| [23 · 法律](#soc-23)<br>直接覆盖 0 / 7 个职业 | **0** | 1 |
 | [25 · 教育与图书馆](#soc-25)<br>直接覆盖 3 / 62 个职业 | **6** | 8 |
-| [27 · 艺术、设计、娱乐、体育与媒体](#soc-27)<br>直接覆盖 19 / 40 个职业 | **177** | 31 |
+| [27 · 艺术、设计、娱乐、体育与媒体](#soc-27)<br>直接覆盖 19 / 40 个职业 | **184** | 31 |
 | [29 · 医疗专业与技术](#soc-29)<br>直接覆盖 0 / 89 个职业 | **0** | 0 |
 | [31 · 医疗支持](#soc-31)<br>直接覆盖 0 / 19 个职业 | **0** | 0 |
 | [33 · 公共安全](#soc-33)<br>直接覆盖 0 / 26 个职业 | **0** | 0 |
@@ -28,7 +28,7 @@
 | [37 · 建筑清洁与场地维护](#soc-37)<br>直接覆盖 0 / 8 个职业 | **0** | 1 |
 | [39 · 个人照护与服务](#soc-39)<br>直接覆盖 0 / 31 个职业 | **0** | 6 |
 | [41 · 销售](#soc-41)<br>直接覆盖 3 / 22 个职业 | **6** | 12 |
-| [43 · 办公室与行政支持](#soc-43)<br>直接覆盖 11 / 51 个职业 | **76** | 12 |
+| [43 · 办公室与行政支持](#soc-43)<br>直接覆盖 11 / 51 个职业 | **81** | 12 |
 | [45 · 农林渔业](#soc-45)<br>直接覆盖 0 / 12 个职业 | **0** | 0 |
 | [47 · 施工与采掘](#soc-47)<br>直接覆盖 1 / 61 个职业 | **3** | 2 |
 | [49 · 安装、维护与维修](#soc-49)<br>直接覆盖 0 / 50 个职业 | **0** | 2 |
@@ -208,6 +208,7 @@
 
 **向用户讲解软件操作** · Task 1290
 
+- [▶ 在 DaVinci Resolve 里试用分步指导](https://www.youtube.com/watch?v=m33aKci70LI&t=1117s) · 自述完成 · YouTube · Carlos Alarcón - AI · `SD-788`
 - [写三项每周工作清单，再用黄圈指出加粗键](https://m.blog.naver.com/afterwork_ai/224516896779) · 自述完成 · Naver Blog · 퇴근노트 (afterwork\_ai) · `SD-758`
 - [这次只圈出合计与提交键，再把金额带到计算器](https://m.blog.naver.com/namjoop2/224516903043) · 自述完成 · Naver Blog · 랜슬롯 (namjoop2) · `SD-756`
 - [▶ 第一次用 Affinity，让助手标出抠图该点哪里](https://www.youtube.com/watch?v=BQhqmQjxQ48&t=370s) · 自述完成 · YouTube · Rodrigo Rojo · `SD-669`
@@ -251,6 +252,7 @@
 - [▶ 41 个单测都过了，倒计时响了却找不到停止键](https://x.com/VaibhavSisinty/status/2132872081692098583) · 自述完成 · X · VaibhavSisinty · `SD-420`
 - [▶ 切换设置分类，怎么还停在上一页的滚动位置？](https://x.com/shinshin86/status/2132667225958158672) · 自述完成 · X · shinshin86 · `SD-402`
 - [用模糊目标测试产品易用性](https://x.com/arhansinghal/status/2132736592934821994) · 自述完成 · X · arhansinghal · `SD-055`
+- 相近 · [在用户自建的网页应用里找到功能入口](https://www.mactechnews.de/news/article/OpenAI-zeigt-Skydive-Den-ganzen-Mac-per-KI-steuern-schneller-als-jeder-Mensch-190774.html#newscomment1661569) · 自述完成 · MacTechNews · JeDI · `SD-784`
 - 相近 · [▶ 测完润色开关，回到 Claude Code 核对设置是否还原](https://x.com/EnviousLabs/status/2132688899231437136) · 自述完成 · X · EnviousLabs · `SD-056`
 
 ### [网站开发人员](https://www.onetonline.org/link/summary/15-1254.00) · `15-1254.00`
@@ -354,6 +356,10 @@
 
 **配置或测试机器人应用** · Task 21057
 
+- 相近 · 仿真 · [▶ 模拟遥控车先开到红球旁，再圈出远处的书架](https://x.com/hm0429/status/2132888993708818762) · 自述完成 · X · hm0429 · `SD-803`
+- 相近 · 仿真 · [用空垫交换两块积木，每搬一次按键确认](https://github.com/by-luckk/skydive-robot-harness/blob/072c5001f63f32ecae0e04af49aff2e846c6b4a0/reference/swap_blocks/turns.csv) · 自述完成 · GitHub · by-luckk · `SD-800`
+- 相近 · 仿真 · [左右臂各取一只碗，依次叠进中间那只](https://github.com/by-luckk/skydive-robot-harness/blob/072c5001f63f32ecae0e04af49aff2e846c6b4a0/reference/stack_bowls/turns.csv) · 自述完成 · GitHub · by-luckk · `SD-799`
+- 相近 · 仿真 · [让双臂按数字敲按钮，连续九下由程序执行](https://github.com/by-luckk/skydive-robot-harness/blob/072c5001f63f32ecae0e04af49aff2e846c6b4a0/reference/press_by_number/turns.csv) · 自述完成 · GitHub · by-luckk · `SD-798`
 - 相近 · [把机器人控制方案搭成仿真框架](https://liorenyuhang.github.io/skydive-mac-research-workflow/) · 自述完成 · Blog · 刘宇杭 · `SD-761`
 - 相近 · 仿真 · [▶ 用四轮足机器人在仿真里试插工件](https://www.bilibili.com/video/BV1dSUgzbEgo) · 结果未明 · Bilibili · \_拉普拉斯兽\_ · `SD-639`
 - 相近 · 仿真 · [▶ 只说清理桌面，仿真机械臂把色块放进了筐](https://www.bilibili.com/video/BV1B7UTz9EPV) · 自述完成 · Bilibili · \_拉普拉斯兽\_ · `SD-638`
@@ -454,7 +460,11 @@
 
 ## 23 · 法律
 
-暂无直接或相近案例。
+### [法务助理](https://www.onetonline.org/link/summary/23-2011.00) · `23-2011.00`
+
+**查找与案件有关的法律和事实** · Task 21062
+
+- 相近 · [随口嘀咕法律改过没有，助手就开始查了](https://x.com/latourpauillac/status/2132730603124703502) · 自述完成 · X · latourpauillac · `SD-807`
 
 征集 · [法务助理](https://www.onetonline.org/link/summary/23-2011.00) · `23-2011.00` · [审阅或修订法律文件](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=O%2ANET-SOC+23-2011.00+%C2%B7+Task+23994+%C2%B7+%E5%AE%A1%E9%98%85%E6%88%96%E4%BF%AE%E8%AE%A2%E6%B3%95%E5%BE%8B%E6%96%87%E4%BB%B6) · Task 23994
 
@@ -516,6 +526,7 @@
 
 **创作数字绘画** · Task 10989
 
+- [▶ 查看项目时临时改口，先画自画像再用画笔画狗](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=305s) · 自述完成 · YouTube · Theo - t3․gg · `SD-818`
 - [用鼠标换四种颜色，画出屋顶、门把手和太阳](https://m.blog.naver.com/namjoop2/224516903043) · 自述完成 · Naver Blog · 랜슬롯 (namjoop2) · `SD-757`
 - [▶ 猫画到一半喊停，接着改额头、鼻子和面具](https://www.youtube.com/watch?v=xnoo6TJWm2Q&t=118s) · 自述完成 · YouTube · AI超元域 · `SD-652`
 - [▶ 在 Canva 照着照片画头像，挂到游戏广告牌上](https://www.youtube.com/watch?v=eDxivJuAP6k&t=607s) · 自述完成 · YouTube · Nate Herk · `SD-510`
@@ -561,6 +572,8 @@
 
 **制作二维或三维角色动画** · Task 6883
 
+- [▶ 把一张手绘草图交给 Higgsfield 做成视频](https://www.youtube.com/watch?v=RVffp6RyYsY&t=504s) · 自述完成 · YouTube · Brock Mesarich · `SD-792`
+- [▶ 把一段舞蹈变成卡通骑士表演](https://www.youtube.com/watch?v=RVffp6RyYsY&t=291s) · 自述完成 · YouTube · Brock Mesarich · `SD-791`
 - [▶ 让 Blender 里的角色走起来](https://www.youtube.com/watch?v=OjzyWGZms_0&t=698s) · 自述完成 · YouTube · Stefan 3D AI · `SD-678`
 
 **为角色绘制贴图或调整光影** · Task 6884
@@ -608,6 +621,7 @@
 
 **设计图形和版式** · Task 306
 
+- [▶ 在 Excalidraw 里画出 ChatGPT 的界面草图](https://x.com/TheMoustafa_/status/2132682993068016069) · 自述完成 · X · TheMoustafa\_ · `SD-797`
 - [把旧汽车插画排成错位印花，改底色时保留车身](https://www.clien.net/service/board/park/19308953) · 自述完成 · Clien · Lenzing · `SD-711`
 - [只说想做名片，助手自己选了 Pages 并保存文件](https://es.wired.com/articulos/probamos-skydive-asi-puedes-usar-la-herramienta-de-chatgpt-que-te-permite-trabajar-en-tu-computadora-con-tu-voz) · 自述完成 · WIRED en Español · Jorge Garay · `SD-686`
 - [▶ 用 Canva 重做这期视频封面](https://www.youtube.com/watch?v=aJzVxkvcfiM&t=510s) · 自述完成 · YouTube · 2noobs · `SD-672`
@@ -636,6 +650,7 @@
 
 **为制作节目调研素材** · Task 22522
 
+- [▶ 准备对照 GitHub 补充视频提纲，11 秒后改口](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=289s) · 结果未明 · YouTube · Theo - t3․gg · `SD-832`
 - [录到第 877 期，现场让助手找出第 500 期](https://podcasts.apple.com/us/podcast/openai-skydive-takes-over-your-mac/id1707077660?i=1000807717971) · 自述完成 · Apple Podcasts · Gareth Hood · The Daily AI Show · `SD-521`
 - [▶ 用群聊给四个助手分工，做一条一分钟的短片](https://www.youtube.com/watch?v=LG134x00LiI) · 自述完成 · YouTube · AgentMsgr · `SD-477`
 
@@ -680,6 +695,10 @@
 - [▶ 和 Skydive 一起打碟](https://x.com/_julianschiavo/status/2132605618137727013) · 自述完成 · X · \_julianschiavo · `SD-127`
 
 ### [广播电视播音员与电台主持人](https://www.onetonline.org/link/summary/27-3011.00) · `27-3011.00`
+
+**为比赛或活动作现场解说** · Task 3942
+
+- 相近 · [▶ 看着迷你高尔夫比赛，给画面配现场音效](https://x.com/TheMoustafa_/status/2132682993068016069) · 部分完成 · X · TheMoustafa\_ · `SD-790`
 
 **撰写播出稿件** · Task 20889
 
@@ -763,6 +782,10 @@
 - 相近 · [在 LINE 用日语口述，回复自动写成英语](https://x.com/MizumotoAtsushi/status/2133013978502889939) · 自述完成 · X · MizumotoAtsushi · `SD-479`
 - 相近 · [▶ 翻译官网并在屏幕上划重点](https://www.youtube.com/watch?v=w_qSAdzX8Xw&t=845s) · 自述完成 · YouTube · NiceKate AI · `SD-214`
 
+**听取发言并准备译文** · Task 9335
+
+- [▶ 两人聊火锅，画面两侧分别出现中英文字幕](https://x.com/mosesxu/status/2132764943862911130) · 自述完成 · X · mosesxu · `SD-789`
+
 ### [音视频技术员](https://www.onetonline.org/link/summary/27-4011.00) · `27-4011.00`
 
 **操作音视频录制设备** · Task 18649
@@ -786,6 +809,7 @@
 
 **让音频与画面对齐** · Task 7726
 
+- [▶ 看着迷你高尔夫比赛，给画面配现场音效](https://x.com/TheMoustafa_/status/2132682993068016069) · 部分完成 · X · TheMoustafa\_ · `SD-790`
 - [直播录屏漏掉了辩论声，回原视频找对应片段补轨](https://x.com/AlexFinn/status/2132625461582901475) · 结果未明 · X · AlexFinn · `SD-339`
 - 相近 · [▶ 用成片镜头对齐分镜，检查声音从哪来](https://www.youtube.com/watch?v=nZ7w6HxRoNU&t=796s) · 部分完成 · YouTube · Varun Mayya · `SD-254`
 
@@ -1072,6 +1096,10 @@
 - [▶ 查销售合计差错，按分店汇总未收款项](https://x.com/shota7180/status/2133034442231042303) · 自述完成 · X · shota7180 · `SD-473`
 - [下载收据、改文件名，再跟账务记录核对](https://x.com/mkbunkai/status/2133008139582874078) · 自述完成 · X · mkbunkai · `SD-471`
 
+**计算折扣、应付金额或余额** · Task 2497
+
+- [▶ 查出金额为 77,520 的订单适用哪档折扣](https://www.youtube.com/watch?v=fcrek1lgrFI&t=578s) · 部分完成 · YouTube · Avenox · `SD-786`
+
 ### [薪资与考勤文员](https://www.onetonline.org/link/summary/43-3051.00) · `43-3051.00`
 
 **核验并登记工时** · Task 2519
@@ -1116,6 +1144,7 @@
 
 **分拣收到的信件** · Task 2773
 
+- [▶ 在模拟收件箱里给八封邮件排优先级](https://www.youtube.com/watch?v=fcrek1lgrFI&t=186s) · 自述完成 · YouTube · Avenox · `SD-785`
 - [▶ 从未读邮件列出待回复事项，笔记却放错文件夹](https://www.youtube.com/watch?v=s-Gtj6s0Tb4&t=355s) · 部分完成 · YouTube · Jason Fleagle · AI Tutorials · AI News · `SD-762`
 
 ### [行政助理](https://www.onetonline.org/link/summary/43-6014.00) · `43-6014.00`
@@ -1127,6 +1156,7 @@
 
 **填写行政或业务表单** · Task 2795
 
+- [▶ 用 Numbers 填 Excel 格式的供应商评估问卷](https://www.youtube.com/watch?v=m33aKci70LI&t=1345s) · 部分完成 · YouTube · Carlos Alarcón - AI · `SD-787`
 - [按日历里的安排回填工作报表](https://note.com/ludicmind/n/n6813bbf4ad97) · 自述完成 · note · ludicmind · `SD-719`
 - [从公司内部系统找出待核对的费用并填好信息](https://finance.yahoo.com/technology/article/openai-goes-big-on-voice-controlled-ai-with-skydive-app-195018085.html) · 部分完成 · Yahoo Finance · Daniel Howley · `SD-546`
 - [▶ 找发票和付款截图，照旧单填报销](https://www.bilibili.com/video/BV1cVUuzKEjZ) · 自述完成 · Bilibili · 问问黑哥 · `SD-270`
@@ -1223,12 +1253,14 @@
 
 **收发和处理往来信件** · Task 833
 
+- [在测试机上生成 PDF，再用邮件发出去](https://www.mactechnews.de/news/article/OpenAI-zeigt-Skydive-Den-ganzen-Mac-per-KI-steuern-schneller-als-jeder-Mensch-190774.html#newscomment1661569) · 自述完成 · MacTechNews · JeDI · `SD-783`
 - [▶ 口述写信并发送，作者觉得 Gmail 跟不上](https://www.youtube.com/watch?v=pBHuXs3txJE&t=385s) · 自述完成 · YouTube · Tim Hildesheim · `SD-684`
 - [从邮件里读出时间，核对日程后安排会议并回信](https://finance.yahoo.com/technology/article/openai-goes-big-on-voice-controlled-ai-with-skydive-app-195018085.html) · 自述完成 · Yahoo Finance · Daniel Howley · `SD-545`
 - [把终端结果交给 Codex 核对，同时口述回信](https://x.com/TJ_Yasbee/status/2133038740859961722) · 自述完成 · X · TJ\_Yasbee · `SD-478`
 
 **根据口述或笔记排版文档** · Task 840
 
+- [▶ 口述进草稿，再搬到节目流程表里加粗](https://www.youtube.com/watch?v=hi9qzouwN4s&t=495s) · 自述完成 · YouTube · Tom Merritt · Daily Tech News Show · `SD-814`
 - [写三项每周工作清单，再用黄圈指出加粗键](https://m.blog.naver.com/afterwork_ai/224516896779) · 自述完成 · Naver Blog · 퇴근노트 (afterwork\_ai) · `SD-758`
 
 ### [校对员](https://www.onetonline.org/link/summary/43-9081.00) · `43-9081.00`

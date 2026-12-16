@@ -2,7 +2,7 @@
 
 [Occupations](OCCUPATIONS.md) · [Industries](INDUSTRIES.md) · [← All cases](README.md) · [Browse by app](APPS.md) · [Videos](VIDEOS.md) · [简体中文](READING.zh-CN.md)
 
-**35 English sources.** Each link describes what to look for. Several writers attended the same briefing. Analysis and untested tutorials are excluded from the case count.
+**36 English sources.** Each link describes what to look for. Several writers attended the same briefing. Analysis and untested tutorials are excluded from the case count.
 
 [Firsthand accounts and press demos](#field) / [How the interaction changes](#analysis) / [Build notes and walkthroughs](#practice)
 
@@ -47,6 +47,8 @@
 **[From a paper search to a simulation project](https://liorenyuhang.github.io/skydive-mac-research-workflow/)** · 刘宇杭 · Blog<br>Liu describes finding papers, reviewing a local page and starting a simulation project. Running it on a second computer is a proposed next step.
 
 **[Where a workshop host took over](https://note.com/mana2518/n/n8589554efe5d)** · マナミ · note<br>A workshop host describes preparing a Zoom invitation for a private Discord channel and shopping from an Alexa list. Both accounts identify the steps she did herself.
+
+**[Retelling a command with the microphone still on](https://shows.acast.com/dtns/episodes/openai-launches-voice-control-for-the-mac-dtns-5414)** · Tom Merritt · Daily Tech News Show<br>Around 7:26 Merritt recalls redirecting a Discord message. At 8:54 he says he was watching for an accidental repeat as he described what he had done.
 
 <a name="analysis"></a>
 

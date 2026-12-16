@@ -453,5 +453,18 @@
       "title": "讲师在哪一步接手",
       "summary": "作者先在 Discord 的付费频道准备 Zoom 邀请，又对照 Alexa 清单买菜，写明自己亲手确认了哪些步骤。"
     }
+  },
+  {
+    "section": "field",
+    "url": "https://shows.acast.com/dtns/episodes/openai-launches-voice-control-for-the-mac-dtns-5414",
+    "credit": "Tom Merritt · Daily Tech News Show",
+    "en": {
+      "title": "Retelling a command with the microphone still on",
+      "summary": "Around 7:26 Merritt recalls redirecting a Discord message. At 8:54 he says he was watching for an accidental repeat as he described what he had done."
+    },
+    "zh": {
+      "title": "麦克风还开着，复述指令会再执行一次吗？",
+      "summary": "约 7:26，Merritt 回忆如何让助手把 Discord 私信改到节目频道。到 8:54，他才提到复述时一直留意着助手有没有重复执行。"
+    }
   }
 ]

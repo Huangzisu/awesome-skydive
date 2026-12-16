@@ -16,9 +16,9 @@ Each case with a clear industry context appears once here. Work means a task on 
 | [23 · Construction](#industry-23) | **0** | 0 / 6 |
 | [31 · Manufacturing](#industry-31) | **1** | 0 / 10 |
 | [42 · Wholesale Trade](#industry-42) | **0** | 0 / 0 |
-| [44 · Retail Trade](#industry-44) | **1** | 18 / 0 |
+| [44 · Retail Trade](#industry-44) | **1** | 18 / 1 |
 | [48 · Transportation and Warehousing](#industry-48) | **0** | 9 / 2 |
-| [51 · Information](#industry-51) | **54** | 3 / 1 |
+| [51 · Information](#industry-51) | **61** | 3 / 1 |
 | [52 · Finance and Insurance](#industry-52) | **0** | 1 / 6 |
 | [53 · Real Estate and Rental and Leasing](#industry-53) | **3** | 2 / 2 |
 | [54 · Professional, Scientific, and Technical Services](#industry-54) | **2** | 0 / 7 |
@@ -26,11 +26,11 @@ Each case with a clear industry context appears once here. Work means a task on 
 | [56 · Administrative and Support Services](#industry-56) | **0** | 0 / 1 |
 | [61 · Educational Services](#industry-61) | **5** | 0 / 2 |
 | [62 · Health Care and Social Assistance](#industry-62) | **0** | 2 / 0 |
-| [71 · Arts, Entertainment, and Recreation](#industry-71) | **1** | 3 / 2 |
-| [72 · Accommodation and Food Services](#industry-72) | **0** | 6 / 1 |
+| [71 · Arts, Entertainment, and Recreation](#industry-71) | **1** | 3 / 3 |
+| [72 · Accommodation and Food Services](#industry-72) | **0** | 7 / 1 |
 | [81 · Other Services (Except Public Administration)](#industry-81) | **1** | 0 / 0 |
 | [93 · Government](#industry-93) | **0** | 5 / 0 |
-| **Total** | **68** | 49 / 40 |
+| **Total** | **75** | 50 / 42 |
 
 <a name="gaps"></a>
 
@@ -164,6 +164,10 @@ Wanted · [Compare a bulk order with the supplier’s packing list](https://gith
 - [Build a cart without checking out](https://www.macstories.net/stories/openais-skydive-redefines-computer-use-again/) · Reported done · MacStories · Federico Viticci · `SD-115`
 - [▶ Compare MacBook Air prices in Numbers](https://www.youtube.com/watch?v=8J3sla7ouzI&t=359s) · Unclear · YouTube · 喵懂 AI · `SD-089`
 
+**Practice or simulation · 1**
+
+- [▶ Open shopping apps across a grid of phone screens](https://x.com/nielsmdt99/status/2132671132281303453) · Partial · X · nielsmdt99 · `SD-794`
+
 Wanted · [Reconcile a return with a store’s inventory](https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml&work=Industry+44+%C2%B7+Retail+Trade)
 
 [↑ Directory](#directory) · [O*NET directory](https://www.onetonline.org/find/industry?i=44)
@@ -197,8 +201,15 @@ Wanted · [Reschedule a delivery after a route change](https://github.com/Wanli-
 
 ## 51 · Information
 
-**Work or provider side · 54**
+**Work or provider side · 61**
 
+- [▶ Drop an issue review before the assistant gives suggestions](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=289s) · Unclear · YouTube · Theo - t3․gg · `SD-832`
+- [▶ Ask for two Twitch roles, then return to the stream dashboard](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=1302s) · Unclear · YouTube · Theo - t3․gg · `SD-831`
+- [▶ Fit Twitch chat beside the game and clear space for messages](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=453s) · Reported done · YouTube · Theo - t3․gg · `SD-820`
+- [▶ Find T3 Code comments in a moving Twitch chat](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=218s) · Reported done · YouTube · Theo - t3․gg · `SD-816`
+- [▶ Repeat commands on air without running them again](https://www.youtube.com/watch?v=hi9qzouwN4s&t=534s) · Reported done · YouTube · Tom Merritt · Daily Tech News Show · `SD-815`
+- [▶ Dictate notes, move them into the show rundown and add emphasis](https://www.youtube.com/watch?v=hi9qzouwN4s&t=495s) · Reported done · YouTube · Tom Merritt · Daily Tech News Show · `SD-814`
+- [▶ A message starts in DMs and switches to the show channel](https://www.youtube.com/watch?v=hi9qzouwN4s&t=446s) · Reported done · YouTube · Tom Merritt · Daily Tech News Show · `SD-813`
 - [▶ Add subtitles and music in Edits, then check playback](https://www.youtube.com/watch?v=xAqJqvHyglI&t=628s) · Partial · YouTube · Copfy (Lucas Bernardes) · `SD-780`
 - [▶ Review an editor’s sample cut and follow up in Slack](https://www.youtube.com/watch?v=IHfHkJvXhY8&t=57s) · Partial · YouTube · WhatAboutSaaS · `SD-778`
 - [▶ Check viewer retention at the three-second mark](https://www.youtube.com/watch?v=AxQf3-gJwRY&t=138s) · Reported done · YouTube · Jack Roberts · `SD-766`
@@ -406,8 +417,9 @@ Wanted · [Reschedule a clinic appointment from the staff side](https://github.c
 - [▶ Ask for show tickets for a family trip](https://www.youtube.com/watch?v=YLgachxBf2Q&t=20s) · Unclear · YouTube · 晓辉博士 · `SD-612`
 - [Navigate an opera house seating plan](https://x.com/FlorianGallwitz/status/2132606146938913227) · Reported done · X · FlorianGallwitz · `SD-291`
 
-**Practice or simulation · 2**
+**Practice or simulation · 3**
 
+- [▶ Add sound effects to a mini golf clip as it plays](https://x.com/TheMoustafa_/status/2132682993068016069) · Partial · X · TheMoustafa\_ · `SD-790`
 - [▶ Break down a football play while the tape runs](https://www.youtube.com/watch?v=8V-f9Eka0rM&t=1301s) · Reported done · YouTube · Alex Finn · `SD-536`
 - [▶ Recover when the middle seat disappears](https://www.youtube.com/watch?v=m5YPCq76aUQ&t=65s) · Reported done · YouTube · AGIラボ · `SD-238`
 
@@ -419,8 +431,9 @@ Wanted · [Reassign seats from the venue’s box office](https://github.com/Wanl
 
 ## 72 · Accommodation and Food Services
 
-**Customer or public side · 6**
+**Customer or public side · 7**
 
+- [▶ Browse a McDonald’s order in DoorDash](https://x.com/TheMoustafa_/status/2132682993068016069) · Reported done · X · TheMoustafa\_ · `SD-796`
 - [▶ Look for an Italian restaurant with a table for four in Lugo](https://www.youtube.com/watch?v=FOan91D-_eg&t=495s) · Partial · YouTube · Raúl Ordóñez · `SD-668`
 - [▶ Check neighborhoods before picking a San Francisco hotel](https://www.youtube.com/watch?v=YLgachxBf2Q&t=361s) · Partial · YouTube · 晓辉博士 · `SD-611`
 - [▶ Build an illustrated family itinerary for Okinawa](https://www.youtube.com/watch?v=kZaRPOocdck&t=1775s) · Reported done · YouTube · neco.🐈‍⬛　焚き火をみながらAIの話 · `SD-588`
