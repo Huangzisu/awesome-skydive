@@ -478,5 +478,13 @@
     "cases": [
       "SD-884"
     ]
+  },
+  {
+    "url": "https://www.hoursly.app/about",
+    "en": "Hoursly identifies its founder and explains how it tracks human and agent time",
+    "zh": "Hoursly 介绍创始人及人工工时和智能体用时的记账方式",
+    "cases": [
+      "SD-885"
+    ]
   }
 ]

@@ -4,7 +4,7 @@
 
 **[Choose an app ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&pick=apps)** · [← All cases](README.md) · [By task](README.md#topics) · [Videos](VIDEOS.md) · [简体中文](APPS.zh-CN.md)
 
-**649 app and interface labels · 884 distinct tasks**
+**651 app and interface labels · 885 distinct tasks**
 
 Use ⌘F or Ctrl+F. The same task can appear under several tools. Follow ▶ to watch or the case ID to read the outcome. Generic labels such as “Browser” identify interfaces when the specific app is unknown.
 
@@ -28,7 +28,7 @@ Use ⌘F or Ctrl+F. The same task can appear under several tools. Follow ▶ to 
 - **[Devices and remote desktops](#devices)** · 32　iPhone Mirroring / Meta Quest / Multiple displays
 - **[Boards, cards and puzzles](#tabletop)** · 33　Chess / 2048 / Chess.com
 - **[Action games, strategy and sports](#play)** · 65　Minecraft / Blue Archive / Clash Royale
-- **[Other interfaces and tools](#other)** · 2　External drive / SaaS billing
+- **[Other interfaces and tools](#other)** · 4　External drive / Hoursly / SaaS billing
 
 X times are manual cues. Outcomes apply to the whole task. [How to read the labels](README.md#method)
 
@@ -908,6 +908,8 @@ X times are manual cues. Outcomes apply to the whole task. [How to read the labe
 | App or interface | Original demos and reports |
 |---|---|
 | **External drive** | [Sort company documents on a 4 TB external drive](https://x.com/Maticated/status/2133032063653875719)<br>🟡 Partial · [Desktop and IT](README.md#desktop) · X · Maticated · [`SD-882`](data/CASES-0751-1000.md#sd-882) |
+| **Hoursly** | [Allocate a day’s work across clients using records from two Macs](https://www.linkedin.com/posts/tatumbisley_ok-so-this-is-really-amazing-first-openai-activity-7538646673963765760-U4ll)<br>🟢 Reported done · [Documents and forms](README.md#documents) · LinkedIn · Tatum Bisley · [`SD-885`](data/CASES-0751-1000.md#sd-885) |
 | **SaaS billing** | [Run recurring billing checks for a SaaS product](https://www.reddit.com/r/OpenAI/comments/1ykvcc8/comment/19u50s6tu0fwj/)<br>🟢 Reported done · [Finance](README.md#finance) · Reddit · robsantos · [`SD-881`](data/CASES-0751-1000.md#sd-881) |
+| **Skysight** | [Allocate a day’s work across clients using records from two Macs](https://www.linkedin.com/posts/tatumbisley_ok-so-this-is-really-amazing-first-openai-activity-7538646673963765760-U4ll)<br>🟢 Reported done · [Documents and forms](README.md#documents) · LinkedIn · Tatum Bisley · [`SD-885`](data/CASES-0751-1000.md#sd-885) |
 
 [↑ Directory](#directory)

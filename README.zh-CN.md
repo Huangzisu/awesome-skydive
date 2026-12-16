@@ -4,7 +4,7 @@
 
 [OpenAI Skydive](https://openai.com/index/meet-skydive/) 社区案例库。按应用、场景和结果筛选原片与一手记录，看大家尝试了什么、何时接手、最后做到了哪一步。
 
-**[案例 884](#topics)** · **[视频 343](VIDEOS.zh-CN.md)** · **[文章 38](READING.zh-CN.md)** · [遇阻 37](#blocked) · [最新收录](data/CASES-0751-1000.zh-CN.md) · [🤖 具身](#robotics) · [🔎 查图与审查](#find-and-check)
+**[案例 885](#topics)** · **[视频 343](VIDEOS.zh-CN.md)** · **[文章 38](READING.zh-CN.md)** · [遇阻 37](#blocked) · [最新收录](data/CASES-0751-1000.zh-CN.md) · [🤖 具身](#robotics) · [🔎 查图与审查](#find-and-check)
 
 <table>
 <tr>
@@ -55,7 +55,7 @@ X · <code>0:37</code>
 
 **生活服务**<br>[差旅出行 22](#travel) · [购物与退换 18](#shopping) · [餐饮与食谱 11](#food) · [票务与客服 10](#services) · [家庭与照护 5](#care) · [政务与公共服务 5](#civic)
 
-**办公与经营**<br>[沟通与日程 40](#office) · [文档与表单 21](#documents) · [财务与行情 28](#finance) · [销售、广告与招聘 11](#business) · [编辑与发布 29](#publishing) · [房产与建筑 10](#property)
+**办公与经营**<br>[沟通与日程 40](#office) · [文档与表单 22](#documents) · [财务与行情 28](#finance) · [销售、广告与招聘 11](#business) · [编辑与发布 29](#publishing) · [房产与建筑 10](#property)
 
 **学习与研究**<br>[教育学习 10](#education) · [检索与核实 38](#research) · [查图与审片 12](#visual) · [数据分析 25](#data)
 
@@ -728,7 +728,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 <a name="documents"></a>
 
-## 文档与表单 · 21
+## 文档与表单 · 22
 
 [▶ 看本类的 12 条原片](VIDEOS.zh-CN.md#watch-documents) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=documents) · [返回分类](#topics)
 
@@ -763,8 +763,9 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 </details>
 
 <details>
-<summary><strong>业务表单与工时 · 另 4 条</strong></summary>
+<summary><strong>业务表单与工时 · 另 5 条</strong></summary>
 
+- **[汇总两台 Mac 的工作记录，按客户和项目分摊工时](https://www.linkedin.com/posts/tatumbisley_ok-so-this-is-really-amazing-first-openai-activity-7538646673963765760-U4ll)** · 🟢 自述完成 · *LinkedIn · Tatum Bisley* · [`SD-885`](data/CASES-0751-1000.zh-CN.md#sd-885)
 - **[▶ 把深圳站活动从 Luma 搬到观猹，转换海报格式后送审](https://x.com/cgnot996/status/2132777887438868788)** · 🟢 自述完成 · *X · cgnot996* · [`SD-879`](data/CASES-0751-1000.zh-CN.md#sd-879)
 - **[按日历里的安排回填工作报表](https://note.com/ludicmind/n/n6813bbf4ad97)** · 🟢 自述完成 · *note · ludicmind* · [`SD-719`](data/CASES-0501-0750.zh-CN.md#sd-719)
 - **[口述两周工时，复用旧模板交表](https://www.reddit.com/r/OpenAI/comments/1yl2aei/comment/19u4wa92r5n43/)** · 🟢 自述完成 · *Reddit · britjumper* · [`SD-104`](data/CASES-0001-0250.zh-CN.md#sd-104)

@@ -4,7 +4,7 @@
 
 Community examples of [OpenAI Skydive](https://openai.com/index/meet-skydive/). Browse original demos and firsthand accounts by app, task and outcome. See where people stepped in and what happened next.
 
-**[884 cases](#topics)** · **[343 videos](VIDEOS.md)** · **[38 reads](READING.md)** · [37 failures](#blocked) · [Latest](data/CASES-0751-1000.md) · [🤖 Robotics](#robotics) · [🔎 Visual review](#find-and-check)
+**[885 cases](#topics)** · **[343 videos](VIDEOS.md)** · **[38 reads](READING.md)** · [37 failures](#blocked) · [Latest](data/CASES-0751-1000.md) · [🤖 Robotics](#robotics) · [🔎 Visual review](#find-and-check)
 
 <table>
 <tr>
@@ -55,7 +55,7 @@ Counts show cases by main goal. Open a title for the source or a case ID for the
 
 **Daily life**<br>[Travel 22](#travel) · [Shopping 18](#shopping) · [Food and dining 11](#food) · [Tickets and support 10](#services) · [Family and care 5](#care) · [Public services 5](#civic)
 
-**Work**<br>[Mail and meetings 40](#office) · [Documents and forms 21](#documents) · [Finance 28](#finance) · [Sales, ads and hiring 11](#business) · [Writing and publishing 29](#publishing) · [Property and construction 10](#property)
+**Work**<br>[Mail and meetings 40](#office) · [Documents and forms 22](#documents) · [Finance 28](#finance) · [Sales, ads and hiring 11](#business) · [Writing and publishing 29](#publishing) · [Property and construction 10](#property)
 
 **Learning and research**<br>[Education 10](#education) · [Research 38](#research) · [Visual search and review 12](#visual) · [Data analysis 25](#data)
 
@@ -728,7 +728,7 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 
 <a name="documents"></a>
 
-## Documents and forms · 21
+## Documents and forms · 22
 
 [▶ Watch 12 videos](VIDEOS.md#watch-documents) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=documents) · [All categories](#topics)
 
@@ -763,8 +763,9 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 </details>
 
 <details>
-<summary><strong>Forms and time sheets · 4 more</strong></summary>
+<summary><strong>Forms and time sheets · 5 more</strong></summary>
 
+- **[Allocate a day’s work across clients using records from two Macs](https://www.linkedin.com/posts/tatumbisley_ok-so-this-is-really-amazing-first-openai-activity-7538646673963765760-U4ll)** · 🟢 Reported done · *LinkedIn · Tatum Bisley* · [`SD-885`](data/CASES-0751-1000.md#sd-885)
 - **[▶ Move a Shenzhen event from Luma to 观猹 and submit it for review](https://x.com/cgnot996/status/2132777887438868788)** · 🟢 Reported done · *X · cgnot996* · [`SD-879`](data/CASES-0751-1000.md#sd-879)
 - **[Turn calendar entries into a work report](https://note.com/ludicmind/n/n6813bbf4ad97)** · 🟢 Reported done · *note · ludicmind* · [`SD-719`](data/CASES-0501-0750.md#sd-719)
 - **[Turn spoken hours into signed timesheets](https://www.reddit.com/r/OpenAI/comments/1yl2aei/comment/19u4wa92r5n43/)** · 🟢 Reported done · *Reddit · britjumper* · [`SD-104`](data/CASES-0001-0250.md#sd-104)
