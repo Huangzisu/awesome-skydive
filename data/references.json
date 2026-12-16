@@ -414,5 +414,13 @@
     "cases": [
       "SD-879"
     ]
+  },
+  {
+    "url": "https://smoretalk.io/en",
+    "en": "Smoretalk identifies its representative and product",
+    "zh": "Smoretalk 官网列出公司代表及产品 Latent Studio",
+    "cases": [
+      "SD-880"
+    ]
   }
 ]

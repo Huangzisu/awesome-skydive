@@ -4,7 +4,7 @@
 
 Community examples of [OpenAI Skydive](https://openai.com/index/meet-skydive/). Browse original demos and firsthand accounts by app, task and outcome. See where people stepped in and what happened next.
 
-**[879 cases](#topics)** · **[342 videos](VIDEOS.md)** · **[38 reads](READING.md)** · [36 failures](#blocked) · [Latest](data/CASES-0751-1000.md) · [🤖 Robotics](#robotics) · [🔎 Visual review](#find-and-check)
+**[880 cases](#topics)** · **[342 videos](VIDEOS.md)** · **[38 reads](READING.md)** · [37 failures](#blocked) · [Latest](data/CASES-0751-1000.md) · [🤖 Robotics](#robotics) · [🔎 Visual review](#find-and-check)
 
 <table>
 <tr>
@@ -57,7 +57,7 @@ Counts show cases by main goal. Open a title for the source or a case ID for the
 
 **Work**<br>[Mail and meetings 39](#office) · [Documents and forms 21](#documents) · [Finance 27](#finance) · [Sales, ads and hiring 10](#business) · [Writing and publishing 29](#publishing) · [Property and construction 10](#property)
 
-**Learning and research**<br>[Education 10](#education) · [Research 37](#research) · [Visual search and review 12](#visual) · [Data analysis 25](#data)
+**Learning and research**<br>[Education 10](#education) · [Research 38](#research) · [Visual search and review 12](#visual) · [Data analysis 25](#data)
 
 **Creative work**<br>[Drawing and design 64](#design) · [Photo editing 16](#photo) · [3D and animation 20](#modeling) · [Video production 57](#media) · [Music and audio 22](#music) · [Streaming and podcasts 11](#streaming)
 
@@ -227,6 +227,7 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 - **[▶ Match a picture, pick from the belt and load a basket](https://by-luckk.github.io/skydive-robot-harness/#pick_from_conveyor_by_image)** · The task requires lifting the basket over 8 cm, matching a pictured item and putting it inside. The 14th command is STOP. RoboDojo recorded 0 points at the 700-step limit. Simulation pauses between commands. · *GitHub Pages · by-luckk*
 - **[▶ Return tools to fitted slots, then check the score against DONE](https://by-luckk.github.io/skydive-robot-harness/#store_tools_in_toolbox)** · At 6:03 the log records a return command. At 6:17 the agent declares DONE. The simulator ends at step 737 of 900 with zero points. The log does not isolate which placement failed. Physics pauses between commands. · *GitHub Pages · by-luckk*
 - **[▶ Use a set square to line up three blocks](https://by-luckk.github.io/skydive-robot-harness/#align_blocks)** · The task calls for an aligned row followed by an arm reset. At 1:37 the three blocks are still separated from the square. The run ends with STOP at the 200-step limit and earns zero. Simulation pauses between commands. · *GitHub Pages · by-luckk*
+- **[Take over when Skydive misses a campaign plan in Notion](https://kr.linkedin.com/posts/localh_openai%EC%9D%98-skydive%EC%B6%9C%EC%8B%9C-%ED%95%98%EB%A3%A8-%EB%A7%8C%EC%97%90-claude-%EB%B0%A4%EC%83%88-%EC%95%BC%EA%B7%BC%EC%8B%9C%ED%82%A8-%ED%9B%84%EA%B8%B0-activity-7538808958266855425-kahX)** · Hyeonji Hwang reports that while preparing Meta ads for a new Latent Studio feature, Skydive tried Notion search and failed to find an existing strategy document. Hwang found the plan and supplied it. The post gives no campaign results. · *LinkedIn · Hyeonji Hwang*
 
 <a name="live"></a>
 
@@ -977,7 +978,7 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 
 <a name="research"></a>
 
-## Research · 37
+## Research · 38
 
 [▶ Watch 19 videos](VIDEOS.md#watch-research) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=research) · [All categories](#topics)
 
@@ -996,8 +997,9 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 </details>
 
 <details>
-<summary><strong>Files, messages and archives · 14 more</strong></summary>
+<summary><strong>Files, messages and archives · 15 more</strong></summary>
 
+- **[Take over when Skydive misses a campaign plan in Notion](https://kr.linkedin.com/posts/localh_openai%EC%9D%98-skydive%EC%B6%9C%EC%8B%9C-%ED%95%98%EB%A3%A8-%EB%A7%8C%EC%97%90-claude-%EB%B0%A4%EC%83%88-%EC%95%BC%EA%B7%BC%EC%8B%9C%ED%82%A8-%ED%9B%84%EA%B8%B0-activity-7538808958266855425-kahX)** · 🔴 Blocked · *LinkedIn · Hyeonji Hwang* · [`SD-880`](data/CASES-0751-1000.md#sd-880)
 - **[Find, open and edit documents in a DEVONthink archive](https://discourse.devontechnologies.com/t/openai-skydive-totally-runs-devonthink-and-everything-else-on-your-mac-too/88177)** · 🟢 Reported done · *DEVONtechnologies Community · rkaplan* · [`SD-862`](data/CASES-0751-1000.md#sd-862)
 - **[▶ Look for the model name in the launch post](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=945s)** · 🟢 Reported done · *YouTube · Theo - t3․gg* · [`SD-829`](data/CASES-0751-1000.md#sd-829)
 - **[▶ Scroll back to a usage post and correct a claim on air](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=709s)** · 🟢 Reported done · *YouTube · Theo - t3․gg* · [`SD-827`](data/CASES-0751-1000.md#sd-827)

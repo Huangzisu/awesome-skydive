@@ -4,7 +4,7 @@
 
 [OpenAI Skydive](https://openai.com/index/meet-skydive/) 社区案例库。按应用、场景和结果筛选原片与一手记录，看大家尝试了什么、何时接手、最后做到了哪一步。
 
-**[案例 879](#topics)** · **[视频 342](VIDEOS.zh-CN.md)** · **[文章 38](READING.zh-CN.md)** · [遇阻 36](#blocked) · [最新收录](data/CASES-0751-1000.zh-CN.md) · [🤖 具身](#robotics) · [🔎 查图与审查](#find-and-check)
+**[案例 880](#topics)** · **[视频 342](VIDEOS.zh-CN.md)** · **[文章 38](READING.zh-CN.md)** · [遇阻 37](#blocked) · [最新收录](data/CASES-0751-1000.zh-CN.md) · [🤖 具身](#robotics) · [🔎 查图与审查](#find-and-check)
 
 <table>
 <tr>
@@ -57,7 +57,7 @@ X · <code>0:37</code>
 
 **办公与经营**<br>[沟通与日程 39](#office) · [文档与表单 21](#documents) · [财务与行情 27](#finance) · [销售、广告与招聘 10](#business) · [编辑与发布 29](#publishing) · [房产与建筑 10](#property)
 
-**学习与研究**<br>[教育学习 10](#education) · [检索与核实 37](#research) · [查图与审片 12](#visual) · [数据分析 25](#data)
+**学习与研究**<br>[教育学习 10](#education) · [检索与核实 38](#research) · [查图与审片 12](#visual) · [数据分析 25](#data)
 
 **内容创作**<br>[绘图与设计 64](#design) · [照片处理 16](#photo) · [三维与动画 20](#modeling) · [视频制作 57](#media) · [音乐与音频 22](#music) · [直播与播客 11](#streaming)
 
@@ -227,6 +227,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 - **[▶ 按图找出传送带上的货，再装进篮子](https://by-luckk.github.io/skydive-robot-harness/#pick_from_conveyor_by_image)** · 任务要求先把篮子提起超过 8 厘米，按图找到目标，再抓取入篮。第 14 条指令为 STOP。仿真耗尽 700 步，得 0 分。指令间暂停。 · *GitHub Pages · by-luckk*
 - **[▶ 工具归槽任务里，助手报完成，评分器给零分](https://by-luckk.github.io/skydive-robot-harness/#store_tools_in_toolbox)** · 6:03 指令记录出现归位操作，6:17 助手提交 DONE。仿真在第 737 步结束，上限 900 步，得 0 分。日志未单独指出哪件工具没有放对。指令间暂停。 · *GitHub Pages · by-luckk*
 - **[▶ 尝试用三角尺把三块积木推齐](https://by-luckk.github.io/skydive-robot-harness/#align_blocks)** · 目标是用三角尺把三块积木推成整齐的一排，随后机械臂归位。1:37 积木和尺子仍分开，最终发出 STOP，耗尽 200 个仿真步，得 0 分。指令间暂停。 · *GitHub Pages · by-luckk*
+- **[为新功能准备广告时，Skydive 没找到 Notion 里的策略文档](https://kr.linkedin.com/posts/localh_openai%EC%9D%98-skydive%EC%B6%9C%EC%8B%9C-%ED%95%98%EB%A3%A8-%EB%A7%8C%EC%97%90-claude-%EB%B0%A4%EC%83%88-%EC%95%BC%EA%B7%BC%EC%8B%9C%ED%82%A8-%ED%9B%84%EA%B8%B0-activity-7538808958266855425-kahX)** · Hyeonji Hwang 说，在为 Latent Studio 新功能准备 Meta 广告时，Skydive 用 Notion 自带的搜索功能查找现成的策略文档，没能找到。最后由她本人找出文档交给助手。原帖未披露投放效果。 · *LinkedIn · Hyeonji Hwang*
 
 <a name="live"></a>
 
@@ -977,7 +978,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 <a name="research"></a>
 
-## 检索与核实 · 37
+## 检索与核实 · 38
 
 [▶ 看本类的 19 条原片](VIDEOS.zh-CN.md#watch-research) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=research) · [返回分类](#topics)
 
@@ -996,8 +997,9 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 </details>
 
 <details>
-<summary><strong>文件、消息与档案 · 另 14 条</strong></summary>
+<summary><strong>文件、消息与档案 · 另 15 条</strong></summary>
 
+- **[为新功能准备广告时，Skydive 没找到 Notion 里的策略文档](https://kr.linkedin.com/posts/localh_openai%EC%9D%98-skydive%EC%B6%9C%EC%8B%9C-%ED%95%98%EB%A3%A8-%EB%A7%8C%EC%97%90-claude-%EB%B0%A4%EC%83%88-%EC%95%BC%EA%B7%BC%EC%8B%9C%ED%82%A8-%ED%9B%84%EA%B8%B0-activity-7538808958266855425-kahX)** · 🔴 遇阻 · *LinkedIn · Hyeonji Hwang* · [`SD-880`](data/CASES-0751-1000.zh-CN.md#sd-880)
 - **[在 DEVONthink 资料库里检索、新建和编辑文档](https://discourse.devontechnologies.com/t/openai-skydive-totally-runs-devonthink-and-everything-else-on-your-mac-too/88177)** · 🟢 自述完成 · *DEVONtechnologies Community · rkaplan* · [`SD-862`](data/CASES-0751-1000.zh-CN.md#sd-862)
 - **[▶ 回到发布文章，拼出 Terra 让助手页内查找](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=945s)** · 🟢 自述完成 · *YouTube · Theo - t3․gg* · [`SD-829`](data/CASES-0751-1000.zh-CN.md#sd-829)
 - **[▶ 让助手往回翻出额度帖，主播随后更正自己的说法](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=709s)** · 🟢 自述完成 · *YouTube · Theo - t3․gg* · [`SD-827`](data/CASES-0751-1000.zh-CN.md#sd-827)
