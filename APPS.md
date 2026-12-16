@@ -303,7 +303,7 @@ X times are manual cues. Outcomes apply to the whole task. [How to read the labe
 | **Herdr** | [Check current work in Herdr during a desktop session](https://x.com/licoycn/status/2132678976883863664)<br>⚪ Unclear · X · licoycn · `SD-738` |
 | **Linear** | [▶ Review unfinished tickets in place](https://x.com/theaaron/status/2132700600861417835)<br>🟢 Reported done · X · theaaron · `SD-261` |
 | **Lolipop! web hosting** | [Flag 50% weekly usage during a website migration](https://x.com/taromatsumura/status/2132769714489434292)<br>🟡 Partial · X · taromatsumura · `SD-443` |
-| **Lovable** | [▶ 12:04 Direct a website build in Lovable by voice](https://www.youtube.com/watch?v=DE0oYPelM3U&t=724s)<br>⚪ Unclear · YouTube · AKIN YILMAZ · `SD-811` |
+| **Lovable** | [▶ 12:04 Direct a website build in Lovable by voice](https://www.youtube.com/watch?v=DE0oYPelM3U&t=724s)<br>🟡 Partial · YouTube · AKIN YILMAZ · `SD-811` |
 | **Muse** | [Export a Canva design to PDF and share it with Muse](https://x.com/yuzunose/status/2132757076397195678)<br>🟢 Reported done · X · yuzunose · `SD-505`<br><br>[▶ Coordinate four agents to make a one-minute video](https://www.youtube.com/watch?v=LG134x00LiI)<br>🟢 Reported done · YouTube · AgentMsgr · `SD-477` |
 | **Roblox Studio** | [▶ 5:11 Build a Thai temple scene and try it in Roblox](https://www.youtube.com/watch?v=aJzVxkvcfiM&t=311s)<br>🟢 Reported done · YouTube · 2noobs · `SD-671` |
 | **Sora** | [▶ 7:02 Switch services when the first one only offers exports](https://x.com/arsh_goyal/status/2132847106742460514)<br>🟡 Partial · X · arsh\_goyal · `SD-321` |

@@ -1,0 +1,324 @@
+[
+  {
+    "url": "https://www.youtube.com/watch?v=Nhs6sTIxsb4&t=586s",
+    "en": "Simultaneous transcription",
+    "zh": "同时转写",
+    "cases": [
+      "SD-001"
+    ]
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=ufDPeZyYPAo&t=232s",
+    "en": "Sharma’s Final Cut Pro chapter",
+    "zh": "作者的 Final Cut Pro 完整章节",
+    "cases": [
+      "SD-021"
+    ]
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=ufDPeZyYPAo&t=451s",
+    "en": "Sharma compares topics in the channel data",
+    "zh": "按选题重新整理频道数据",
+    "cases": [
+      "SD-051"
+    ]
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=Nhs6sTIxsb4&t=417s",
+    "en": "Full episode",
+    "zh": "完整节目",
+    "cases": [
+      "SD-071"
+    ]
+  },
+  {
+    "url": "https://x.com/THE_GOOD_BAD_X/status/2132643427216969999",
+    "en": "I Love Me · excerpt credited by the filmmakers",
+    "zh": "《I Love Me》片方署名的剪辑片段",
+    "cases": [
+      "SD-097"
+    ]
+  },
+  {
+    "url": "https://x.com/xiaohuiyuan/status/2132799766807355847",
+    "en": "Presenter’s cross-post, itinerary at 5:45",
+    "zh": "作者同步版，5:45 看行程看板",
+    "cases": [
+      "SD-248"
+    ]
+  },
+  {
+    "url": "https://x.com/annietma/status/2132596864444928159",
+    "en": "Annie Ma on automatic pauses",
+    "zh": "Annie Ma 说明暂停时机",
+    "cases": [
+      "SD-268"
+    ]
+  },
+  {
+    "url": "https://x.com/nishinokousuke/status/2133043647436538349",
+    "en": "Map clip",
+    "zh": "地图短片",
+    "cases": [
+      "SD-303"
+    ]
+  },
+  {
+    "url": "https://gist.github.com/mtklein/2f0c84c25202bc872beb7d8a2af04ba0",
+    "en": "Player’s reconstruction",
+    "zh": "玩家整理的对话记录",
+    "cases": [
+      "SD-332"
+    ]
+  },
+  {
+    "url": "https://github.com/Hooraydaydayup/skydive2robot/blob/main/test/general_pickup/acceptance.json",
+    "en": "Test log and operator attribution",
+    "zh": "测试日志及操作者记录",
+    "cases": [
+      "SD-333"
+    ]
+  },
+  {
+    "url": "https://x.com/AlexFinn/status/2132624959583461882",
+    "en": "Published clip",
+    "zh": "原帖片段",
+    "cases": [
+      "SD-339"
+    ]
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=UhvI0QAg4No",
+    "en": "Nimrod’s full match and voice-over note",
+    "zh": "Nimrod 的完整对局与配音说明",
+    "cases": [
+      "SD-345"
+    ]
+  },
+  {
+    "url": "https://x.com/reach_vb/status/2132601974558454211",
+    "en": "Author on the second display",
+    "zh": "作者关于扩展屏的回复",
+    "cases": [
+      "SD-348"
+    ]
+  },
+  {
+    "url": "https://www.reddit.com/r/ChatGPT/comments/1ylku3a/i_let_chatgpt_take_over_my_computer_with_openai/",
+    "en": "Creator on demonstrating an edit",
+    "zh": "作者说明如何先做示范",
+    "cases": [
+      "SD-354"
+    ]
+  },
+  {
+    "url": "https://x.com/shinoko0000/status/2132776370262405151",
+    "en": "Creator on the correction",
+    "zh": "作者解释谁发出了修正指令",
+    "cases": [
+      "SD-365"
+    ]
+  },
+  {
+    "url": "https://x.com/tonari_ai_memo/status/2132768360173564098",
+    "en": "Creator on the voice-over",
+    "zh": "作者说明后配旁白",
+    "cases": [
+      "SD-366"
+    ]
+  },
+  {
+    "url": "https://x.com/binhara/status/2132639786749792432",
+    "en": "Post visible at 0:45",
+    "zh": "实拍原帖 · 0:45",
+    "cases": [
+      "SD-372"
+    ]
+  },
+  {
+    "url": "https://skydive.h4nk.com/",
+    "en": "Try the depth control",
+    "zh": "试试作者的深度滑杆",
+    "cases": [
+      "SD-417"
+    ]
+  },
+  {
+    "url": "https://skydive.h4nk.com/",
+    "en": "Player’s account",
+    "zh": "作者复盘",
+    "cases": [
+      "SD-418"
+    ]
+  },
+  {
+    "url": "https://news.ycombinator.com/item?id=50907195",
+    "en": "Creator’s original comment",
+    "zh": "作者原始说明",
+    "cases": [
+      "SD-419"
+    ]
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=ol4G_cK59A0",
+    "en": "Daichi’s longer video",
+    "zh": "Daichi 的长版视频",
+    "cases": [
+      "SD-424"
+    ]
+  },
+  {
+    "url": "https://itcollectors.com/chatgpt-skydive-how-to-use/",
+    "en": "Korean viewing notes",
+    "zh": "韩文观片记录",
+    "cases": [
+      "SD-434",
+      "SD-435",
+      "SD-436"
+    ]
+  },
+  {
+    "url": "https://x.com/huntertcarver/status/2132628964724424949",
+    "en": "Player on late-game combat",
+    "zh": "作者复盘后期战斗",
+    "cases": [
+      "SD-447"
+    ]
+  },
+  {
+    "url": "https://github.com/colonelpanic8/freefall/blob/b53c34d1caed860e16c30b83a2d11052cb7090f6/README.md#L72-L81",
+    "en": "Test setup",
+    "zh": "测试设置",
+    "cases": [
+      "SD-518"
+    ]
+  },
+  {
+    "url": "https://www.reddit.com/r/OpenAI/comments/1ylkukx/i_let_chatgpt_take_over_my_computer_with_openai/",
+    "en": "Creator’s notes",
+    "zh": "作者补充",
+    "cases": [
+      "SD-519"
+    ]
+  },
+  {
+    "url": "https://x.com/nateherk/status/2132884473024770546",
+    "en": "Written account",
+    "zh": "作者长文",
+    "cases": [
+      "SD-522",
+      "SD-523"
+    ]
+  },
+  {
+    "url": "https://www.twitch.tv/videos/2958936196?t=08h31m26s",
+    "en": "World seed at 8:31:26",
+    "zh": "8:31:26 可见世界种子",
+    "cases": [
+      "SD-525"
+    ]
+  },
+  {
+    "url": "https://x.com/jxnlco/status/2132930201525092450",
+    "en": "Playback speed",
+    "zh": "播放速度",
+    "cases": [
+      "SD-532"
+    ]
+  },
+  {
+    "url": "https://moderncreator.app/2026-12-15-alex-finn-chatgpt-skydive-is-agi",
+    "en": "Transcript",
+    "zh": "逐字稿",
+    "cases": [
+      "SD-536",
+      "SD-537",
+      "SD-538",
+      "SD-539",
+      "SD-540"
+    ]
+  },
+  {
+    "url": "https://github.com/ShengqianChen/Skydive-Humanoid",
+    "en": "Trial log",
+    "zh": "实验说明",
+    "cases": [
+      "SD-542"
+    ]
+  },
+  {
+    "url": "https://m.blog.naver.com/dawnmart/224518467298",
+    "en": "Companion post",
+    "zh": "配套文章",
+    "cases": [
+      "SD-587"
+    ]
+  },
+  {
+    "url": "https://x.com/xiaohuiyuan/status/2132799766807355847",
+    "en": "Creator’s mirror",
+    "zh": "作者另发原片",
+    "cases": [
+      "SD-611"
+    ]
+  },
+  {
+    "url": "https://x.com/dee_bosa/status/2132945315934466381",
+    "en": "Post and edit history",
+    "zh": "原帖与编辑记录",
+    "cases": [
+      "SD-696"
+    ]
+  },
+  {
+    "url": "https://x.com/ansoku_labo/status/2132978431889748005",
+    "en": "Author’s follow-up",
+    "zh": "作者复盘",
+    "cases": [
+      "SD-759"
+    ]
+  },
+  {
+    "url": "https://podcasts.whipscribe.com/daily-tech-news-show/openai-launches-voice-control-for-the-mac-dtns-5414",
+    "en": "Podcast transcript",
+    "zh": "节目逐字稿",
+    "cases": [
+      "SD-813",
+      "SD-814",
+      "SD-815"
+    ]
+  },
+  {
+    "url": "https://moderncreator.app/2026-12-15-theo-t3-gg-this-might-change-computers-forever",
+    "en": "Transcript",
+    "zh": "逐字稿",
+    "cases": [
+      "SD-816",
+      "SD-817",
+      "SD-818",
+      "SD-819",
+      "SD-820",
+      "SD-821",
+      "SD-822",
+      "SD-823",
+      "SD-824",
+      "SD-825",
+      "SD-826",
+      "SD-827",
+      "SD-828",
+      "SD-829",
+      "SD-830",
+      "SD-831",
+      "SD-832",
+      "SD-833"
+    ]
+  },
+  {
+    "url": "https://x.com/0interestrates/status/2132684965746036813",
+    "en": "Earlier stream",
+    "zh": "前一场直播",
+    "cases": [
+      "SD-835"
+    ]
+  }
+]

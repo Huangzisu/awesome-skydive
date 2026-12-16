@@ -503,7 +503,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 <details>
 <summary><strong>找图与定位镜头 · 10</strong></summary>
 
-- **[▶ 在 YouTube 视频里找到鱼出现的片段](https://www.youtube.com/watch?v=AxQf3-gJwRY&t=340s)** · 🟢 自述完成<br>演示从 5:40 开始。Roberts 说，他让 Skydive 在打开的 YouTube 视频里找一条鱼，约 13 秒后就找到了对应画面。简介没有给出鱼在原视频中的时间点。<br>YouTube · *YouTube · Jack Roberts* · `SD-765`
+- **[▶ 在 YouTube 视频里找到鱼出现的片段](https://www.youtube.com/watch?v=AxQf3-gJwRY&t=340s)** · 🟢 自述完成<br>5:40，Roberts 让助手在 YouTube 视频中找鱼。他说约 13 秒后就找到了。6:04 屏幕里能看到一条橙色的鱼。仅凭这段剪辑不能核实搜索耗时。<br>YouTube · *YouTube · Jack Roberts* · `SD-765`
 - **[在 Getty Images 换词找图，最后明确报失败](https://www.techradar.com/ai-platforms-assistants/chatgpt/i-gave-chatgpt-skydive-control-of-my-mac-and-used-photoshop-without-touching-my-keyboard-it-was-as-wild-as-it-sounds)** · 🔴 遇阻<br>记者想找一张 ChatGPT Skydive 的图片。助手多次搜索，还试了 OpenAI 等关键词，最后在屏幕上提示没能找到。这个结果只说明当次检索未命中。<br>Getty Images · *TechRadar · Lance Ulanoff* · `SD-692`
 - **[▶ 同名搜索走偏，改了关键词再找频道](https://x.com/EeeeMOJapan/status/2132686459346010431)** · 🟢 自述完成<br>开头是 EeeeMO 主页。0:17 搜索结果指向其他同名内容，0:22 换词重搜，到 0:30 已经打开 EeeeAI 的频道页。作者说是助手自己重搜的。<br>Google Search + YouTube · *X · EeeeMOJapan* · `SD-423`
 - **[家长先指认一张，再一起筛托儿所照片](https://note.com/trknhr/n/n4529e6d250ce)** · 🟡 部分完成<br>助手请家长挑一张参考照，指出孩子的位置，再帮忙筛选。家长发现漏了一张，要求补选。作者说此前用 Computer Use 和 Browser Use 做这件事都不太顺利。未提及购买。<br>Nursery photo gallery · *note · trknhr* · `SD-301`
@@ -829,7 +829,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 - **[输错银行网址后自行纠正，核对三家日元现钞卖出价](https://www.techrabbit.biz/50922/)** · [▶ 视频](https://www.youtube.com/watch?v=Ny5PicSTNOs) · 🟢 自述完成<br>Safari 找不到第一家银行时，助手自己重输了网址，再把三家银行的日元现钞卖出价填进 Numbers。Eason 逐家对照网页，确认三项无误。要求一并录入的更新时间没有单独核实。<br>Safari + Numbers · *Blog · Eason · 科技兔* · `SD-585`
 - **[从公司内部系统找出待核对的费用并填好信息](https://finance.yahoo.com/technology/article/openai-goes-big-on-voice-controlled-ai-with-skydive-app-195018085.html)** · 🟡 部分完成<br>Howley 想报销几笔未处理的费用。助手进入公司内部系统，找出需要他核对的项目并录入信息。文章没有说明报销单是否提交或款项是否到账。<br>Internal expense tools · *Yahoo Finance · Daniel Howley* · `SD-546`
-- **[▶ 查销售合计差错，按分店汇总未收款项](https://x.com/shota7180/status/2133034442231042303)** · 🟢 自述完成<br>作者说，助手查出销售合计不符的原因并修正，按金额排列未收款项，再按分店统计笔数和金额、制作图表。原帖没有给出更正后的数字或复核结果。<br>Microsoft Excel · *X · shota7180* · `SD-473`
+- **[▶ 查销售合计差错，按分店汇总未收款项](https://x.com/shota7180/status/2133034442231042303)** · 🟢 自述完成<br>作者说，助手查出销售合计不符的原因并修正，按金额排列未收款项，再按分店统计笔数和金额、制作图表。作者称附片是原速。更正后的数字未经独立核验。<br>Microsoft Excel · *X · shota7180* · `SD-473`
 - **[下载收据、改文件名，再跟账务记录核对](https://x.com/mkbunkai/status/2133008139582874078)** · 🟢 自述完成<br>作者称，平常需要十小时以上的一整套工作，这回用两小时完成，包括下载收据、改名和对账。没有附逐笔核验结果。<br>Receipt files + accounting software · *X · mkbunkai* · `SD-471`
 - **[想看 freee 账簿，停在两步验证](https://x.com/araiyusuke_vb/status/2133012861161234537)** · 🔴 遇阻<br>用户口述想看 freee 里的账簿。作者说助手尝试登录，到了两步验证就停下了，没交代后来是否打开了账簿。<br>freee · *X · araiyusuke\_vb* · `SD-470`
 - **[▶ 算一家四口去圣迭戈的总预算，把餐费也算上](https://www.youtube.com/watch?v=MBM7soMfkBs&t=1396s)** · 🟢 自述完成<br>比过机票、住宿和租车费用后，Amit 说助手估出了全家出游的开销。23:16 的章节把餐费也算了进去，简介没给预算总额。<br>Travel budget · *YouTube · AI with Amit* · `SD-467`
@@ -1208,7 +1208,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 <details>
 <summary><strong>原型与编程 · 16</strong></summary>
 
-- **[▶ 直播中用语音让 Lovable 搭网站](https://www.youtube.com/watch?v=DE0oYPelM3U&t=724s)** · ⚪ 结果未明<br>Yılmaz 在 2:17 把 Mac 交给 Skydive 操作，12:04 开始口述要求，让它在 Lovable 里搭网站。章节说明没交代页面做到了哪一步或是否发布。<br>Lovable · *YouTube · AKIN YILMAZ* · `SD-811`
+- **[▶ 直播中用语音让 Lovable 搭网站](https://www.youtube.com/watch?v=DE0oYPelM3U&t=724s)** · 🟡 部分完成<br>12:04，Yılmaz 口述要求助手在 Lovable 里搭网站。21:37，项目对话框旁能看到网页。无法判断哪些部分来自参考站点，也没确认上线。<br>Lovable · *YouTube · AKIN YILMAZ* · `SD-811`
 - **[隔着 iPhone 镜像写快捷指令，卡住后上网查解法](https://x.com/tamenaru_taka/status/2132815888470696324)** · 🟢 自述完成<br>作者特意选了一个难用内置动作完成的流程，让 Skydive 在镜像的 iPhone 上编写快捷指令。据作者说，它卡住后自行上网查找，最后交付了能运行的版本。原帖未说明具体处理内容。<br>iPhone Mirroring + Shortcuts · *X · tamenaru\_taka* · `SD-805`
 - **[把机器人控制方案搭成仿真框架](https://liorenyuhang.github.io/skydive-mac-research-workflow/)** · 🟢 自述完成<br>聊完传统控制、预测和强化学习残差后，刘宇杭和助手把思路整理成方案，在 Mac 上搭起仿真框架。项目已放进 GitHub 私有仓库，换台电脑复现仿真结果仍在计划中。<br>macOS + GitHub · *Blog · 刘宇杭* · `SD-761`
 - **[▶ 临时做一款游戏，打开启动界面](https://www.youtube.com/watch?v=DE0oYPelM3U&t=1444s)** · 🟡 部分完成<br>24:04，Yılmaz 开始现场做游戏。30:12，画面里能看到标题为 MİNİK KAÇIŞ 的启动界面。仅凭启动画面无法确认游戏能否正常通关。<br>Game prototype · *YouTube · AKIN YILMAZ* · `SD-694`

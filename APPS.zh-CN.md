@@ -303,7 +303,7 @@ X 需手动定位。状态对应整项任务。[如何理解结果](README.zh-CN
 | **Herdr** | [查完新闻，接着打开 Herdr 看手头任务的进度](https://x.com/licoycn/status/2132678976883863664)<br>⚪ 结果未明 · X · licoycn · `SD-738` |
 | **Linear** | [▶ 直接在 Linear 页面复盘未结事项](https://x.com/theaaron/status/2132700600861417835)<br>🟢 自述完成 · X · theaaron · `SD-261` |
 | **Lolipop! web hosting** | [迁移网站时，助手提醒周用量已到一半](https://x.com/taromatsumura/status/2132769714489434292)<br>🟡 部分完成 · X · taromatsumura · `SD-443` |
-| **Lovable** | [▶ 12:04 直播中用语音让 Lovable 搭网站](https://www.youtube.com/watch?v=DE0oYPelM3U&t=724s)<br>⚪ 结果未明 · YouTube · AKIN YILMAZ · `SD-811` |
+| **Lovable** | [▶ 12:04 直播中用语音让 Lovable 搭网站](https://www.youtube.com/watch?v=DE0oYPelM3U&t=724s)<br>🟡 部分完成 · YouTube · AKIN YILMAZ · `SD-811` |
 | **Muse** | [把 Canva 设计导出成 PDF，再交给 Muse](https://x.com/yuzunose/status/2132757076397195678)<br>🟢 自述完成 · X · yuzunose · `SD-505`<br><br>[▶ 用群聊给四个助手分工，做一条一分钟的短片](https://www.youtube.com/watch?v=LG134x00LiI)<br>🟢 自述完成 · YouTube · AgentMsgr · `SD-477` |
 | **Roblox Studio** | [▶ 5:11 在 Roblox Studio 里搭泰式寺庙，再进游戏试玩](https://www.youtube.com/watch?v=aJzVxkvcfiM&t=311s)<br>🟢 自述完成 · YouTube · 2noobs · `SD-671` |
 | **Sora** | [▶ 7:02 拍完自拍才发现原服务不可用，换个工具接着做](https://x.com/arsh_goyal/status/2132847106742460514)<br>🟡 部分完成 · X · arsh\_goyal · `SD-321` |

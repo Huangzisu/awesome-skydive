@@ -287,85 +287,26 @@ LEADS = {
     "desktop": ("SD-355", "SD-165"),
     "games": ("SD-448", "SD-455", "SD-129"),
 }
-# Follow-ups clarify an existing task. They add neither a case nor an indexed video.
-FOLLOWUPS = {
-    "SD-001": ("Simultaneous transcription", "同时转写", "https://www.youtube.com/watch?v=Nhs6sTIxsb4&t=586s"),
-    "SD-071": ("Full episode", "完整节目", "https://www.youtube.com/watch?v=Nhs6sTIxsb4&t=417s"),
-    "SD-518": ("Test setup", "测试设置", "https://github.com/colonelpanic8/freefall/blob/b53c34d1caed860e16c30b83a2d11052cb7090f6/README.md#L72-L81"),
-    "SD-519": ("Creator’s notes", "作者补充", "https://www.reddit.com/r/OpenAI/comments/1ylkukx/i_let_chatgpt_take_over_my_computer_with_openai/"),
-    "SD-522": ("Written account", "作者长文", "https://x.com/nateherk/status/2132884473024770546"),
-    "SD-523": ("Written account", "作者长文", "https://x.com/nateherk/status/2132884473024770546"),
-    "SD-525": ("World seed at 8:31:26", "8:31:26 可见世界种子", "https://www.twitch.tv/videos/2958936196?t=08h31m26s"),
-    "SD-532": ("Playback speed", "播放速度", "https://x.com/jxnlco/status/2132930201525092450"),
-    "SD-536": ("Transcript", "逐字稿", "https://moderncreator.app/2026-12-15-alex-finn-chatgpt-skydive-is-agi"),
-    "SD-537": ("Transcript", "逐字稿", "https://moderncreator.app/2026-12-15-alex-finn-chatgpt-skydive-is-agi"),
-    "SD-538": ("Transcript", "逐字稿", "https://moderncreator.app/2026-12-15-alex-finn-chatgpt-skydive-is-agi"),
-    "SD-539": ("Transcript", "逐字稿", "https://moderncreator.app/2026-12-15-alex-finn-chatgpt-skydive-is-agi"),
-    "SD-540": ("Transcript", "逐字稿", "https://moderncreator.app/2026-12-15-alex-finn-chatgpt-skydive-is-agi"),
-    "SD-542": ("Trial log", "实验说明", "https://github.com/ShengqianChen/Skydive-Humanoid"),
-    "SD-611": ("Creator’s mirror", "作者另发原片", "https://x.com/xiaohuiyuan/status/2132799766807355847"),
-    "SD-303": ("Map clip", "地图短片", "https://x.com/nishinokousuke/status/2133043647436538349"),
-    "SD-696": ("Post and edit history", "原帖与编辑记录", "https://x.com/dee_bosa/status/2132945315934466381"),
-    "SD-587": ("Companion post", "配套文章", "https://m.blog.naver.com/dawnmart/224518467298"),
-    "SD-759": ("Author’s follow-up", "作者复盘", "https://x.com/ansoku_labo/status/2132978431889748005"),
-    "SD-813": ("Podcast transcript", "节目逐字稿", "https://podcasts.whipscribe.com/daily-tech-news-show/openai-launches-voice-control-for-the-mac-dtns-5414"),
-    "SD-814": ("Podcast transcript", "节目逐字稿", "https://podcasts.whipscribe.com/daily-tech-news-show/openai-launches-voice-control-for-the-mac-dtns-5414"),
-    "SD-815": ("Podcast transcript", "节目逐字稿", "https://podcasts.whipscribe.com/daily-tech-news-show/openai-launches-voice-control-for-the-mac-dtns-5414"),
-    "SD-835": ("Earlier stream", "前一场直播", "https://x.com/0interestrates/status/2132684965746036813"),
-    "SD-816": ("Transcript", "逐字稿", "https://moderncreator.app/2026-12-15-theo-t3-gg-this-might-change-computers-forever"),
-    "SD-817": ("Transcript", "逐字稿", "https://moderncreator.app/2026-12-15-theo-t3-gg-this-might-change-computers-forever"),
-    "SD-818": ("Transcript", "逐字稿", "https://moderncreator.app/2026-12-15-theo-t3-gg-this-might-change-computers-forever"),
-    "SD-819": ("Transcript", "逐字稿", "https://moderncreator.app/2026-12-15-theo-t3-gg-this-might-change-computers-forever"),
-    "SD-820": ("Transcript", "逐字稿", "https://moderncreator.app/2026-12-15-theo-t3-gg-this-might-change-computers-forever"),
-    "SD-821": ("Transcript", "逐字稿", "https://moderncreator.app/2026-12-15-theo-t3-gg-this-might-change-computers-forever"),
-    "SD-822": ("Transcript", "逐字稿", "https://moderncreator.app/2026-12-15-theo-t3-gg-this-might-change-computers-forever"),
-    "SD-823": ("Transcript", "逐字稿", "https://moderncreator.app/2026-12-15-theo-t3-gg-this-might-change-computers-forever"),
-    "SD-824": ("Transcript", "逐字稿", "https://moderncreator.app/2026-12-15-theo-t3-gg-this-might-change-computers-forever"),
-    "SD-825": ("Transcript", "逐字稿", "https://moderncreator.app/2026-12-15-theo-t3-gg-this-might-change-computers-forever"),
-    "SD-826": ("Transcript", "逐字稿", "https://moderncreator.app/2026-12-15-theo-t3-gg-this-might-change-computers-forever"),
-    "SD-827": ("Transcript", "逐字稿", "https://moderncreator.app/2026-12-15-theo-t3-gg-this-might-change-computers-forever"),
-    "SD-828": ("Transcript", "逐字稿", "https://moderncreator.app/2026-12-15-theo-t3-gg-this-might-change-computers-forever"),
-    "SD-829": ("Transcript", "逐字稿", "https://moderncreator.app/2026-12-15-theo-t3-gg-this-might-change-computers-forever"),
-    "SD-830": ("Transcript", "逐字稿", "https://moderncreator.app/2026-12-15-theo-t3-gg-this-might-change-computers-forever"),
-    "SD-831": ("Transcript", "逐字稿", "https://moderncreator.app/2026-12-15-theo-t3-gg-this-might-change-computers-forever"),
-    "SD-832": ("Transcript", "逐字稿", "https://moderncreator.app/2026-12-15-theo-t3-gg-this-might-change-computers-forever"),
-    "SD-833": ("Transcript", "逐字稿", "https://moderncreator.app/2026-12-15-theo-t3-gg-this-might-change-computers-forever"),
-    "SD-021": ("Sharma’s Final Cut Pro chapter", "作者的 Final Cut Pro 完整章节",
-               "https://www.youtube.com/watch?v=ufDPeZyYPAo&t=232s"),
-    "SD-051": ("Sharma compares topics in the channel data", "按选题重新整理频道数据",
-               "https://www.youtube.com/watch?v=ufDPeZyYPAo&t=451s"),
-    "SD-097": ("I Love Me · excerpt credited by the filmmakers", "《I Love Me》片方署名的剪辑片段",
-               "https://x.com/THE_GOOD_BAD_X/status/2132643427216969999"),
-    "SD-248": ("Presenter’s cross-post, itinerary at 5:45", "作者同步版，5:45 看行程看板",
-               "https://x.com/xiaohuiyuan/status/2132799766807355847"),
-    "SD-268": ("Annie Ma on automatic pauses", "Annie Ma 说明暂停时机",
-               "https://x.com/annietma/status/2132596864444928159"),
-    "SD-332": ("Player’s reconstruction", "玩家整理的对话记录",
-               "https://gist.github.com/mtklein/2f0c84c25202bc872beb7d8a2af04ba0"),
-    "SD-333": ("Test log and operator attribution", "测试日志及操作者记录",
-               "https://github.com/Hooraydaydayup/skydive2robot/blob/main/test/general_pickup/acceptance.json"),
-    "SD-339": ("Published clip", "原帖片段",
-               "https://x.com/AlexFinn/status/2132624959583461882"),
-    "SD-345": ("Nimrod’s full match and voice-over note", "Nimrod 的完整对局与配音说明",
-               "https://www.youtube.com/watch?v=UhvI0QAg4No"),
-    "SD-348": ("Author on the second display", "作者关于扩展屏的回复",
-               "https://x.com/reach_vb/status/2132601974558454211"),
-    "SD-354": ("Creator on demonstrating an edit", "作者说明如何先做示范",
-               "https://www.reddit.com/r/ChatGPT/comments/1ylku3a/i_let_chatgpt_take_over_my_computer_with_openai/"),
-    "SD-365": ("Creator on the correction", "作者解释谁发出了修正指令",
-               "https://x.com/shinoko0000/status/2132776370262405151"),
-    "SD-366": ("Creator on the voice-over", "作者说明后配旁白",
-               "https://x.com/tonari_ai_memo/status/2132768360173564098"),
-    "SD-372": ("Post visible at 0:45", "实拍原帖 · 0:45",
-               "https://x.com/binhara/status/2132639786749792432"),
-    "SD-417": ("Try the depth control", "试试作者的深度滑杆", "https://skydive.h4nk.com/"),
-    "SD-418": ("Player’s account", "作者复盘", "https://skydive.h4nk.com/"),
-    "SD-419": ("Creator’s original comment", "作者原始说明", "https://news.ycombinator.com/item?id=50907195"),
-    "SD-424": ("Daichi’s longer video", "Daichi 的长版视频", "https://www.youtube.com/watch?v=ol4G_cK59A0"),
-    **{f"SD-{n}": ("Korean viewing notes", "韩文观片记录", "https://itcollectors.com/chatgpt-skydive-how-to-use/")
-       for n in (434, 435, 436)},
-    "SD-447": ("Player on late-game combat", "作者复盘后期战斗", "https://x.com/huntertcarver/status/2132628964724424949"),
-}
+
+
+def load_references():
+    """Related evidence adds neither a case nor an indexed video."""
+    refs = {}
+    for item in work.read_json(ROOT / "data/references.json"):
+        require(set(item) == {"url", "en", "zh", "cases"}, "Check reference fields")
+        url = item["url"]
+        u = urlparse(url)
+        require(u.scheme == "https" and u.hostname and not u.username and not u.password
+                and not re.search(r"[\s<>\\()]", url), url)
+        require(work.plain(item["en"]) and work.plain(item["zh"]), url)
+        require(isinstance(item["cases"], list) and item["cases"], url)
+        for code in item["cases"]:
+            require(code not in refs, f"Multiple supporting links for {code}")
+            refs[code] = (item["en"], item["zh"], url)
+    return refs
+
+
+FOLLOWUPS = load_references()
 MEDIUM = {
     "reported": "🟢",
     "partial": "🟡",

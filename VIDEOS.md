@@ -413,7 +413,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 ### [AKIN YILMAZ](https://www.youtube.com/watch?v=DE0oYPelM3U) · 1:12:28
 
 - [▶ 10:21　Ask for a plan drawn over the chessboard](https://www.youtube.com/watch?v=DE0oYPelM3U&t=621s) · Lichess + Stockfish · 🟢 Reported done · `SD-693`
-- [▶ 12:04　Direct a website build in Lovable by voice](https://www.youtube.com/watch?v=DE0oYPelM3U&t=724s) · Lovable · ⚪ Unclear · `SD-811`
+- [▶ 12:04　Direct a website build in Lovable by voice](https://www.youtube.com/watch?v=DE0oYPelM3U&t=724s) · Lovable · 🟡 Partial · `SD-811`
 - [▶ 24:04　Build a game and bring up its start screen](https://www.youtube.com/watch?v=DE0oYPelM3U&t=1444s) · Game prototype · 🟡 Partial · `SD-694`
 
 ### [Ray Fernando](https://www.youtube.com/watch?v=NrH3L3r-aTo) · 6:30:18

@@ -413,7 +413,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 ### [AKIN YILMAZ](https://www.youtube.com/watch?v=DE0oYPelM3U) · 1:12:28
 
 - [▶ 10:21　直接在棋盘上标出接下来的走法](https://www.youtube.com/watch?v=DE0oYPelM3U&t=621s) · Lichess + Stockfish · 🟢 自述完成 · `SD-693`
-- [▶ 12:04　直播中用语音让 Lovable 搭网站](https://www.youtube.com/watch?v=DE0oYPelM3U&t=724s) · Lovable · ⚪ 结果未明 · `SD-811`
+- [▶ 12:04　直播中用语音让 Lovable 搭网站](https://www.youtube.com/watch?v=DE0oYPelM3U&t=724s) · Lovable · 🟡 部分完成 · `SD-811`
 - [▶ 24:04　临时做一款游戏，打开启动界面](https://www.youtube.com/watch?v=DE0oYPelM3U&t=1444s) · Game prototype · 🟡 部分完成 · `SD-694`
 
 ### [Ray Fernando](https://www.youtube.com/watch?v=NrH3L3r-aTo) · 6:30:18
