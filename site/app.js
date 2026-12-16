@@ -227,8 +227,10 @@
       row.track === "archive" ? t("Archive · Needs evidence", "待补证") :
       (row.kind === "reported" ? t("Reported", "图文或音频记录") : t("Demo", "操作演示")) +
         (row.sample ? t(" · Sample data", " · 测试数据") : "");
+    const profile = detail && row.field?.role_url ?
+      ` <a class="text" ${sourceLink(row.field.role_url)}>${t("Role and affiliation", "岗位与机构")} ↗</a>` : "";
     const scope = detail && row.field ?
-      `<div class="scope"><strong>${txt(label(data.evidence[row.field.basis]))}</strong> ${txt(label(row.field.scope))}</div>` : "";
+      `<div class="scope"><strong>${txt(label(data.evidence[row.field.basis]))}</strong> ${txt(label(row.field.scope))}${profile}</div>` : "";
     return `<div class="track-mark ${row.track}">${txt(mark)}</div>${scope}`;
   }
 

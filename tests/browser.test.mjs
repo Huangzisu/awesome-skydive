@@ -153,6 +153,10 @@ for (const width of [390, 1366]) {
     await find('[data-track="archive"]').click();
     assert.equal(param("track"), "archive");
     await fits();
+    await page.goto(base + "?lang=" + language + "&track=field&id=SD-759");
+    assert.equal(await find("#details .scope a").getAttribute("href"), byID.get("SD-759").field.role_url);
+    assert.equal(await find("#details .case-actions .primary").getAttribute("href"), byID.get("SD-759").source.url);
+    await fits();
     await page.goto(base + "?lang=" + language + "&track=field&id=SD-886");
     await find("#details[open]").waitFor();
     await find("#details .chapters summary").click();

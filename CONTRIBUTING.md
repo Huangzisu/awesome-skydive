@@ -33,6 +33,8 @@ The source and outcome are separate. A public result can confirm a job listing e
 
 Keep the existing one-file submission process. After assigning an ID, maintainers record reviews in [tracks.json](data/tracks.json). Use `sample` for explicit test data or a practice setup, `hold` for evidence gaps, or `field` for a reviewed work task with bilingual `role` and `scope` pairs and a `basis` of `account`, `recording` or `output`. Each ID goes in at most one list. Other cases with known outcomes enter public demos. Unavailable sources and unknown outcomes stay in the archive automatically. Changing a review preserves the case ID. The work picks collection is a mix of both libraries.
 
+If a separate public byline or professional profile confirms the role, maintainers can link it in `role_url`. Keep the original task source and describe exactly how far the work got. A profile alone cannot establish a customer, an outcome or a work location.
+
 ## Choose a category
 
 Describe the user's goal in one sentence. Choose a `category` and a matching `topic` from the [task guide](data/TOPICS.md). Two tasks in the same app can belong in different sections.

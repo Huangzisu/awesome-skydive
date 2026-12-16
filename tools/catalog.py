@@ -3,6 +3,7 @@
 import json
 import re
 from pathlib import Path
+from urllib.parse import parse_qs, urlparse
 
 BASE = Path(__file__).resolve().parents[1] / "data"
 ISSUE = "https://github.com/Wanli-Lee/awesome-skydive/issues/new?template=case.yml"
@@ -56,8 +57,16 @@ def tracks(records, review=None):
                     f"Repeated or ineligible {name} entry {code}")
             selected.add(code)
     for code, note in review["field"].items():
-        require(isinstance(note, dict) and set(note) == {"role", "basis", "scope"}
+        require(isinstance(note, dict) and set(note) - {"role_url"} == {"role", "basis", "scope"}
                 and isinstance(note["basis"], str) and note["basis"] in EVIDENCE, f"Check field review for {code}")
+        if "role_url" in note:
+            url = note["role_url"]
+            require(plain(url) and not re.search(r"[\s\\()]", url), f"Check role URL for {code}")
+            profile = urlparse(url)
+            params = {key.lower() for key in parse_qs(profile.query, keep_blank_values=True)}
+            require(profile.scheme == "https" and profile.hostname and profile.username is None
+                    and not params.intersection({"xsec_token", "token", "session", "access_token"}),
+                    f"Use a public profile URL for {code}")
         for key in ("role", "scope"):
             pair = note[key]
             require(isinstance(pair, list) and len(pair) == 2 and all(plain(s) for s in pair),

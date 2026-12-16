@@ -2,7 +2,7 @@
 
 [← All cases](README.md) · [简体中文](FIELDWORK.zh-CN.md) · [Filter fieldwork ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=field)
 
-31 tasks with an identified practitioner, a real work assignment and a documented result. This includes failures and human handoffs. Footage supports visible steps only. A public output confirms its existence. Other claims are attributed to the practitioner.
+33 tasks with an identified practitioner, a real work assignment and a documented result. This includes failures and human handoffs. Footage supports visible steps only. A public output confirms its existence. Other claims are attributed to the practitioner.
 
 ## Dictation and translation · 1
 
@@ -10,7 +10,7 @@
 
 **[Dictate a column while talking to someone else](https://www.axios.com/2026/12/15/openai-skydive-review-future-computing)** · Reported done
 
-Technology reporter · *Axios · Ina Fried* · 2026-12-15 · [`SD-251`](data/CASES-0251-0500.md#sd-251)
+[Technology reporter](https://www.axios.com/local/san-francisco/authors/ina) · *Axios · Ina Fried* · 2026-12-15 · [`SD-251`](data/CASES-0251-0500.md#sd-251)
 
 Ina Fried says Skydive distinguished text for her column from commands and nearby conversation. She dictated some passages and had AI draft others. Her editor kept saying “Skydance,” yet the draft said “Skydive.”
 
@@ -222,7 +222,7 @@ Comnexa co-founder Dan Williams directs Skydive to brief Lovable on holiday hour
 
 **[Fill an image’s metadata fields in an editor](https://es.wired.com/articulos/probamos-skydive-asi-puedes-usar-la-herramienta-de-chatgpt-que-te-permite-trabajar-en-tu-computadora-con-tu-voz)** · Reported done
 
-Newsroom reporter · *WIRED en Español · Jorge Garay* · 2026-12-15 · [`SD-687`](data/CASES-0501-0750.md#sd-687)
+[Newsroom reporter](https://es.wired.com/jorge-garay) · *WIRED en Español · Jorge Garay* · 2026-12-15 · [`SD-687`](data/CASES-0501-0750.md#sd-687)
 
 Garay says Skydive filled in the metadata for an image he needed to upload, with him supervising. He describes this as a routine editorial chore. The field names and final upload are unspecified.
 
@@ -232,7 +232,7 @@ Garay says Skydive filled in the metadata for an image he needed to upload, with
 
 **[Turn a just-published story into a series of social posts](https://www.axios.com/2026/12/15/openai-skydive-review-future-computing)** · Reported done
 
-Technology reporter · *Axios · Ina Fried* · 2026-12-15 · [`SD-379`](data/CASES-0251-0500.md#sd-379)
+[Technology reporter](https://www.axios.com/local/san-francisco/authors/ina) · *Axios · Ina Fried* · 2026-12-15 · [`SD-379`](data/CASES-0251-0500.md#sd-379)
 
 When a colleague published their joint Apple story, Fried had Skydive retrieve the link and help draft several posts for X. She does not say they went live.
 
@@ -292,7 +292,19 @@ Hyeonji Hwang reports that while preparing Meta ads for a new Latent Studio feat
 
 **Firsthand report**　The founder had to locate the campaign strategy herself. The outcome concerns document retrieval alone.
 
-## AI collaboration · 1
+## Video production · 1
+
+<a name="sd-285"></a>
+
+**[Teach a recurring sermon editing routine](https://www.reddit.com/r/OpenAI/comments/1yl6idp/comment/19u5vu8zvj1mo/)** · Partial
+
+Church video editor · *Reddit · Firebirdflame* · 2026-12-15 · [`SD-285`](data/CASES-0251-0500.md#sd-285)
+
+A church video editor walked Skydive through a weekly edit and thumbnail design. It said it could remember. A second week of independent work had yet to be tested.
+
+**Firsthand report**　The editor reports walking Skydive through a weekly edit and thumbnail. It acknowledged the routine, but no independent repeat the following week or public release is confirmed.
+
+## AI collaboration · 2
 
 <a name="sd-1019"></a>
 
@@ -303,6 +315,16 @@ Software company founder · *LinkedIn · M Asif Rahman* · 2026-12-15 · [`SD-10
 M Asif Rahman reports that Skydive passed instructions to Claude Code and checked its progress. He corrected the work aloud, requested testing and approved a handoff to his team. He says nothing went live and the team still had to review and test it.
 
 **Firsthand report**　The founder describes handing off his own corrections after approval. The handoff is self-reported. Its contents and the team’s review are not public.
+
+<a name="sd-759"></a>
+
+**[Route research files across six chats and fix a broken layout](https://x.com/ansoku_labo/status/2132852951819681934)** · Reported done
+
+[Independent researcher](https://philpeople.org/profiles/shiho-yoshino) · *X · ansoku\_labo* · 2026-12-15 · [`SD-759`](data/CASES-0751-1000.md#sd-759) · [Author’s follow-up](https://x.com/ansoku_labo/status/2132978431889748005)
+
+The researcher says Skydive sent different instructions to six chats across five AI services, including separate files for a Claude project and a regular chat. It spotted a display problem, fixed and resent the material, then passed responses and attachments back to ChatGPT. The researcher withheld video because the work was unpublished.
+
+**Firsthand report**　The author describes distributing research files across six chats and collecting responses. This covers document handling only. No research result or institutional commission was verified.
 
 ## Engineering and print · 2
 

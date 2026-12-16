@@ -2,7 +2,7 @@
 
 [← 案例库](README.zh-CN.md) · [English](FIELDWORK.md) · [筛选实测 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=field)
 
-31 条任务。逐条核对经办者、实际工作和可描述的结果，包括遇阻或人工接手。画面只支持可见步骤，公开产物只能证明产物存在。未独立核实的环节以当事人自述为准。
+33 条任务。逐条核对经办者、实际工作和可描述的结果，包括遇阻或人工接手。画面只支持可见步骤，公开产物只能证明产物存在。未独立核实的环节以当事人自述为准。
 
 ## 听写与翻译 · 1
 
@@ -10,7 +10,7 @@
 
 **[口述专栏时，分清正文、指令和身边的闲聊](https://www.axios.com/2026/12/15/openai-skydive-review-future-computing)** · 自述完成
 
-科技记者 · *Axios · Ina Fried* · 2026-12-15 · [`SD-251`](data/CASES-0251-0500.zh-CN.md#sd-251)
+[科技记者](https://www.axios.com/local/san-francisco/authors/ina) · *Axios · Ina Fried* · 2026-12-15 · [`SD-251`](data/CASES-0251-0500.zh-CN.md#sd-251)
 
 Ina Fried 说她口述部分正文，让 AI 起草其余内容，期间还能跟旁人说话。编辑几次把产品名说成 Skydance，稿件里都写成了 Skydive。
 
@@ -222,7 +222,7 @@ Comnexa 联合创始人 Dan Williams 在 1:04 让 Skydive 把圣诞营业安排�
 
 **[在编辑器里替记者填写配图元数据](https://es.wired.com/articulos/probamos-skydive-asi-puedes-usar-la-herramienta-de-chatgpt-que-te-permite-trabajar-en-tu-computadora-con-tu-voz)** · 自述完成
 
-媒体记者 · *WIRED en Español · Jorge Garay* · 2026-12-15 · [`SD-687`](data/CASES-0501-0750.zh-CN.md#sd-687)
+[媒体记者](https://es.wired.com/jorge-garay) · *WIRED en Español · Jorge Garay* · 2026-12-15 · [`SD-687`](data/CASES-0501-0750.zh-CN.md#sd-687)
 
 记者说，给待上传的配图填元数据是他每天都要重复的工作。这次由他在旁监督，助手把字段填完。文中没列字段名称，也没说图片是否上传。
 
@@ -232,7 +232,7 @@ Comnexa 联合创始人 Dan Williams 在 1:04 让 Skydive 把圣诞营业安排�
 
 **[同事刚发出合写的报道，就取回链接拟几条推广帖](https://www.axios.com/2026/12/15/openai-skydive-review-future-computing)** · 自述完成
 
-科技记者 · *Axios · Ina Fried* · 2026-12-15 · [`SD-379`](data/CASES-0251-0500.zh-CN.md#sd-379)
+[科技记者](https://www.axios.com/local/san-francisco/authors/ina) · *Axios · Ina Fried* · 2026-12-15 · [`SD-379`](data/CASES-0251-0500.zh-CN.md#sd-379)
 
 同事发出共同撰写的苹果报道后，Ina Fried 让助手去取文章链接，并一起拟了几条推广帖。文中没有说这些帖子已经发出。
 
@@ -292,7 +292,19 @@ Hyeonji Hwang 说，在为 Latent Studio 新功能准备 Meta 广告时，Skydiv
 
 **本人自述**　联合创始人最后亲自找出策略文档。失败发生在检索环节，投放结果未知。
 
-## 多助手协作 · 1
+## 视频制作 · 1
+
+<a name="sd-285"></a>
+
+**[带助手走一遍每周讲道视频的剪辑和封面流程](https://www.reddit.com/r/OpenAI/comments/1yl6idp/comment/19u5vu8zvj1mo/)** · 部分完成
+
+教会视频编辑 · *Reddit · Firebirdflame* · 2026-12-15 · [`SD-285`](data/CASES-0251-0500.zh-CN.md#sd-285)
+
+教堂视频编辑带助手做了一轮剪辑和封面。助手回答说能记住。发帖时还没到下一周，无法确认届时能否独立重做。
+
+**本人自述**　编辑自述带着助手走过一轮每周剪辑与封面流程。助手说可以记住，未验证下一周能否独立完成，也未核实发布。
+
+## 多助手协作 · 2
 
 <a name="sd-1019"></a>
 
@@ -303,6 +315,16 @@ Hyeonji Hwang 说，在为 Latent Studio 新功能准备 Meta 广告时，Skydiv
 M Asif Rahman 自述，Skydive 把要求传给 Claude Code 并回查进度。他边看边口头修正，要求先做测试，确认后才将改动交给团队。他明确说尚未上线，团队仍需审核和测试。
 
 **本人自述**　创始人自述确认后已将本次修订交给自己的团队。交接内容与团队后续审核均未公开。
+
+<a name="sd-759"></a>
+
+**[把不同研究材料分给六条会话，发现排版错了再重发](https://x.com/ansoku_labo/status/2132852951819681934)** · 自述完成
+
+[独立研究者](https://philpeople.org/profiles/shiho-yoshino) · *X · ansoku\_labo* · 2026-12-15 · [`SD-759`](data/CASES-0751-1000.zh-CN.md#sd-759) · [作者复盘](https://x.com/ansoku_labo/status/2132978431889748005)
+
+研究者说，助手按不同要求把材料分给五个 AI 的六条会话，其中 Claude 项目和普通会话各收一套。它发现材料显示异常，修好后重发，再把回复和附件陆续交给 ChatGPT 汇总。研究内容未公开，作者没有附视频。
+
+**本人自述**　研究者自述在六条会话间分发资料、回收答复。只计研究材料流转，未核实科研成果或机构委托。
 
 ## 工程设计与印前 · 2
 

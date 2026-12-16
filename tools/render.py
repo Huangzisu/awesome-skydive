@@ -984,9 +984,12 @@ def fieldwork_index(records, videos, cn):
         for code in codes:
             row, detail = records[code], tracks[code]["field"]
             basis = catalog.EVIDENCE[detail["basis"]][n]
+            role = detail["role"][n]
+            if "role_url" in detail:
+                role = f"[{md(role)}]({detail['role_url']})"
             out += [f'<a name="{code.lower()}"></a>', "",
                     f"{original(row, records, videos, cn)} · {OUTCOMES[row['status']][n]}", "",
-                    f"{detail['role'][n]} · *{byline(row)}* · {row['source']['date']} · "
+                    f"{role} · *{byline(row)}* · {row['source']['date']} · "
                     f"{note_link(code, cn)}{related_link(code, cn)}", "",
                     row[lang]["summary"], "", f"**{basis}**　{detail['scope'][n]}", ""]
     return "\n".join(out)

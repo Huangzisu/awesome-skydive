@@ -42,7 +42,8 @@
       "scope": [
         "The Axios column is public. Fried describes dictating some passages and having the assistant draft others. Individual sentences cannot be attributed independently.",
         "Axios 专栏已刊出。Fried 自述口述了部分文稿，逐句分工无法核实。"
-      ]
+      ],
+      "role_url": "https://www.axios.com/local/san-francisco/authors/ina"
     },
     "SD-270": {
       "role": [
@@ -53,6 +54,17 @@
       "scope": [
         "At 4:18 the new claim is pending. The approval shown belongs to an earlier purchase request. No payment is confirmed.",
         "4:18 报销单仍在审批，已通过的是先前的采购申请。没有到账凭据。"
+      ]
+    },
+    "SD-285": {
+      "role": [
+        "Church video editor",
+        "教会视频编辑"
+      ],
+      "basis": "account",
+      "scope": [
+        "The editor reports walking Skydive through a weekly edit and thumbnail. It acknowledged the routine, but no independent repeat the following week or public release is confirmed.",
+        "编辑自述带着助手走过一轮每周剪辑与封面流程。助手说可以记住，未验证下一周能否独立完成，也未核实发布。"
       ]
     },
     "SD-286": {
@@ -97,7 +109,8 @@
       "scope": [
         "Fried describes preparing a post about a story she co-wrote. Only the draft is supported.",
         "Fried 为自己参与撰写的报道准备推广帖，只确认到草稿。"
-      ]
+      ],
+      "role_url": "https://www.axios.com/local/san-francisco/authors/ina"
     },
     "SD-421": {
       "role": [
@@ -163,7 +176,8 @@
       "scope": [
         "The journalist supervised a routine image metadata task. The fields were filled according to his account. Upload is unconfirmed.",
         "记者自述在旁监督助手填完日常工作中的配图元数据，图片是否上传不详。"
-      ]
+      ],
+      "role_url": "https://es.wired.com/jorge-garay"
     },
     "SD-700": {
       "role": [
@@ -208,6 +222,18 @@
         "The recruiting post and the Seoul vacancy are public. The author reports posting by voice. Applicant handling is outside the record.",
         "领英招聘帖及首尔岗位可查，发帖方式由本人自述。未涉及处理应聘申请。"
       ]
+    },
+    "SD-759": {
+      "role": [
+        "Independent researcher",
+        "独立研究者"
+      ],
+      "basis": "account",
+      "scope": [
+        "The author describes distributing research files across six chats and collecting responses. This covers document handling only. No research result or institutional commission was verified.",
+        "研究者自述在六条会话间分发资料、回收答复。只计研究材料流转，未核实科研成果或机构委托。"
+      ],
+      "role_url": "https://philpeople.org/profiles/shiho-yoshino"
     },
     "SD-879": {
       "role": [

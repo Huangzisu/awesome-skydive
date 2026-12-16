@@ -40,6 +40,9 @@ class BrowserTests(unittest.TestCase):
             dict(field={code: note}, sample=[code], hold=[]),
             dict(field={code: dict(note, scope=["Untranslated"])}, sample=[], hold=[]),
             dict(field={code: dict(note, basis="assumed")}, sample=[], hold=[]),
+            dict(field={code: dict(note, role_url="javascript:alert(1)")}, sample=[], hold=[]),
+            dict(field={code: dict(note, role_url="https://user@example.com")}, sample=[], hold=[]),
+            dict(field={code: dict(note, role_url="https://example.com/?session=test")}, sample=[], hold=[]),
             dict(field={}, sample=[code, code], hold=[]),
             dict(field={}, sample=[], hold=["SD-368"]),
             dict(field={"SD-000": note}, sample=[], hold=[]),
@@ -55,6 +58,9 @@ class BrowserTests(unittest.TestCase):
             for code in work:
                 self.assertIn(self.cards[code]["field"]["scope"][int(cn)], body)
                 self.assertIn(render.note_link(code, cn), body)
+                profile = self.cards[code]["field"].get("role_url")
+                if profile:
+                    self.assertIn(f"]({profile})", body)
 
     def test_exact_catalog_and_credits(self):
         self.assertEqual(Counter(row["id"] for row in self.data["cases"]), Counter(self.rows.keys()))
