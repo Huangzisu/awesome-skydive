@@ -49,7 +49,7 @@
 
 ## 按职业或行业找演示
 
-**[O*NET® 职业目录](OCCUPATIONS.zh-CN.md)** · 381 条案例直接对应 80 个职业的任务，覆盖有任务说明的 22 个大类中的 13 类。[查看还缺哪些实测](OCCUPATIONS.zh-CN.md#gaps)。
+**[O*NET® 职业目录](OCCUPATIONS.zh-CN.md)** · 379 条案例直接对应 80 个职业的任务，覆盖有任务说明的 22 个大类中的 13 类。[查看还缺哪些实测](OCCUPATIONS.zh-CN.md#gaps)。
 
 | O*NET | 原始案例 |
 |---|---|
@@ -856,7 +856,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 - **[想看 freee 账簿，停在两步验证](https://x.com/araiyusuke_vb/status/2133012861161234537)** · 🔴 遇阻 · *X · araiyusuke\_vb* · [`SD-470`](data/CASES-0251-0500.zh-CN.md#sd-470)
 - **[▶ 算一家四口去圣迭戈的总预算，把餐费也算上](https://www.youtube.com/watch?v=MBM7soMfkBs&t=1396s)** · 🟢 自述完成 · *YouTube · AI with Amit* · [`SD-467`](data/CASES-0251-0500.zh-CN.md#sd-467)
 - **[第一次用 PayPal 给海外客户开账单](https://listen.style/p/shupeiman/d7teprir)** · ⚪ 结果未明 · *LISTEN · しゅうへい* · [`SD-465`](data/CASES-0251-0500.zh-CN.md#sd-465)
-- **[三张收据，既有日本年号，又有两种税率](https://ai-data-base.com/archives/165339)** · 🟢 自述完成 · *Blog · AIDB編集部* · [`SD-359`](data/CASES-0251-0500.zh-CN.md#sd-359)
+- **[三张日文收据录入同一张费用表](https://ai-data-base.com/archives/165339)** · 🟢 自述完成 · *Blog · AIDB編集部* · [`SD-359`](data/CASES-0251-0500.zh-CN.md#sd-359)
 - **[培训预算临时砍两成，哪间会议室还能租？](https://note.com/lucky_fox8724/n/ncc26478345a3)** · 🟢 自述完成 · *note · GenLab所長* · [`SD-302`](data/CASES-0251-0500.zh-CN.md#sd-302)
 - **[▶ 两笔车费一样，靠票号辨重复](https://www.youtube.com/watch?v=m5YPCq76aUQ&t=87s)** · 🟢 自述完成 · *YouTube · AGIラボ* · [`SD-237`](data/CASES-0001-0250.zh-CN.md#sd-237)
 - **[▶ 在审计底稿里追问黄色单元格](https://x.com/lindenxma/status/2132727866882466001)** · 🟢 自述完成 · *X · lindenxma* · [`SD-130`](data/CASES-0001-0250.zh-CN.md#sd-130)

@@ -49,7 +49,7 @@ Community examples of [OpenAI Skydive](https://openai.com/index/meet-skydive/). 
 
 ## Find a demo by job or industry
 
-**[O*NET® occupations](OCCUPATIONS.md)** · 381 cases match tasks in 80 occupations across 13 of 22 job families. [Find a gap to fill](OCCUPATIONS.md#gaps).
+**[O*NET® occupations](OCCUPATIONS.md)** · 379 cases match tasks in 80 occupations across 13 of 22 job families. [Find a gap to fill](OCCUPATIONS.md#gaps).
 
 | O*NET | Firsthand example |
 |---|---|
@@ -856,7 +856,7 @@ Open a title for the source or a case ID for the outcome, caveats and job links.
 - **[Try to open the ledger in freee](https://x.com/araiyusuke_vb/status/2133012861161234537)** · 🔴 Blocked · *X · araiyusuke\_vb* · [`SD-470`](data/CASES-0251-0500.md#sd-470)
 - **[▶ Estimate a family trip for four, including meals](https://www.youtube.com/watch?v=MBM7soMfkBs&t=1396s)** · 🟢 Reported done · *YouTube · AI with Amit* · [`SD-467`](data/CASES-0251-0500.md#sd-467)
 - **[Prepare a first PayPal invoice for an overseas client](https://listen.style/p/shupeiman/d7teprir)** · ⚪ Unclear · *LISTEN · しゅうへい* · [`SD-465`](data/CASES-0251-0500.md#sd-465)
-- **[Reconcile a Japanese era date and two tax rates across three receipts](https://ai-data-base.com/archives/165339)** · 🟢 Reported done · *Blog · AIDB編集部* · [`SD-359`](data/CASES-0251-0500.md#sd-359)
+- **[Transfer three receipts into an expense table](https://ai-data-base.com/archives/165339)** · 🟢 Reported done · *Blog · AIDB編集部* · [`SD-359`](data/CASES-0251-0500.md#sd-359)
 - **[Recheck three training rooms after a 20% budget cut](https://note.com/lucky_fox8724/n/ncc26478345a3)** · 🟢 Reported done · *note · GenLab所長* · [`SD-302`](data/CASES-0251-0500.md#sd-302)
 - **[▶ Catch a duplicate without dropping a valid expense](https://www.youtube.com/watch?v=m5YPCq76aUQ&t=87s)** · 🟢 Reported done · *YouTube · AGIラボ* · [`SD-237`](data/CASES-0001-0250.md#sd-237)
 - **[▶ Point to a flagged payment in an audit](https://x.com/lindenxma/status/2132727866882466001)** · 🟢 Reported done · *X · lindenxma* · [`SD-130`](data/CASES-0001-0250.md#sd-130)

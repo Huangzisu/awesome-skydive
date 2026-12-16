@@ -4,7 +4,7 @@
 
 [← 全部案例](README.zh-CN.md) · [行业](INDUSTRIES.zh-CN.md) · [应用](APPS.zh-CN.md) · [征集方向](#gaps) · [English](OCCUPATIONS.md)
 
-有任务说明的 22 个职业大类里，**13 类有直接案例**。去重后共 **381 条案例**，对应 80 个职业的 150 项任务。
+有任务说明的 22 个职业大类里，**13 类有直接案例**。去重后共 **379 条案例**，对应 80 个职业的 156 项任务。
 
 [O*NET® 31.1](data/onet/README.md) 中 923 个职业有任务说明，共 18,838 项。[官方目录](https://www.onetonline.org/find/family)另列 55 类，该版无对应任务说明。
 
@@ -13,14 +13,14 @@
 | 职业大类 | 直接 | 仅相近 |
 |---|---:|---:|
 | [11 · 管理](#soc-11)<br>直接覆盖 1 / 56 个职业 | **1** | 4 |
-| [13 · 商业与财务](#soc-13)<br>直接覆盖 7 / 48 个职业 | **20** | 9 |
-| [15 · 计算机与数学](#soc-15)<br>直接覆盖 13 / 36 个职业 | **61** | 16 |
+| [13 · 商业与财务](#soc-13)<br>直接覆盖 7 / 48 个职业 | **18** | 12 |
+| [15 · 计算机与数学](#soc-15)<br>直接覆盖 14 / 36 个职业 | **62** | 15 |
 | [17 · 建筑与工程](#soc-17)<br>直接覆盖 6 / 56 个职业 | **22** | 30 |
 | [19 · 自然与社会科学](#soc-19)<br>直接覆盖 2 / 60 个职业 | **2** | 3 |
 | [21 · 社区与社会服务](#soc-21)<br>直接覆盖 0 / 14 个职业 | **0** | 0 |
 | [23 · 法律](#soc-23)<br>直接覆盖 0 / 7 个职业 | **0** | 1 |
-| [25 · 教育与图书馆](#soc-25)<br>直接覆盖 5 / 62 个职业 | **8** | 7 |
-| [27 · 艺术、设计、娱乐、体育与媒体](#soc-27)<br>直接覆盖 22 / 40 个职业 | **190** | 36 |
+| [25 · 教育与图书馆](#soc-25)<br>直接覆盖 5 / 62 个职业 | **9** | 7 |
+| [27 · 艺术、设计、娱乐、体育与媒体](#soc-27)<br>直接覆盖 21 / 40 个职业 | **192** | 36 |
 | [29 · 医疗专业与技术](#soc-29)<br>直接覆盖 0 / 89 个职业 | **0** | 0 |
 | [31 · 医疗支持](#soc-31)<br>直接覆盖 0 / 19 个职业 | **0** | 0 |
 | [33 · 公共安全](#soc-33)<br>直接覆盖 0 / 26 个职业 | **0** | 0 |
@@ -28,7 +28,7 @@
 | [37 · 建筑清洁与场地维护](#soc-37)<br>直接覆盖 0 / 8 个职业 | **0** | 1 |
 | [39 · 个人照护与服务](#soc-39)<br>直接覆盖 1 / 31 个职业 | **1** | 9 |
 | [41 · 销售](#soc-41)<br>直接覆盖 3 / 22 个职业 | **6** | 6 |
-| [43 · 办公室与行政支持](#soc-43)<br>直接覆盖 12 / 51 个职业 | **88** | 9 |
+| [43 · 办公室与行政支持](#soc-43)<br>直接覆盖 12 / 51 个职业 | **85** | 14 |
 | [45 · 农林渔业](#soc-45)<br>直接覆盖 0 / 12 个职业 | **0** | 0 |
 | [47 · 施工与采掘](#soc-47)<br>直接覆盖 1 / 61 个职业 | **2** | 3 |
 | [49 · 安装、维护与维修](#soc-49)<br>直接覆盖 1 / 50 个职业 | **1** | 1 |
@@ -156,13 +156,14 @@
 
 **整理和分析网站访问及内容表现数据** · Task 16192
 
-- [▶ 从 Mac 查看自己的 Instagram 视频三秒留存率](https://www.youtube.com/watch?v=AxQf3-gJwRY&t=138s) · 自述完成 · YouTube · Jack Roberts · [`SD-766`](data/CASES-0751-1000.zh-CN.md#sd-766)
-- [▶ 把播放量和点击率抄进 Numbers，半途追加平均观看时长](https://x.com/chatgpt_kazlily/status/2132793712828981249) · 自述完成 · X · chatgpt\_kazlily · [`SD-752`](data/CASES-0751-1000.zh-CN.md#sd-752)
+- [▶ 按归因购买金额找出排名第一的 Meta 广告活动](https://www.youtube.com/watch?v=Y3P_zFj69wY&t=221s) · 自述完成 · YouTube · Manuel Suarez Marketing · [`SD-777`](data/CASES-0751-1000.zh-CN.md#sd-777)
 - [▶ 比较五条长视频的表现，决定下一步测哪种封面](https://www.youtube.com/watch?v=eDxivJuAP6k&t=249s) · 自述完成 · YouTube · Nate Herk · [`SD-508`](data/CASES-0501-0750.zh-CN.md#sd-508)
-- [▶ 从搜索找到落语频道，切进后台看观众年龄](https://x.com/aiclass_g2/status/2132649927335665822) · 自述完成 · X · aiclass\_g2 · [`SD-347`](data/CASES-0251-0500.zh-CN.md#sd-347)
 - [▶ 在留存曲线上指出观众在哪里离开](https://x.com/fumanpnp/status/2132620358641713202) · 自述完成 · X · fumanpnp · [`SD-326`](data/CASES-0251-0500.zh-CN.md#sd-326)
 - [▶ 按曝光量整理近 14 天的帖子](https://www.youtube.com/watch?v=2lDQHLyMngI&t=444s) · 自述完成 · YouTube · Peter Yang · [`SD-125`](data/CASES-0001-0250.zh-CN.md#sd-125)
 - [▶ 复盘频道播放量推荐选题](https://x.com/Ishansharma7390/status/2132717594612474016) · 结果未明 · X · Ishansharma7390 · [`SD-051`](data/CASES-0001-0250.zh-CN.md#sd-051)
+- 相近 · [▶ 从 Mac 查看自己的 Instagram 视频三秒留存率](https://www.youtube.com/watch?v=AxQf3-gJwRY&t=138s) · 自述完成 · YouTube · Jack Roberts · [`SD-766`](data/CASES-0751-1000.zh-CN.md#sd-766)
+- 相近 · [▶ 把播放量和点击率抄进 Numbers，半途追加平均观看时长](https://x.com/chatgpt_kazlily/status/2132793712828981249) · 自述完成 · X · chatgpt\_kazlily · [`SD-752`](data/CASES-0751-1000.zh-CN.md#sd-752)
+- 相近 · [▶ 从搜索找到落语频道，切进后台看观众年龄](https://x.com/aiclass_g2/status/2132649927335665822) · 自述完成 · X · aiclass\_g2 · [`SD-347`](data/CASES-0251-0500.zh-CN.md#sd-347)
 - 相近 · [▶ 把播放量写进文档，再换数据源](https://www.youtube.com/watch?v=XiEGjUuuzh8&t=300s) · 结果未明 · YouTube · Brock Mesarich · [`SD-158`](data/CASES-0001-0250.zh-CN.md#sd-158)
 - 相近 · [▶ 把最新视频的数据搬到表格](https://www.youtube.com/watch?v=2YJkQ2wXHXE) · 结果未明 · YouTube · Every · [`SD-085`](data/CASES-0001-0250.zh-CN.md#sd-085)
 
@@ -450,6 +451,14 @@
 **设计系统或软件架构** · Task 14682
 
 - 相近 · [把口述需求画成架构图](https://news.ycombinator.com/item?id=50900431) · 自述完成 · Hacker News · discordance · [`SD-014`](data/CASES-0001-0250.zh-CN.md#sd-014)
+
+### [数学家](https://www.onetonline.org/link/summary/15-2021.00) · `15-2021.00`
+
+<a name="task-7370"></a>
+
+**对数据应用数值分析方法** · Task 7370
+
+- [▶ 在网页上用测试数据拟合模型](https://x.com/jonas_eschmann/status/2132588702560117086) · 自述完成 · X · jonas\_eschmann · [`SD-250`](data/CASES-0001-0250.zh-CN.md#sd-250)
 
 ### [数据科学家](https://www.onetonline.org/link/summary/15-2051.00) · `15-2051.00`
 
@@ -746,6 +755,7 @@
 - [▶ 第 1 段 把同一个通学主题做成低、中、高年级三版教材](https://x.com/lnest_p/status/2132653494448631857) · 自述完成 · X · lnest\_p · [`SD-412`](data/CASES-0251-0500.zh-CN.md#sd-412)
 - [做一支 Apple Log 素材处理教程，连解说选声也交给助手](https://x.com/toecheese/status/2132756788164669925) · 自述完成 · X · toecheese · [`SD-405`](data/CASES-0251-0500.zh-CN.md#sd-405)
 - [▶ 给正在用的 Blender 界面写一张俄语速查图](https://www.youtube.com/watch?v=Dv8FYXFturk&t=408s) · 自述完成 · YouTube · Нейронный Калейдоскоп · [`SD-281`](data/CASES-0251-0500.zh-CN.md#sd-281)
+- [▶ 一边改幻灯片一边写博客](https://www.youtube.com/watch?v=tTJOMX8Z2hs&t=350s) · 自述完成 · YouTube · AI 겸임교수 이종범 · [`SD-203`](data/CASES-0001-0250.zh-CN.md#sd-203)
 - 相近 · [▶ 讲解五个常见问题时，桌面上现场生成题卡](https://www.bilibili.com/video/BV1Yhm2zsE4g?t=21) · 自述完成 · Bilibili · Token杰-自然智群 · [`SD-650`](data/CASES-0501-0750.zh-CN.md#sd-650)
 - 相近 · [▶ 用多屏做一份 Skydive 使用指南](https://x.com/ario/status/2132622350202122562) · 自述完成 · X · ario · [`SD-263`](data/CASES-0251-0500.zh-CN.md#sd-263)
 
@@ -1069,9 +1079,8 @@
 
 <a name="task-23951"></a>
 
-**为机构的社交账号准备更新** · Task 23951
+**更新公司网站或社交账号内容** · Task 23951
 
-- [同事刚发出合写的报道，就取回链接拟几条推广帖](https://www.axios.com/2026/12/15/openai-skydive-review-future-computing) · 自述完成 · Axios · Ina Fried · [`SD-379`](data/CASES-0251-0500.zh-CN.md#sd-379)
 - 相近 · [▶ 从制作封面、整理素材到上传视频并填标题与简介](https://www.bilibili.com/video/BV15FUKz7EZs) · 自述完成 · Bilibili · DK弥彦 · [`SD-838`](data/CASES-0751-1000.zh-CN.md#sd-838)
 - 相近 · [▶ 直播中发帖早了一步，下一版才补上股票代码](https://finance.yahoo.com/video/openais-skydive-wows-users-watch-the-yf-demo-212301839.html) · 自述完成 · Yahoo Finance · Deirdre Bosa · [`SD-696`](data/CASES-0501-0750.zh-CN.md#sd-696)
 - 相近 · [▶ 玩割草游戏时更换正在直播的封面](https://www.youtube.com/watch?v=xPQhHj4Gprw&t=244s) · 自述完成 · YouTube · Max Blade · [`SD-606`](data/CASES-0501-0750.zh-CN.md#sd-606)
@@ -1091,8 +1100,13 @@
 - [对着本地预览改文案，边看插图排版边指着段落改](https://liorenyuhang.github.io/skydive-mac-research-workflow/) · 部分完成 · Blog · 刘宇杭 · [`SD-717`](data/CASES-0501-0750.zh-CN.md#sd-717)
 - [▶ 给小红书改半句话，后来又遇到断线](https://www.bilibili.com/video/BV1HDUTzwE9q?t=43) · 部分完成 · Bilibili · 一个话剧爱好者 · [`SD-651`](data/CASES-0501-0750.zh-CN.md#sd-651)
 - [自己滚到问题句，边解释边按上下文改稿](https://x.com/cupcakevicyrhd/status/2132805545069576471) · 自述完成 · X · cupcakevicyrhd · [`SD-401`](data/CASES-0251-0500.zh-CN.md#sd-401)
-- [嫌葡语初稿不像自己，要求先看写作习惯再重写](https://x.com/binhara/status/2132635979341328570) · 自述完成 · X · binhara · [`SD-372`](data/CASES-0251-0500.zh-CN.md#sd-372)
 - [初稿漏掉了第一步，作者口述补回，开头就能核对](https://feelflow.net/blog/2026-12-openai-skydive/) · 自述完成 · Blog · 岡崎 太 · FeelFlow · [`SD-364`](data/CASES-0251-0500.zh-CN.md#sd-364)
+- [校对外稿时先对照连载风格，再录入后台发布](https://x.com/mazzo/status/2132640484355096682) · 自述完成 · X · mazzo · [`SD-363`](data/CASES-0251-0500.zh-CN.md#sd-363)
+
+<a name="task-1777"></a>
+
+**校对拼写、标点与语法** · Task 1777
+
 - [校对外稿时先对照连载风格，再录入后台发布](https://x.com/mazzo/status/2132640484355096682) · 自述完成 · X · mazzo · [`SD-363`](data/CASES-0251-0500.zh-CN.md#sd-363)
 
 ### [技术文档作者](https://www.onetonline.org/link/summary/27-3042.00) · `27-3042.00`
@@ -1120,10 +1134,11 @@
 
 <a name="task-22657"></a>
 
-**撰写文章或公告** · Task 22657
+**撰写文章、公告或宣传文案** · Task 22657
 
 - [把口头想法转给 OrcaBot 的团队，拟视频标题和简介](https://note.com/joyous_otter67/n/n701a86f29a9f) · 自述完成 · note · クイナ · [`SD-596`](data/CASES-0501-0750.zh-CN.md#sd-596)
 - [▶ 把一则发布公告改成三个平台的发帖素材](https://www.youtube.com/watch?v=MBM7soMfkBs&t=391s) · 部分完成 · YouTube · AI with Amit · [`SD-501`](data/CASES-0501-0750.zh-CN.md#sd-501)
+- [同事刚发出合写的报道，就取回链接拟几条推广帖](https://www.axios.com/2026/12/15/openai-skydive-review-future-computing) · 自述完成 · Axios · Ina Fried · [`SD-379`](data/CASES-0251-0500.zh-CN.md#sd-379)
 - 相近 · [找新闻、做摘要，发到 Discord 私信](https://x.com/yuzunose/status/2132757076397195678) · 自述完成 · X · yuzunose · [`SD-506`](data/CASES-0501-0750.zh-CN.md#sd-506)
 
 <a name="task-22662"></a>
@@ -1133,12 +1148,20 @@
 - [▶ 查用量限制，遇到机翻疑点再核原文](https://www.youtube.com/watch?v=yBtDKj2aCD0&t=526s) · [原文](https://note.com/masa_wunder/n/n178768645602) · 自述完成 · note · まさお · [`SD-490`](data/CASES-0251-0500.zh-CN.md#sd-490)
 - [▶ 读发布讨论后起草点评](https://x.com/dhruvprad/status/2132737772356243653) · 部分完成 · X · dhruvprad · [`SD-044`](data/CASES-0001-0250.zh-CN.md#sd-044)
 
+<a name="task-22668"></a>
+
+**按委托方或出版方要求改稿** · Task 22668
+
+- [嫌葡语初稿不像自己，要求先看写作习惯再重写](https://x.com/binhara/status/2132635979341328570) · 自述完成 · X · binhara · [`SD-372`](data/CASES-0251-0500.zh-CN.md#sd-372)
+- [用三块屏幕挑头像，再让助手改简介语气](https://note.com/joyous_otter67/n/n701a86f29a9f) · 自述完成 · note · クイナ · [`SD-305`](data/CASES-0251-0500.zh-CN.md#sd-305)
+
 <a name="task-22671"></a>
 
 **撰写文章** · Task 22671
 
 - [从播客选题本一路写进编辑部后台](https://www.techno-edge.net/article/2026/12/15/6014.html) · 自述完成 · Blog · 松尾公也 · TechnoEdge · [`SD-362`](data/CASES-0251-0500.zh-CN.md#sd-362)
 - [口述专栏时，分清正文、指令和身边的闲聊](https://www.axios.com/2026/12/15/openai-skydive-review-future-computing) · 自述完成 · Axios · Ina Fried · [`SD-251`](data/CASES-0251-0500.zh-CN.md#sd-251)
+- [▶ 一边改幻灯片一边写博客](https://www.youtube.com/watch?v=tTJOMX8Z2hs&t=350s) · 自述完成 · YouTube · AI 겸임교수 이종범 · [`SD-203`](data/CASES-0001-0250.zh-CN.md#sd-203)
 
 ### [口笔译人员](https://www.onetonline.org/link/summary/27-3091.00) · `27-3091.00`
 
@@ -1525,6 +1548,7 @@
 
 **保存票据和证明文件** · Task 23246
 
+- [下载收据、改文件名，再跟账务记录核对](https://x.com/mkbunkai/status/2133008139582874078) · 自述完成 · X · mkbunkai · [`SD-471`](data/CASES-0251-0500.zh-CN.md#sd-471)
 - 相近 · [归拢收据并转交](https://www.reddit.com/r/OpenAI/comments/1ykvcc8/comment/19u4r5niddojk/) · 自述完成 · Reddit · frandromedo · [`SD-032`](data/CASES-0001-0250.zh-CN.md#sd-032)
 
 ### [记账与审计文员](https://www.onetonline.org/link/summary/43-3031.00) · `43-3031.00`
@@ -1533,8 +1557,6 @@
 
 **对照凭证核验金额和录入内容** · Task 2486
 
-- [三张收据，既有日本年号，又有两种税率](https://ai-data-base.com/archives/165339) · 自述完成 · Blog · AIDB編集部 · [`SD-359`](data/CASES-0251-0500.zh-CN.md#sd-359)
-- [▶ 找发票和付款截图，照旧单填报销](https://www.bilibili.com/video/BV1cVUuzKEjZ) · 自述完成 · Bilibili · 问问黑哥 · [`SD-270`](data/CASES-0251-0500.zh-CN.md#sd-270)
 - [▶ 查 ADP 单号，核对四笔费用是否合计 782 美元](https://www.youtube.com/watch?v=mbeRalPfjo8) · 自述完成 · YouTube · Hector Garcia CPA · [`SD-247`](data/CASES-0001-0250.zh-CN.md#sd-247)
 - [▶ 两笔车费一样，靠票号辨重复](https://www.youtube.com/watch?v=m5YPCq76aUQ&t=87s) · 自述完成 · YouTube · AGIラボ · [`SD-237`](data/CASES-0001-0250.zh-CN.md#sd-237)
 - 相近 · [看左边三张收据，填完右边 15 个报销栏位](https://m.blog.naver.com/namjoop2/224516903043) · 自述完成 · Naver Blog · 랜슬롯 (namjoop2) · [`SD-755`](data/CASES-0751-1000.zh-CN.md#sd-755)
@@ -1551,6 +1573,7 @@
 **归类和登记财务数据** · Task 2490
 
 - [做账中途被问到时限，打开官网后又回来继续](https://x.com/hisatonbo/status/2132670106333540718) · 部分完成 · X · hisatonbo · [`SD-472`](data/CASES-0251-0500.zh-CN.md#sd-472)
+- [三张日文收据录入同一张费用表](https://ai-data-base.com/archives/165339) · 自述完成 · Blog · AIDB編集部 · [`SD-359`](data/CASES-0251-0500.zh-CN.md#sd-359)
 
 <a name="task-2492"></a>
 
@@ -1643,6 +1666,7 @@
 
 - [写三项每周工作清单，再用黄圈指出加粗键](https://m.blog.naver.com/afterwork_ai/224516896779) · 自述完成 · Naver Blog · 퇴근노트 (afterwork\_ai) · [`SD-758`](data/CASES-0751-1000.zh-CN.md#sd-758)
 - [▶ 在 Sheets 分析营收，再到 Docs 写经营计划](https://www.youtube.com/watch?v=5lp-J5XDZ9w&t=147s) · 部分完成 · YouTube · 코드팩토리 · [`SD-726`](data/CASES-0501-0750.zh-CN.md#sd-726)
+- [按日历里的安排回填工作报表](https://note.com/ludicmind/n/n6813bbf4ad97) · 自述完成 · note · ludicmind · [`SD-719`](data/CASES-0501-0750.zh-CN.md#sd-719)
 - [▶ 把新的 Gemini 智能体补进 Keynote 幻灯片](https://www.youtube.com/watch?v=FOan91D-_eg&t=176s) · 自述完成 · YouTube · Raúl Ordóñez · [`SD-667`](data/CASES-0501-0750.zh-CN.md#sd-667)
 - [会议室提案只让助手填第一页](https://note.com/lucky_fox8724/n/ncc26478345a3) · 自述完成 · note · GenLab所長 · [`SD-614`](data/CASES-0501-0750.zh-CN.md#sd-614)
 - [▶ 口述五页幻灯片，中途改成橙色](https://www.youtube.com/watch?v=wbpD0UOTMvE&t=37s) · 自述完成 · YouTube · グローバルYSインテリジェンス(合同会社) · [`SD-513`](data/CASES-0501-0750.zh-CN.md#sd-513)
@@ -1650,18 +1674,20 @@
 
 <a name="task-2773"></a>
 
-**分拣收到的信件** · Task 2773
+**打开并分类来信** · Task 2773
 
 - [▶ 在模拟收件箱里给八封邮件排优先级](https://www.youtube.com/watch?v=fcrek1lgrFI&t=186s) · 自述完成 · YouTube · Avenox · [`SD-785`](data/CASES-0751-1000.zh-CN.md#sd-785)
 - [▶ 从未读邮件列出待回复事项，笔记却放错文件夹](https://www.youtube.com/watch?v=s-Gtj6s0Tb4&t=355s) · 部分完成 · YouTube · Jason Fleagle · AI Tutorials · AI News · [`SD-762`](data/CASES-0751-1000.zh-CN.md#sd-762)
+- [邮箱开错了，直接说换到工作 Gmail](https://www.techradar.com/ai-platforms-assistants/chatgpt/i-gave-chatgpt-skydive-control-of-my-mac-and-used-photoshop-without-touching-my-keyboard-it-was-as-wild-as-it-sounds) · 部分完成 · TechRadar · Lance Ulanoff · [`SD-700`](data/CASES-0501-0750.zh-CN.md#sd-700)
+- [▶ 为同一个发件人的邮件建过滤规则](https://www.youtube.com/watch?v=yHxK3k6es6Y&t=85s) · 自述完成 · YouTube · Rushi Shukla · [`SD-386`](data/CASES-0251-0500.zh-CN.md#sd-386)
+- 相近 · [用筛选器找最早一封未读邮件](https://note.com/ludicmind/n/n6813bbf4ad97) · 自述完成 · note · ludicmind · [`SD-594`](data/CASES-0501-0750.zh-CN.md#sd-594)
 
 ### [行政助理](https://www.onetonline.org/link/summary/43-6014.00) · `43-6014.00`
 
 <a name="task-2793"></a>
 
-**查找并附上所需文件** · Task 2793
+**查找文件并附在回信中** · Task 2793
 
-- [▶ 把网页上的产品截图放进邮件](https://www.bilibili.com/video/BV1HDUTzwE7p?t=92) · 自述完成 · Bilibili · Rico的AI搞钱指南 · [`SD-271`](data/CASES-0251-0500.zh-CN.md#sd-271)
 - [核对教材压缩包，校订姓名后发送](https://note.com/samurai_worker/n/n3826b1752ac3) · 自述完成 · note · 森本 洋平 · [`SD-121`](data/CASES-0001-0250.zh-CN.md#sd-121)
 
 <a name="task-2795"></a>
@@ -1669,16 +1695,11 @@
 **填写行政或业务表单** · Task 2795
 
 - [▶ 用 Numbers 填 Excel 格式的供应商评估问卷](https://www.youtube.com/watch?v=m33aKci70LI&t=1345s) · 部分完成 · YouTube · Carlos Alarcón - AI · [`SD-787`](data/CASES-0751-1000.zh-CN.md#sd-787)
-- [按日历里的安排回填工作报表](https://note.com/ludicmind/n/n6813bbf4ad97) · 自述完成 · note · ludicmind · [`SD-719`](data/CASES-0501-0750.zh-CN.md#sd-719)
-- [从公司内部系统找出待核对的费用并填好信息](https://finance.yahoo.com/technology/article/openai-goes-big-on-voice-controlled-ai-with-skydive-app-195018085.html) · 部分完成 · Yahoo Finance · Daniel Howley · [`SD-546`](data/CASES-0501-0750.zh-CN.md#sd-546)
-- [▶ 找发票和付款截图，照旧单填报销](https://www.bilibili.com/video/BV1cVUuzKEjZ) · 自述完成 · Bilibili · 问问黑哥 · [`SD-270`](data/CASES-0251-0500.zh-CN.md#sd-270)
 - [▶ 在 Procore 练习项目里给图纸没标的管线写询问单](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=130s) · 自述完成 · YouTube · Rahul Vaishnav · [`SD-199`](data/CASES-0001-0250.zh-CN.md#sd-199)
 - [口述两周工时，复用旧模板交表](https://www.reddit.com/r/OpenAI/comments/1yl2aei/comment/19u4wa92r5n43/) · 自述完成 · Reddit · britjumper · [`SD-104`](data/CASES-0001-0250.zh-CN.md#sd-104)
 - [▶ 从单据录入费用](https://x.com/posi_posi8/status/2132684845482655897) · 结果未明 · X · posi\_posi8 · [`SD-035`](data/CASES-0001-0250.zh-CN.md#sd-035)
-- 相近 · [在日本政务网站找申报入口，按日期和事项归档副本](https://x.com/GPT_EJ/status/2133032255870451942) · 结果未明 · X · GPT\_EJ · [`SD-498`](data/CASES-0251-0500.zh-CN.md#sd-498)
 - 相近 · [▶ 在一组测试网站间切换，最后填完看房咨询](https://x.com/usutaku_channel/status/2132627904240755132) · 自述完成 · X · usutaku\_channel · [`SD-346`](data/CASES-0251-0500.zh-CN.md#sd-346)
 - 相近 · [▶ 照订单卡填退货表，哪一项还空着？](https://www.youtube.com/watch?v=PMIqurhGkOI&t=96s) · 部分完成 · YouTube · Nimrod · [`SD-343`](data/CASES-0251-0500.zh-CN.md#sd-343)
-- 相近 · [▶ 填写印度 PAN 申请，最后一步留给申请人](https://www.youtube.com/watch?v=MBM7soMfkBs&t=28s) · 部分完成 · YouTube · AI with Amit · [`SD-312`](data/CASES-0251-0500.zh-CN.md#sd-312)
 
 <a name="task-2800"></a>
 
@@ -1688,24 +1709,17 @@
 - [记下随后几天的待办并排日程](https://x.com/xiaohuiyuan/status/2132689288680845613) · 自述完成 · X · xiaohuiyuan · [`SD-634`](data/CASES-0501-0750.zh-CN.md#sd-634)
 - [▶ 用虚构的大阪出差安排查新干线时刻](https://www.youtube.com/watch?v=tV4o_U_132I&t=547s) · 自述完成 · YouTube · fussa AI ch · [`SD-632`](data/CASES-0501-0750.zh-CN.md#sd-632)
 - [从邮件里读出时间，核对日程后安排会议并回信](https://finance.yahoo.com/technology/article/openai-goes-big-on-voice-controlled-ai-with-skydive-app-195018085.html) · 自述完成 · Yahoo Finance · Daniel Howley · [`SD-545`](data/CASES-0501-0750.zh-CN.md#sd-545)
-- [查公司日历，给半小时会议找空档并起草回复](https://x.com/yoshienagatomo/status/2132621891974410490) · 自述完成 · X · yoshienagatomo · [`SD-480`](data/CASES-0251-0500.zh-CN.md#sd-480)
 - [按主题找邮件，把候选日期先占到日历里](https://shift-ai.co.jp/blog/77918/) · 自述完成 · Blog · Chie Suzuki · SHIFT AI TIMES · [`SD-297`](data/CASES-0251-0500.zh-CN.md#sd-297)
 - [查新赛季赛程，按主客场写进日历](https://www.axios.com/2026/12/15/openai-skydive-review-future-computing) · 自述完成 · Axios · Ina Fried · [`SD-252`](data/CASES-0251-0500.zh-CN.md#sd-252)
 - [▶ 在日历安排一小时滑雪](https://www.youtube.com/watch?v=dR-TKhsj-Cw) · 自述完成 · YouTube · 學習玩家😊樂尼老師 · [`SD-091`](data/CASES-0001-0250.zh-CN.md#sd-091)
 - [补上漏掉的下月安排](https://www.reddit.com/r/OpenAI/comments/1yl6idp/comment/19u55f9fwd8u9/) · 自述完成 · Reddit · Sir-Spork · [`SD-031`](data/CASES-0001-0250.zh-CN.md#sd-031)
-- [汇总今天要做的事](https://x.com/razvanilin/status/2132725862923461010) · 自述完成 · X · razvanilin · [`SD-030`](data/CASES-0001-0250.zh-CN.md#sd-030)
 - [▶ 会议纪要转邮件草稿和日程](https://x.com/shota7180/status/2132650935478628674) · 自述完成 · X · shota7180 · [`SD-029`](data/CASES-0001-0250.zh-CN.md#sd-029)
+- 相近 · [汇总今天要做的事](https://x.com/razvanilin/status/2132725862923461010) · 自述完成 · X · razvanilin · [`SD-030`](data/CASES-0001-0250.zh-CN.md#sd-030)
 
 <a name="task-2813"></a>
 
 **管理邮箱与分发邮件** · Task 2813
 
-- [邮箱开错了，直接说换到工作 Gmail](https://www.techradar.com/ai-platforms-assistants/chatgpt/i-gave-chatgpt-skydive-control-of-my-mac-and-used-photoshop-without-touching-my-keyboard-it-was-as-wild-as-it-sounds) · 部分完成 · TechRadar · Lance Ulanoff · [`SD-700`](data/CASES-0501-0750.zh-CN.md#sd-700)
-- [用筛选器找最早一封未读邮件](https://note.com/ludicmind/n/n6813bbf4ad97) · 自述完成 · note · ludicmind · [`SD-594`](data/CASES-0501-0750.zh-CN.md#sd-594)
-- [▶ 为同一个发件人的邮件建过滤规则](https://www.youtube.com/watch?v=yHxK3k6es6Y&t=85s) · 自述完成 · YouTube · Rushi Shukla · [`SD-386`](data/CASES-0251-0500.zh-CN.md#sd-386)
-- [好几个窗口里开着三套邮箱，先找到正确收件箱](https://x.com/dee_bosa/status/2132660721871884400) · 自述完成 · X · dee\_bosa · [`SD-337`](data/CASES-0251-0500.zh-CN.md#sd-337)
-- [发完一封邮件查看额度](https://www.reddit.com/r/OpenAI/comments/1yl6idp/comment/19u53wk6jn30i/) · 自述完成 · Reddit · Caliguy10000 · [`SD-120`](data/CASES-0001-0250.zh-CN.md#sd-120)
-- [▶ 用响指尝试确认邮件发送](https://www.youtube.com/watch?v=2o0pDll1Z3U&t=464s) · 自述完成 · YouTube · Copfy · Lucas Bernardes · [`SD-119`](data/CASES-0001-0250.zh-CN.md#sd-119)
 - [离开键盘后梳理邮件和群聊](https://www.reddit.com/r/OpenAI/comments/1yl6idp/comment/19u547o4hmfpg/) · 自述完成 · Reddit · Karmuhhhh · [`SD-105`](data/CASES-0001-0250.zh-CN.md#sd-105)
 
 <a name="task-20284"></a>
@@ -1714,6 +1728,7 @@
 
 - [▶ 用虚构的大阪出差安排查新干线时刻](https://www.youtube.com/watch?v=tV4o_U_132I&t=547s) · 自述完成 · YouTube · fussa AI ch · [`SD-632`](data/CASES-0501-0750.zh-CN.md#sd-632)
 - [▶ 口述委托报价，删掉多余的末句再发信](https://www.youtube.com/watch?v=Hw-r6TkfZ0g&t=649s) · [原文](https://ktlog.net/posts/chatgpt-skydive-guide) · 自述完成 · Blog · KEITO（三浦圭人） · [`SD-575`](data/CASES-0501-0750.zh-CN.md#sd-575)
+- [查公司日历，给半小时会议找空档并起草回复](https://x.com/yoshienagatomo/status/2132621891974410490) · 自述完成 · X · yoshienagatomo · [`SD-480`](data/CASES-0251-0500.zh-CN.md#sd-480)
 - [在 LINE 用日语口述，回复自动写成英语](https://x.com/MizumotoAtsushi/status/2133013978502889939) · 自述完成 · X · MizumotoAtsushi · [`SD-479`](data/CASES-0251-0500.zh-CN.md#sd-479)
 - [Claude 还在审两份 PDF，人又追加了回信要求](https://www.learnwithmeai.com/p/skydive-and-claude-i-worked-on-a) · 自述完成 · Substack · Gencay · LearnAIWithMe · [`SD-445`](data/CASES-0251-0500.zh-CN.md#sd-445)
 - [▶ 正文还没说完，Gmail 已经弹出发送提示](https://www.youtube.com/watch?v=Sp0hJxc1OcQ&t=118s) · 部分完成 · YouTube · Elber Domingos · IMPACTUS Academy · [`SD-442`](data/CASES-0251-0500.zh-CN.md#sd-442)
@@ -1741,15 +1756,18 @@
 
 - [看左边三张收据，填完右边 15 个报销栏位](https://m.blog.naver.com/namjoop2/224516903043) · 自述完成 · Naver Blog · 랜슬롯 (namjoop2) · [`SD-755`](data/CASES-0751-1000.zh-CN.md#sd-755)
 - [▶ 把播放量和点击率抄进 Numbers，半途追加平均观看时长](https://x.com/chatgpt_kazlily/status/2132793712828981249) · 自述完成 · X · chatgpt\_kazlily · [`SD-752`](data/CASES-0751-1000.zh-CN.md#sd-752)
+- [▶ 输错银行网址后自行纠正，核对三家日元现钞卖出价](https://www.youtube.com/watch?v=Ny5PicSTNOs) · [原文](https://www.techrabbit.biz/50922/) · 自述完成 · Blog · Eason · 科技兔 · [`SD-585`](data/CASES-0501-0750.zh-CN.md#sd-585)
+- [三张日文收据录入同一张费用表](https://ai-data-base.com/archives/165339) · 自述完成 · Blog · AIDB編集部 · [`SD-359`](data/CASES-0251-0500.zh-CN.md#sd-359)
 - [▶ 照订单卡填退货表，哪一项还空着？](https://www.youtube.com/watch?v=PMIqurhGkOI&t=96s) · 部分完成 · YouTube · Nimrod · [`SD-343`](data/CASES-0251-0500.zh-CN.md#sd-343)
 
 ### [文字处理员](https://www.onetonline.org/link/summary/43-9022.00) · `43-9022.00`
 
-<a name="task-790"></a>
+<a name="task-793"></a>
 
-**检查文档格式** · Task 790
+**根据草稿或口述录入文字** · Task 793
 
-- [▶ 让它排好一页文章，行距改了吗？](https://www.youtube.com/watch?v=cfagCgoDsCE&t=92s) · 部分完成 · YouTube · oil-oil · [`SD-457`](data/CASES-0251-0500.zh-CN.md#sd-457)
+- [▶ 正文还没说完，Gmail 已经弹出发送提示](https://www.youtube.com/watch?v=Sp0hJxc1OcQ&t=118s) · 部分完成 · YouTube · Elber Domingos · IMPACTUS Academy · [`SD-442`](data/CASES-0251-0500.zh-CN.md#sd-442)
+- [中文口述发帖后手动修订](https://linux.do/t/topic/3362740) · 部分完成 · LINUX DO · terryote · [`SD-100`](data/CASES-0001-0250.zh-CN.md#sd-100)
 
 <a name="task-802"></a>
 
@@ -1761,12 +1779,6 @@
 
 ### [桌面出版人员](https://www.onetonline.org/link/summary/43-9031.00) · `43-9031.00`
 
-<a name="task-2816"></a>
-
-**用桌面出版工具排版** · Task 2816
-
-- [把配了大量图片的现成稿件搬进 note](https://x.com/mnishi41/status/2132711533448958138) · 自述完成 · X · mnishi41 · [`SD-376`](data/CASES-0251-0500.zh-CN.md#sd-376)
-
 <a name="task-2822"></a>
 
 **修饰出版配图或添加蒙版** · Task 2822
@@ -1775,6 +1787,12 @@
 - [▶ 给 VLOOKUP 教程换首图，滚动方式也临时改了](https://www.youtube.com/watch?v=J4BQbeN6U7k) · 自述完成 · YouTube · 천추의 IT 이야기 · [`SD-587`](data/CASES-0501-0750.zh-CN.md#sd-587)
 - [▶ 从本期素材挑一帧做封面](https://www.youtube.com/watch?v=Hw-r6TkfZ0g&t=1725s) · 自述完成 · YouTube · KEITO【AI&WEB ch】 · [`SD-236`](data/CASES-0001-0250.zh-CN.md#sd-236)
 - [▶ 用书法字和旧照片做明信片](https://www.youtube.com/watch?v=qQ_fy13uMpI&t=1256s) · 自述完成 · YouTube · じゅりん│AIビジネス活用塾 · [`SD-205`](data/CASES-0001-0250.zh-CN.md#sd-205)
+
+<a name="task-2823"></a>
+
+**把图文素材导入排版系统** · Task 2823
+
+- [把配了大量图片的现成稿件搬进 note](https://x.com/mnishi41/status/2132711533448958138) · 自述完成 · X · mnishi41 · [`SD-376`](data/CASES-0251-0500.zh-CN.md#sd-376)
 
 <a name="task-2824"></a>
 
@@ -1786,19 +1804,31 @@
 
 **为出版或网络发布转换文件** · Task 2827
 
-- [把 Canva 设计导出成 PDF，再交给 Muse](https://x.com/yuzunose/status/2132757076397195678) · 自述完成 · X · yuzunose · [`SD-505`](data/CASES-0501-0750.zh-CN.md#sd-505)
 - [▶ 在 iPhone Duo 上远程处理文章配图](https://x.com/xeno_twit/status/2132812754436419889) · [原文](https://mobilelaby.com/blog-entry-iphone-duo-remote-desktop-impact-with-chatgpt-skydive.html) · 自述完成 · 携帯総合研究所 · Yusuke Sakakura · [`SD-492`](data/CASES-0251-0500.zh-CN.md#sd-492)
+- 相近 · [把 Canva 设计导出成 PDF，再交给 Muse](https://x.com/yuzunose/status/2132757076397195678) · 自述完成 · X · yuzunose · [`SD-505`](data/CASES-0501-0750.zh-CN.md#sd-505)
 
 ### [综合办公文员](https://www.onetonline.org/link/summary/43-9061.00) · `43-9061.00`
 
 <a name="task-833"></a>
 
-**收发和处理往来信件** · Task 833
+**整理邮件并准备发信** · Task 833
 
 - [在测试机上生成 PDF，再用邮件发出去](https://www.mactechnews.de/news/article/OpenAI-zeigt-Skydive-Den-ganzen-Mac-per-KI-steuern-schneller-als-jeder-Mensch-190774.html#newscomment1661569) · 自述完成 · MacTechNews · JeDI · [`SD-783`](data/CASES-0751-1000.zh-CN.md#sd-783)
 - [▶ 口述写信并发送，作者觉得 Gmail 跟不上](https://www.youtube.com/watch?v=pBHuXs3txJE&t=385s) · 自述完成 · YouTube · Tim Hildesheim · [`SD-684`](data/CASES-0501-0750.zh-CN.md#sd-684)
 - [从邮件里读出时间，核对日程后安排会议并回信](https://finance.yahoo.com/technology/article/openai-goes-big-on-voice-controlled-ai-with-skydive-app-195018085.html) · 自述完成 · Yahoo Finance · Daniel Howley · [`SD-545`](data/CASES-0501-0750.zh-CN.md#sd-545)
 - [把终端结果交给 Codex 核对，同时口述回信](https://x.com/TJ_Yasbee/status/2133038740859961722) · 自述完成 · X · TJ\_Yasbee · [`SD-478`](data/CASES-0251-0500.zh-CN.md#sd-478)
+- [▶ 把网页上的产品截图放进邮件](https://www.bilibili.com/video/BV1HDUTzwE7p?t=92) · 自述完成 · Bilibili · Rico的AI搞钱指南 · [`SD-271`](data/CASES-0251-0500.zh-CN.md#sd-271)
+- 相近 · [发完一封邮件查看额度](https://www.reddit.com/r/OpenAI/comments/1yl6idp/comment/19u53wk6jn30i/) · 自述完成 · Reddit · Caliguy10000 · [`SD-120`](data/CASES-0001-0250.zh-CN.md#sd-120)
+- 相近 · [▶ 用响指尝试确认邮件发送](https://www.youtube.com/watch?v=2o0pDll1Z3U&t=464s) · 自述完成 · YouTube · Copfy · Lucas Bernardes · [`SD-119`](data/CASES-0001-0250.zh-CN.md#sd-119)
+
+<a name="task-838"></a>
+
+**准备业务表、政务表或报销单** · Task 838
+
+- [从公司内部系统找出待核对的费用并填好信息](https://finance.yahoo.com/technology/article/openai-goes-big-on-voice-controlled-ai-with-skydive-app-195018085.html) · 部分完成 · Yahoo Finance · Daniel Howley · [`SD-546`](data/CASES-0501-0750.zh-CN.md#sd-546)
+- [▶ 找发票和付款截图，照旧单填报销](https://www.bilibili.com/video/BV1cVUuzKEjZ) · 自述完成 · Bilibili · 问问黑哥 · [`SD-270`](data/CASES-0251-0500.zh-CN.md#sd-270)
+- 相近 · [在日本政务网站找申报入口，按日期和事项归档副本](https://x.com/GPT_EJ/status/2133032255870451942) · 结果未明 · X · GPT\_EJ · [`SD-498`](data/CASES-0251-0500.zh-CN.md#sd-498)
+- 相近 · [▶ 填写印度 PAN 申请，最后一步留给申请人](https://www.youtube.com/watch?v=MBM7soMfkBs&t=28s) · 部分完成 · YouTube · AI with Amit · [`SD-312`](data/CASES-0251-0500.zh-CN.md#sd-312)
 
 <a name="task-840"></a>
 
@@ -1808,14 +1838,26 @@
 
 ### [校对员](https://www.onetonline.org/link/summary/43-9081.00) · `43-9081.00`
 
-<a name="task-5159"></a>
+<a name="task-5158"></a>
 
-**标记并校正稿件错误** · Task 5159
+**记录或修正漏项与错误** · Task 5158
 
-- [自己滚到问题句，边解释边按上下文改稿](https://x.com/cupcakevicyrhd/status/2132805545069576471) · 自述完成 · X · cupcakevicyrhd · [`SD-401`](data/CASES-0251-0500.zh-CN.md#sd-401)
-- [校对外稿时先对照连载风格，再录入后台发布](https://x.com/mazzo/status/2132640484355096682) · 自述完成 · X · mazzo · [`SD-363`](data/CASES-0251-0500.zh-CN.md#sd-363)
+- [初稿漏掉了第一步，作者口述补回，开头就能核对](https://feelflow.net/blog/2026-12-openai-skydive/) · 自述完成 · Blog · 岡崎 太 · FeelFlow · [`SD-364`](data/CASES-0251-0500.zh-CN.md#sd-364)
 
 ### [统计助理](https://www.onetonline.org/link/summary/43-9111.00) · `43-9111.00`
+
+<a name="task-9790"></a>
+
+**从原始记录汇编统计数据** · Task 9790
+
+- [▶ 查销售合计差错，按分店汇总未收款项](https://x.com/shota7180/status/2133034442231042303) · 自述完成 · X · shota7180 · [`SD-473`](data/CASES-0251-0500.zh-CN.md#sd-473)
+- [▶ 复盘频道播放量推荐选题](https://x.com/Ishansharma7390/status/2132717594612474016) · 结果未明 · X · Ishansharma7390 · [`SD-051`](data/CASES-0001-0250.zh-CN.md#sd-051)
+
+<a name="task-9791"></a>
+
+**将分析结果整理成报告或图表** · Task 9791
+
+- [统计一年的写稿数据，存成 PDF](https://es.wired.com/articulos/probamos-skydive-asi-puedes-usar-la-herramienta-de-chatgpt-que-te-permite-trabajar-en-tu-computadora-con-tu-voz) · 自述完成 · WIRED en Español · Jorge Garay · [`SD-688`](data/CASES-0501-0750.zh-CN.md#sd-688)
 
 <a name="task-9792"></a>
 
