@@ -4,9 +4,9 @@
 
 Community examples of [OpenAI Skydive](https://openai.com/index/meet-skydive/). Browse original demos and firsthand accounts by app, task and outcome. See where people stepped in and what happened next.
 
-**[1036 cases](#topics)** · **[391 videos](VIDEOS.md)** · **[38 reads](READING.md)** · [43 failures](#blocked) · [Latest](data/CASES-1001-1250.md) · [🤖 Robotics](#robotics) · [🔎 Visual review](#find-and-check)
+**[1038 cases](#topics)** · **[391 videos](VIDEOS.md)** · **[38 reads](READING.md)** · [43 failures](#blocked) · [Latest](data/CASES-1001-1250.md) · [🤖 Robotics](#robotics) · [🔎 Visual review](#find-and-check)
 
-**[Public demos · 896](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=demo)** · **[Fieldwork · 33](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=field)** · [Evidence notes](FIELDWORK.md) · [Archive · 107](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=archive)
+**[Public demos · 898](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=demo)** · **[Fieldwork · 33](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=field)** · [Evidence notes](FIELDWORK.md) · [Archive · 107](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=archive)
 
 Demos describe operations you can try, including tests with sample data. Fieldwork requires a practitioner doing real work with a concrete outcome. Each task counts once. Incomplete evidence stays in the archive.
 
@@ -57,7 +57,7 @@ Counts show cases by main goal. Open a title for the source or a case ID for the
 
 **Interaction**<br>[Live reactions 43](#live) · [Dictation and translation 21](#voice) · [Task switching 33](#multitasking) · [On-screen help 32](#guidance) · [Accessibility 10](#accessibility)
 
-**Daily life**<br>[Travel 22](#travel) · [Shopping 22](#shopping) · [Food and dining 11](#food) · [Tickets and support 13](#services) · [Family and care 5](#care) · [Public services 6](#civic)
+**Daily life**<br>[Travel 23](#travel) · [Shopping 22](#shopping) · [Food and dining 11](#food) · [Tickets and support 13](#services) · [Family and care 5](#care) · [Public services 6](#civic)
 
 **Work**<br>[Mail and meetings 47](#office) · [Documents and forms 25](#documents) · [Finance 34](#finance) · [Sales, ads and hiring 16](#business) · [Writing and publishing 38](#publishing) · [Property and construction 10](#property)
 
@@ -65,7 +65,7 @@ Counts show cases by main goal. Open a title for the source or a case ID for the
 
 **Creative work**<br>[Drawing and design 77](#design) · [Photo editing 18](#photo) · [3D and animation 22](#modeling) · [Video production 72](#media) · [Music and audio 23](#music) · [Streaming and podcasts 11](#streaming)
 
-**Tech**<br>[Development 17](#development) · [Testing and debugging 22](#testing) · [AI collaboration 28](#agents) · [Engineering and print 21](#engineering) · [Desktop and IT 55](#desktop) · [Connected devices 24](#devices) · [Robotics & Embodied AI 48](#robotics)
+**Tech**<br>[Development 17](#development) · [Testing and debugging 22](#testing) · [AI collaboration 28](#agents) · [Engineering and print 21](#engineering) · [Desktop and IT 55](#desktop) · [Connected devices 25](#devices) · [Robotics & Embodied AI 48](#robotics)
 
 **Games and sport**<br>[Boards and puzzles 38](#tabletop) · [Action and strategy 67](#games) · [Sports and fitness 5](#sports)
 
@@ -507,7 +507,7 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 
 <a name="travel"></a>
 
-## Travel · 22
+## Travel · 23
 
 [▶ Watch 16 videos](VIDEOS.md#watch-travel) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=travel) · [All categories](#topics)
 
@@ -536,8 +536,9 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 </details>
 
 <details>
-<summary><strong>Transport and bookings · 11 more</strong></summary>
+<summary><strong>Transport and bookings · 12 more</strong></summary>
 
+- **[Buy a train ticket to Nagoya during a busy day](https://x.com/yoshiokasaeko/status/2133158188191293895)** · 🟢 Reported done · *X · yoshiokasaeko* · [`SD-1037`](data/CASES-1001-1250.md#sd-1037)
 - **[Book a Shinkansen ticket through Eki-net](https://x.com/satococoa/status/2132757934803468428)** · 🟢 Reported done · *X · satococoa* · [`SD-771`](data/CASES-0751-1000.md#sd-771)
 - **[▶ Look up Shinkansen times for a mock Osaka trip](https://www.youtube.com/watch?v=tV4o_U_132I&t=547s)** · 🟢 Reported done · *YouTube · fussa AI ch* · [`SD-632`](data/CASES-0501-0750.md#sd-632)
 - **[▶ Ask by voice for an afternoon flight and a short Istanbul layover](https://www.youtube.com/watch?v=jB8fcxVpEc0)** · 🟢 Reported done · *YouTube · AI Tool Drop* · [`SD-631`](data/CASES-0501-0750.md#sd-631)
@@ -1879,7 +1880,7 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 
 <a name="devices"></a>
 
-## Connected devices · 24
+## Connected devices · 25
 
 [▶ Watch 10 videos](VIDEOS.md#watch-devices) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=devices) · [All categories](#topics)
 
@@ -1901,8 +1902,9 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 </details>
 
 <details>
-<summary><strong>Remote desktops and control · 9 more</strong></summary>
+<summary><strong>Remote desktops and control · 10 more</strong></summary>
 
+- **[Hold a key on one Mac to talk to Skydive on another](https://github.com/zorkary/walkeytalkey#what-the-tests-showed)** · 🟢 Reported done · *GitHub · zorkary* · [`SD-1038`](data/CASES-1001-1250.md#sd-1038)
 - **[▶ Ask a Mac to record its screen and open RoomPilot from an iPhone Duo](https://x.com/hm0429/status/2132891237904765297)** · 🟢 Reported done · *X · hm0429* · [`SD-804`](data/CASES-0751-1000.md#sd-804)
 - **[Run a Homebrew upgrade, then switch to an M4 Mac mini](https://x.com/count0/status/2132775393057018244)** · 🟢 Reported done · *X · count0* · [`SD-775`](data/CASES-0751-1000.md#sd-775)
 - **[Prepare photos for an article from an iPhone Duo](https://mobilelaby.com/blog-entry-iphone-duo-remote-desktop-impact-with-chatgpt-skydive.html)** · [▶ Watch](https://x.com/xeno_twit/status/2132812754436419889) · 🟢 Reported done · *携帯総合研究所 · Yusuke Sakakura* · [`SD-492`](data/CASES-0251-0500.md#sd-492)

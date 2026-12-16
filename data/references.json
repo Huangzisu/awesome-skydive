@@ -808,5 +808,13 @@
     "cases": [
       "SD-1036"
     ]
+  },
+  {
+    "url": "https://github.com/zorkary/walkeytalkey/blob/bab3e8bc2dfa314f8e3ef32c7c6189f678dafd83/README.md#what-the-tests-showed",
+    "en": "Original test notes at the documented revision",
+    "zh": "作者当时提交的测试记录",
+    "cases": [
+      "SD-1038"
+    ]
   }
 ]

@@ -4,9 +4,9 @@
 
 [OpenAI Skydive](https://openai.com/index/meet-skydive/) 社区案例库。按应用、场景和结果筛选原片与一手记录，看大家尝试了什么、何时接手、最后做到了哪一步。
 
-**[案例 1036](#topics)** · **[视频 391](VIDEOS.zh-CN.md)** · **[文章 38](READING.zh-CN.md)** · [遇阻 43](#blocked) · [最新收录](data/CASES-1001-1250.zh-CN.md) · [🤖 具身](#robotics) · [🔎 查图与审查](#find-and-check)
+**[案例 1038](#topics)** · **[视频 391](VIDEOS.zh-CN.md)** · **[文章 38](READING.zh-CN.md)** · [遇阻 43](#blocked) · [最新收录](data/CASES-1001-1250.zh-CN.md) · [🤖 具身](#robotics) · [🔎 查图与审查](#find-and-check)
 
-**[公开 Demo · 896](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=demo)** · **[真实业务实测 · 33](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=field)** · [实测证据说明](FIELDWORK.zh-CN.md) · [待核记录 · 107](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=archive)
+**[公开 Demo · 898](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=demo)** · **[真实业务实测 · 33](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=field)** · [实测证据说明](FIELDWORK.zh-CN.md) · [待核记录 · 107](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=archive)
 
 公开 Demo 收录可照着尝试的操作，允许测试数据。业务实测要求本人经办、任务真实、结果明确。每项任务只计一次，证据不足的记录保留在待核区。
 
@@ -57,7 +57,7 @@ X · <code>0:37</code>
 
 **人机互动**<br>[实时响应 43](#live) · [听写与翻译 21](#voice) · [多任务与接管 33](#multitasking) · [指点与教学 32](#guidance) · [辅助功能 10](#accessibility)
 
-**生活服务**<br>[差旅出行 22](#travel) · [购物与退换 22](#shopping) · [餐饮与食谱 11](#food) · [票务与客服 13](#services) · [家庭与照护 5](#care) · [政务与公共服务 6](#civic)
+**生活服务**<br>[差旅出行 23](#travel) · [购物与退换 22](#shopping) · [餐饮与食谱 11](#food) · [票务与客服 13](#services) · [家庭与照护 5](#care) · [政务与公共服务 6](#civic)
 
 **办公与经营**<br>[沟通与日程 47](#office) · [文档与表单 25](#documents) · [财务与行情 34](#finance) · [销售、广告与招聘 16](#business) · [编辑与发布 38](#publishing) · [房产与建筑 10](#property)
 
@@ -65,7 +65,7 @@ X · <code>0:37</code>
 
 **内容创作**<br>[绘图与设计 77](#design) · [照片处理 18](#photo) · [三维与动画 22](#modeling) · [视频制作 72](#media) · [音乐与音频 23](#music) · [直播与播客 11](#streaming)
 
-**技术与设备**<br>[软件开发 17](#development) · [测试与排错 22](#testing) · [多助手协作 28](#agents) · [工程设计与印前 21](#engineering) · [桌面与运维 55](#desktop) · [跨设备与智能家居 24](#devices) · [机器人与具身智能 48](#robotics)
+**技术与设备**<br>[软件开发 17](#development) · [测试与排错 22](#testing) · [多助手协作 28](#agents) · [工程设计与印前 21](#engineering) · [桌面与运维 55](#desktop) · [跨设备与智能家居 25](#devices) · [机器人与具身智能 48](#robotics)
 
 **游戏与运动**<br>[棋牌与解谜 38](#tabletop) · [动作与策略游戏 67](#games) · [运动与健身 5](#sports)
 
@@ -507,7 +507,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 <a name="travel"></a>
 
-## 差旅出行 · 22
+## 差旅出行 · 23
 
 [▶ 看本类的 16 条原片](VIDEOS.zh-CN.md#watch-travel) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=travel) · [返回分类](#topics)
 
@@ -536,8 +536,9 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 </details>
 
 <details>
-<summary><strong>交通查询与预订 · 另 11 条</strong></summary>
+<summary><strong>交通查询与预订 · 另 12 条</strong></summary>
 
+- **[忙的时候，让助手买一张去名古屋的车票](https://x.com/yoshiokasaeko/status/2133158188191293895)** · 🟢 自述完成 · *X · yoshiokasaeko* · [`SD-1037`](data/CASES-1001-1250.zh-CN.md#sd-1037)
 - **[用 Eki-net 订新干线车票](https://x.com/satococoa/status/2132757934803468428)** · 🟢 自述完成 · *X · satococoa* · [`SD-771`](data/CASES-0751-1000.zh-CN.md#sd-771)
 - **[▶ 用虚构的大阪出差安排查新干线时刻](https://www.youtube.com/watch?v=tV4o_U_132I&t=547s)** · 🟢 自述完成 · *YouTube · fussa AI ch* · [`SD-632`](data/CASES-0501-0750.zh-CN.md#sd-632)
 - **[▶ 查去曼谷的机票，临时加上下午起飞和伊斯坦布尔短转机](https://www.youtube.com/watch?v=jB8fcxVpEc0)** · 🟢 自述完成 · *YouTube · AI Tool Drop* · [`SD-631`](data/CASES-0501-0750.zh-CN.md#sd-631)
@@ -1879,7 +1880,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 <a name="devices"></a>
 
-## 跨设备与智能家居 · 24
+## 跨设备与智能家居 · 25
 
 [▶ 看本类的 10 条原片](VIDEOS.zh-CN.md#watch-devices) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=devices) · [返回分类](#topics)
 
@@ -1901,8 +1902,9 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 </details>
 
 <details>
-<summary><strong>远程桌面与遥控 · 另 9 条</strong></summary>
+<summary><strong>远程桌面与遥控 · 另 10 条</strong></summary>
 
+- **[两台 Mac 远程通话，按住键能问答，松开后再问无回应](https://github.com/zorkary/walkeytalkey#what-the-tests-showed)** · 🟢 自述完成 · *GitHub · zorkary* · [`SD-1038`](data/CASES-1001-1250.zh-CN.md#sd-1038)
 - **[▶ 用 iPhone Duo 让 Mac 录屏并打开 RoomPilot](https://x.com/hm0429/status/2132891237904765297)** · 🟢 自述完成 · *X · hm0429* · [`SD-804`](data/CASES-0751-1000.zh-CN.md#sd-804)
 - **[执行 Homebrew 升级命令，再切到 M4 Mac mini](https://x.com/count0/status/2132775393057018244)** · 🟢 自述完成 · *X · count0* · [`SD-775`](data/CASES-0751-1000.zh-CN.md#sd-775)
 - **[在 iPhone Duo 上远程处理文章配图](https://mobilelaby.com/blog-entry-iphone-duo-remote-desktop-impact-with-chatgpt-skydive.html)** · [▶ 视频](https://x.com/xeno_twit/status/2132812754436419889) · 🟢 自述完成 · *携帯総合研究所 · Yusuke Sakakura* · [`SD-492`](data/CASES-0251-0500.zh-CN.md#sd-492)
