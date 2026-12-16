@@ -2,7 +2,7 @@
 
 **[▶ Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en)** · [← All cases](README.md) · **[By task](#topics)** · [By app](APPS.md) · [Reading list](READING.md) · [简体中文](VIDEOS.zh-CN.md)
 
-**343 original videos** · [YouTube · 120](#youtube) · [Bilibili · 50](#bilibili) · [X shorts · 73](#short) · [Longer X clips · 87](#long) · [In posts · 13](#embedded)
+**344 original videos** · [YouTube · 120](#youtube) · [Bilibili · 50](#bilibili) · [X shorts · 73](#short) · [Longer X clips · 87](#long) · [In posts · 14](#embedded)
 
 [🤖 Robotics across platforms · 36](#robotics) · [Timing](#realtime) · [Visual review](#find-and-check)
 
@@ -18,7 +18,7 @@ Counts show original videos. A video can span several tasks. Each section shows 
 
 **Daily life**<br>[Travel 16](#watch-travel) · [Shopping 9](#watch-shopping) · [Food and dining 6](#watch-food) · [Tickets and support 2](#watch-services) · [Family and care 1](#watch-care) · [Public services 3](#watch-civic)
 
-**Work**<br>[Mail and meetings 17](#watch-office) · [Documents and forms 12](#watch-documents) · [Finance 17](#watch-finance) · [Sales, ads and hiring 7](#watch-business) · [Writing and publishing 9](#watch-publishing) · [Property and construction 5](#watch-property)
+**Work**<br>[Mail and meetings 17](#watch-office) · [Documents and forms 12](#watch-documents) · [Finance 17](#watch-finance) · [Sales, ads and hiring 7](#watch-business) · [Writing and publishing 10](#watch-publishing) · [Property and construction 5](#watch-property)
 
 **Learning and research**<br>[Education 6](#watch-education) · [Research 19](#watch-research) · [Visual search and review 9](#watch-visual) · [Data analysis 17](#watch-data)
 
@@ -900,6 +900,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 | 2:48 | [▶ Pack a random layout with every item facing left](https://by-luckk.github.io/skydive-robot-harness/#pack_objects_into_box_random)<br>*by-luckk* · [`SD-877`](data/CASES-0751-1000.md#sd-877) · [Robotics & Embodied AI](README.md#robotics) |
 | 1:40 | [▶ Use a set square to line up three blocks](https://by-luckk.github.io/skydive-robot-harness/#align_blocks)<br>*by-luckk* · [`SD-878`](data/CASES-0751-1000.md#sd-878) · [Robotics & Embodied AI](README.md#robotics) |
 | 0:15 | [▶ Prepare for a new contact before the first sales call ends](https://www.linkedin.com/posts/alexandernewiger_openais-skydive-is-insane-i-asked-it-to-activity-7538408420136214528-yYhf)<br>*Alex Newiger* · [`SD-884`](data/CASES-0751-1000.md#sd-884) · [Sales, ads and hiring](README.md#business) |
+| 4:14 | [▶ Prepare a holiday notice while the Christmas email is in progress](https://www.linkedin.com/posts/danielwje_openai-skydive-salesforce-activity-7538637081728827410-Dboo)<br>*Dan Williams* · [`SD-886`](data/CASES-0751-1000.md#sd-886) · [Writing and publishing](README.md#publishing) |
 
 <a name="short"></a>
 
@@ -1497,12 +1498,13 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 <a name="watch-publishing"></a>
 
-## Writing and publishing · 9
+## Writing and publishing · 10
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=publishing) · [All cases and outcomes](README.md#publishing) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
+| 4:14 | [▶ Prepare a holiday notice while the Christmas email is in progress](https://www.linkedin.com/posts/danielwje_openai-skydive-salesforce-activity-7538637081728827410-Dboo) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-886)<br>LinkedIn · *Dan Williams* |
 | 12:56 | [▶ 3:34 Draft new pages for Netsync’s AI services website](https://www.youtube.com/watch?v=s-Gtj6s0Tb4&t=214s) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-741)<br>YouTube · *Jason Fleagle · AI Tutorials · AI News* |
 | 10:32 | [▶ 0:43 Revise a Xiaohongshu caption and encounter a disconnect](https://www.bilibili.com/video/BV1HDUTzwE9q?t=43) · 🟡 [Partial](data/CASES-0501-0750.md#sd-651)<br>Bilibili · *一个话剧爱好者* |
 | 5:29 | [▶ Publish an article through a blog dashboard](https://www.bilibili.com/video/BV1hhUNzTEK9) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-643)<br>Bilibili · *benphant聊AI* |

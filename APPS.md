@@ -5,7 +5,7 @@
 
 **[Choose an app ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&pick=apps)** · [← All cases](README.md) · [By task](README.md#topics) · [Videos](VIDEOS.md) · [简体中文](APPS.zh-CN.md)
 
-**651 app and interface labels · 885 distinct tasks**
+**651 app and interface labels · 886 distinct tasks**
 
 Use ⌘F or Ctrl+F. The same task can appear under several tools. Follow ▶ to watch or the case ID to read the outcome. Generic labels such as “Browser” identify interfaces when the specific app is unknown.
 
@@ -558,7 +558,7 @@ X times are manual cues. Outcomes apply to the whole task. [How to read the labe
 | **Local test window** | [Verify a form submission against a separate receipt](https://github.com/1510207073/skydive-bridge)<br>🟢 Reported done · [Testing and debugging](README.md#testing) · GitHub · 1510207073 · [`SD-267`](data/CASES-0251-0500.md#sd-267) |
 | **Local web app** | [Check that searching for UI no longer matches build](https://github.com/pristren/skydive-codex-workflow-library#a-search-fix-from-this-build)<br>🟢 Reported done · [Testing and debugging](README.md#testing) · GitHub · pristren · [`SD-266`](data/CASES-0251-0500.md#sd-266) |
 | **Lolipop! web hosting** | [Flag 50% weekly usage during a website migration](https://x.com/taromatsumura/status/2132769714489434292)<br>🟡 Partial · [Live reactions](README.md#live) · X · taromatsumura · [`SD-443`](data/CASES-0251-0500.md#sd-443) |
-| **Lovable** | [▶ 12:04 Direct a website build in Lovable by voice](https://www.youtube.com/watch?v=DE0oYPelM3U&t=724s)<br>🟡 Partial · [Development](README.md#development) · YouTube · AKIN YILMAZ · [`SD-811`](data/CASES-0751-1000.md#sd-811) |
+| **Lovable** | [▶ Prepare a holiday notice while the Christmas email is in progress](https://www.linkedin.com/posts/danielwje_openai-skydive-salesforce-activity-7538637081728827410-Dboo)<br>🟢 Reported done · [Writing and publishing](README.md#publishing) · LinkedIn · Dan Williams · [`SD-886`](data/CASES-0751-1000.md#sd-886)<br><br>[▶ 12:04 Direct a website build in Lovable by voice](https://www.youtube.com/watch?v=DE0oYPelM3U&t=724s)<br>🟡 Partial · [Development](README.md#development) · YouTube · AKIN YILMAZ · [`SD-811`](data/CASES-0751-1000.md#sd-811) |
 | **Offline test page** | [▶ Compare a recorded snap with a spoken command](https://www.bilibili.com/video/BV1YnUAzKEi6)<br>🟡 Partial · [Live reactions](README.md#live) · Bilibili · AI拯救打工人-开源版 · [`SD-273`](data/CASES-0251-0500.md#sd-273) |
 | **Python** | [▶ Widen a window and add a canopy to a FreeCAD house model](https://x.com/akionionio/status/2133023877047767311)<br>🟢 Reported done · [Property and construction](README.md#property) · X · akionionio · [`SD-751`](data/CASES-0751-1000.md#sd-751) |
 | **Roblox Studio** | [▶ 5:11 Build a Thai temple scene and try it in Roblox](https://www.youtube.com/watch?v=aJzVxkvcfiM&t=311s)<br>🟢 Reported done · [Development](README.md#development) · YouTube · 2noobs · [`SD-671`](data/CASES-0501-0750.md#sd-671) |

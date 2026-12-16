@@ -2,7 +2,7 @@
 
 **[▶ 打开视频筛选器 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh)** · [← 返回案例库](README.zh-CN.md) · **[按场景](#topics)** · [按应用](APPS.zh-CN.md) · [延伸阅读](READING.zh-CN.md) · [English](VIDEOS.md)
 
-**343 条原片** · [YouTube · 120](#youtube) · [B 站 · 50](#bilibili) · [X 短片 · 73](#short) · [X 长视频 · 87](#long) · [文内录屏 · 13](#embedded)
+**344 条原片** · [YouTube · 120](#youtube) · [B 站 · 50](#bilibili) · [X 短片 · 73](#short) · [X 长视频 · 87](#long) · [文内录屏 · 14](#embedded)
 
 [🤖 跨平台机器人演示 · 36](#robotics) · [实时互动](#realtime) · [查图与审查](#find-and-check)
 
@@ -18,7 +18,7 @@ YouTube 和 B 站链接有章节时可直达对应操作。X 链接打开原帖�
 
 **生活服务**<br>[差旅出行 16](#watch-travel) · [购物与退换 9](#watch-shopping) · [餐饮与食谱 6](#watch-food) · [票务与客服 2](#watch-services) · [家庭与照护 1](#watch-care) · [政务与公共服务 3](#watch-civic)
 
-**办公与经营**<br>[沟通与日程 17](#watch-office) · [文档与表单 12](#watch-documents) · [财务与行情 17](#watch-finance) · [销售、广告与招聘 7](#watch-business) · [编辑与发布 9](#watch-publishing) · [房产与建筑 5](#watch-property)
+**办公与经营**<br>[沟通与日程 17](#watch-office) · [文档与表单 12](#watch-documents) · [财务与行情 17](#watch-finance) · [销售、广告与招聘 7](#watch-business) · [编辑与发布 10](#watch-publishing) · [房产与建筑 5](#watch-property)
 
 **学习与研究**<br>[教育学习 6](#watch-education) · [检索与核实 19](#watch-research) · [查图与审片 9](#watch-visual) · [数据分析 17](#watch-data)
 
@@ -900,6 +900,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 | 2:48 | [▶ 随机摆放的物品要全部朝左装箱](https://by-luckk.github.io/skydive-robot-harness/#pack_objects_into_box_random)<br>*by-luckk* · [`SD-877`](data/CASES-0751-1000.zh-CN.md#sd-877) · [机器人与具身智能](README.zh-CN.md#robotics) |
 | 1:40 | [▶ 尝试用三角尺把三块积木推齐](https://by-luckk.github.io/skydive-robot-harness/#align_blocks)<br>*by-luckk* · [`SD-878`](data/CASES-0751-1000.zh-CN.md#sd-878) · [机器人与具身智能](README.zh-CN.md#robotics) |
 | 0:15 | [▶ 客户临时转介绍，电话还没挂就备好下一通话术](https://www.linkedin.com/posts/alexandernewiger_openais-skydive-is-insane-i-asked-it-to-activity-7538408420136214528-yYhf)<br>*Alex Newiger* · [`SD-884`](data/CASES-0751-1000.zh-CN.md#sd-884) · [销售、广告与招聘](README.zh-CN.md#business) |
+| 4:14 | [▶ 准备圣诞营业时间公告，穿插测试节日邮件](https://www.linkedin.com/posts/danielwje_openai-skydive-salesforce-activity-7538637081728827410-Dboo)<br>*Dan Williams* · [`SD-886`](data/CASES-0751-1000.zh-CN.md#sd-886) · [编辑与发布](README.zh-CN.md#publishing) |
 
 <a name="short"></a>
 
@@ -1497,12 +1498,13 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 <a name="watch-publishing"></a>
 
-## 编辑与发布 · 9
+## 编辑与发布 · 10
 
 [筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=publishing) · [本类全部案例和结果](README.zh-CN.md#publishing) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
+| 4:14 | [▶ 准备圣诞营业时间公告，穿插测试节日邮件](https://www.linkedin.com/posts/danielwje_openai-skydive-salesforce-activity-7538637081728827410-Dboo) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-886)<br>LinkedIn · *Dan Williams* |
 | 12:56 | [▶ 3:34 给 Netsync 的 AI 服务网站起草新页面提纲](https://www.youtube.com/watch?v=s-Gtj6s0Tb4&t=214s) · 🟢 [自述完成](data/CASES-0501-0750.zh-CN.md#sd-741)<br>YouTube · *Jason Fleagle · AI Tutorials · AI News* |
 | 10:32 | [▶ 0:43 给小红书改半句话，后来又遇到断线](https://www.bilibili.com/video/BV1HDUTzwE9q?t=43) · 🟡 [部分完成](data/CASES-0501-0750.zh-CN.md#sd-651)<br>Bilibili · *一个话剧爱好者* |
 | 5:29 | [▶ 在博客后台把一篇文章发出去](https://www.bilibili.com/video/BV1hhUNzTEK9) · 🟢 [自述完成](data/CASES-0501-0750.zh-CN.md#sd-643)<br>Bilibili · *benphant聊AI* |

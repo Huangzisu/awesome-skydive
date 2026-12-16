@@ -2153,5 +2153,9 @@
   "SD-884": {
     "seconds": 15,
     "embedded": true
+  },
+  "SD-886": {
+    "seconds": 254,
+    "embedded": true
   }
 }

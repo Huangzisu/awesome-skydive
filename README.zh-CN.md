@@ -4,7 +4,7 @@
 
 [OpenAI Skydive](https://openai.com/index/meet-skydive/) 社区案例库。按应用、场景和结果筛选原片与一手记录，看大家尝试了什么、何时接手、最后做到了哪一步。
 
-**[案例 885](#topics)** · **[视频 343](VIDEOS.zh-CN.md)** · **[文章 38](READING.zh-CN.md)** · [遇阻 37](#blocked) · [最新收录](data/CASES-0751-1000.zh-CN.md) · [🤖 具身](#robotics) · [🔎 查图与审查](#find-and-check)
+**[案例 886](#topics)** · **[视频 344](VIDEOS.zh-CN.md)** · **[文章 38](READING.zh-CN.md)** · [遇阻 37](#blocked) · [最新收录](data/CASES-0751-1000.zh-CN.md) · [🤖 具身](#robotics) · [🔎 查图与审查](#find-and-check)
 
 <table>
 <tr>
@@ -55,7 +55,7 @@ X · <code>0:37</code>
 
 **生活服务**<br>[差旅出行 22](#travel) · [购物与退换 18](#shopping) · [餐饮与食谱 11](#food) · [票务与客服 10](#services) · [家庭与照护 5](#care) · [政务与公共服务 5](#civic)
 
-**办公与经营**<br>[沟通与日程 40](#office) · [文档与表单 22](#documents) · [财务与行情 28](#finance) · [销售、广告与招聘 11](#business) · [编辑与发布 29](#publishing) · [房产与建筑 10](#property)
+**办公与经营**<br>[沟通与日程 40](#office) · [文档与表单 22](#documents) · [财务与行情 28](#finance) · [销售、广告与招聘 11](#business) · [编辑与发布 30](#publishing) · [房产与建筑 10](#property)
 
 **学习与研究**<br>[教育学习 10](#education) · [检索与核实 38](#research) · [查图与审片 12](#visual) · [数据分析 25](#data)
 
@@ -870,16 +870,17 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 <a name="publishing"></a>
 
-## 编辑与发布 · 29
+## 编辑与发布 · 30
 
-[▶ 看本类的 9 条原片](VIDEOS.zh-CN.md#watch-publishing) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=publishing) · [返回分类](#topics)
+[▶ 看本类的 10 条原片](VIDEOS.zh-CN.md#watch-publishing) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=publishing) · [返回分类](#topics)
 
 - **[在编辑器里替记者填写配图元数据](https://es.wired.com/articulos/probamos-skydive-asi-puedes-usar-la-herramienta-de-chatgpt-que-te-permite-trabajar-en-tu-computadora-con-tu-voz)** · 🟢 自述完成<br>记者说，给待上传的配图填元数据是他每天都要重复的工作。这次由他在旁监督，助手把字段填完。文中没列字段名称，也没说图片是否上传。<br>Image metadata fields · *WIRED en Español · Jorge Garay* · [`SD-687`](data/CASES-0501-0750.zh-CN.md#sd-687)
 - **[▶ 刚搭好 AlgoLab，就把它介绍给 X 上的读者](https://x.com/arsh_goyal/status/2132847106742460514)** · 🟢 自述完成<br>12:18 发布介绍 AlgoLab 的帖子前，屏幕要求按 Tab 确认。12:37 能看到发送成功提示和帖子。13:17 的另一个草稿不能据此算作已发布。<br>X + AlgoLab · *X · arsh\_goyal* · [`SD-322`](data/CASES-0251-0500.zh-CN.md#sd-322)
 
 <details>
-<summary><strong>稿件编校与后台 · 另 9 条</strong></summary>
+<summary><strong>稿件编校与后台 · 另 10 条</strong></summary>
 
+- **[▶ 准备圣诞营业时间公告，穿插测试节日邮件](https://www.linkedin.com/posts/danielwje_openai-skydive-salesforce-activity-7538637081728827410-Dboo)** · 🟢 自述完成 · *LinkedIn · Dan Williams* · [`SD-886`](data/CASES-0751-1000.zh-CN.md#sd-886)
 - **[▶ 给 Netsync 的 AI 服务网站起草新页面提纲](https://www.youtube.com/watch?v=s-Gtj6s0Tb4&t=214s)** · 🟢 自述完成 · *YouTube · Jason Fleagle · AI Tutorials · AI News* · [`SD-741`](data/CASES-0501-0750.zh-CN.md#sd-741)
 - **[对着本地预览改文案，边看插图排版边指着段落改](https://liorenyuhang.github.io/skydive-mac-research-workflow/)** · 🟡 部分完成 · *Blog · 刘宇杭* · [`SD-717`](data/CASES-0501-0750.zh-CN.md#sd-717)
 - **[▶ 在博客后台把一篇文章发出去](https://www.bilibili.com/video/BV1hhUNzTEK9)** · 🟢 自述完成 · *Bilibili · benphant聊AI* · [`SD-643`](data/CASES-0501-0750.zh-CN.md#sd-643)

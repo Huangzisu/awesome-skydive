@@ -5,7 +5,7 @@
 
 **[打开应用选择器 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&pick=apps)** · [← 全部案例](README.zh-CN.md) · [按场景](README.zh-CN.md#topics) · [视频](VIDEOS.zh-CN.md) · [English](APPS.md)
 
-**651 个应用与界面标签 · 885 项不同任务**
+**651 个应用与界面标签 · 886 项不同任务**
 
 用 ⌘F 或 Ctrl+F 搜索。跨应用任务沿用同一编号。▶ 打开原片或带录屏的原文，点编号看结果。软件名未公开时保留 Browser 等通用界面名。
 
@@ -558,7 +558,7 @@ X 需手动定位。状态对应整项任务。[如何理解结果](README.zh-CN
 | **Local test window** | [点完验证按钮，再用独立回执检查提交结果](https://github.com/1510207073/skydive-bridge)<br>🟢 自述完成 · [测试与排错](README.zh-CN.md#testing) · GitHub · 1510207073 · [`SD-267`](data/CASES-0251-0500.zh-CN.md#sd-267) |
 | **Local web app** | [回归检查搜 UI 时还会不会命中 build](https://github.com/pristren/skydive-codex-workflow-library#a-search-fix-from-this-build)<br>🟢 自述完成 · [测试与排错](README.zh-CN.md#testing) · GitHub · pristren · [`SD-266`](data/CASES-0251-0500.zh-CN.md#sd-266) |
 | **Lolipop! web hosting** | [迁移网站时，助手提醒周用量已到一半](https://x.com/taromatsumura/status/2132769714489434292)<br>🟡 部分完成 · [实时响应](README.zh-CN.md#live) · X · taromatsumura · [`SD-443`](data/CASES-0251-0500.zh-CN.md#sd-443) |
-| **Lovable** | [▶ 12:04 直播中用语音让 Lovable 搭网站](https://www.youtube.com/watch?v=DE0oYPelM3U&t=724s)<br>🟡 部分完成 · [软件开发](README.zh-CN.md#development) · YouTube · AKIN YILMAZ · [`SD-811`](data/CASES-0751-1000.zh-CN.md#sd-811) |
+| **Lovable** | [▶ 准备圣诞营业时间公告，穿插测试节日邮件](https://www.linkedin.com/posts/danielwje_openai-skydive-salesforce-activity-7538637081728827410-Dboo)<br>🟢 自述完成 · [编辑与发布](README.zh-CN.md#publishing) · LinkedIn · Dan Williams · [`SD-886`](data/CASES-0751-1000.zh-CN.md#sd-886)<br><br>[▶ 12:04 直播中用语音让 Lovable 搭网站](https://www.youtube.com/watch?v=DE0oYPelM3U&t=724s)<br>🟡 部分完成 · [软件开发](README.zh-CN.md#development) · YouTube · AKIN YILMAZ · [`SD-811`](data/CASES-0751-1000.zh-CN.md#sd-811) |
 | **Offline test page** | [▶ 回放三次响指，再改用口头指令](https://www.bilibili.com/video/BV1YnUAzKEi6)<br>🟡 部分完成 · [实时响应](README.zh-CN.md#live) · Bilibili · AI拯救打工人-开源版 · [`SD-273`](data/CASES-0251-0500.zh-CN.md#sd-273) |
 | **Python** | [▶ 用 Mac 合成语音改住宅模型，重开文件再量尺寸](https://x.com/akionionio/status/2133023877047767311)<br>🟢 自述完成 · [房产与建筑](README.zh-CN.md#property) · X · akionionio · [`SD-751`](data/CASES-0751-1000.zh-CN.md#sd-751) |
 | **Roblox Studio** | [▶ 5:11 在 Roblox Studio 里搭泰式寺庙，再进游戏试玩](https://www.youtube.com/watch?v=aJzVxkvcfiM&t=311s)<br>🟢 自述完成 · [软件开发](README.zh-CN.md#development) · YouTube · 2noobs · [`SD-671`](data/CASES-0501-0750.zh-CN.md#sd-671) |
