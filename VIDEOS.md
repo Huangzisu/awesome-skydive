@@ -2,7 +2,7 @@
 
 **[▶ Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en)** · [← All cases](README.md) · **[By task](#topics)** · [By app](APPS.md) · [Reading list](READING.md) · [简体中文](VIDEOS.zh-CN.md)
 
-**391 original videos** · [YouTube · 143](#youtube) · [Bilibili · 50](#bilibili) · [X shorts · 77](#short) · [Longer X clips · 93](#long) · [In posts · 28](#embedded)
+**392 original videos** · [YouTube · 144](#youtube) · [Bilibili · 50](#bilibili) · [X shorts · 77](#short) · [Longer X clips · 93](#long) · [In posts · 28](#embedded)
 
 [🤖 Robotics across platforms · 36](#robotics) · [Timing](#realtime) · [Visual review](#find-and-check)
 
@@ -24,7 +24,7 @@ Counts show original videos. A video can span several tasks. Each section shows 
 
 **Creative work**<br>[Drawing and design 52](#watch-design) · [Photo editing 9](#watch-photo) · [3D and animation 13](#watch-modeling) · [Video production 51](#watch-media) · [Music and audio 16](#watch-music) · [Streaming and podcasts 9](#watch-streaming)
 
-**Tech**<br>[Development 9](#watch-development) · [Testing and debugging 11](#watch-testing) · [AI collaboration 16](#watch-agents) · [Engineering and print 13](#watch-engineering) · [Desktop and IT 13](#watch-desktop) · [Connected devices 10](#watch-devices) · [Robotics & Embodied AI 36](#robotics)
+**Tech**<br>[Development 9](#watch-development) · [Testing and debugging 12](#watch-testing) · [AI collaboration 16](#watch-agents) · [Engineering and print 13](#watch-engineering) · [Desktop and IT 13](#watch-desktop) · [Connected devices 10](#watch-devices) · [Robotics & Embodied AI 36](#robotics)
 
 **Games and sport**<br>[Boards and puzzles 27](#watch-tabletop) · [Action and strategy 38](#watch-games) · [Sports and fitness 3](#watch-sports)
 
@@ -693,6 +693,10 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 - [▶ 18:37　Follow step-by-step guidance in DaVinci Resolve](https://www.youtube.com/watch?v=m33aKci70LI&t=1117s) · DaVinci Resolve · 🟢 Reported done · [`SD-788`](data/CASES-0751-1000.md#sd-788)
 - [▶ 22:25　Work through a supplier questionnaire in an Excel file](https://www.youtube.com/watch?v=m33aKci70LI&t=1345s) · Numbers + Excel workbook · 🟡 Partial · [`SD-787`](data/CASES-0751-1000.md#sd-787)
+
+### [Ivan Malison](https://www.youtube.com/watch?v=pK75-wEBRNg) · 0:18 · times from footage
+
+- [▶ Mark a misspelled Python variable without editing the file](https://www.youtube.com/watch?v=pK75-wEBRNg) · freefall + Terminal + Mousepad · 🟢 Reported done · [`SD-1040`](data/CASES-1001-1250.md#sd-1040)
 
 ### [AI Tool Drop](https://www.youtube.com/watch?v=OeQrJNZ80RE) · 0:41
 
@@ -2022,12 +2026,13 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 <a name="watch-testing"></a>
 
-## Testing and debugging · 11
+## Testing and debugging · 12
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=testing) · [All cases and outcomes](README.md#testing) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
+| 0:18 | [▶ Mark a misspelled Python variable without editing the file](https://www.youtube.com/watch?v=pK75-wEBRNg) · 🟢 [Reported done](data/CASES-1001-1250.md#sd-1040)<br>YouTube · *Ivan Malison* |
 | 3:56 | [▶ Pause a Salesforce flow and run a test case on approval](https://www.linkedin.com/posts/krrish-joshi-b145b1197_salesforce-salesforceflow-openai-activity-7538808411371503616-wxT0) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-993)<br>LinkedIn · *Krrish Joshi* |
 | 12:59 | [▶ 3:00 Check which travel inquiry fields can wait](https://www.youtube.com/watch?v=J75A6ExlMfA&t=180s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-945)<br>YouTube · *Ryan Leonard · Lemur Marketing* |
 | 26:59 | [▶ 12:46 Playtest a game and leave feedback in an unsent draft](https://www.youtube.com/watch?v=8V-f9Eka0rM&t=766s) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-539)<br>YouTube · *Alex Finn* |

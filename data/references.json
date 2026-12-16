@@ -816,5 +816,13 @@
     "cases": [
       "SD-1038"
     ]
+  },
+  {
+    "url": "https://colonelpanic8.github.io/freefall/",
+    "en": "Maintainer’s 19-second desktop recording and a separate interactive example",
+    "zh": "维护者的 19 秒桌面原片及独立互动练习",
+    "cases": [
+      "SD-1040"
+    ]
   }
 ]

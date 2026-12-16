@@ -2424,5 +2424,12 @@
   },
   "SD-1036": {
     "seconds": 104
+  },
+  "SD-1040": {
+    "seconds": 18,
+    "timing": "observed",
+    "chapters": {
+      "SD-1040": 0
+    }
   }
 }
