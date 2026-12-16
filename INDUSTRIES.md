@@ -199,7 +199,7 @@ Wanted · [Check a correction in a publication’s CMS](https://github.com/Wanli
 
 **Practice or simulation · 3**
 
-- [▶ Check that the chart in a local market page actually loads](https://www.youtube.com/watch?v=TYDvIBzKsSs&t=287s) · Partial · YouTube · Globalcobots AI · `SD-315`
+- [▶ Check that the chart in a local market page actually loads](https://www.youtube.com/watch?v=nWUYQGX5QF8&t=287s) · Partial · YouTube · GlobalCobots · `SD-315`
 - [▶ Draw lines on a TradingView chart by voice](https://www.youtube.com/watch?v=0Wa6txiaHvY&t=74s) · Reported done · YouTube · 旁白君 AI 实验室 · `SD-210`
 - [▶ Prepare a mock acquisition analysis](https://x.com/murphy_rj/status/2132701306456285299) · Reported done · X · murphy\_rj · `SD-050`
 

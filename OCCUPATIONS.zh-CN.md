@@ -192,7 +192,7 @@
 
 **定位并记录软件疑点** · Task 14642
 
-- [▶ 本地行情页跑起来了，中间的图表却没加载](https://www.youtube.com/watch?v=TYDvIBzKsSs&t=287s) · 部分完成 · YouTube · Globalcobots AI · `SD-315`
+- [▶ 本地行情页跑起来了，中间的图表却没加载](https://www.youtube.com/watch?v=nWUYQGX5QF8&t=287s) · 部分完成 · YouTube · GlobalCobots · `SD-315`
 - [▶ 用 iPhone 镜像检查移动端网页](https://x.com/vanveluwen/status/2132731455478563033) · 部分完成 · X · vanveluwen · `SD-258`
 - [▶ 文件已验证 1 个，导出按钮怎么显示 0？](https://x.com/coopernusbaum/status/2132695508145590569) · 部分完成 · X · coopernusbaum · `SD-054`
 - 相近 · [▶ 切换设置分类，怎么还停在上一页的滚动位置？](https://x.com/shinshin86/status/2132667225958158672) · 自述完成 · X · shinshin86 · `SD-402`

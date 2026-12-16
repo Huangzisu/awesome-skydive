@@ -192,7 +192,7 @@ Wanted · [Claims Adjusters, Examiners, and Investigators](https://www.onetonlin
 
 **Identify and document software faults** · Task 14642
 
-- [▶ Check that the chart in a local market page actually loads](https://www.youtube.com/watch?v=TYDvIBzKsSs&t=287s) · Partial · YouTube · Globalcobots AI · `SD-315`
+- [▶ Check that the chart in a local market page actually loads](https://www.youtube.com/watch?v=nWUYQGX5QF8&t=287s) · Partial · YouTube · GlobalCobots · `SD-315`
 - [▶ Inspect a mobile site through iPhone Mirroring](https://x.com/vanveluwen/status/2132731455478563033) · Partial · X · vanveluwen · `SD-258`
 - [▶ One verified file. Why does Export show zero?](https://x.com/coopernusbaum/status/2132695508145590569) · Partial · X · coopernusbaum · `SD-054`
 - Related · [▶ Notice the old scroll position after switching settings](https://x.com/shinshin86/status/2132667225958158672) · Reported done · X · shinshin86 · `SD-402`

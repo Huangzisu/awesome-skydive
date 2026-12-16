@@ -2,7 +2,7 @@
 
 [按职业](OCCUPATIONS.zh-CN.md) · [按行业](INDUSTRIES.zh-CN.md) · [← 返回案例库](README.zh-CN.md) · [按应用查找](APPS.zh-CN.md) · [英文阅读](READING.zh-CN.md) · [English](VIDEOS.md)
 
-**210 条原片** / [🤖 机器人 · 10](#robotics) / [YouTube · 65](#youtube) / [B 站 · 22](#bilibili) / [其他 X 短片 · 54](#short) / [X 长视频 · 56](#long) / [文内录屏 · 3](#embedded)
+**211 条原片** / [🤖 机器人 · 10](#robotics) / [YouTube · 66](#youtube) / [B 站 · 22](#bilibili) / [其他 X 短片 · 54](#short) / [X 长视频 · 56](#long) / [文内录屏 · 3](#embedded)
 
 YouTube 和 B 站链接有章节时可直达对应操作。X 链接打开原帖，请按片段序号和时间定位。时长为整段原片或所链接分集的长度。
 
@@ -286,6 +286,11 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 - [▶ 7:44　用响指尝试确认邮件发送](https://www.youtube.com/watch?v=2o0pDll1Z3U&t=464s) · Gmail · 🟢 自述完成 · `SD-119`
 - [▶ 11:56　对着 Mac 说要找 WhatsApp 视频，PC 那边开始动了](https://www.youtube.com/watch?v=2o0pDll1Z3U&t=716s) · ChatGPT + Claude + WhatsApp · 🟡 部分完成 · `SD-358`
 
+### [西埜巧祐Nishino Kosuke](https://www.youtube.com/watch?v=Yq6-ars5k9U) · 14:52
+
+- [▶ 7:23　在移动的地图上给镰仓一日游编号](https://www.youtube.com/watch?v=Yq6-ars5k9U&t=443s) · Interactive map · 🟢 自述完成 · `SD-303`
+- [▶ 11:41　在自己的落地页上直接批注修改建议](https://www.youtube.com/watch?v=Yq6-ars5k9U&t=701s) · Landing page · 🟡 部分完成 · `SD-304`
+
 ### [개발동생](https://www.youtube.com/watch?v=ZqoYKtcrWRM) · 17:20
 
 - [▶ 2:16　屏幕写着 Blue，倒计时里要选红色](https://www.youtube.com/watch?v=ZqoYKtcrWRM&t=136s) · Focusaur + Excalidraw · 🟢 自述完成 · `SD-279`
@@ -360,9 +365,9 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 - [▶ 1:26　在气象厅日表里用两种颜色圈出最高气温](https://www.youtube.com/watch?v=JoQ96MHe6tA&t=86s) · Chrome + Japan Meteorological Agency · 🟢 自述完成 · `SD-244`
 
-### [Globalcobots AI](https://www.youtube.com/watch?v=TYDvIBzKsSs) · 7:28 · 按画面定位
+### [GlobalCobots](https://www.youtube.com/watch?v=nWUYQGX5QF8) · 7:28 · 按画面定位
 
-- [▶ 4:47　本地行情页跑起来了，中间的图表却没加载](https://www.youtube.com/watch?v=TYDvIBzKsSs&t=287s) · Browser + TradingView · 🟡 部分完成 · `SD-315`
+- [▶ 4:47　本地行情页跑起来了，中间的图表却没加载](https://www.youtube.com/watch?v=nWUYQGX5QF8&t=287s) · Browser + TradingView · 🟡 部分完成 · `SD-315`
 
 ### [Jeremy Pop Jones](https://www.youtube.com/watch?v=4HxFxhn-Y0g) · 7:33 · 按画面定位
 

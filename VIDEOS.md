@@ -2,7 +2,7 @@
 
 [Occupations](OCCUPATIONS.md) · [Industries](INDUSTRIES.md) · [← All cases](README.md) · [Browse by app](APPS.md) · [Reading list](READING.md) · [简体中文](VIDEOS.zh-CN.md)
 
-**210 original videos** / [🤖 Robotics · 10](#robotics) / [YouTube · 65](#youtube) / [Bilibili · 22](#bilibili) / [Other X shorts · 54](#short) / [Longer X clips · 56](#long) / [In articles · 3](#embedded)
+**211 original videos** / [🤖 Robotics · 10](#robotics) / [YouTube · 66](#youtube) / [Bilibili · 22](#bilibili) / [Other X shorts · 54](#short) / [Longer X clips · 56](#long) / [In articles · 3](#embedded)
 
 YouTube and Bilibili links include chapter times where available. X links open the post. Use the clip number and seek manually. Durations cover the full recording or the linked part of a series.
 
@@ -286,6 +286,11 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 - [▶ 7:44　Try a finger snap while sending mail](https://www.youtube.com/watch?v=2o0pDll1Z3U&t=464s) · Gmail · 🟢 Reported done · `SD-119`
 - [▶ 11:56　Start a video search on a Mac and see it reach a PC](https://www.youtube.com/watch?v=2o0pDll1Z3U&t=716s) · ChatGPT + Claude + WhatsApp · 🟡 Partial · `SD-358`
 
+### [西埜巧祐Nishino Kosuke](https://www.youtube.com/watch?v=Yq6-ars5k9U) · 14:52
+
+- [▶ 7:23　Number a day trip directly on the map](https://www.youtube.com/watch?v=Yq6-ars5k9U&t=443s) · Interactive map · 🟢 Reported done · `SD-303`
+- [▶ 11:41　Mark suggested changes on a live landing page](https://www.youtube.com/watch?v=Yq6-ars5k9U&t=701s) · Landing page · 🟡 Partial · `SD-304`
+
 ### [개발동생](https://www.youtube.com/watch?v=ZqoYKtcrWRM) · 17:20
 
 - [▶ 2:16　Pick the ink color while the clock runs down](https://www.youtube.com/watch?v=ZqoYKtcrWRM&t=136s) · Focusaur + Excalidraw · 🟢 Reported done · `SD-279`
@@ -360,9 +365,9 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 - [▶ 1:26　Circle two daily highs in a dense weather table](https://www.youtube.com/watch?v=JoQ96MHe6tA&t=86s) · Chrome + Japan Meteorological Agency · 🟢 Reported done · `SD-244`
 
-### [Globalcobots AI](https://www.youtube.com/watch?v=TYDvIBzKsSs) · 7:28 · times from footage
+### [GlobalCobots](https://www.youtube.com/watch?v=nWUYQGX5QF8) · 7:28 · times from footage
 
-- [▶ 4:47　Check that the chart in a local market page actually loads](https://www.youtube.com/watch?v=TYDvIBzKsSs&t=287s) · Browser + TradingView · 🟡 Partial · `SD-315`
+- [▶ 4:47　Check that the chart in a local market page actually loads](https://www.youtube.com/watch?v=nWUYQGX5QF8&t=287s) · Browser + TradingView · 🟡 Partial · `SD-315`
 
 ### [Jeremy Pop Jones](https://www.youtube.com/watch?v=4HxFxhn-Y0g) · 7:33 · times from footage
 

@@ -4,7 +4,7 @@
 
 [OpenAI Skydive](https://openai.com/index/meet-skydive/) 社区案例库。跟着原始演示和一手记录，看大家尝试了什么、何时接手、最后发生了什么。
 
-**[案例 463](#topics)** · **[视频 210](VIDEOS.zh-CN.md)** · **[文章 24](READING.zh-CN.md)** · [遇阻 18](#blocked) · [🤖 机器人与具身智能](#robotics) · [🔎 查找与审查](#find-and-check)
+**[案例 463](#topics)** · **[视频 211](VIDEOS.zh-CN.md)** · **[文章 24](READING.zh-CN.md)** · [遇阻 18](#blocked) · [🤖 机器人与具身智能](#robotics) · [🔎 查找与审查](#find-and-check)
 
 <table>
 <tr>
@@ -349,7 +349,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 <summary><strong>读图与圈注 · 5</strong></summary>
 
 - **[▶ 把纸质海报举到摄像头前，挪近后再读](https://www.youtube.com/watch?v=o4WhkoatqiM&t=510s)** · 🟢 自述完成<br>9:06 镜像画面上的小字很难看清。作者把海报挪近，10:14 屏幕浮层列出尘螨、宠物毛等内容。未逐字核对全文。<br>Photo Booth + Printed poster · *YouTube · Izzat Azizi* · `SD-308`
-- **[在自己的落地页上直接批注修改建议](https://note.com/kousuke_nishino/n/n2535541400fe)** · 🟡 部分完成<br>作者让助手把改进意见写在正在看的落地页上。他看到了批注，却不清楚结果保存在哪里。<br>Landing page · *note · 西埜巧祐* · `SD-304`
+- **[在自己的落地页上直接批注修改建议](https://note.com/kousuke_nishino/n/n2535541400fe)** · [▶ 视频](https://www.youtube.com/watch?v=Yq6-ars5k9U&t=701s) · 🟡 部分完成<br>作者让助手把改进意见写在正在看的落地页上。他看到了批注，却不清楚结果保存在哪里。<br>Landing page · *note · 西埜巧祐* · `SD-304`
 - **[▶ 翻译官网并在屏幕上划重点](https://www.youtube.com/watch?v=w_qSAdzX8Xw&t=845s)** · 🟢 自述完成<br>作者让它调用浏览器插件翻译一个官网，再用屏幕浮层画线标出重点。<br>Browser translation extension + screen annotations · *YouTube · NiceKate AI* · `SD-214`
 - **[▶ 口头要求标图中关键水平线](https://x.com/manan_0308/status/2132683311378247786)** · 🟢 自述完成<br>作者对帖子中的 NVIDIA 图表语音下令做了标注。<br>X + chart · *X · manan\_0308* · `SD-010`
 - **[边读图边标出关键区域](https://x.com/jukan05/status/2132693832068386900)** · 🟢 自述完成<br>用户称它能在卖方研报图上直接高亮值得看的位置。<br>Research chart · *X · jukan05* · `SD-009`
@@ -429,7 +429,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 - **[▶ 从壁纸认城市，再把航班目的地从奥克兰纠正到旧金山](https://www.youtube.com/watch?v=ufDPeZyYPAo&t=1704s)** · 🟡 部分完成<br>27:37 先问壁纸拍的是哪座城市，再查从班加罗尔出发、未来半年的商务舱。28:46 作者指出要去旧金山，28:56 认可了调整。没有购票回执。<br>Desktop wallpaper + Flight search · *YouTube · Ishan Sharma* · `SD-384`
 - **[▶ 查去迈索尔的火车，出发地是车站还是机场？](https://x.com/arsh_goyal/status/2132847106742460514)** · 🟡 部分完成<br>6:44 出现从班加罗尔到迈索尔的火车时刻表。6:59 出发栏显示 KSR Bengaluru，助手仍在问指的是车站还是机场。未见出票。<br>Google Search + Train timetable · *X · arsh\_goyal* · `SD-320`
 - **[▶ 租车比价时查到结算页的含税总价](https://www.youtube.com/watch?v=MBM7soMfkBs&t=1251s)** · 🟢 自述完成<br>21:45 的 Model 3 结算页显示合计 355.23 美元，其中税费等为 42.25 美元。未见下单。<br>Turo · *YouTube · AI with Amit* · `SD-314`
-- **[在移动的地图上给镰仓一日游编号](https://note.com/kousuke_nishino/n/n2535541400fe)** · 🟢 自述完成<br>作者说助手边移动地图边在图上标出 1 至 4 号站和行程，从东京出发，经咖啡馆后从镰仓站返程。时间为助手建议，未逐班核对。<br>Interactive map · *note · 西埜巧祐* · `SD-303`
+- **[在移动的地图上给镰仓一日游编号](https://note.com/kousuke_nishino/n/n2535541400fe)** · [▶ 视频](https://www.youtube.com/watch?v=Yq6-ars5k9U&t=443s) · 🟢 自述完成<br>作者说助手边移动地图边在图上标出 1 至 4 号站和行程，从东京出发，经咖啡馆后从镰仓站返程。时间为助手建议，未逐班核对。<br>Interactive map · *note · 西埜巧祐* · `SD-303`
 - **[▶ 发现途经点放错，把地点拖回正确顺序](https://www.youtube.com/watch?v=m5YPCq76aUQ&t=120s)** · 🟢 自述完成<br>作者说途经点被放到了路线末尾。Skydive 重新拖动排序，2:13 的地图预计步行时间从 10 分钟变为 12 分钟。视频没有实走计时。<br>Google Maps · *YouTube · AGIラボ* · `SD-239`
 - **[检索复杂航线的机票](https://www.reddit.com/r/ChatGPT/comments/1yl10bz/im_pretty_blown_away_by_skydive_in_chatgpt/)** · 🟢 自述完成<br>作者试过查询复杂行程的机票，称几项试用中只遇到轻微延迟。没有给出订票或比价记录。<br>Flight search · *Reddit · Dacadey · post* · `SD-107`
 - **[从预约消息查车程和路边停车](https://news.ycombinator.com/item?id=50898272)** · 🟢 自述完成<br>作者说它先取得口头同意再将地址用于地图，并用街景查看附近停车情况。<br>Messages + Google Maps · *Hacker News · rzimmerman* · `SD-045`
@@ -911,7 +911,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 <summary><strong>排障与回归 · 5</strong></summary>
 
 - **[▶ 查完一个测试报错，把三条条件路径画出来](https://x.com/Atsushi07311/status/2132688399241036231)** · 🟡 部分完成<br>作者说这是用于验证的报错场景。0:01 先出现标题，0:06 画面列出三条路径，0:10 底部已有三栏总结。没有展示修复验证。<br>Diagnostic diagram · *X · Atsushi07311* · `SD-374`
-- **[▶ 本地行情页跑起来了，中间的图表却没加载](https://www.youtube.com/watch?v=TYDvIBzKsSs&t=287s)** · 🟡 部分完成<br>4:47 可以看到行情条和西班牙股票列表，但 TradingView 面板提示 IBEX 35 在此不可用。没有核实后续是否修复。<br>Browser + TradingView · *YouTube · Globalcobots AI* · `SD-315`
+- **[▶ 本地行情页跑起来了，中间的图表却没加载](https://www.youtube.com/watch?v=nWUYQGX5QF8&t=287s)** · 🟡 部分完成<br>4:47 可以看到行情条和西班牙股票列表，但 TradingView 面板提示 IBEX 35 在此不可用。没有核实后续是否修复。<br>Browser + TradingView · *YouTube · GlobalCobots* · `SD-315`
 - **[点完验证按钮，再用独立回执检查提交结果](https://github.com/1510207073/skydive-bridge)** · 🟢 自述完成<br>Skydive 在本地测试窗填入随机字符串，点击 Verify。测试端既查屏幕提示，也比对按钮另行记录的值。作者公开的一次运行中两项都通过。<br>Local test window + Codex · *GitHub · 1510207073* · `SD-267`
 - **[▶ 改价后核对页面和源文件](https://www.youtube.com/watch?v=91J8-553lLk&t=165s)** · 🟡 部分完成<br>按钮和合计都显示 7 美元，文件里却多了一处 $7。测试者指出确切位置后，Skydive 只删了两个字符，随后由 Codex 检查两种杯型。<br>TextEdit + Safari · *YouTube · Beau Johnson* · `SD-082`
 - **[跨设备配置并验证是否真正连通](https://github.com/openai/codex/issues/68084)** · 🟡 部分完成<br>约 95 分钟后拿到了备份和离线原型，但仍未完成配对，也没有端到端连通的证据。<br>macOS + Linux · *GitHub · ardjo-s · #68084* · `SD-061`
@@ -1003,7 +1003,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 - **[接完电话，耳机切回 Mac 了，助手却听不见](https://substack.com/@danielsemperepico/note/c-413506002)** · 🔴 遇阻<br>作者说，电话结束后 AirPods 已经切回电脑，Skydive 却没有继续接收他说的话。没有定位问题发生在音频链路的哪一段，也没有说明如何恢复。<br>AirPods + Mac · *Substack · Daniel Sempere Pico* · `SD-451`
 - **[用电视遥控器的麦克风给电脑下指令](https://github.com/zfdang/remote-buddy/issues/466)** · 🟡 部分完成<br>按住语音键时微信输入法也会听写。作者临时换了快捷键，Skydive 能正常回答，微信输入法也没再启动。结束后还得手动切回来。<br>Chromecast remote + Remote Buddy + WeChat Input · *GitHub · ZBoxMan* · `SD-264`
-- **[误触发后调整语音指令](https://news.ycombinator.com/item?id=50898361)** · 🟡 部分完成<br>用户打嗝时，助手把声音误认成“打响指”指令，提前发出了邮件。用户随后关闭该指令，并新增了用鼠标滚轮触发滚动的指令。<br>Voice commands + email · *Hacker News · nerevarthelame* · `SD-171`
+- **[打嗝触发了发信指令？](https://news.ycombinator.com/item?id=50898361)** · ⚪ 结果未明<br>Hacker News 上一条评论称打嗝被当成响指，随后又打趣说要专门设置滚轮才能滚动页面。这段话可能是调侃，没有录屏可证实误发。<br>Voice commands + email · *Hacker News · nerevarthelame* · `SD-171`
 - **[用唤醒词重新开始监听](https://www.reddit.com/r/ChatGPT/comments/1yl488j/i_made_a_wake_word_for_skydive_because_it_uses_up/)** · 🟢 自述完成<br>作者另写了菜单栏工具，说出唤醒词后等麦克风亮起再提问，也提醒别人说话可能误触发。<br>Hey Skydive · *Reddit · Common\_Metal\_2104* · `SD-163`
 
 </details>

@@ -130,6 +130,17 @@
     "seconds": 21,
     "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2132621950778552320/pu/img/BdZDPMI_LzQV0ubU.jpg"
   },
+  "SD-074": {
+    "seconds": 697,
+    "chapters": {
+      "SD-074": 40,
+      "SD-125": 444,
+      "SD-126": 501
+    },
+    "url": "https://www.youtube.com/watch?v=2lDQHLyMngI",
+    "credit": "Peter Yang",
+    "poster": "https://i.ytimg.com/vi/2lDQHLyMngI/mqdefault.jpg"
+  },
   "SD-076": {
     "seconds": 7,
     "poster": "https://pbs.twimg.com/amplify_video_thumb/2132600454605656065/img/0sRxD8GnsP_QQWFI.jpg"
@@ -317,17 +328,6 @@
     },
     "poster": "https://i.ytimg.com/vi/HsvhH4tyEyQ/mqdefault.jpg"
   },
-  "SD-074": {
-    "seconds": 697,
-    "chapters": {
-      "SD-074": 40,
-      "SD-125": 444,
-      "SD-126": 501
-    },
-    "url": "https://www.youtube.com/watch?v=2lDQHLyMngI",
-    "credit": "Peter Yang",
-    "poster": "https://i.ytimg.com/vi/2lDQHLyMngI/mqdefault.jpg"
-  },
   "SD-157": {
     "seconds": 554,
     "chapters": {
@@ -348,6 +348,72 @@
     "seconds": 316,
     "chapters": {
       "SD-162": 0
+    }
+  },
+  "SD-188": {
+    "seconds": 910,
+    "chapters": {
+      "SD-188": 0
+    }
+  },
+  "SD-189": {
+    "seconds": 2375,
+    "chapters": {
+      "SD-189": 0
+    }
+  },
+  "SD-190": {
+    "seconds": 975,
+    "chapters": {
+      "SD-190": 0
+    }
+  },
+  "SD-191": {
+    "seconds": 229,
+    "chapters": {
+      "SD-191": 0
+    }
+  },
+  "SD-192": {
+    "seconds": 631,
+    "chapters": {
+      "SD-192": 0
+    }
+  },
+  "SD-193": {
+    "seconds": 990,
+    "chapters": {
+      "SD-193": 0
+    }
+  },
+  "SD-194": {
+    "seconds": 157,
+    "chapters": {
+      "SD-194": 0
+    }
+  },
+  "SD-195": {
+    "seconds": 233,
+    "chapters": {
+      "SD-195": 0
+    }
+  },
+  "SD-196": {
+    "seconds": 323,
+    "chapters": {
+      "SD-196": 0
+    }
+  },
+  "SD-197": {
+    "seconds": 679,
+    "chapters": {
+      "SD-197": 0
+    }
+  },
+  "SD-198": {
+    "seconds": 74,
+    "chapters": {
+      "SD-198": 0
     }
   },
   "SD-199": {
@@ -559,72 +625,6 @@
   "SD-269": {
     "seconds": 70
   },
-  "SD-188": {
-    "seconds": 910,
-    "chapters": {
-      "SD-188": 0
-    }
-  },
-  "SD-189": {
-    "seconds": 2375,
-    "chapters": {
-      "SD-189": 0
-    }
-  },
-  "SD-190": {
-    "seconds": 975,
-    "chapters": {
-      "SD-190": 0
-    }
-  },
-  "SD-191": {
-    "seconds": 229,
-    "chapters": {
-      "SD-191": 0
-    }
-  },
-  "SD-192": {
-    "seconds": 631,
-    "chapters": {
-      "SD-192": 0
-    }
-  },
-  "SD-193": {
-    "seconds": 990,
-    "chapters": {
-      "SD-193": 0
-    }
-  },
-  "SD-194": {
-    "seconds": 157,
-    "chapters": {
-      "SD-194": 0
-    }
-  },
-  "SD-195": {
-    "seconds": 233,
-    "chapters": {
-      "SD-195": 0
-    }
-  },
-  "SD-196": {
-    "seconds": 323,
-    "chapters": {
-      "SD-196": 0
-    }
-  },
-  "SD-197": {
-    "seconds": 679,
-    "chapters": {
-      "SD-197": 0
-    }
-  },
-  "SD-198": {
-    "seconds": 74,
-    "chapters": {
-      "SD-198": 0
-    }
-  },
   "SD-270": {
     "seconds": 278,
     "chapters": {
@@ -711,6 +711,15 @@
       "SD-298": 139,
       "SD-299": 276,
       "SD-300": 368
+    }
+  },
+  "SD-303": {
+    "seconds": 892,
+    "url": "https://www.youtube.com/watch?v=Yq6-ars5k9U",
+    "credit": "西埜巧祐Nishino Kosuke",
+    "chapters": {
+      "SD-303": 443,
+      "SD-304": 701
     }
   },
   "SD-307": {

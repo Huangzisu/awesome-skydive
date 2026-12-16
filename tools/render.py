@@ -407,7 +407,8 @@ def validate_videos(records, videos):
         for child, start in chapters.items():
             require(child in records and child not in covered, child)
             require(source_group(records[code]) == source_group(records[child]), child)
-            require(child == code or records[child]["source"]["url"] == url, child)
+            require(child == code or records[child]["source"]["url"] in
+                    {url, records[code]["source"]["url"]}, f"Unrelated recording for {child}")
             require(type(start) is int and 0 <= start < media["seconds"], child)
             covered.add(child)
         attachment = media.get("attachment", 1)

@@ -199,7 +199,7 @@
 
 **练习与模拟 · 3**
 
-- [▶ 本地行情页跑起来了，中间的图表却没加载](https://www.youtube.com/watch?v=TYDvIBzKsSs&t=287s) · 部分完成 · YouTube · Globalcobots AI · `SD-315`
+- [▶ 本地行情页跑起来了，中间的图表却没加载](https://www.youtube.com/watch?v=nWUYQGX5QF8&t=287s) · 部分完成 · YouTube · GlobalCobots · `SD-315`
 - [▶ 语音指挥在 TradingView 上画线](https://www.youtube.com/watch?v=0Wa6txiaHvY&t=74s) · 自述完成 · YouTube · 旁白君 AI 实验室 · `SD-210`
 - [▶ 做模拟收购估值并制作演示](https://x.com/murphy_rj/status/2132701306456285299) · 自述完成 · X · murphy\_rj · `SD-050`
 
