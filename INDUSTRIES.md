@@ -13,24 +13,24 @@ Each case with a clear industry context appears once here. Work means a task on 
 | [11 · Agriculture, Forestry, Fishing, and Hunting](#industry-11) | **0** | 0 / 0 |
 | [21 · Mining, Quarrying, and Oil and Gas Extraction](#industry-21) | **0** | 0 / 0 |
 | [22 · Utilities](#industry-22) | **0** | 0 / 0 |
-| [23 · Construction](#industry-23) | **0** | 0 / 5 |
-| [31 · Manufacturing](#industry-31) | **1** | 0 / 8 |
+| [23 · Construction](#industry-23) | **0** | 0 / 6 |
+| [31 · Manufacturing](#industry-31) | **1** | 0 / 10 |
 | [42 · Wholesale Trade](#industry-42) | **0** | 0 / 0 |
-| [44 · Retail Trade](#industry-44) | **1** | 14 / 0 |
-| [48 · Transportation and Warehousing](#industry-48) | **0** | 8 / 2 |
-| [51 · Information](#industry-51) | **48** | 3 / 1 |
+| [44 · Retail Trade](#industry-44) | **1** | 18 / 0 |
+| [48 · Transportation and Warehousing](#industry-48) | **0** | 9 / 2 |
+| [51 · Information](#industry-51) | **54** | 3 / 1 |
 | [52 · Finance and Insurance](#industry-52) | **0** | 1 / 6 |
 | [53 · Real Estate and Rental and Leasing](#industry-53) | **3** | 2 / 2 |
-| [54 · Professional, Scientific, and Technical Services](#industry-54) | **1** | 0 / 5 |
+| [54 · Professional, Scientific, and Technical Services](#industry-54) | **2** | 0 / 7 |
 | [55 · Management of Companies and Enterprises](#industry-55) | **0** | 0 / 0 |
 | [56 · Administrative and Support Services](#industry-56) | **0** | 0 / 1 |
 | [61 · Educational Services](#industry-61) | **5** | 0 / 2 |
 | [62 · Health Care and Social Assistance](#industry-62) | **0** | 2 / 0 |
-| [71 · Arts, Entertainment, and Recreation](#industry-71) | **1** | 2 / 2 |
+| [71 · Arts, Entertainment, and Recreation](#industry-71) | **1** | 3 / 2 |
 | [72 · Accommodation and Food Services](#industry-72) | **0** | 6 / 1 |
 | [81 · Other Services (Except Public Administration)](#industry-81) | **1** | 0 / 0 |
 | [93 · Government](#industry-93) | **0** | 5 / 0 |
-| **Total** | **61** | 43 / 35 |
+| **Total** | **68** | 49 / 40 |
 
 <a name="gaps"></a>
 
@@ -87,8 +87,9 @@ Wanted · [Update a meter-reading exception log](https://github.com/Wanli-Lee/aw
 
 ## 23 · Construction
 
-**Practice or simulation · 5**
+**Practice or simulation · 6**
 
+- [▶ Widen a window and add a canopy to a FreeCAD house model](https://x.com/akionionio/status/2133023877047767311) · Reported done · X · akionionio · `SD-751`
 - [▶ Count door symbols on a floor plan](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=693s) · Partial · YouTube · Rahul Vaishnav · `SD-483`
 - [▶ Link a request for information to a panel schedule row](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=493s) · Reported done · YouTube · Rahul Vaishnav · `SD-482`
 - [▶ Check regular and overtime hours in a Procore daily log](https://www.youtube.com/watch?v=fOp5dhU0GQg&t=264s) · Reported done · YouTube · Rahul Vaishnav · `SD-481`
@@ -107,8 +108,10 @@ Wanted · [Compare a change order with an estimate](https://github.com/Wanli-Lee
 
 - [▶ Prepare a customer’s image for a round crystal ornament](https://x.com/cybrgalaxy/status/2132882874785251557) · Partial · X · cybrgalaxy · `SD-421`
 
-**Practice or simulation · 8**
+**Practice or simulation · 10**
 
+- [▶ Model a blue brick with two rows of four studs by voice](https://www.youtube.com/watch?v=Jy7dAqtW1aE&t=293s) · Reported done · YouTube · Van Did This! and Loyal Moses · `SD-774`
+- [▶ Model a LEGO brick in Extrudo and explain each step](https://x.com/derrickcchoi/status/2132848130660196362) · Reported done · X · derrickcchoi · `SD-745`
 - Simulation · [▶ Attempt a workpiece insertion with a simulated wheeled quadruped](https://www.bilibili.com/video/BV1dSUgzbEgo) · Unclear · Bilibili · \_拉普拉斯兽\_ · `SD-639`
 - [▶ Double the flywheel and check clearance from another angle](https://www.bilibili.com/video/BV1JZUTz4Egn) · Reported done · Bilibili · 胖虎遛二狗 · `SD-637`
 - [▶ Model a six-stud part by voice](https://www.youtube.com/watch?v=L64Ecj1BIdM) · Reported done · YouTube · Loyal Moses · `SD-493`
@@ -140,8 +143,12 @@ Wanted · [Compare a bulk order with the supplier’s packing list](https://gith
 
 - [▶ Add matching affiliate links to video drafts](https://www.youtube.com/watch?v=dRMOgEB-HiA&t=222s) · Reported done · YouTube · WhatAboutSaaS · `SD-207`
 
-**Customer or public side · 14**
+**Customer or public side · 18**
 
+- [▶ Make a lower offer for a kayak on OLX](https://www.youtube.com/watch?v=xAqJqvHyglI&t=545s) · Reported done · YouTube · Copfy (Lucas Bernardes) · `SD-779`
+- [Buy a Uniqlo sweatshirt](https://x.com/mdaisuke/status/2133032437504671812) · Reported done · X · mdaisuke · `SD-769`
+- [Reach the final prompt for a cat litter order](https://x.com/dnk115wtk/status/2132743659280060864) · Partial · X · dnk115wtk · `SD-767`
+- [▶ Look up a MacBook’s specs and collect price quotes on an HTML page](https://kr.linkedin.com/posts/kjh941213_openai-skydive-aiagent-activity-7538444710021898240-RB7C) · Reported done · LinkedIn · Jaehyun KIM · `SD-746`
 - [Add vegetables from the fridge and check off the Alexa list](https://note.com/mana2518/n/n8589554efe5d) · Reported done · note · マナミ｜LINEスタンプ×AIで月100万 · `SD-710`
 - [▶ Check a return and track a parcel without using the mouse](https://www.youtube.com/watch?v=NA3fpe_JQAU&t=297s) · Unclear · YouTube · Maksim Lukashevich · `SD-674`
 - [▶ Show a family rice recipe to the camera and build a grocery basket](https://www.youtube.com/watch?v=FOan91D-_eg&t=269s) · Partial · YouTube · Raúl Ordóñez · `SD-665`
@@ -165,8 +172,9 @@ Wanted · [Reconcile a return with a store’s inventory](https://github.com/Wan
 
 ## 48 · Transportation and Warehousing
 
-**Customer or public side · 8**
+**Customer or public side · 9**
 
+- [Book a Shinkansen ticket through Eki-net](https://x.com/satococoa/status/2132757934803468428) · Reported done · X · satococoa · `SD-771`
 - [▶ Ask by voice for an afternoon flight and a short Istanbul layover](https://www.youtube.com/watch?v=jB8fcxVpEc0) · Reported done · YouTube · AI Tool Drop · `SD-631`
 - [Can six people visit Okinawa for ¥300,000?](https://ktlog.net/posts/chatgpt-skydive-guide) · Reported done · Blog · KEITO（三浦圭人） · `SD-576`
 - [▶ Compare two airlines on the same one-way route](https://www.youtube.com/watch?v=h9cjkIrU-CA) · Reported done · YouTube · JM · `SD-434`
@@ -189,8 +197,14 @@ Wanted · [Reschedule a delivery after a route change](https://github.com/Wanli-
 
 ## 51 · Information
 
-**Work or provider side · 48**
+**Work or provider side · 54**
 
+- [▶ Add subtitles and music in Edits, then check playback](https://www.youtube.com/watch?v=xAqJqvHyglI&t=628s) · Partial · YouTube · Copfy (Lucas Bernardes) · `SD-780`
+- [▶ Review an editor’s sample cut and follow up in Slack](https://www.youtube.com/watch?v=IHfHkJvXhY8&t=57s) · Partial · YouTube · WhatAboutSaaS · `SD-778`
+- [▶ Check viewer retention at the three-second mark](https://www.youtube.com/watch?v=AxQf3-gJwRY&t=138s) · Reported done · YouTube · Jack Roberts · `SD-766`
+- [▶ Change a subheading’s background while editing the screen recording](https://www.youtube.com/watch?v=2jK2tpd9FFw&t=244s) · Reported done · YouTube · ひろすけ ｜ AI効率化ラボ · `SD-754`
+- [▶ Add average view duration halfway through copying YouTube metrics](https://x.com/chatgpt_kazlily/status/2132793712828981249) · Reported done · X · chatgpt\_kazlily · `SD-752`
+- [Publish a LinkedIn hiring post for OpenAI Korea by voice](https://kr.linkedin.com/posts/yongwoo-kevin-kim-3875836a_manager-applied-ai-architects-activity-7538579728664870912-K2bj) · Reported done · LinkedIn · Yongwoo (Kevin) Kim · `SD-748`
 - [Combine three stock photos and deliver two formats](https://www.techradar.com/ai-platforms-assistants/chatgpt/i-gave-chatgpt-skydive-control-of-my-mac-and-used-photoshop-without-touching-my-keyboard-it-was-as-wild-as-it-sounds) · Reported done · TechRadar · Lance Ulanoff · `SD-702`
 - [▶ The post goes live before the ticker is added](https://finance.yahoo.com/video/openais-skydive-wows-users-watch-the-yf-demo-212301839.html) · Reported done · Yahoo Finance · Deirdre Bosa · `SD-696`
 - [Try alternate keywords after a Getty Images search comes up empty](https://www.techradar.com/ai-platforms-assistants/chatgpt/i-gave-chatgpt-skydive-control-of-my-mac-and-used-photoshop-without-touching-my-keyboard-it-was-as-wild-as-it-sounds) · Blocked · TechRadar · Lance Ulanoff · `SD-692`
@@ -303,12 +317,15 @@ Wanted · [Compare a listing against a lease](https://github.com/Wanli-Lee/aweso
 
 ## 54 · Professional, Scientific, and Technical Services
 
-**Work or provider side · 1**
+**Work or provider side · 2**
 
+- [▶ Find the top Meta campaign by attributed purchase value](https://www.youtube.com/watch?v=Y3P_zFj69wY&t=221s) · Reported done · YouTube · Manuel Suarez Marketing · `SD-777`
 - [▶ Review a PCB and share the findings](https://www.bilibili.com/video/BV1pzUczLEYN) · Partial · Bilibili · CY-CHENYUE · `SD-194`
 
-**Practice or simulation · 5**
+**Practice or simulation · 7**
 
+- [▶ Find potential clients exploring AI in Tulsa](https://www.youtube.com/watch?v=s-Gtj6s0Tb4&t=468s) · Reported done · YouTube · Jason Fleagle · AI Tutorials · AI News · `SD-742`
+- [▶ Draft new pages for Netsync’s AI services website](https://www.youtube.com/watch?v=s-Gtj6s0Tb4&t=214s) · Reported done · YouTube · Jason Fleagle · AI Tutorials · AI News · `SD-741`
 - [▶ Ask for a price range and watch counties drop off a map](https://x.com/kyle_e_walker/status/2132592022380745062) · Reported done · X · kyle\_e\_walker · `SD-410`
 - [▶ Co-design a biped on a call](https://x.com/kevinjosethomas/status/2132670350932545668) · Partial · X · kevinjosethomas · `SD-255`
 - [▶ Find an ADP bill and check the four entries against $782](https://www.youtube.com/watch?v=mbeRalPfjo8) · Reported done · YouTube · Hector Garcia CPA · `SD-247`
@@ -383,8 +400,9 @@ Wanted · [Reschedule a clinic appointment from the staff side](https://github.c
 
 - [▶ Share a DJ set with Skydive](https://x.com/_julianschiavo/status/2132605618137727013) · Reported done · X · \_julianschiavo · `SD-127`
 
-**Customer or public side · 2**
+**Customer or public side · 3**
 
+- [Ask Skydive to make a Vaundy presale reservation](https://x.com/dobbythelaughm/status/2132980271972753482) · Reported done · X · dobbythelaughm · `SD-768`
 - [▶ Ask for show tickets for a family trip](https://www.youtube.com/watch?v=YLgachxBf2Q&t=20s) · Unclear · YouTube · 晓辉博士 · `SD-612`
 - [Navigate an opera house seating plan](https://x.com/FlorianGallwitz/status/2132606146938913227) · Reported done · X · FlorianGallwitz · `SD-291`
 

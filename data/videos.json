@@ -20,10 +20,12 @@
     "url": "https://www.youtube.com/watch?v=w_qSAdzX8Xw",
     "credit": "NiceKate AI",
     "chapters": {
+      "SD-739": 21,
       "SD-012": 84,
+      "SD-740": 292,
+      "SD-215": 562,
       "SD-213": 711,
-      "SD-214": 845,
-      "SD-215": 562
+      "SD-214": 845
     }
   },
   "SD-015": {
@@ -443,6 +445,7 @@
   "SD-202": {
     "seconds": 616,
     "chapters": {
+      "SD-760": 110,
       "SD-202": 302,
       "SD-203": 350
     },
@@ -572,6 +575,7 @@
   "SD-244": {
     "seconds": 361,
     "chapters": {
+      "SD-764": 9,
       "SD-244": 86
     }
   },
@@ -1573,6 +1577,101 @@
     "seconds": 1828,
     "chapters": {
       "SD-725": 0
+    }
+  },
+  "SD-726": {
+    "seconds": 1268,
+    "chapters": {
+      "SD-726": 147
+    }
+  },
+  "SD-728": {
+    "seconds": 33
+  },
+  "SD-729": {
+    "seconds": 75
+  },
+  "SD-730": {
+    "seconds": 95
+  },
+  "SD-734": {
+    "seconds": 61,
+    "chapters": {
+      "SD-734": 0
+    }
+  },
+  "SD-735": {
+    "seconds": 214,
+    "chapters": {
+      "SD-735": 0
+    }
+  },
+  "SD-741": {
+    "seconds": 776,
+    "chapters": {
+      "SD-763": 160,
+      "SD-741": 214,
+      "SD-762": 355,
+      "SD-742": 468
+    }
+  },
+  "SD-745": {
+    "seconds": 67
+  },
+  "SD-746": {
+    "seconds": 75,
+    "embedded": true
+  },
+  "SD-750": {
+    "seconds": 9
+  },
+  "SD-751": {
+    "seconds": 45
+  },
+  "SD-752": {
+    "seconds": 70
+  },
+  "SD-753": {
+    "seconds": 893,
+    "chapters": {
+      "SD-753": 34,
+      "SD-754": 244
+    }
+  },
+  "SD-765": {
+    "seconds": 831,
+    "chapters": {
+      "SD-766": 138,
+      "SD-765": 340
+    }
+  },
+  "SD-770": {
+    "seconds": 28
+  },
+  "SD-774": {
+    "seconds": 416,
+    "chapters": {
+      "SD-774": 293
+    }
+  },
+  "SD-777": {
+    "seconds": 507,
+    "chapters": {
+      "SD-777": 221
+    },
+    "timing": "observed"
+  },
+  "SD-778": {
+    "seconds": 302,
+    "chapters": {
+      "SD-778": 57
+    }
+  },
+  "SD-779": {
+    "seconds": 713,
+    "chapters": {
+      "SD-779": 545,
+      "SD-780": 628
     }
   }
 }

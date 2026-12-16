@@ -62,7 +62,8 @@
         "剪映",
         "Jianying",
         "Ecamm Live",
-        "HyperFrames"
+        "HyperFrames",
+        "Edits"
       ]
     ],
     "audio": [
@@ -128,7 +129,8 @@
         "TKC",
         "Skool",
         "Internal expense tools",
-        "Apple Mail"
+        "Apple Mail",
+        "Meta Ads Manager"
       ]
     ],
     "messages": [
@@ -163,7 +165,10 @@
         "Xiaohongshu",
         "Weibo",
         "Xiaohongshu Creator Center",
-        "Clien"
+        "Clien",
+        "Lステップ",
+        "LinkedIn",
+        "Instagram"
       ]
     ],
     "lookup": [
@@ -219,7 +224,10 @@
         "AliExpress",
         "Mercadona",
         "AEON Online Supermarket",
-        "Alexa"
+        "Alexa",
+        "Uniqlo",
+        "Eki-net",
+        "OLX"
       ]
     ],
     "coding": [
@@ -256,7 +264,10 @@
         "freefall",
         "Sparkle",
         "Grok Build",
-        "Roblox Studio"
+        "Roblox Studio",
+        "Tormie",
+        "AGY",
+        "Herdr"
       ]
     ],
     "machines": [
@@ -300,7 +311,8 @@
         "Isaac Sim",
         "Drone app",
         "MotrixSim",
-        "S0"
+        "S0",
+        "Extrudo"
       ]
     ],
     "assist": [
@@ -356,7 +368,9 @@
         "iPhone Duo",
         "Automator",
         "Bluetooth keyboard",
-        "1Password"
+        "1Password",
+        "Homebrew",
+        "M4 Mac mini"
       ]
     ],
     "play": [
@@ -433,7 +447,9 @@
         "Lichess",
         "Magic: The Gathering Arena",
         "Age of Empires IV",
-        "Civilization VII"
+        "Civilization VII",
+        "P0NIC",
+        "Control Resonant"
       ]
     ]
   },

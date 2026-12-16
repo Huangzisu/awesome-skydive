@@ -2,7 +2,7 @@
 
 [Occupations](OCCUPATIONS.md) · [Industries](INDUSTRIES.md) · [← All cases](README.md) · [Browse by app](APPS.md) · [Reading list](READING.md) · [简体中文](VIDEOS.zh-CN.md)
 
-**292 original videos** / [🤖 Robotics · 18](#robotics) / [YouTube · 103](#youtube) / [Bilibili · 44](#bilibili) / [Other X shorts · 59](#short) / [Longer X clips · 63](#long) / [In articles · 5](#embedded)
+**311 original videos** / [🤖 Robotics · 18](#robotics) / [YouTube · 111](#youtube) / [Bilibili · 46](#bilibili) / [Other X shorts · 63](#short) / [Longer X clips · 67](#long) / [In articles · 6](#embedded)
 
 YouTube and Bilibili links include chapter times where available. X links open the post. Use the clip number and seek manually. Durations cover the full recording or the linked part of a series.
 
@@ -172,6 +172,15 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 - [▶ 6:41　Question a move, then ask for maximum speed](https://www.youtube.com/watch?v=h9cjkIrU-CA&t=401s) · Minesweeper · 🔴 Blocked · `SD-335`
 - [▶ 8:12　Take the menu route back to the iPhone home screen](https://www.youtube.com/watch?v=h9cjkIrU-CA&t=492s) · iPhone Mirroring + App Store · 🟢 Reported done · `SD-336`
 
+### [NiceKate AI](https://www.youtube.com/watch?v=w_qSAdzX8Xw) · 16:39
+
+- [▶ 0:21　Dictate a new event in Google Calendar](https://www.youtube.com/watch?v=w_qSAdzX8Xw&t=21s) · Google Calendar · ⚪ Unclear · `SD-739`
+- [▶ 1:24　Revise slides while they are being built](https://www.youtube.com/watch?v=w_qSAdzX8Xw&t=84s) · Keynote + ChatGPT · 🟢 Reported done · `SD-012`
+- [▶ 4:52　Watch a diagram take shape in Excalidraw at normal speed](https://www.youtube.com/watch?v=w_qSAdzX8Xw&t=292s) · Excalidraw · ⚪ Unclear · `SD-740`
+- [▶ 9:22　Coach the agent through a cat-and-stars web game](https://www.youtube.com/watch?v=w_qSAdzX8Xw&t=562s) · Browser game · ⚪ Unclear · `SD-215`
+- [▶ 11:51　Put a year of CPI figures into Excel](https://www.youtube.com/watch?v=w_qSAdzX8Xw&t=711s) · Google + Excel + NBS website · 🟢 Reported done · `SD-213`
+- [▶ 14:05　Translate a website and mark key points on screen](https://www.youtube.com/watch?v=w_qSAdzX8Xw&t=845s) · Browser translation extension + screen annotations · 🟢 Reported done · `SD-214`
+
 ### [Ishan Sharma](https://www.youtube.com/watch?v=ufDPeZyYPAo) · 31:30
 
 - [▶ 1:42　Carry one Zoom link into an email thread and a calendar invite](https://www.youtube.com/watch?v=ufDPeZyYPAo&t=102s) · Zoom + Gmail + Google Calendar · 🟡 Partial · `SD-380`
@@ -248,6 +257,13 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 - [▶ 4:29　Show a family rice recipe to the camera and build a grocery basket](https://www.youtube.com/watch?v=FOan91D-_eg&t=269s) · MacBook camera + Mercadona · 🟡 Partial · `SD-665`
 - [▶ 8:15　Look for an Italian restaurant with a table for four in Lugo](https://www.youtube.com/watch?v=FOan91D-_eg&t=495s) · Restaurant search · 🟡 Partial · `SD-668`
 
+### [Jason Fleagle · AI Tutorials · AI News](https://www.youtube.com/watch?v=s-Gtj6s0Tb4) · 12:56
+
+- [▶ 2:40　Reach a 1,024 tile in a 778-move game](https://www.youtube.com/watch?v=s-Gtj6s0Tb4&t=160s) · 2048 · 🟢 Reported done · `SD-763`
+- [▶ 3:34　Draft new pages for Netsync’s AI services website](https://www.youtube.com/watch?v=s-Gtj6s0Tb4&t=214s) · Google Drive + Google Docs · 🟢 Reported done · `SD-741`
+- [▶ 5:55　Save a Gmail follow-up list in the wrong Notes folder](https://www.youtube.com/watch?v=s-Gtj6s0Tb4&t=355s) · Gmail + Apple Notes · 🟡 Partial · `SD-762`
+- [▶ 7:48　Find potential clients exploring AI in Tulsa](https://www.youtube.com/watch?v=s-Gtj6s0Tb4&t=468s) · Google Drive + Google Docs · 🟢 Reported done · `SD-742`
+
 ### [不動産会社のためのAI活用TV](https://www.youtube.com/watch?v=y3-hv8zXMJg) · 13:07
 
 - [▶ 2:35　Change a comparison slide’s colors and typeface by voice](https://www.youtube.com/watch?v=y3-hv8zXMJg&t=155s) · Canva · 🟢 Reported done · `SD-484`
@@ -261,13 +277,6 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 - [▶ 5:18　Take a screenshot on an OK sign](https://www.youtube.com/watch?v=xnoo6TJWm2Q&t=318s) · Camera + screenshot tool · 🟢 Reported done · `SD-209`
 - [▶ 6:52　Discuss AI news in English and show the summary in Chinese](https://www.youtube.com/watch?v=xnoo6TJWm2Q&t=412s) · Claude · 🟢 Reported done · `SD-653`
 - [▶ 8:12　Pilot a saucer and switch to exploring an unfamiliar game](https://www.youtube.com/watch?v=xnoo6TJWm2Q&t=492s) · Custom 3D game · 🟢 Reported done · `SD-654`
-
-### [NiceKate AI](https://www.youtube.com/watch?v=w_qSAdzX8Xw) · 16:39
-
-- [▶ 1:24　Revise slides while they are being built](https://www.youtube.com/watch?v=w_qSAdzX8Xw&t=84s) · Keynote + ChatGPT · 🟢 Reported done · `SD-012`
-- [▶ 11:51　Put a year of CPI figures into Excel](https://www.youtube.com/watch?v=w_qSAdzX8Xw&t=711s) · Google + Excel + NBS website · 🟢 Reported done · `SD-213`
-- [▶ 14:05　Translate a website and mark key points on screen](https://www.youtube.com/watch?v=w_qSAdzX8Xw&t=845s) · Browser translation extension + screen annotations · 🟢 Reported done · `SD-214`
-- [▶ 9:22　Coach the agent through a cat-and-stars web game](https://www.youtube.com/watch?v=w_qSAdzX8Xw&t=562s) · Browser game · ⚪ Unclear · `SD-215`
 
 ### [Izzat Azizi](https://www.youtube.com/watch?v=o4WhkoatqiM) · 17:06
 
@@ -299,6 +308,12 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 - [▶ 1:58　Survive a tornado and acid rain in Roblox](https://www.youtube.com/watch?v=aJzVxkvcfiM&t=118s) · Roblox · 🟢 Reported done · `SD-670`
 - [▶ 5:11　Build a Thai temple scene and try it in Roblox](https://www.youtube.com/watch?v=aJzVxkvcfiM&t=311s) · Roblox Studio + Roblox · 🟢 Reported done · `SD-671`
 - [▶ 8:30　Recreate the video’s thumbnail in Canva](https://www.youtube.com/watch?v=aJzVxkvcfiM&t=510s) · Canva · 🟢 Reported done · `SD-672`
+
+### [AI 겸임교수 이종범](https://www.youtube.com/watch?v=tTJOMX8Z2hs) · 10:16
+
+- [▶ 1:50　Hand off an image request to Photoshop and take over at sign-in](https://www.youtube.com/watch?v=tTJOMX8Z2hs&t=110s) · ChatGPT + Adobe Photoshop · 🟡 Partial · `SD-760`
+- [▶ 5:02　Send a KakaoTalk message and clear unread chats](https://www.youtube.com/watch?v=tTJOMX8Z2hs&t=302s) · KakaoTalk · 🟢 Reported done · `SD-202`
+- [▶ 5:50　Write a blog post while redesigning slides](https://www.youtube.com/watch?v=tTJOMX8Z2hs&t=350s) · PowerPoint + Naver Blog · 🟢 Reported done · `SD-203`
 
 ### [Peter Yang](https://www.youtube.com/watch?v=2lDQHLyMngI) · 11:37
 
@@ -391,6 +406,11 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 - [▶ 1:27　Edit an existing video](https://www.youtube.com/watch?v=SHD-oLTA5EY&t=87s) · DaVinci Resolve · 🟢 Reported done · `SD-025`
 - [▶ 0:10　Paint a dog without AI tools](https://www.youtube.com/watch?v=SHD-oLTA5EY&t=10s) · Photoshop · 🟡 Partial · `SD-212`
 
+### [inforkus · fla](https://www.youtube.com/watch?v=JoQ96MHe6tA) · 6:01
+
+- [▶ 0:09　Switch from playing 2048 to suggesting a single move](https://www.youtube.com/watch?v=JoQ96MHe6tA&t=9s) · 2048.io · 🟢 Reported done · `SD-764`
+- [▶ 1:26　Circle two daily highs in a dense weather table](https://www.youtube.com/watch?v=JoQ96MHe6tA&t=86s) · Chrome + Japan Meteorological Agency · 🟢 Reported done · `SD-244`
+
 ### [Rushi Shukla](https://www.youtube.com/watch?v=yHxK3k6es6Y) · 6:26
 
 - [▶ 1:25　Label a sender’s mail with a Gmail filter](https://www.youtube.com/watch?v=yHxK3k6es6Y&t=85s) · Gmail · 🟢 Reported done · `SD-386`
@@ -411,15 +431,15 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 - [▶ Guide an HEIC export one click at a time](https://www.youtube.com/watch?v=Ny5PicSTNOs) · Preview · 🟢 Reported done · `SD-584`
 - [▶ Recover from a mistyped bank address and compare three yen rates](https://www.youtube.com/watch?v=Ny5PicSTNOs) · Safari + Numbers · 🟢 Reported done · `SD-585`
 
-### [AI 겸임교수 이종범](https://www.youtube.com/watch?v=tTJOMX8Z2hs) · 10:16
-
-- [▶ 5:02　Send a KakaoTalk message and clear unread chats](https://www.youtube.com/watch?v=tTJOMX8Z2hs&t=302s) · KakaoTalk · 🟢 Reported done · `SD-202`
-- [▶ 5:50　Write a blog post while redesigning slides](https://www.youtube.com/watch?v=tTJOMX8Z2hs&t=350s) · PowerPoint + Naver Blog · 🟢 Reported done · `SD-203`
-
 ### [Feras Byte · RealFeras](https://www.youtube.com/watch?v=oNbantrpTJs) · 10:33
 
 - [▶ 1:27　Identify a location in GeoGuessr](https://www.youtube.com/watch?v=oNbantrpTJs&t=87s) · GeoGuessr · 🟢 Reported done · `SD-685`
 - [▶ 8:24　Return to league standings after an Illustrator lesson](https://www.youtube.com/watch?v=oNbantrpTJs&t=504s) · Standings table + Adobe Illustrator · 🟡 Partial · `SD-461`
+
+### [Copfy (Lucas Bernardes)](https://www.youtube.com/watch?v=xAqJqvHyglI) · 11:53
+
+- [▶ 9:05　Make a lower offer for a kayak on OLX](https://www.youtube.com/watch?v=xAqJqvHyglI&t=545s) · OLX + iPhone Mirroring · 🟢 Reported done · `SD-779`
+- [▶ 10:28　Add subtitles and music in Edits, then check playback](https://www.youtube.com/watch?v=xAqJqvHyglI&t=628s) · Edits + iPhone Mirroring · 🟡 Partial · `SD-780`
 
 ### [旁白君 AI 实验室](https://www.youtube.com/watch?v=0Wa6txiaHvY) · 12:37
 
@@ -436,6 +456,11 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 - [▶ Redraw a profile picture from a reference](https://www.youtube.com/watch?v=p-o3cCNQhPc) · Profile photo · ⚪ Unclear · `SD-149`
 - [▶ 7:29　Move the mouse during a video edit](https://www.youtube.com/watch?v=p-o3cCNQhPc&t=449s) · DaVinci Resolve · 🟡 Partial · `SD-148`
 
+### [Jack Roberts](https://www.youtube.com/watch?v=AxQf3-gJwRY) · 13:51
+
+- [▶ 2:18　Check viewer retention at the three-second mark](https://www.youtube.com/watch?v=AxQf3-gJwRY&t=138s) · iPhone Mirroring + Instagram · 🟢 Reported done · `SD-766`
+- [▶ 5:40　Find the moment a fish appears in a video](https://www.youtube.com/watch?v=AxQf3-gJwRY&t=340s) · YouTube · 🟢 Reported done · `SD-765`
+
 ### [Tim Maines](https://www.youtube.com/watch?v=DwIkADNk6Uo) · 13:55
 
 - [▶ 3:41　Sing a swing beat and watch it become MIDI drums](https://www.youtube.com/watch?v=DwIkADNk6Uo&t=221s) · REAPER + MIDI · 🟢 Reported done · `SD-529`
@@ -445,6 +470,11 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 - [▶ 7:44　Try a finger snap while sending mail](https://www.youtube.com/watch?v=2o0pDll1Z3U&t=464s) · Gmail · 🟢 Reported done · `SD-119`
 - [▶ 11:56　Start a video search on a Mac and see it reach a PC](https://www.youtube.com/watch?v=2o0pDll1Z3U&t=716s) · ChatGPT + Claude + WhatsApp · 🟡 Partial · `SD-358`
+
+### [ひろすけ ｜ AI効率化ラボ](https://www.youtube.com/watch?v=2jK2tpd9FFw) · 14:53
+
+- [▶ 0:34　Set up ten LINE messages and check the send times](https://www.youtube.com/watch?v=2jK2tpd9FFw&t=34s) · Lステップ + LINE · 🟢 Reported done · `SD-753`
+- [▶ 4:04　Change a subheading’s background while editing the screen recording](https://www.youtube.com/watch?v=2jK2tpd9FFw&t=244s) · CapCut · 🟢 Reported done · `SD-754`
 
 ### [Tim Hildesheim](https://www.youtube.com/watch?v=pBHuXs3txJE) · 15:06
 
@@ -536,6 +566,10 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 - [▶ Use a camera frame as a portrait reference](https://www.youtube.com/watch?v=RrUdGA1XVZA) · Camera + Screen annotations · 🟢 Reported done · `SD-352`
 
+### [WhatAboutSaaS](https://www.youtube.com/watch?v=IHfHkJvXhY8) · 5:02
+
+- [▶ 0:57　Review an editor’s sample cut and follow up in Slack](https://www.youtube.com/watch?v=IHfHkJvXhY8&t=57s) · Google Drive + Slack · 🟡 Partial · `SD-778`
+
 ### [Kevin Farugia AI Automation](https://www.youtube.com/watch?v=u8V8nS4QzQs) · 5:16
 
 - [▶ Research Skydive and diagram it in the same session](https://www.youtube.com/watch?v=u8V8nS4QzQs) · Chrome + Excalidraw · ⚪ Unclear · `SD-162`
@@ -552,10 +586,6 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 - [▶ 3:16　Dictate a community reply while waiting for a thumbnail](https://www.youtube.com/watch?v=9FVsNFxLh-E&t=196s) · Higgsfield + Skool · 🟡 Partial · `SD-628`
 
-### [inforkus · fla](https://www.youtube.com/watch?v=JoQ96MHe6tA) · 6:01
-
-- [▶ 1:26　Circle two daily highs in a dense weather table](https://www.youtube.com/watch?v=JoQ96MHe6tA&t=86s) · Chrome + Japan Meteorological Agency · 🟢 Reported done · `SD-244`
-
 ### [グローバルYSインテリジェンス(合同会社)](https://www.youtube.com/watch?v=wbpD0UOTMvE) · 6:26
 
 - [▶ 0:37　Change the color while dictating a five-slide deck](https://www.youtube.com/watch?v=wbpD0UOTMvE&t=37s) · Google Slides · 🟢 Reported done · `SD-513`
@@ -563,6 +593,10 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 ### [チャピコのゼロからはじめるAI倶楽部](https://www.youtube.com/watch?v=MO4bKTw0JUo) · 6:48
 
 - [▶ 1:14　Make a short film after one spoken start signal](https://www.youtube.com/watch?v=MO4bKTw0JUo&t=74s) · VOICEVOX + ComfyUI + iMovie · 🟢 Reported done · `SD-582`
+
+### [Van Did This! and Loyal Moses](https://www.youtube.com/watch?v=Jy7dAqtW1aE) · 6:56
+
+- [▶ 4:53　Model a blue brick with two rows of four studs by voice](https://www.youtube.com/watch?v=Jy7dAqtW1aE&t=293s) · CAD · 🟢 Reported done · `SD-774`
 
 ### [Jeremy Pop Jones](https://www.youtube.com/watch?v=4HxFxhn-Y0g) · 7:33 · times from footage
 
@@ -579,6 +613,10 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 ### [Marc De Fanti](https://www.youtube.com/watch?v=J9_6NLCjITQ) · 8:16
 
 - [▶ 1:18　Break into a file sort to crop a sailboat](https://www.youtube.com/watch?v=J9_6NLCjITQ&t=78s) · Finder + Photo editor · 🟡 Partial · `SD-391`
+
+### [Manuel Suarez Marketing](https://www.youtube.com/watch?v=Y3P_zFj69wY) · 8:27 · times from footage
+
+- [▶ 3:41　Find the top Meta campaign by attributed purchase value](https://www.youtube.com/watch?v=Y3P_zFj69wY&t=221s) · Meta Ads Manager + Email · 🟢 Reported done · `SD-777`
 
 ### [แมวนูน](https://www.youtube.com/watch?v=sGB_RwM2-mY) · 8:51
 
@@ -644,6 +682,10 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 - [▶ 8:57　Map a route to see Christmas lights](https://www.youtube.com/watch?v=bz5M6_j4hdk&t=537s) · Interactive map · 🟢 Reported done · `SD-630`
 
+### [코드팩토리](https://www.youtube.com/watch?v=5lp-J5XDZ9w) · 21:08
+
+- [▶ 2:27　Review revenue in Sheets, then draft a business plan](https://www.youtube.com/watch?v=5lp-J5XDZ9w&t=147s) · Google Sheets + Google Docs + Google Slides · 🟡 Partial · `SD-726`
+
 ### [Alex Grankin](https://www.youtube.com/watch?v=yNlvLy2K76o) · 21:15
 
 - [▶ 2:45　Compare rapid clicks, then try moving targets](https://www.youtube.com/watch?v=yNlvLy2K76o&t=165s) · Click speed test + moving targets · 🟢 Reported done · `SD-679`
@@ -673,6 +715,8 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 | 7:28 | [▶ 1:52 Uncover the grid and watch it resume at four](https://www.bilibili.com/video/BV1JAUGzzEnG?t=112) · `SD-713`<br>[▶ 4:36 Stop the slides and carry a chart into a web page](https://www.bilibili.com/video/BV1JAUGzzEnG?t=276) · `SD-589`<br>[▶ 5:51 Retime and zoom in on the creator’s own footage](https://www.bilibili.com/video/BV1JAUGzzEnG?t=351) · `SD-590`<br>*Mike\_AI* · [Live interaction](README.md#live) · [Audio and video](README.md#media) |
 | 6:26 | [▶ 0:06 Miss a hand signal and ask for a repeat on the desktop](https://www.bilibili.com/video/BV167UuzaEHN?t=6) · `SD-398`<br>[▶ 0:35 Ask for a bicycle, then hurry the drawing along](https://www.bilibili.com/video/BV167UuzaEHN?t=35) · `SD-399`<br>*Token杰-自然智群* · [Live interaction](README.md#live) · [Engineering and fabrication](README.md#engineering) |
 | 7:46 | [▶ 1:32 Put a screenshot of a product page into an email](https://www.bilibili.com/video/BV1HDUTzwE7p?t=92) · `SD-271`<br>[▶ 4:17 Turn a week of weather into an annotated PDF](https://www.bilibili.com/video/BV1HDUTzwE7p?t=257) · `SD-272`<br>*Rico的AI搞钱指南* · [Office and communication](README.md#office) · [Data analysis](README.md#data) |
+| 3:34 | [▶ Play a developer’s own game and trigger its rewind ability](https://www.bilibili.com/video/BV1cYUMzYE2Q) · `SD-735`<br>*BenignX* · [Games and controls](README.md#games) |
+| 1:01 | [▶ Save the first highlight with its source and timestamp](https://www.bilibili.com/video/BV1qsU3zvE1L) · `SD-734`<br>*cubxxw* · [Live interaction](README.md#live) |
 | 30:28 | [▶ Pick up a saved run on floor 25 and lose on floor 51](https://www.bilibili.com/video/BV17BUKzHEan) · `SD-725`<br>*當然我依然愛你* · [Games and controls](README.md#games) |
 | 2:52 | [▶ Negotiate peace and reload a Civilization VII save](https://www.bilibili.com/video/BV1fFmmzeEvL) · `SD-724`<br>*Nuseikci* · [Games and controls](README.md#games) |
 | 2:31 | [▶ Brief a second editing assistant and take over the file transfer](https://www.bilibili.com/video/BV18iUuzJEQf) · `SD-723`<br>*Rico有三猫* · [Development and testing](README.md#development) |
@@ -726,6 +770,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 | 1:30 | [▶ Find the last difference with help from the player](https://gall.dcinside.com/mgallery/board/view/?id=ai_utilize&no=248167)<br>*Beatz* · Clip 2 · `SD-455` · [Games and controls](README.md#games) |
 | 0:26 | [▶ Compare two passes of the same beauty filter in Jianying](https://m.weibo.cn/2/detail/5376679832979431)<br>*小王同学\_DrEV* · `SD-648` · [Audio and video](README.md#media) |
 | 3:18 | [▶ The post goes live before the ticker is added](https://finance.yahoo.com/video/openais-skydive-wows-users-watch-the-yf-demo-212301839.html)<br>*Deirdre Bosa* · `SD-696` · [Live interaction](README.md#live) |
+| 1:15 | [▶ Look up a MacBook’s specs and collect price quotes on an HTML page](https://kr.linkedin.com/posts/kjh941213_openai-skydive-aiagent-activity-7538444710021898240-RB7C)<br>*Jaehyun KIM* · `SD-746` · [Search and verification](README.md#research) |
 
 <a name="short"></a>
 
@@ -734,6 +779,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 | Length | Video and creator |
 |---:|---|
 | 0:07 | [▶ Search for diamonds](https://x.com/EthanClinick/status/2132602105131311249)<br>*EthanClinick* · `SD-076` · [Games and controls](README.md#games) |
+| 0:09 | [▶ Ask Skydive to make a demo video](https://x.com/u23ken/status/2132683789486989362)<br>*u23ken* · `SD-750` · [Audio and video](README.md#media) |
 | 0:11 | [▶ Sketch three paths through a test error](https://x.com/Atsushi07311/status/2132688399241036231)<br>*Atsushi07311* · `SD-374` · [Development and testing](README.md#development) |
 | 0:15 | [▶ Read a launch discussion before writing](https://x.com/dhruvprad/status/2132737772356243653)<br>*dhruvprad* · `SD-044` · [Search and verification](README.md#research) |
 | 0:15 | [▶ Co-design a biped on a call](https://x.com/kevinjosethomas/status/2132670350932545668)<br>*kevinjosethomas* · `SD-255` · [Engineering and fabrication](README.md#engineering) |
@@ -747,6 +793,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 | 0:26 | [▶ Transcribe a song playing through speakers](https://x.com/EnJoyTohsan/status/2132748478942228873)<br>*EnJoyTohsan* · `SD-524` · [Live interaction](README.md#live) |
 | 0:27 | [▶ Follow a playful request on a call](https://x.com/altryne/status/2132623147262472317)<br>*altryne* · `SD-146` · [Live interaction](README.md#live) |
 | 0:28 | [▶ See how the agent solves a Sudoku](https://x.com/a_uselis/status/2132728311348330811)<br>*a\_uselis* · `SD-137` · [Games and controls](README.md#games) |
+| 0:28 | [▶ Recognize and play a song from a child’s singing](https://x.com/labelmake/status/2132978616900411566)<br>*labelmake* · `SD-770` · [Search and verification](README.md#research) |
 | 0:30 | [▶ Rework the expression in a portrait](https://x.com/pathikghugare/status/2132732674460815730)<br>*pathikghugare* · `SD-019` · [Design and illustration](README.md#design) |
 | 0:30 | [▶ Find four files in a trick task](https://x.com/xixi122098/status/2132656397666103351)<br>*xixi122098* · `SD-042` · [Search and verification](README.md#research) |
 | 0:30 | [▶ Beatbox into the mic and watch a speaker take shape](https://x.com/DaichiBeatboxer/status/2132806569326936331)<br>*DaichiBeatboxer* · `SD-424` · [Live interaction](README.md#live) |
@@ -756,6 +803,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 | 0:31 | [▶ Put five messaging apps in one iPhone folder](https://x.com/heystefan_/status/2132701670610215242)<br>*heystefan\_* · `SD-355` · [Desktop workflows](README.md#desktop) |
 | 0:31 | [▶ Send a reply through the Mac’s Live Speech panel](https://x.com/_simonsmith/status/2132816781387653522)<br>*\_simonsmith* · `SD-356` · [On-screen guidance](README.md#guidance) |
 | 0:33 | [▶ Play chess with silent speech input](https://x.com/ashayathalye/status/2132665799538299304)<br>*ashayathalye* · `SD-257` · [Games and controls](README.md#games) |
+| 0:33 | [▶ Ask Gemini how long Skydive can run](https://x.com/akira_papa_IT/status/2132959554229117106)<br>*akira\_papa\_IT* · `SD-728` · [Search and verification](README.md#research) |
 | 0:34 | [▶ Find the owl without a filename clue](https://x.com/shunchi_uu/status/2132685267614204087)<br>*shunchi\_uu* · `SD-422` · [Search and verification](README.md#research) |
 | 0:35 | [▶ Answer a viewer aloud](https://x.com/altryne/status/2132623132573958642)<br>*altryne* · `SD-003` · [Live interaction](README.md#live) |
 | 0:35 | [▶ Change tempo mid-song](https://x.com/altryne/status/2132623118292443409)<br>*altryne* · `SD-027` · [Audio and video](README.md#media) |
@@ -772,6 +820,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 | 0:44 | [▶ Restart a puzzle and mark ruled-out cells](https://x.com/watakushi_ame/status/2132628930507280860)<br>*watakushi\_ame* · `SD-124` · [Games and controls](README.md#games) |
 | 0:45 | [▶ Tag a speaker's filler words](https://x.com/altryne/status/2132623111292145728)<br>*altryne* · `SD-001` · [Live interaction](README.md#live) |
 | 0:45 | [▶ Turn near misses in a game into a highlight reel](https://x.com/jxnlco/status/2132916897314488359)<br>*jxnlco* · `SD-532` · [Audio and video](README.md#media) |
+| 0:45 | [▶ Widen a window and add a canopy to a FreeCAD house model](https://x.com/akionionio/status/2133023877047767311)<br>*akionionio* · `SD-751` · [Engineering and fabrication](README.md#engineering) |
 | 0:46 | [▶ Revise a trip booklet on the fly](https://x.com/Yuka_23_www/status/2132740468375253465)<br>*Yuka\_23\_www* · `SD-036` · [Office and communication](README.md#office) |
 | 0:48 | [▶ Turn minutes into follow-up work](https://x.com/shota7180/status/2132650935478628674)<br>*shota7180* · `SD-029` · [Office and communication](README.md#office) |
 | 0:48 | [▶ Mix a live stream with a microphone](https://x.com/OnlyTerp/status/2132732334587662343)<br>*OnlyTerp* · `SD-131` · [Live interaction](README.md#live) |
@@ -844,6 +893,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 | Length | Video and creator |
 |---:|---|
 | 1:00 | [▶ Point to a flagged payment in an audit](https://x.com/lindenxma/status/2132727866882466001)<br>*lindenxma* · `SD-130` |
+| 1:10 | [▶ Add average view duration halfway through copying YouTube metrics](https://x.com/chatgpt_kazlily/status/2132793712828981249)<br>*chatgpt\_kazlily* · `SD-752` |
 | 3:33 | [▶ Fix a sales total and summarize unpaid items by branch](https://x.com/shota7180/status/2133034442231042303)<br>*shota7180* · `SD-473` |
 | 4:30 | [▶ Ask for a price range and watch counties drop off a map](https://x.com/kyle_e_walker/status/2132592022380745062)<br>*kyle\_e\_walker* · `SD-410` |
 | 4:42 | [▶ Check the gross profit on a construction dashboard](https://x.com/shotaro_hara/status/2132676220924154015)<br>*shotaro\_hara* · `SD-049` |
@@ -869,6 +919,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 | Length | Video and creator |
 |---:|---|
 | 1:04 | [▶ Prepare a customer’s image for a round crystal ornament](https://x.com/cybrgalaxy/status/2132882874785251557)<br>*cybrgalaxy* · `SD-421` |
+| 1:07 | [▶ Model a LEGO brick in Extrudo and explain each step](https://x.com/derrickcchoi/status/2132848130660196362)<br>*derrickcchoi* · `SD-745` |
 
 ### [Audio and video](README.md#media)
 
@@ -877,6 +928,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 | 1:01 | [▶ Go from Spotlight to a deep house playlist](https://x.com/gheeunit/status/2132590886454501603)<br>*gheeunit* · `SD-293` |
 | 1:04 | [▶ Remove filler words and add Japanese captions](https://x.com/kenyu0501_/status/2132842678039847175)<br>*kenyu0501\_* · `SD-368` |
 | 1:08 | [▶ 0:07 Play a virtual piano one note at a time](https://x.com/juberti/status/2132647769919848808) · `SD-556`<br>*juberti* |
+| 1:15 | [▶ Edit the screen recording after consulting the Premiere manual](https://x.com/akira_papa_IT/status/2132960288781766717)<br>*akira\_papa\_IT* · `SD-729` |
 | 1:24 | [▶ Start a music track](https://x.com/davenotik/status/2132613836007981367)<br>*davenotik* · `SD-026` |
 | 2:20 | [▶ Prepare a video upload](https://x.com/danielvoTech/status/2132723418479067563)<br>*danielvoTech* · `SD-023` |
 | 2:50 | [▶ Share a DJ set with Skydive](https://x.com/_julianschiavo/status/2132605618137727013)<br>*\_julianschiavo* · `SD-127` |
@@ -890,6 +942,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 | Length | Video and creator |
 |---:|---|
 | 1:07 | [▶ Send a test prompt to a fresh session](https://x.com/shupeiman/status/2132704174001500580)<br>*shupeiman* · `SD-059` |
+| 1:35 | [▶ Route progress reports through the Dots text field](https://x.com/soh_______/status/2132655750728327407)<br>*soh\_\_\_\_\_\_\_* · `SD-730` |
 | 2:04 | [▶ Notice the old scroll position after switching settings](https://x.com/shinshin86/status/2132667225958158672)<br>*shinshin86* · `SD-402` |
 | 3:34 | [▶ Test a setting and check that it was restored](https://x.com/EnviousLabs/status/2132688899231437136)<br>*EnviousLabs* · `SD-056` |
 | 15:22 | [▶ 3:57 Build a page where a student can explore a tree](https://x.com/arsh_goyal/status/2132847106742460514) · `SD-318`<br>[▶ 4:26 Does the thumbnail explain the demo?](https://x.com/arsh_goyal/status/2132847106742460514) · `SD-319`<br>[▶ 6:26 Check the departure point for a train to Mysuru](https://x.com/arsh_goyal/status/2132847106742460514) · `SD-320`<br>[▶ 7:02 Switch services when the first one only offers exports](https://x.com/arsh_goyal/status/2132847106742460514) · `SD-321`<br>[▶ 12:18 Publish the introduction to the app built on the call](https://x.com/arsh_goyal/status/2132847106742460514) · `SD-322`<br>[▶ 13:53 Find a meal under ₹300 and check the total](https://x.com/arsh_goyal/status/2132847106742460514) · `SD-323`<br>*arsh\_goyal* |
