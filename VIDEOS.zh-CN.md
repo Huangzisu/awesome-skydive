@@ -2,7 +2,7 @@
 
 **[▶ 打开视频筛选器 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh)** · [← 返回案例库](README.zh-CN.md) · **[按场景](#topics)** · [按应用](APPS.zh-CN.md) · [延伸阅读](READING.zh-CN.md) · [English](VIDEOS.md)
 
-**341 条原片** · [YouTube · 120](#youtube) · [B 站 · 50](#bilibili) · [X 短片 · 73](#short) · [X 长视频 · 86](#long) · [文内录屏 · 12](#embedded)
+**342 条原片** · [YouTube · 120](#youtube) · [B 站 · 50](#bilibili) · [X 短片 · 73](#short) · [X 长视频 · 87](#long) · [文内录屏 · 12](#embedded)
 
 [🤖 跨平台机器人演示 · 36](#robotics) · [实时互动](#realtime) · [查图与审查](#find-and-check)
 
@@ -18,7 +18,7 @@ YouTube 和 B 站链接有章节时可直达对应操作。X 链接打开原帖�
 
 **生活服务**<br>[差旅出行 16](#watch-travel) · [购物与退换 9](#watch-shopping) · [餐饮与食谱 6](#watch-food) · [票务与客服 2](#watch-services) · [家庭与照护 1](#watch-care) · [政务与公共服务 3](#watch-civic)
 
-**办公与经营**<br>[沟通与日程 17](#watch-office) · [文档与表单 11](#watch-documents) · [财务与行情 17](#watch-finance) · [销售、广告与招聘 6](#watch-business) · [编辑与发布 9](#watch-publishing) · [房产与建筑 5](#watch-property)
+**办公与经营**<br>[沟通与日程 17](#watch-office) · [文档与表单 12](#watch-documents) · [财务与行情 17](#watch-finance) · [销售、广告与招聘 6](#watch-business) · [编辑与发布 9](#watch-publishing) · [房产与建筑 5](#watch-property)
 
 **学习与研究**<br>[教育学习 6](#watch-education) · [检索与核实 19](#watch-research) · [查图与审片 9](#watch-visual) · [数据分析 17](#watch-data)
 
@@ -1034,6 +1034,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 | 时长 | 视频与作者 |
 |---:|---|
 | 1:00 | [▶ 用多屏做一份 Skydive 使用指南](https://x.com/ario/status/2132622350202122562)<br>*ario* · [`SD-263`](data/CASES-0251-0500.zh-CN.md#sd-263) |
+| 2:12 | [▶ 把深圳站活动从 Luma 搬到观猹，转换海报格式后送审](https://x.com/cgnot996/status/2132777887438868788)<br>*cgnot996* · [`SD-879`](data/CASES-0751-1000.zh-CN.md#sd-879) |
 | 5:56 | [▶ 把 Antigravity 教程从 Word 带到 Gemini Notebook](https://x.com/omercoskun_tech/status/2132593884941181094)<br>*omercoskun\_tech* · [`SD-462`](data/CASES-0251-0500.zh-CN.md#sd-462) |
 
 ### [财务与行情](README.zh-CN.md#finance)
@@ -1432,12 +1433,13 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 <a name="watch-documents"></a>
 
-## 文档与表单 · 11
+## 文档与表单 · 12
 
 [筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=documents) · [本类全部案例和结果](README.zh-CN.md#documents) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
+| 2:12 | [▶ 把深圳站活动从 Luma 搬到观猹，转换海报格式后送审](https://x.com/cgnot996/status/2132777887438868788) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-879)<br>X · *cgnot996* |
 | 27:07 | [▶ 22:25 用 Numbers 填 Excel 格式的供应商评估问卷](https://www.youtube.com/watch?v=m33aKci70LI&t=1345s) · 🟡 [部分完成](data/CASES-0751-1000.zh-CN.md#sd-787)<br>YouTube · *Carlos Alarcón - AI* |
 | 12:54 | [▶ 2:56 把新的 Gemini 智能体补进 Keynote 幻灯片](https://www.youtube.com/watch?v=FOan91D-_eg&t=176s) · 🟢 [自述完成](data/CASES-0501-0750.zh-CN.md#sd-667)<br>YouTube · *Raúl Ordóñez* |
 | 6:26 | [▶ 0:37 口述五页幻灯片，中途改成橙色](https://www.youtube.com/watch?v=wbpD0UOTMvE&t=37s) · 🟢 [自述完成](data/CASES-0501-0750.zh-CN.md#sd-513)<br>YouTube · *グローバルYSインテリジェンス(合同会社)* |

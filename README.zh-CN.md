@@ -4,7 +4,7 @@
 
 [OpenAI Skydive](https://openai.com/index/meet-skydive/) 社区案例库。按应用、场景和结果筛选原片与一手记录，看大家尝试了什么、何时接手、最后做到了哪一步。
 
-**[案例 878](#topics)** · **[视频 341](VIDEOS.zh-CN.md)** · **[文章 38](READING.zh-CN.md)** · [遇阻 36](#blocked) · [最新收录](data/CASES-0751-1000.zh-CN.md) · [🤖 具身](#robotics) · [🔎 查图与审查](#find-and-check)
+**[案例 879](#topics)** · **[视频 342](VIDEOS.zh-CN.md)** · **[文章 38](READING.zh-CN.md)** · [遇阻 36](#blocked) · [最新收录](data/CASES-0751-1000.zh-CN.md) · [🤖 具身](#robotics) · [🔎 查图与审查](#find-and-check)
 
 <table>
 <tr>
@@ -55,7 +55,7 @@ X · <code>0:37</code>
 
 **生活服务**<br>[差旅出行 22](#travel) · [购物与退换 18](#shopping) · [餐饮与食谱 11](#food) · [票务与客服 10](#services) · [家庭与照护 5](#care) · [政务与公共服务 5](#civic)
 
-**办公与经营**<br>[沟通与日程 39](#office) · [文档与表单 20](#documents) · [财务与行情 27](#finance) · [销售、广告与招聘 10](#business) · [编辑与发布 29](#publishing) · [房产与建筑 10](#property)
+**办公与经营**<br>[沟通与日程 39](#office) · [文档与表单 21](#documents) · [财务与行情 27](#finance) · [销售、广告与招聘 10](#business) · [编辑与发布 29](#publishing) · [房产与建筑 10](#property)
 
 **学习与研究**<br>[教育学习 10](#education) · [检索与核实 37](#research) · [查图与审片 12](#visual) · [数据分析 25](#data)
 
@@ -726,9 +726,9 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 <a name="documents"></a>
 
-## 文档与表单 · 20
+## 文档与表单 · 21
 
-[▶ 看本类的 11 条原片](VIDEOS.zh-CN.md#watch-documents) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=documents) · [返回分类](#topics)
+[▶ 看本类的 12 条原片](VIDEOS.zh-CN.md#watch-documents) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=documents) · [返回分类](#topics)
 
 - **[会议室提案只让助手填第一页](https://note.com/lucky_fox8724/n/ncc26478345a3)** · 🟢 自述完成<br>模拟培训提案中，GenLab 所长给出标题和副标题，指定只改第一页。Skydive 在 Google 幻灯片里填入 D 室提案和 30 人、5 小时、74,400 日元三项信息。三页提案的结构和排版由 Codex 完成。<br>Google Slides + Codex · *note · GenLab所長* · [`SD-614`](data/CASES-0501-0750.zh-CN.md#sd-614)
 - **[▶ 用 Numbers 填 Excel 格式的供应商评估问卷](https://www.youtube.com/watch?v=m33aKci70LI&t=1345s)** · 🟡 部分完成<br>23:35，Numbers 打开了一份 Excel 格式的技术、安全与架构评估问卷。黄色的供应商信息栏有些已填、有些仍空着。无法确认每一项由谁填写，也没看到提交结果。<br>Numbers + Excel workbook · *YouTube · Carlos Alarcón - AI* · [`SD-787`](data/CASES-0751-1000.zh-CN.md#sd-787)
@@ -761,8 +761,9 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 </details>
 
 <details>
-<summary><strong>业务表单与工时 · 另 3 条</strong></summary>
+<summary><strong>业务表单与工时 · 另 4 条</strong></summary>
 
+- **[▶ 把深圳站活动从 Luma 搬到观猹，转换海报格式后送审](https://x.com/cgnot996/status/2132777887438868788)** · 🟢 自述完成 · *X · cgnot996* · [`SD-879`](data/CASES-0751-1000.zh-CN.md#sd-879)
 - **[按日历里的安排回填工作报表](https://note.com/ludicmind/n/n6813bbf4ad97)** · 🟢 自述完成 · *note · ludicmind* · [`SD-719`](data/CASES-0501-0750.zh-CN.md#sd-719)
 - **[口述两周工时，复用旧模板交表](https://www.reddit.com/r/OpenAI/comments/1yl2aei/comment/19u4wa92r5n43/)** · 🟢 自述完成 · *Reddit · britjumper* · [`SD-104`](data/CASES-0001-0250.zh-CN.md#sd-104)
 - **[纯语音打开应用并填表](https://x.com/zhaohe48138815/status/2132735605599817802)** · 🟢 自述完成 · *X · zhaohe48138815* · [`SD-068`](data/CASES-0001-0250.zh-CN.md#sd-068)

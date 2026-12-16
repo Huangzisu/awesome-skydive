@@ -2,7 +2,7 @@
 
 **[▶ Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en)** · [← All cases](README.md) · **[By task](#topics)** · [By app](APPS.md) · [Reading list](READING.md) · [简体中文](VIDEOS.zh-CN.md)
 
-**341 original videos** · [YouTube · 120](#youtube) · [Bilibili · 50](#bilibili) · [X shorts · 73](#short) · [Longer X clips · 86](#long) · [In posts · 12](#embedded)
+**342 original videos** · [YouTube · 120](#youtube) · [Bilibili · 50](#bilibili) · [X shorts · 73](#short) · [Longer X clips · 87](#long) · [In posts · 12](#embedded)
 
 [🤖 Robotics across platforms · 36](#robotics) · [Timing](#realtime) · [Visual review](#find-and-check)
 
@@ -18,7 +18,7 @@ Counts show original videos. A video can span several tasks. Each section shows 
 
 **Daily life**<br>[Travel 16](#watch-travel) · [Shopping 9](#watch-shopping) · [Food and dining 6](#watch-food) · [Tickets and support 2](#watch-services) · [Family and care 1](#watch-care) · [Public services 3](#watch-civic)
 
-**Work**<br>[Mail and meetings 17](#watch-office) · [Documents and forms 11](#watch-documents) · [Finance 17](#watch-finance) · [Sales, ads and hiring 6](#watch-business) · [Writing and publishing 9](#watch-publishing) · [Property and construction 5](#watch-property)
+**Work**<br>[Mail and meetings 17](#watch-office) · [Documents and forms 12](#watch-documents) · [Finance 17](#watch-finance) · [Sales, ads and hiring 6](#watch-business) · [Writing and publishing 9](#watch-publishing) · [Property and construction 5](#watch-property)
 
 **Learning and research**<br>[Education 6](#watch-education) · [Research 19](#watch-research) · [Visual search and review 9](#watch-visual) · [Data analysis 17](#watch-data)
 
@@ -1034,6 +1034,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 | Length | Video and creator |
 |---:|---|
 | 1:00 | [▶ Make a six-page guide to the tool itself](https://x.com/ario/status/2132622350202122562)<br>*ario* · [`SD-263`](data/CASES-0251-0500.md#sd-263) |
+| 2:12 | [▶ Move a Shenzhen event from Luma to 观猹 and submit it for review](https://x.com/cgnot996/status/2132777887438868788)<br>*cgnot996* · [`SD-879`](data/CASES-0751-1000.md#sd-879) |
 | 5:56 | [▶ Turn an Antigravity guide into a notebook source](https://x.com/omercoskun_tech/status/2132593884941181094)<br>*omercoskun\_tech* · [`SD-462`](data/CASES-0251-0500.md#sd-462) |
 
 ### [Finance](README.md#finance)
@@ -1432,12 +1433,13 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 <a name="watch-documents"></a>
 
-## Documents and forms · 11
+## Documents and forms · 12
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=documents) · [All cases and outcomes](README.md#documents) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
+| 2:12 | [▶ Move a Shenzhen event from Luma to 观猹 and submit it for review](https://x.com/cgnot996/status/2132777887438868788) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-879)<br>X · *cgnot996* |
 | 27:07 | [▶ 22:25 Work through a supplier questionnaire in an Excel file](https://www.youtube.com/watch?v=m33aKci70LI&t=1345s) · 🟡 [Partial](data/CASES-0751-1000.md#sd-787)<br>YouTube · *Carlos Alarcón - AI* |
 | 12:54 | [▶ 2:56 Update a Keynote slide with a new Gemini agent](https://www.youtube.com/watch?v=FOan91D-_eg&t=176s) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-667)<br>YouTube · *Raúl Ordóñez* |
 | 6:26 | [▶ 0:37 Change the color while dictating a five-slide deck](https://www.youtube.com/watch?v=wbpD0UOTMvE&t=37s) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-513)<br>YouTube · *グローバルYSインテリジェンス(合同会社)* |

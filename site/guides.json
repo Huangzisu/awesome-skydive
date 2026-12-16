@@ -98,5 +98,13 @@
       [365, "JM mentions a human check", "JM 提到人机验证"],
       [392, "Ask for two liters of water", "改搜两升装矿泉水"]
     ]
+  },
+  "SD-879": {
+    "title": ["Shenzhen event · Luma → 观猹", "深圳站活动 · Luma → 观猹"],
+    "steps": [
+      [41, "Export the poster as PNG", "海报转为 PNG"],
+      [55, "Poster on the new form", "新表单出现海报"],
+      [117, "Listing pending review", "活动已送审"]
+    ]
   }
 }
