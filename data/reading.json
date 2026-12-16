@@ -466,5 +466,31 @@
       "title": "麦克风还开着，复述指令会再执行一次吗？",
       "summary": "约 7:26，Merritt 回忆如何让助手把 Discord 私信改到节目频道。到 8:54，他才提到复述时一直留意着助手有没有重复执行。"
     }
+  },
+  {
+    "section": "field",
+    "url": "https://note.com/rs_philuna/n/nbf90c60d1c34",
+    "credit": "西口結己 · note",
+    "en": {
+      "title": "A rough app name is fine. A rough number isn’t.",
+      "summary": "A care manager on a Mac describes opening an app by an approximate name, then dictating values into a work form. The author explains why they would still check the numbers and when reading every entry aloud would become a chore."
+    },
+    "zh": {
+      "title": "应用名可以记个大概，表格里的数字得核对",
+      "summary": "一位照护专员先凭印象说出应用名，再试着念数字填工作表单。作者写了哪些偶尔遇到的操作适合这样做，也解释了为什么遇上成批数据时，更想直接导入。"
+    }
+  },
+  {
+    "section": "field",
+    "url": "https://m.x-techcon.com/article/218251.html",
+    "credit": "董道力（硅星人Pro） · 科技区角",
+    "en": {
+      "title": "A whale, a geometric logo and a portrait",
+      "summary": "In the second test of a broader DeepSeek review, Dong describes Skydive drawing a whale, struggling with repeated shapes and searching for a portrait reference. The earlier drawing time is for DeepSeek."
+    },
+    "zh": {
+      "title": "画鲸鱼、画标志，再画人像",
+      "summary": "跳到文章的「测试 2」。董道力观察 Skydive 画鲸鱼时的连贯动作、画重复图形时的偏差，以及它如何找图画速写。上一个测试的绘图耗时属于 DeepSeek。"
+    }
   }
 ]

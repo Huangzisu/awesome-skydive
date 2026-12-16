@@ -1218,12 +1218,17 @@ def reading_picks(items, lang):
 
 def reading_index(records, videos, cn, reading):
     lang = "zh" if cn else "en"
+    sources = {}
+    for code, row in records.items():
+        sources.setdefault(source_key(row["source"]["url"]), []).append(code)
+        if code in FOLLOWUPS:
+            sources.setdefault(source_key(FOLLOWUPS[code][2]), []).append(code)
     out = [
         "# Skydive 延伸阅读" if cn else "# Reading about Skydive",
         "",
-        "[← 案例库](README.zh-CN.md) · [按应用查找](APPS.zh-CN.md) · [视频](VIDEOS.zh-CN.md) · [English](READING.md)"
+        "[← 案例库](README.zh-CN.md) · [按场景](README.zh-CN.md#topics) · [按应用查找](APPS.zh-CN.md) · [视频](VIDEOS.zh-CN.md) · [English](READING.md)"
         if cn
-        else "[← All cases](README.md) · [Browse by app](APPS.md) · [Videos](VIDEOS.md) · [简体中文](READING.zh-CN.md)",
+        else "[← All cases](README.md) · [By task](README.md#topics) · [By app](APPS.md) · [Videos](VIDEOS.md) · [简体中文](READING.zh-CN.md)",
         "",
         f"**{len(reading)} 篇原始资料**。下方标题概括各篇看点。多家媒体可能报道了同一场演示，分析文章和未实测的教程不计入案例数。"
         if cn
@@ -1237,7 +1242,15 @@ def reading_index(records, videos, cn, reading):
         for item in reading:
             if k == item["section"]:
                 t = item[lang]
-                out += [f"**[{t['title']}]({item['url']})** · {item['credit']}<br>{t['summary']}", ""]
+                text = f"**[{t['title']}]({item['url']})** · {item['credit']}<br>{t['summary']}"
+                related = sources.get(source_key(item["url"]), [])
+                links = []
+                for code in dict.fromkeys(related):
+                    category = TOPICS[records[code]["category"]][int(cn)]
+                    links.append(note_link(code, cn, f"{category} · {code}"))
+                if links:
+                    text += "<br>" + " / ".join(links)
+                out += [text, ""]
     out += [
         "另看[交互设计师](https://x.com/Gavmn/status/2132557245913395223) Cameron Burgess 的[设计展示](https://x.com/supercgeek/status/2132564401391869975)。0:14，箭头指着快速选择工具，旁边写着如何给樱花枝条加蒙版。片中没有展示抠图结果。"
         if cn

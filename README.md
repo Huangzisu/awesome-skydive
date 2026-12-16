@@ -4,7 +4,7 @@
 
 Community examples of [OpenAI Skydive](https://openai.com/index/meet-skydive/). Follow the original demos and firsthand accounts to see what people tried, where they stepped in and how it ended.
 
-**[850 cases](#topics)** · **[327 videos](VIDEOS.md)** · **[36 reads](READING.md)** · [33 failures](#blocked) · [Latest](data/CASES-0751-1000.md) · [🤖 Robotics](#robotics) · [🔎 Visual review](#find-and-check)
+**[852 cases](#topics)** · **[327 videos](VIDEOS.md)** · **[38 reads](READING.md)** · [33 failures](#blocked) · [Latest](data/CASES-0751-1000.md) · [🤖 Robotics](#robotics) · [🔎 Visual review](#find-and-check)
 
 <table>
 <tr>
@@ -59,9 +59,9 @@ Counts show cases by main goal. Open a title for the source or a case ID for the
 
 **Learning and research**<br>[Education 10](#education) · [Research 35](#research) · [Visual search and review 12](#visual) · [Data analysis 24](#data)
 
-**Creative work**<br>[Drawing and design 63](#design) · [Photo editing 16](#photo) · [3D and animation 20](#modeling) · [Video production 57](#media) · [Music and audio 22](#music) · [Streaming and podcasts 11](#streaming)
+**Creative work**<br>[Drawing and design 64](#design) · [Photo editing 16](#photo) · [3D and animation 20](#modeling) · [Video production 57](#media) · [Music and audio 22](#music) · [Streaming and podcasts 11](#streaming)
 
-**Tech**<br>[Development 14](#development) · [Testing and debugging 17](#testing) · [AI collaboration 20](#agents) · [Engineering and print 17](#engineering) · [Desktop and IT 39](#desktop) · [Connected devices 24](#devices) · [Robotics & Embodied AI 36](#robotics)
+**Tech**<br>[Development 14](#development) · [Testing and debugging 17](#testing) · [AI collaboration 20](#agents) · [Engineering and print 17](#engineering) · [Desktop and IT 40](#desktop) · [Connected devices 24](#devices) · [Robotics & Embodied AI 36](#robotics)
 
 **Games and sport**<br>[Boards and puzzles 33](#tabletop) · [Action and strategy 63](#games) · [Sports 4](#sports)
 
@@ -135,7 +135,7 @@ OpenAI’s [original computer-using agent](https://openai.com/index/computer-usi
 - [When does dictated text first appear?](https://www.aydesign.ai/blog/ai-agent-user-interface-skydive) · AY Designs Team
 - [I gave Skydive a 3D body](https://skydive.h4nk.com/) · Hank Berger
 
-[Browse all 36 articles and guides →](READING.md)
+[Browse all 38 articles and guides →](READING.md)
 
 🟢 Reported done　🟡 Partial　🔴 Blocked　⚪ Unclear
 
@@ -1088,7 +1088,7 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 
 <a name="design"></a>
 
-## Drawing and design · 63
+## Drawing and design · 64
 
 [▶ Watch 43 videos](VIDEOS.md#watch-design) · [Browse all categories](#topics)
 
@@ -1096,8 +1096,9 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 - **[▶ Reject a thumbnail and pick a new reference mid-edit](https://www.youtube.com/watch?v=ufDPeZyYPAo&t=713s)** · 🟡 Partial<br>Sharma asks for a cover built around a downloaded photo. He rejects the first attempt at 13:32, points out a reference and specifies type and colors. At 14:46 he reads the new headline aloud. No export is confirmed.<br>Canva · *YouTube · Ishan Sharma* · [`SD-385`](data/CASES-0251-0500.md#sd-385)
 
 <details>
-<summary><strong>Sketches and illustration · 26 more</strong></summary>
+<summary><strong>Sketches and illustration · 27 more</strong></summary>
 
+- **[Find a reference photo for a portrait and redraw the eyes](https://m.x-techcon.com/article/218251.html)** · 🟢 Reported done · *WeChat via 科技区角 · 董道力（硅星人Pro）* · [`SD-852`](data/CASES-0751-1000.md#sd-852)
 - **[Trace a whale in Freeform, then try the OpenAI logo’s repeated shapes](https://m.x-techcon.com/article/218251.html)** · 🟡 Partial · *WeChat via 科技区角 · 董道力（硅星人Pro）* · [`SD-847`](data/CASES-0751-1000.md#sd-847)
 - **[▶ Interrupt an issue review to draw a self-portrait and a dog](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=305s)** · 🟢 Reported done · *YouTube · Theo - t3․gg* · [`SD-818`](data/CASES-0751-1000.md#sd-818)
 - **[Switch palette colors to draw a house by mouse](https://m.blog.naver.com/namjoop2/224516903043)** · 🟢 Reported done · *Naver Blog · 랜슬롯 (namjoop2)* · [`SD-757`](data/CASES-0751-1000.md#sd-757)
@@ -1597,7 +1598,7 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 
 <a name="desktop"></a>
 
-## Desktop and IT · 39
+## Desktop and IT · 40
 
 [▶ Watch 9 videos](VIDEOS.md#watch-desktop) · [Browse all categories](#topics)
 
@@ -1605,8 +1606,9 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 - **[▶ Arrange Chrome pages in four corners](https://x.com/arsh_goyal/status/2132713996927271325)** · 🟢 Reported done<br>The creator reports getting Maps, a squirrel video, Skydive examples and Bengaluru breakfast spots into separate corners of the screen.<br>Chrome · *X · arsh\_goyal* · [`SD-123`](data/CASES-0001-0250.md#sd-123)
 
 <details>
-<summary><strong>Windows, tabs and displays · 12 more</strong></summary>
+<summary><strong>Windows, tabs and displays · 13 more</strong></summary>
 
+- **[Open an app from a name remembered only roughly](https://note.com/rs_philuna/n/nbf90c60d1c34)** · 🟢 Reported done · *note · 西口結己* · [`SD-851`](data/CASES-0751-1000.md#sd-851)
 - **[▶ Fit Twitch chat beside the game and clear space for messages](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=453s)** · 🟢 Reported done · *YouTube · Theo - t3․gg* · [`SD-820`](data/CASES-0751-1000.md#sd-820)
 - **[Notice brief pauses while resizing a window or moving an item to the Trash](https://www.platformer.news/openais-skydive-feels-like-the-future/)** · ⚪ Unclear · *Platformer · Casey Newton* · [`SD-749`](data/CASES-0501-0750.md#sd-749)
 - **[Move Chrome from the upper display to the laptop](https://www.techradar.com/ai-platforms-assistants/chatgpt/i-gave-chatgpt-skydive-control-of-my-mac-and-used-photoshop-without-touching-my-keyboard-it-was-as-wild-as-it-sounds)** · 🟢 Reported done · *TechRadar · Lance Ulanoff* · [`SD-705`](data/CASES-0501-0750.md#sd-705)

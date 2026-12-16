@@ -4,7 +4,7 @@
 
 [OpenAI Skydive](https://openai.com/index/meet-skydive/) 社区案例库。跟着原始演示和一手记录，看大家尝试了什么、何时接手、最后发生了什么。
 
-**[案例 850](#topics)** · **[视频 327](VIDEOS.zh-CN.md)** · **[文章 36](READING.zh-CN.md)** · [遇阻 33](#blocked) · [最新收录](data/CASES-0751-1000.zh-CN.md) · [🤖 具身](#robotics) · [🔎 查图与审查](#find-and-check)
+**[案例 852](#topics)** · **[视频 327](VIDEOS.zh-CN.md)** · **[文章 38](READING.zh-CN.md)** · [遇阻 33](#blocked) · [最新收录](data/CASES-0751-1000.zh-CN.md) · [🤖 具身](#robotics) · [🔎 查图与审查](#find-and-check)
 
 <table>
 <tr>
@@ -59,9 +59,9 @@
 
 **学习与研究**<br>[教育学习 10](#education) · [检索与核实 35](#research) · [查图与审片 12](#visual) · [数据分析 24](#data)
 
-**内容创作**<br>[绘图与设计 63](#design) · [照片处理 16](#photo) · [三维与动画 20](#modeling) · [视频制作 57](#media) · [音乐与音频 22](#music) · [直播与播客 11](#streaming)
+**内容创作**<br>[绘图与设计 64](#design) · [照片处理 16](#photo) · [三维与动画 20](#modeling) · [视频制作 57](#media) · [音乐与音频 22](#music) · [直播与播客 11](#streaming)
 
-**技术与设备**<br>[软件开发 14](#development) · [测试与排错 17](#testing) · [多助手协作 20](#agents) · [工程设计与印前 17](#engineering) · [桌面与运维 39](#desktop) · [跨设备与智能家居 24](#devices) · [机器人与具身智能 36](#robotics)
+**技术与设备**<br>[软件开发 14](#development) · [测试与排错 17](#testing) · [多助手协作 20](#agents) · [工程设计与印前 17](#engineering) · [桌面与运维 40](#desktop) · [跨设备与智能家居 24](#devices) · [机器人与具身智能 36](#robotics)
 
 **游戏与运动**<br>[棋牌与解谜 33](#tabletop) · [动作与策略游戏 63](#games) · [体育赛事 4](#sports)
 
@@ -135,7 +135,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 - [说话时，文字什么时候出现在输入框里？](https://www.aydesign.ai/blog/ai-agent-user-interface-skydive) · AY Designs Team
 - [Skydive 怎么走进客厅](https://skydive.h4nk.com/) · Hank Berger
 
-[查看全部 36 篇博客、报道与指南 →](READING.zh-CN.md)
+[查看全部 38 篇博客、报道与指南 →](READING.zh-CN.md)
 
 🟢 自述完成　🟡 部分完成　🔴 遇阻　⚪ 结果未明
 
@@ -1088,7 +1088,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 <a name="design"></a>
 
-## 绘图与设计 · 63
+## 绘图与设计 · 64
 
 [▶ 看本类的 43 条原片](VIDEOS.zh-CN.md#watch-design) · [返回分类](#topics)
 
@@ -1096,8 +1096,9 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 - **[▶ 嫌第一版不像，重新指定封面的参考图和字体](https://www.youtube.com/watch?v=ufDPeZyYPAo&t=713s)** · 🟡 部分完成<br>作者要求用刚下载的照片做封面。13:32 否定初稿，13:46 起改指另一张参考图，点名要看字体和配色。14:46 他读出改过的标题，未确认导出。<br>Canva · *YouTube · Ishan Sharma* · [`SD-385`](data/CASES-0251-0500.zh-CN.md#sd-385)
 
 <details>
-<summary><strong>绘画与临摹 · 另 26 条</strong></summary>
+<summary><strong>绘画与临摹 · 另 27 条</strong></summary>
 
+- **[自己找参考照画速写，勾完轮廓又回头改眼睛](https://m.x-techcon.com/article/218251.html)** · 🟢 自述完成 · *WeChat via 科技区角 · 董道力（硅星人Pro）* · [`SD-852`](data/CASES-0751-1000.zh-CN.md#sd-852)
 - **[在无边记里一气画出鲸鱼，再画 OpenAI 标志时线条走样](https://m.x-techcon.com/article/218251.html)** · 🟡 部分完成 · *WeChat via 科技区角 · 董道力（硅星人Pro）* · [`SD-847`](data/CASES-0751-1000.zh-CN.md#sd-847)
 - **[▶ 查看项目时临时改口，先画自画像再用画笔画狗](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=305s)** · 🟢 自述完成 · *YouTube · Theo - t3․gg* · [`SD-818`](data/CASES-0751-1000.zh-CN.md#sd-818)
 - **[用鼠标换四种颜色，画出屋顶、门把手和太阳](https://m.blog.naver.com/namjoop2/224516903043)** · 🟢 自述完成 · *Naver Blog · 랜슬롯 (namjoop2)* · [`SD-757`](data/CASES-0751-1000.zh-CN.md#sd-757)
@@ -1597,7 +1598,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 <a name="desktop"></a>
 
-## 桌面与运维 · 39
+## 桌面与运维 · 40
 
 [▶ 看本类的 9 条原片](VIDEOS.zh-CN.md#watch-desktop) · [返回分类](#topics)
 
@@ -1605,8 +1606,9 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 - **[▶ 把四个浏览页面摆到四角](https://x.com/arsh_goyal/status/2132713996927271325)** · 🟢 自述完成<br>作者称，助手按口述要求把地图、松鼠视频、Skydive 案例和班加罗尔早餐店四个页面分放到屏幕四角。<br>Chrome · *X · arsh\_goyal* · [`SD-123`](data/CASES-0001-0250.zh-CN.md#sd-123)
 
 <details>
-<summary><strong>窗口、标签页与显示器 · 另 12 条</strong></summary>
+<summary><strong>窗口、标签页与显示器 · 另 13 条</strong></summary>
 
+- **[应用名说得不太准，也打开了想找的那个](https://note.com/rs_philuna/n/nbf90c60d1c34)** · 🟢 自述完成 · *note · 西口結己* · [`SD-851`](data/CASES-0751-1000.zh-CN.md#sd-851)
 - **[▶ 游戏旁边只留聊天，缩窄窗口再藏起管理图标](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=453s)** · 🟢 自述完成 · *YouTube · Theo - t3․gg* · [`SD-820`](data/CASES-0751-1000.zh-CN.md#sd-820)
 - **[调整窗口、把东西拖进废纸篓时出现短暂停顿](https://www.platformer.news/openais-skydive-feels-like-the-future/)** · ⚪ 结果未明 · *Platformer · Casey Newton* · [`SD-749`](data/CASES-0501-0750.zh-CN.md#sd-749)
 - **[把上方外接显示器的 Chrome 窗口挪回笔记本](https://www.techradar.com/ai-platforms-assistants/chatgpt/i-gave-chatgpt-skydive-control-of-my-mac-and-used-photoshop-without-touching-my-keyboard-it-was-as-wild-as-it-sounds)** · 🟢 自述完成 · *TechRadar · Lance Ulanoff* · [`SD-705`](data/CASES-0501-0750.zh-CN.md#sd-705)

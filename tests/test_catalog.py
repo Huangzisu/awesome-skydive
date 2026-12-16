@@ -138,6 +138,16 @@ class CatalogTests(unittest.TestCase):
         self.assertIn("**Unlisted test interface**", text)
         self.assertIn("Other interfaces and tools", text)
 
+    def test_reading_links_follow_the_source_across_tasks(self):
+        for cn, suffix in enumerate((".md", ".zh-CN.md")):
+            text = self.pages["READING" + suffix]
+            for ids in (("SD-841", "SD-851"), ("SD-847", "SD-852"), ("SD-251", "SD-378", "SD-379")):
+                url = self.rows[ids[0]]["source"]["url"]
+                entry = next(line for line in text.splitlines() if f"]({url})" in line)
+                for code in ids:
+                    self.assertIn(f"data/{render.note_file(code, cn)}#{code.lower()}", entry)
+                self.assertNotIn("#sd-844", entry)
+
     def test_notes_visible_at_stable_case_ids(self):
         for cn in [False, True]:
             notes = render.case_notes(self.rows, self.media, cn)
