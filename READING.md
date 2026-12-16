@@ -2,7 +2,7 @@
 
 [← All cases](README.md) · [By task](README.md#topics) · [By app](APPS.md) · [Videos](VIDEOS.md) · [简体中文](READING.zh-CN.md)
 
-**38 original sources.** Each link describes what to look for. Several writers attended the same briefing. Analysis and untested tutorials are excluded from the case count.
+**41 original sources.** Each link describes what to look for. Several writers attended the same briefing. Analysis and untested tutorials are excluded from the case count.
 
 [Firsthand accounts and press demos](#field) / [How the interaction changes](#analysis) / [Build notes and walkthroughs](#practice)
 
@@ -72,6 +72,8 @@
 
 **[What happens after you leave?](https://brightaifuture.com/discoveries/openai-skydive-google-gemini-agent)** · Bright Editorial<br>A comparison of foreground control and delegated background work. The authors separate vendor demos from unanswered questions about stopping and completion.
 
+**[What the shipped Skydive app contains](https://github.com/divyanshsinghtomar-ds/skydive-teardown)** · divyanshsinghtomar-ds · GitHub<br>Static notes on the separate Swift app inside ChatGPT for Mac: WebRTC screen and microphone streams, a line-based command format and interruptible cursor timing. No runtime observation.
+
 <a name="practice"></a>
 
 ## Build notes and walkthroughs
@@ -93,6 +95,10 @@
 **[Inspect a simulated door movement](https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/README.en.md)** · MuQY1818 · GitHub<br>The MuJoCo guide explains how to read a microwave door angle from a run log. The example image shows a scripted test. It leaves autonomous completion open.
 
 **[Who approves the first connection?](https://9to5mac.com/2026/12/15/this-clever-workaround-lets-chatgpts-skydive-interact-with-your-iphone/)** · Marcus Mendes · 9to5Mac<br>The editors try iPhone Mirroring and identify the approval that takes place on the phone.<br>[Connected devices · SD-707](data/CASES-0501-0750.md#sd-707)
+
+**[An unofficial Rust client for Linux and Windows](https://github.com/OttoOps/opendyv)** · OttoOps · GitHub<br>Streams the screen over WebRTC and turns received commands into pointer and keyboard input. Early prototype with a dry-run mode. The protocol notes are in docs/protocol.md.
+
+**[Let a coding agent hand Mac tasks to Skydive](https://github.com/Cuizi7/skydive-skill)** · Cuizi7 · GitHub<br>A skill for Codex, Claude Code and Antigravity that sends a desktop task to Skydive and returns a short answer or a screenshot, with Computer Use as the fallback.
 
 Also watch [interaction designer](https://x.com/Gavmn/status/2132557245913395223) Cameron Burgess’s [design reel](https://x.com/supercgeek/status/2132564401391869975). At 0:14 an arrow points to Quick Selection beside instructions for masking a cherry branch. The reel does not show the finished mask.
 

@@ -2,7 +2,7 @@
 
 [← 案例库](README.zh-CN.md) · [按场景](README.zh-CN.md#topics) · [按应用查找](APPS.zh-CN.md) · [视频](VIDEOS.zh-CN.md) · [English](READING.md)
 
-**38 篇原始资料**。下方标题概括各篇看点。多家媒体可能报道了同一场演示，分析文章和未实测的教程不计入案例数。
+**41 篇原始资料**。下方标题概括各篇看点。多家媒体可能报道了同一场演示，分析文章和未实测的教程不计入案例数。
 
 [亲历记录与媒体演示](#field) / [交互方式与技术分析](#analysis) / [开发记录与使用指南](#practice)
 
@@ -72,6 +72,8 @@
 
 **[人离开后，工作还会继续吗](https://brightaifuture.com/discoveries/openai-skydive-google-gemini-agent)** · Bright Editorial<br>从前台操作与后台委托的区别入手，分开讨论厂商演示和仍待验证的停止、完成条件。
 
+**[拆开安装包看 Skydive 里有什么](https://github.com/divyanshsinghtomar-ds/skydive-teardown)** · divyanshsinghtomar-ds · GitHub<br>静态分析 ChatGPT Mac 版里独立的 Swift 应用：WebRTC 传屏幕和麦克风，模型按行输出指令，光标移动可随时打断。未做运行时观测。
+
 <a name="practice"></a>
 
 ## 开发记录与使用指南
@@ -93,6 +95,10 @@
 **[从日志看仿真柜门打开的角度](https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/README.en.md)** · MuQY1818 · GitHub<br>这份 MuJoCo 指南介绍如何在日志里读取微波炉门的角度。示例图来自脚本测试，尚无证据说明 Skydive 能独立完成。
 
 **[第一次连接手机要谁确认？](https://9to5mac.com/2026/12/15/this-clever-workaround-lets-chatgpts-skydive-interact-with-your-iphone/)** · Marcus Mendes · 9to5Mac<br>编辑部亲测 iPhone 镜像，记录首次连接时必须回到手机操作的步骤。<br>[跨设备与智能家居 · SD-707](data/CASES-0501-0750.zh-CN.md#sd-707)
+
+**[非官方 Rust 客户端，面向 Linux 和 Windows](https://github.com/OttoOps/opendyv)** · OttoOps · GitHub<br>通过 WebRTC 推送屏幕，把收到的指令转成鼠标键盘操作。早期原型，可用 dry-run 只记录不执行，协议说明见 docs/protocol.md。
+
+**[让编程助手把 Mac 操作交给 Skydive](https://github.com/Cuizi7/skydive-skill)** · Cuizi7 · GitHub<br>适用于 Codex、Claude Code 和 Antigravity 的技能，把桌面任务交给 Skydive，返回简短结果或截图，失败时改用 Computer Use。
 
 另看[交互设计师](https://x.com/Gavmn/status/2132557245913395223) Cameron Burgess 的[设计展示](https://x.com/supercgeek/status/2132564401391869975)。0:14，箭头指着快速选择工具，旁边写着如何给樱花枝条加蒙版。片中没有展示抠图结果。
 

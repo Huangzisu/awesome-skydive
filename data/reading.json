@@ -492,5 +492,44 @@
       "title": "画鲸鱼、画标志，再画人像",
       "summary": "跳到文章的「测试 2」。董道力观察 Skydive 画鲸鱼时的连贯动作、画重复图形时的偏差，以及它如何找图画速写。上一个测试的绘图耗时属于 DeepSeek。"
     }
+  },
+  {
+    "section": "analysis",
+    "url": "https://github.com/divyanshsinghtomar-ds/skydive-teardown",
+    "credit": "divyanshsinghtomar-ds · GitHub",
+    "en": {
+      "title": "What the shipped Skydive app contains",
+      "summary": "Static notes on the separate Swift app inside ChatGPT for Mac: WebRTC screen and microphone streams, a line-based command format and interruptible cursor timing. No runtime observation."
+    },
+    "zh": {
+      "title": "拆开安装包看 Skydive 里有什么",
+      "summary": "静态分析 ChatGPT Mac 版里独立的 Swift 应用：WebRTC 传屏幕和麦克风，模型按行输出指令，光标移动可随时打断。未做运行时观测。"
+    }
+  },
+  {
+    "section": "practice",
+    "url": "https://github.com/OttoOps/opendyv",
+    "credit": "OttoOps · GitHub",
+    "en": {
+      "title": "An unofficial Rust client for Linux and Windows",
+      "summary": "Streams the screen over WebRTC and turns received commands into pointer and keyboard input. Early prototype with a dry-run mode. The protocol notes are in docs/protocol.md."
+    },
+    "zh": {
+      "title": "非官方 Rust 客户端，面向 Linux 和 Windows",
+      "summary": "通过 WebRTC 推送屏幕，把收到的指令转成鼠标键盘操作。早期原型，可用 dry-run 只记录不执行，协议说明见 docs/protocol.md。"
+    }
+  },
+  {
+    "section": "practice",
+    "url": "https://github.com/Cuizi7/skydive-skill",
+    "credit": "Cuizi7 · GitHub",
+    "en": {
+      "title": "Let a coding agent hand Mac tasks to Skydive",
+      "summary": "A skill for Codex, Claude Code and Antigravity that sends a desktop task to Skydive and returns a short answer or a screenshot, with Computer Use as the fallback."
+    },
+    "zh": {
+      "title": "让编程助手把 Mac 操作交给 Skydive",
+      "summary": "适用于 Codex、Claude Code 和 Antigravity 的技能，把桌面任务交给 Skydive，返回简短结果或截图，失败时改用 Computer Use。"
+    }
   }
 ]
