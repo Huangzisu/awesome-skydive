@@ -2,7 +2,7 @@
 
 **[▶ 打开视频筛选器 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh)** · [← 返回案例库](README.zh-CN.md) · **[按场景](#topics)** · [按应用](APPS.zh-CN.md) · [延伸阅读](READING.zh-CN.md) · [English](VIDEOS.md)
 
-**342 条原片** · [YouTube · 120](#youtube) · [B 站 · 50](#bilibili) · [X 短片 · 73](#short) · [X 长视频 · 87](#long) · [文内录屏 · 12](#embedded)
+**343 条原片** · [YouTube · 120](#youtube) · [B 站 · 50](#bilibili) · [X 短片 · 73](#short) · [X 长视频 · 87](#long) · [文内录屏 · 13](#embedded)
 
 [🤖 跨平台机器人演示 · 36](#robotics) · [实时互动](#realtime) · [查图与审查](#find-and-check)
 
@@ -18,7 +18,7 @@ YouTube 和 B 站链接有章节时可直达对应操作。X 链接打开原帖�
 
 **生活服务**<br>[差旅出行 16](#watch-travel) · [购物与退换 9](#watch-shopping) · [餐饮与食谱 6](#watch-food) · [票务与客服 2](#watch-services) · [家庭与照护 1](#watch-care) · [政务与公共服务 3](#watch-civic)
 
-**办公与经营**<br>[沟通与日程 17](#watch-office) · [文档与表单 12](#watch-documents) · [财务与行情 17](#watch-finance) · [销售、广告与招聘 6](#watch-business) · [编辑与发布 9](#watch-publishing) · [房产与建筑 5](#watch-property)
+**办公与经营**<br>[沟通与日程 17](#watch-office) · [文档与表单 12](#watch-documents) · [财务与行情 17](#watch-finance) · [销售、广告与招聘 7](#watch-business) · [编辑与发布 9](#watch-publishing) · [房产与建筑 5](#watch-property)
 
 **学习与研究**<br>[教育学习 6](#watch-education) · [检索与核实 19](#watch-research) · [查图与审片 9](#watch-visual) · [数据分析 17](#watch-data)
 
@@ -899,6 +899,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 | 3:59 | [▶ 小车放左边，手表放中间，木玩具放右边](https://by-luckk.github.io/skydive-robot-harness/#classify_objects_by_language)<br>*by-luckk* · [`SD-876`](data/CASES-0751-1000.zh-CN.md#sd-876) · [机器人与具身智能](README.zh-CN.md#robotics) |
 | 2:48 | [▶ 随机摆放的物品要全部朝左装箱](https://by-luckk.github.io/skydive-robot-harness/#pack_objects_into_box_random)<br>*by-luckk* · [`SD-877`](data/CASES-0751-1000.zh-CN.md#sd-877) · [机器人与具身智能](README.zh-CN.md#robotics) |
 | 1:40 | [▶ 尝试用三角尺把三块积木推齐](https://by-luckk.github.io/skydive-robot-harness/#align_blocks)<br>*by-luckk* · [`SD-878`](data/CASES-0751-1000.zh-CN.md#sd-878) · [机器人与具身智能](README.zh-CN.md#robotics) |
+| 0:15 | [▶ 客户临时转介绍，电话还没挂就备好下一通话术](https://www.linkedin.com/posts/alexandernewiger_openais-skydive-is-insane-i-asked-it-to-activity-7538408420136214528-yYhf)<br>*Alex Newiger* · [`SD-884`](data/CASES-0751-1000.zh-CN.md#sd-884) · [销售、广告与招聘](README.zh-CN.md#business) |
 
 <a name="short"></a>
 
@@ -1480,12 +1481,13 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 <a name="watch-business"></a>
 
-## 销售、广告与招聘 · 6
+## 销售、广告与招聘 · 7
 
 [筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=business) · [本类全部案例和结果](README.zh-CN.md#business) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
+| 0:15 | [▶ 客户临时转介绍，电话还没挂就备好下一通话术](https://www.linkedin.com/posts/alexandernewiger_openais-skydive-is-insane-i-asked-it-to-activity-7538408420136214528-yYhf) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-884)<br>LinkedIn · *Alex Newiger* |
 | 15:19 | [▶ 3:20 在 Google 表格里搭一张报价单](https://www.youtube.com/watch?v=wO_1vvuKN6U&t=200s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-854)<br>YouTube · *스티브의 파도타기 ｜ AI 시대 일하는 법* |
 | 8:27 | [▶ 3:41 按归因购买金额找出排名第一的 Meta 广告活动](https://www.youtube.com/watch?v=Y3P_zFj69wY&t=221s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-777)<br>YouTube · *Manuel Suarez Marketing* |
 | 14:53 | [▶ 0:34 设置 10 条 LINE 消息，回头核对推送时间](https://www.youtube.com/watch?v=2jK2tpd9FFw&t=34s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-753)<br>YouTube · *ひろすけ ｜ AI効率化ラボ* |

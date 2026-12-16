@@ -2149,5 +2149,9 @@
   "SD-879": {
     "seconds": 132,
     "poster": "https://pbs.twimg.com/amplify_video_thumb/2132777683692232704/img/37yRfxLuWcfr-H1n.jpg"
+  },
+  "SD-884": {
+    "seconds": 15,
+    "embedded": true
   }
 }

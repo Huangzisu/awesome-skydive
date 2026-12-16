@@ -4,7 +4,7 @@
 
 Community examples of [OpenAI Skydive](https://openai.com/index/meet-skydive/). Browse original demos and firsthand accounts by app, task and outcome. See where people stepped in and what happened next.
 
-**[883 cases](#topics)** · **[342 videos](VIDEOS.md)** · **[38 reads](READING.md)** · [37 failures](#blocked) · [Latest](data/CASES-0751-1000.md) · [🤖 Robotics](#robotics) · [🔎 Visual review](#find-and-check)
+**[884 cases](#topics)** · **[343 videos](VIDEOS.md)** · **[38 reads](READING.md)** · [37 failures](#blocked) · [Latest](data/CASES-0751-1000.md) · [🤖 Robotics](#robotics) · [🔎 Visual review](#find-and-check)
 
 <table>
 <tr>
@@ -55,7 +55,7 @@ Counts show cases by main goal. Open a title for the source or a case ID for the
 
 **Daily life**<br>[Travel 22](#travel) · [Shopping 18](#shopping) · [Food and dining 11](#food) · [Tickets and support 10](#services) · [Family and care 5](#care) · [Public services 5](#civic)
 
-**Work**<br>[Mail and meetings 40](#office) · [Documents and forms 21](#documents) · [Finance 28](#finance) · [Sales, ads and hiring 10](#business) · [Writing and publishing 29](#publishing) · [Property and construction 10](#property)
+**Work**<br>[Mail and meetings 40](#office) · [Documents and forms 21](#documents) · [Finance 28](#finance) · [Sales, ads and hiring 11](#business) · [Writing and publishing 29](#publishing) · [Property and construction 10](#property)
 
 **Learning and research**<br>[Education 10](#education) · [Research 38](#research) · [Visual search and review 12](#visual) · [Data analysis 25](#data)
 
@@ -837,17 +837,18 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 
 <a name="business"></a>
 
-## Sales, ads and hiring · 10
+## Sales, ads and hiring · 11
 
-[▶ Watch 6 videos](VIDEOS.md#watch-business) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=business) · [All categories](#topics)
+[▶ Watch 7 videos](VIDEOS.md#watch-business) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=business) · [All categories](#topics)
 
 - **[▶ Find the top Meta campaign by attributed purchase value](https://www.youtube.com/watch?v=Y3P_zFj69wY&t=221s)** · 🟢 Reported done<br>At 3:41 the campaigns table is open. At 4:40 Skydive ranks a paused campaign first by attributed purchase value, with 9,166 purchases and 3.66× reported return on ad spend. At 5:48 the figures appear in a draft email. Neither the metrics nor a send were verified.<br>Meta Ads Manager + Email · *YouTube · Manuel Suarez Marketing* · [`SD-777`](data/CASES-0751-1000.md#sd-777)
 - **[▶ Find potential clients exploring AI in Tulsa](https://www.youtube.com/watch?v=s-Gtj6s0Tb4&t=468s)** · 🟢 Reported done<br>Fleagle asked for ten prospects. At 8:59 the Google Doc lists companies, links to sources and suggests roles to approach, with a separate list of names to verify. The clip does not confirm ten qualified leads or any outreach.<br>Google Drive + Google Docs · *YouTube · Jason Fleagle · AI Tutorials · AI News* · [`SD-742`](data/CASES-0501-0750.md#sd-742)
 - **[Publish a LinkedIn hiring post for OpenAI Korea by voice](https://kr.linkedin.com/posts/yongwoo-kevin-kim-3875836a_manager-applied-ai-architects-activity-7538579728664870912-K2bj)** · 🟢 Reported done<br>Kim says he used only his voice and Skydive to publish this LinkedIn post. It names the Manager, Applied AI Architects role and links to the job application. Kim only credits Skydive with publishing the post.<br>LinkedIn · *LinkedIn · Yongwoo (Kevin) Kim* · [`SD-748`](data/CASES-0501-0750.md#sd-748)
 
 <details>
-<summary><strong>Leads and quotes · 3 more</strong></summary>
+<summary><strong>Leads and quotes · 4 more</strong></summary>
 
+- **[▶ Prepare for a new contact before the first sales call ends](https://www.linkedin.com/posts/alexandernewiger_openais-skydive-is-insane-i-asked-it-to-activity-7538408420136214528-yYhf)** · 🟢 Reported done · *LinkedIn · Alex Newiger* · [`SD-884`](data/CASES-0751-1000.md#sd-884)
 - **[▶ Build a quotation template in Google Sheets](https://www.youtube.com/watch?v=wO_1vvuKN6U&t=200s)** · 🟢 Reported done · *YouTube · 스티브의 파도타기 ｜ AI 시대 일하는 법* · [`SD-854`](data/CASES-0751-1000.md#sd-854)
 - **[Dictate terms for a job and remove a line before sending](https://ktlog.net/posts/chatgpt-skydive-guide)** · [▶ Watch](https://www.youtube.com/watch?v=Hw-r6TkfZ0g&t=649s) · 🟢 Reported done · *Blog · KEITO（三浦圭人）* · [`SD-575`](data/CASES-0501-0750.md#sd-575)
 - **[Text a group of clients](https://www.reddit.com/r/ChatGPT/comments/1yl6mb1/questions_about_skydive/)** · 🔴 Blocked · *Reddit · Bubbly\_Sort849* · [`SD-179`](data/CASES-0001-0250.md#sd-179)

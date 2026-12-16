@@ -2,7 +2,7 @@
 
 **[▶ Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en)** · [← All cases](README.md) · **[By task](#topics)** · [By app](APPS.md) · [Reading list](READING.md) · [简体中文](VIDEOS.zh-CN.md)
 
-**342 original videos** · [YouTube · 120](#youtube) · [Bilibili · 50](#bilibili) · [X shorts · 73](#short) · [Longer X clips · 87](#long) · [In posts · 12](#embedded)
+**343 original videos** · [YouTube · 120](#youtube) · [Bilibili · 50](#bilibili) · [X shorts · 73](#short) · [Longer X clips · 87](#long) · [In posts · 13](#embedded)
 
 [🤖 Robotics across platforms · 36](#robotics) · [Timing](#realtime) · [Visual review](#find-and-check)
 
@@ -18,7 +18,7 @@ Counts show original videos. A video can span several tasks. Each section shows 
 
 **Daily life**<br>[Travel 16](#watch-travel) · [Shopping 9](#watch-shopping) · [Food and dining 6](#watch-food) · [Tickets and support 2](#watch-services) · [Family and care 1](#watch-care) · [Public services 3](#watch-civic)
 
-**Work**<br>[Mail and meetings 17](#watch-office) · [Documents and forms 12](#watch-documents) · [Finance 17](#watch-finance) · [Sales, ads and hiring 6](#watch-business) · [Writing and publishing 9](#watch-publishing) · [Property and construction 5](#watch-property)
+**Work**<br>[Mail and meetings 17](#watch-office) · [Documents and forms 12](#watch-documents) · [Finance 17](#watch-finance) · [Sales, ads and hiring 7](#watch-business) · [Writing and publishing 9](#watch-publishing) · [Property and construction 5](#watch-property)
 
 **Learning and research**<br>[Education 6](#watch-education) · [Research 19](#watch-research) · [Visual search and review 9](#watch-visual) · [Data analysis 17](#watch-data)
 
@@ -899,6 +899,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 | 3:59 | [▶ Send toy cars, watches and wooden toys to three assigned baskets](https://by-luckk.github.io/skydive-robot-harness/#classify_objects_by_language)<br>*by-luckk* · [`SD-876`](data/CASES-0751-1000.md#sd-876) · [Robotics & Embodied AI](README.md#robotics) |
 | 2:48 | [▶ Pack a random layout with every item facing left](https://by-luckk.github.io/skydive-robot-harness/#pack_objects_into_box_random)<br>*by-luckk* · [`SD-877`](data/CASES-0751-1000.md#sd-877) · [Robotics & Embodied AI](README.md#robotics) |
 | 1:40 | [▶ Use a set square to line up three blocks](https://by-luckk.github.io/skydive-robot-harness/#align_blocks)<br>*by-luckk* · [`SD-878`](data/CASES-0751-1000.md#sd-878) · [Robotics & Embodied AI](README.md#robotics) |
+| 0:15 | [▶ Prepare for a new contact before the first sales call ends](https://www.linkedin.com/posts/alexandernewiger_openais-skydive-is-insane-i-asked-it-to-activity-7538408420136214528-yYhf)<br>*Alex Newiger* · [`SD-884`](data/CASES-0751-1000.md#sd-884) · [Sales, ads and hiring](README.md#business) |
 
 <a name="short"></a>
 
@@ -1480,12 +1481,13 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 <a name="watch-business"></a>
 
-## Sales, ads and hiring · 6
+## Sales, ads and hiring · 7
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=business) · [All cases and outcomes](README.md#business) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
+| 0:15 | [▶ Prepare for a new contact before the first sales call ends](https://www.linkedin.com/posts/alexandernewiger_openais-skydive-is-insane-i-asked-it-to-activity-7538408420136214528-yYhf) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-884)<br>LinkedIn · *Alex Newiger* |
 | 15:19 | [▶ 3:20 Build a quotation template in Google Sheets](https://www.youtube.com/watch?v=wO_1vvuKN6U&t=200s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-854)<br>YouTube · *스티브의 파도타기 ｜ AI 시대 일하는 법* |
 | 8:27 | [▶ 3:41 Find the top Meta campaign by attributed purchase value](https://www.youtube.com/watch?v=Y3P_zFj69wY&t=221s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-777)<br>YouTube · *Manuel Suarez Marketing* |
 | 14:53 | [▶ 0:34 Set up ten LINE messages and check the send times](https://www.youtube.com/watch?v=2jK2tpd9FFw&t=34s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-753)<br>YouTube · *ひろすけ ｜ AI効率化ラボ* |
