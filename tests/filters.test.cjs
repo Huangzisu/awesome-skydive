@@ -230,6 +230,16 @@ test("Xiaohongshu notes can be found by their original titles without session pa
   }
 });
 
+test("a workout log is discoverable by task and by the phone mirroring app", () => {
+  const found = search({track: "demo", category: "sports", topic: "workouts", app: "iPhone Mirroring"});
+  const clip = found.rows.find(row => row.id === "SD-1036");
+  assert.ok(clip.tags.includes("WHOOP"));
+  assert.ok(!clip.field);
+  assert.equal(clip.parent, "SD-1036");
+  assert.notEqual(clip.parent, idx.byID.get("SD-024").parent);
+  assert.equal(data.videos[clip.parent].seconds, 104);
+});
+
 test("all website links in both languages open existing selections", () => {
   for (const lang of ["en", "zh"]) {
     const suffix = lang === "zh" ? ".zh-CN.md" : ".md";

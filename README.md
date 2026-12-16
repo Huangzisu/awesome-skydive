@@ -4,9 +4,9 @@
 
 Community examples of [OpenAI Skydive](https://openai.com/index/meet-skydive/). Browse original demos and firsthand accounts by app, task and outcome. See where people stepped in and what happened next.
 
-**[1035 cases](#topics)** · **[390 videos](VIDEOS.md)** · **[38 reads](READING.md)** · [43 failures](#blocked) · [Latest](data/CASES-1001-1250.md) · [🤖 Robotics](#robotics) · [🔎 Visual review](#find-and-check)
+**[1036 cases](#topics)** · **[391 videos](VIDEOS.md)** · **[38 reads](READING.md)** · [43 failures](#blocked) · [Latest](data/CASES-1001-1250.md) · [🤖 Robotics](#robotics) · [🔎 Visual review](#find-and-check)
 
-**[Public demos · 895](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=demo)** · **[Fieldwork · 33](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=field)** · [Evidence notes](FIELDWORK.md) · [Archive · 107](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=archive)
+**[Public demos · 896](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=demo)** · **[Fieldwork · 33](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=field)** · [Evidence notes](FIELDWORK.md) · [Archive · 107](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=archive)
 
 Demos describe operations you can try, including tests with sample data. Fieldwork requires a practitioner doing real work with a concrete outcome. Each task counts once. Incomplete evidence stays in the archive.
 
@@ -67,7 +67,7 @@ Counts show cases by main goal. Open a title for the source or a case ID for the
 
 **Tech**<br>[Development 17](#development) · [Testing and debugging 22](#testing) · [AI collaboration 28](#agents) · [Engineering and print 21](#engineering) · [Desktop and IT 55](#desktop) · [Connected devices 24](#devices) · [Robotics & Embodied AI 48](#robotics)
 
-**Games and sport**<br>[Boards and puzzles 38](#tabletop) · [Action and strategy 67](#games) · [Sports 4](#sports)
+**Games and sport**<br>[Boards and puzzles 38](#tabletop) · [Action and strategy 67](#games) · [Sports and fitness 5](#sports)
 
 <a name="work"></a>
 
@@ -2213,9 +2213,9 @@ X · <code>1:00</code><br>Simulation
 
 <a name="sports"></a>
 
-## Sports · 4
+## Sports and fitness · 5
 
-[▶ Watch 2 videos](VIDEOS.md#watch-sports) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=sports) · [All categories](#topics)
+[▶ Watch 3 videos](VIDEOS.md#watch-sports) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=sports) · [All categories](#topics)
 
 - **[▶ Break down a football play while the tape runs](https://www.youtube.com/watch?v=8V-f9Eka0rM&t=1301s)** · 🟢 Reported done<br>At 21:41 Finn asks for play-by-play notes over American football footage. He says the analysis starts before he finishes speaking. At 22:02 an overlay describes defenders closing a running lane. The analysis was not checked for accuracy.<br>Football footage + screen annotations · *YouTube · Alex Finn* · [`SD-536`](data/CASES-0501-0750.md#sd-536) · [Transcript](https://moderncreator.app/2026-12-15-alex-finn-chatgpt-skydive-is-agi)
 - **[▶ Choose a RallyFM sound effect for a mini-golf shot](https://x.com/TheMoustafa_/status/2132682993068016069)** · 🟡 Partial<br>At 1:09 a YouTube match sits beside RallyFM. At 1:23 the pointer is on “Womp womp” and the effect appears in the activity line. OpenAI’s Moustafa Elhadary describes this as commentary. Spoken play-by-play was not verified.<br>YouTube + RallyFM · *X · TheMoustafa\_* · [`SD-790`](data/CASES-0751-1000.md#sd-790)
@@ -2225,6 +2225,13 @@ X · <code>1:00</code><br>Simulation
 
 - **[▶ Look up the Celtics’ top scorers and show a tie for fifth](https://www.youtube.com/watch?v=8V-f9Eka0rM&t=233s)** · 🟢 Reported done · *YouTube · Alex Finn* · [`SD-537`](data/CASES-0501-0750.md#sd-537)
 - **[Put a basketball season on the calendar](https://www.axios.com/2026/12/15/openai-skydive-review-future-computing)** · 🟢 Reported done · *Axios · Ina Fried* · [`SD-252`](data/CASES-0251-0500.md#sd-252)
+
+</details>
+
+<details>
+<summary><strong>Workout logs · 1 more</strong></summary>
+
+- **[▶ Log a WHOOP workout through iPhone Mirroring](https://x.com/KCG3D/status/2132647123737047209)** · 🟢 Reported done · *X · KCG3D* · [`SD-1036`](data/CASES-1001-1250.md#sd-1036)
 
 </details>
 

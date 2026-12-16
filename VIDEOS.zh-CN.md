@@ -2,7 +2,7 @@
 
 **[▶ 打开视频筛选器 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh)** · [← 返回案例库](README.zh-CN.md) · **[按场景](#topics)** · [按应用](APPS.zh-CN.md) · [延伸阅读](READING.zh-CN.md) · [English](VIDEOS.md)
 
-**390 条原片** · [YouTube · 143](#youtube) · [B 站 · 50](#bilibili) · [X 短片 · 77](#short) · [X 长视频 · 92](#long) · [文内录屏 · 28](#embedded)
+**391 条原片** · [YouTube · 143](#youtube) · [B 站 · 50](#bilibili) · [X 短片 · 77](#short) · [X 长视频 · 93](#long) · [文内录屏 · 28](#embedded)
 
 [🤖 跨平台机器人演示 · 36](#robotics) · [实时互动](#realtime) · [查图与审查](#find-and-check)
 
@@ -26,7 +26,7 @@ YouTube 和 B 站链接有章节时可直达对应操作。X 和文内录屏请�
 
 **技术与设备**<br>[软件开发 9](#watch-development) · [测试与排错 11](#watch-testing) · [多助手协作 16](#watch-agents) · [工程设计与印前 13](#watch-engineering) · [桌面与运维 13](#watch-desktop) · [跨设备与智能家居 10](#watch-devices) · [机器人与具身智能 36](#robotics)
 
-**游戏与运动**<br>[棋牌与解谜 27](#watch-tabletop) · [动作与策略游戏 38](#watch-games) · [体育赛事 2](#watch-sports)
+**游戏与运动**<br>[棋牌与解谜 27](#watch-tabletop) · [动作与策略游戏 38](#watch-games) · [运动与健身 3](#watch-sports)
 
 <a name="realtime"></a>
 
@@ -1352,10 +1352,11 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 | 15:34 | [▶ 苦力怕突然爆炸，残血时先放床设重生点](https://x.com/MrTacticalX/status/2132605060572230111)<br>*MrTacticalX* · [`SD-458`](data/CASES-0251-0500.zh-CN.md#sd-458) |
 | 44:05 | [▶ 角色还在等复活，团队已经赢了](https://x.com/huntertcarver/status/2132628288170565943)<br>*huntertcarver* · [`SD-447`](data/CASES-0251-0500.zh-CN.md#sd-447) |
 
-### [体育赛事](README.zh-CN.md#sports)
+### [运动与健身](README.zh-CN.md#sports)
 
 | 时长 | 视频与作者 |
 |---:|---|
+| 1:44 | [▶ 通过 iPhone 镜像在 WHOOP 里登记训练](https://x.com/KCG3D/status/2132647123737047209)<br>*KCG3D* · [`SD-1036`](data/CASES-1001-1250.zh-CN.md#sd-1036) |
 | 2:30 | [▶ 0:28 在 Excalidraw 里画出 ChatGPT 的界面草图](https://x.com/TheMoustafa_/status/2132682993068016069) · [`SD-797`](data/CASES-0751-1000.zh-CN.md#sd-797)<br>[▶ 1:09 看迷你高尔夫比赛，在 RallyFM 上选音效](https://x.com/TheMoustafa_/status/2132682993068016069) · [`SD-790`](data/CASES-0751-1000.zh-CN.md#sd-790)<br>[▶ 2:15 在 DoorDash 查芝士汉堡，看到购物车中的餐品](https://x.com/TheMoustafa_/status/2132682993068016069) · [`SD-796`](data/CASES-0751-1000.zh-CN.md#sd-796)<br>*TheMoustafa\_* |
 
 <a name="watch-live"></a>
@@ -2212,12 +2213,13 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 <a name="watch-sports"></a>
 
-## 体育赛事 · 2
+## 运动与健身 · 3
 
 [筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=sports) · [本类全部案例和结果](README.zh-CN.md#sports) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
+| 1:44 | [▶ 通过 iPhone 镜像在 WHOOP 里登记训练](https://x.com/KCG3D/status/2132647123737047209) · 🟢 [自述完成](data/CASES-1001-1250.zh-CN.md#sd-1036)<br>X · *KCG3D* |
 | 2:30 | [▶ 1:09 看迷你高尔夫比赛，在 RallyFM 上选音效](https://x.com/TheMoustafa_/status/2132682993068016069) · 🟡 [部分完成](data/CASES-0751-1000.zh-CN.md#sd-790)<br>X · *TheMoustafa\_* |
 | 26:59 | [▶ 3:53 凯尔特人比赛谁得分最多？第五名有三人并列](https://www.youtube.com/watch?v=8V-f9Eka0rM&t=233s) · 🟢 [自述完成](data/CASES-0501-0750.zh-CN.md#sd-537)<br>[▶ 21:41 边放美式橄榄球录像，边标注阵型和攻防](https://www.youtube.com/watch?v=8V-f9Eka0rM&t=1301s) · 🟢 [自述完成](data/CASES-0501-0750.zh-CN.md#sd-536)<br>YouTube · *Alex Finn* |
 

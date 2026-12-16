@@ -144,5 +144,12 @@
       [236, "Send a test", "试发邮件"],
       [252, "Test email sent", "测试邮件已发出"]
     ]
+  },
+  "SD-1036": {
+    "title": ["Log a workout through a mirrored phone", "镜像手机登记训练"],
+    "steps": [
+      [30, "Set and rep controls", "组数和次数控件"],
+      [97, "WHOOP activity screen", "WHOOP 活动页面"]
+    ]
   }
 }

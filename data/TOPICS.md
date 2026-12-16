@@ -14,7 +14,7 @@ Choose a category for the user’s main goal, then pick a topic in that section.
 - **Learning and research · 学习与研究**　[Education · 教育学习](#education) / [Research · 检索与核实](#research) / [Visual search and review · 查图与审片](#visual) / [Data analysis · 数据分析](#data)
 - **Creative work · 内容创作**　[Drawing and design · 绘图与设计](#design) / [Photo editing · 照片处理](#photo) / [3D and animation · 三维与动画](#modeling) / [Video production · 视频制作](#media) / [Music and audio · 音乐与音频](#music) / [Streaming and podcasts · 直播与播客](#streaming)
 - **Tech · 技术与设备**　[Development · 软件开发](#development) / [Testing and debugging · 测试与排错](#testing) / [AI collaboration · 多助手协作](#agents) / [Engineering and print · 工程设计与印前](#engineering) / [Desktop and IT · 桌面与运维](#desktop) / [Connected devices · 跨设备与智能家居](#devices) / [Robotics & Embodied AI · 机器人与具身智能](#robotics)
-- **Games and sport · 游戏与运动**　[Boards and puzzles · 棋牌与解谜](#tabletop) / [Action and strategy · 动作与策略游戏](#games) / [Sports · 体育赛事](#sports)
+- **Games and sport · 游戏与运动**　[Boards and puzzles · 棋牌与解谜](#tabletop) / [Action and strategy · 动作与策略游戏](#games) / [Sports and fitness · 运动与健身](#sports)
 
 <a name="live"></a>
 
@@ -583,15 +583,16 @@ Play a strategy campaign, explore a game world or control a character in real ti
 
 <a name="sports"></a>
 
-## Sports · 体育赛事
+## Sports and fitness · 运动与健身
 
 `category` → `sports`　[↑ Index · 目录](#top)
 
-Use for following a sporting event, analyzing a play, checking scores or adding fixtures to a calendar.
+Use for following events, checking scores, adding fixtures to a calendar or logging a workout. Use Connected devices when the task is to set up phone mirroring itself.
 
-跟看比赛、分析战术、查比分或将赛程加入日历。
+跟看比赛、查比分、把赛程加入日历或登记个人训练。若任务本身是设置手机镜像，归跨设备与智能家居。
 
 | `topic` | Task and example · 任务与示例 |
 |---|---|
 | `coverage` | Analysis and commentary · 战术分析与解说<br>[SD-536](CASES-0501-0750.md#sd-536) · [中文](CASES-0501-0750.zh-CN.md#sd-536) |
 | `scores` | Scores and schedules · 赛果与赛程<br>[SD-252](CASES-0251-0500.md#sd-252) · [中文](CASES-0251-0500.zh-CN.md#sd-252) |
+| `workouts` | Workout logs · 训练记录<br>[SD-1036](CASES-1001-1250.md#sd-1036) · [中文](CASES-1001-1250.zh-CN.md#sd-1036) |

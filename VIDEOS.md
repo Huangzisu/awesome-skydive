@@ -2,7 +2,7 @@
 
 **[▶ Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en)** · [← All cases](README.md) · **[By task](#topics)** · [By app](APPS.md) · [Reading list](READING.md) · [简体中文](VIDEOS.zh-CN.md)
 
-**390 original videos** · [YouTube · 143](#youtube) · [Bilibili · 50](#bilibili) · [X shorts · 77](#short) · [Longer X clips · 92](#long) · [In posts · 28](#embedded)
+**391 original videos** · [YouTube · 143](#youtube) · [Bilibili · 50](#bilibili) · [X shorts · 77](#short) · [Longer X clips · 93](#long) · [In posts · 28](#embedded)
 
 [🤖 Robotics across platforms · 36](#robotics) · [Timing](#realtime) · [Visual review](#find-and-check)
 
@@ -26,7 +26,7 @@ Counts show original videos. A video can span several tasks. Each section shows 
 
 **Tech**<br>[Development 9](#watch-development) · [Testing and debugging 11](#watch-testing) · [AI collaboration 16](#watch-agents) · [Engineering and print 13](#watch-engineering) · [Desktop and IT 13](#watch-desktop) · [Connected devices 10](#watch-devices) · [Robotics & Embodied AI 36](#robotics)
 
-**Games and sport**<br>[Boards and puzzles 27](#watch-tabletop) · [Action and strategy 38](#watch-games) · [Sports 2](#watch-sports)
+**Games and sport**<br>[Boards and puzzles 27](#watch-tabletop) · [Action and strategy 38](#watch-games) · [Sports and fitness 3](#watch-sports)
 
 <a name="realtime"></a>
 
@@ -1352,10 +1352,11 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 | 15:34 | [▶ Survive a creeper blast and set a respawn point](https://x.com/MrTacticalX/status/2132605060572230111)<br>*MrTacticalX* · [`SD-458`](data/CASES-0251-0500.md#sd-458) |
 | 44:05 | [▶ Win as a team while the character is waiting to respawn](https://x.com/huntertcarver/status/2132628288170565943)<br>*huntertcarver* · [`SD-447`](data/CASES-0251-0500.md#sd-447) |
 
-### [Sports](README.md#sports)
+### [Sports and fitness](README.md#sports)
 
 | Length | Video and creator |
 |---:|---|
+| 1:44 | [▶ Log a WHOOP workout through iPhone Mirroring](https://x.com/KCG3D/status/2132647123737047209)<br>*KCG3D* · [`SD-1036`](data/CASES-1001-1250.md#sd-1036) |
 | 2:30 | [▶ 0:28 Sketch the ChatGPT interface on a whiteboard](https://x.com/TheMoustafa_/status/2132682993068016069) · [`SD-797`](data/CASES-0751-1000.md#sd-797)<br>[▶ 1:09 Choose a RallyFM sound effect for a mini-golf shot](https://x.com/TheMoustafa_/status/2132682993068016069) · [`SD-790`](data/CASES-0751-1000.md#sd-790)<br>[▶ 2:15 Browse a McDonald’s order in DoorDash](https://x.com/TheMoustafa_/status/2132682993068016069) · [`SD-796`](data/CASES-0751-1000.md#sd-796)<br>*TheMoustafa\_* |
 
 <a name="watch-live"></a>
@@ -2212,12 +2213,13 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 <a name="watch-sports"></a>
 
-## Sports · 2
+## Sports and fitness · 3
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=sports) · [All cases and outcomes](README.md#sports) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
+| 1:44 | [▶ Log a WHOOP workout through iPhone Mirroring](https://x.com/KCG3D/status/2132647123737047209) · 🟢 [Reported done](data/CASES-1001-1250.md#sd-1036)<br>X · *KCG3D* |
 | 2:30 | [▶ 1:09 Choose a RallyFM sound effect for a mini-golf shot](https://x.com/TheMoustafa_/status/2132682993068016069) · 🟡 [Partial](data/CASES-0751-1000.md#sd-790)<br>X · *TheMoustafa\_* |
 | 26:59 | [▶ 3:53 Look up the Celtics’ top scorers and show a tie for fifth](https://www.youtube.com/watch?v=8V-f9Eka0rM&t=233s) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-537)<br>[▶ 21:41 Break down a football play while the tape runs](https://www.youtube.com/watch?v=8V-f9Eka0rM&t=1301s) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-536)<br>YouTube · *Alex Finn* |
 

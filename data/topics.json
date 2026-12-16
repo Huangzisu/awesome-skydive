@@ -748,11 +748,11 @@
     }
   },
   "sports": {
-    "en": "Sports",
-    "zh": "体育赛事",
+    "en": "Sports and fitness",
+    "zh": "运动与健身",
     "guide": {
-      "en": "Use for following a sporting event, analyzing a play, checking scores or adding fixtures to a calendar.",
-      "zh": "跟看比赛、分析战术、查比分或将赛程加入日历。"
+      "en": "Use for following events, checking scores, adding fixtures to a calendar or logging a workout. Use Connected devices when the task is to set up phone mirroring itself.",
+      "zh": "跟看比赛、查比分、把赛程加入日历或登记个人训练。若任务本身是设置手机镜像，归跨设备与智能家居。"
     },
     "topics": {
       "coverage": [
@@ -762,6 +762,10 @@
       "scores": [
         "Scores and schedules",
         "赛果与赛程"
+      ],
+      "workouts": [
+        "Workout logs",
+        "训练记录"
       ]
     }
   }

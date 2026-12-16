@@ -4,9 +4,9 @@
 
 [OpenAI Skydive](https://openai.com/index/meet-skydive/) 社区案例库。按应用、场景和结果筛选原片与一手记录，看大家尝试了什么、何时接手、最后做到了哪一步。
 
-**[案例 1035](#topics)** · **[视频 390](VIDEOS.zh-CN.md)** · **[文章 38](READING.zh-CN.md)** · [遇阻 43](#blocked) · [最新收录](data/CASES-1001-1250.zh-CN.md) · [🤖 具身](#robotics) · [🔎 查图与审查](#find-and-check)
+**[案例 1036](#topics)** · **[视频 391](VIDEOS.zh-CN.md)** · **[文章 38](READING.zh-CN.md)** · [遇阻 43](#blocked) · [最新收录](data/CASES-1001-1250.zh-CN.md) · [🤖 具身](#robotics) · [🔎 查图与审查](#find-and-check)
 
-**[公开 Demo · 895](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=demo)** · **[真实业务实测 · 33](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=field)** · [实测证据说明](FIELDWORK.zh-CN.md) · [待核记录 · 107](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=archive)
+**[公开 Demo · 896](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=demo)** · **[真实业务实测 · 33](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=field)** · [实测证据说明](FIELDWORK.zh-CN.md) · [待核记录 · 107](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=archive)
 
 公开 Demo 收录可照着尝试的操作，允许测试数据。业务实测要求本人经办、任务真实、结果明确。每项任务只计一次，证据不足的记录保留在待核区。
 
@@ -67,7 +67,7 @@ X · <code>0:37</code>
 
 **技术与设备**<br>[软件开发 17](#development) · [测试与排错 22](#testing) · [多助手协作 28](#agents) · [工程设计与印前 21](#engineering) · [桌面与运维 55](#desktop) · [跨设备与智能家居 24](#devices) · [机器人与具身智能 48](#robotics)
 
-**游戏与运动**<br>[棋牌与解谜 38](#tabletop) · [动作与策略游戏 67](#games) · [体育赛事 4](#sports)
+**游戏与运动**<br>[棋牌与解谜 38](#tabletop) · [动作与策略游戏 67](#games) · [运动与健身 5](#sports)
 
 <a name="work"></a>
 
@@ -2213,9 +2213,9 @@ X · <code>1:00</code><br>仿真
 
 <a name="sports"></a>
 
-## 体育赛事 · 4
+## 运动与健身 · 5
 
-[▶ 看本类的 2 条原片](VIDEOS.zh-CN.md#watch-sports) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=sports) · [返回分类](#topics)
+[▶ 看本类的 3 条原片](VIDEOS.zh-CN.md#watch-sports) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=sports) · [返回分类](#topics)
 
 - **[▶ 边放美式橄榄球录像，边标注阵型和攻防](https://www.youtube.com/watch?v=8V-f9Eka0rM&t=1301s)** · 🟢 自述完成<br>21:41，Finn 要求在美式橄榄球录像上逐回合标注。他说话还没说完，助手已经开始分析。22:02，画面上的文字解释防守方怎样堵住跑动路线。战术解读的准确性未核实。<br>Football footage + screen annotations · *YouTube · Alex Finn* · [`SD-536`](data/CASES-0501-0750.zh-CN.md#sd-536) · [逐字稿](https://moderncreator.app/2026-12-15-alex-finn-chatgpt-skydive-is-agi)
 - **[▶ 看迷你高尔夫比赛，在 RallyFM 上选音效](https://x.com/TheMoustafa_/status/2132682993068016069)** · 🟡 部分完成<br>1:09 左边是 YouTube 比赛，右边是 RallyFM 音效板。1:23 指针停在“Womp womp”按钮，状态栏也出现该音效名称。OpenAI 的 Moustafa Elhadary 称之为解说，未核实是否另有语音播报。<br>YouTube + RallyFM · *X · TheMoustafa\_* · [`SD-790`](data/CASES-0751-1000.zh-CN.md#sd-790)
@@ -2225,6 +2225,13 @@ X · <code>1:00</code><br>仿真
 
 - **[▶ 凯尔特人比赛谁得分最多？第五名有三人并列](https://www.youtube.com/watch?v=8V-f9Eka0rM&t=233s)** · 🟢 自述完成 · *YouTube · Alex Finn* · [`SD-537`](data/CASES-0501-0750.zh-CN.md#sd-537)
 - **[查新赛季赛程，按主客场写进日历](https://www.axios.com/2026/12/15/openai-skydive-review-future-computing)** · 🟢 自述完成 · *Axios · Ina Fried* · [`SD-252`](data/CASES-0251-0500.zh-CN.md#sd-252)
+
+</details>
+
+<details>
+<summary><strong>训练记录 · 另 1 条</strong></summary>
+
+- **[▶ 通过 iPhone 镜像在 WHOOP 里登记训练](https://x.com/KCG3D/status/2132647123737047209)** · 🟢 自述完成 · *X · KCG3D* · [`SD-1036`](data/CASES-1001-1250.zh-CN.md#sd-1036)
 
 </details>
 
