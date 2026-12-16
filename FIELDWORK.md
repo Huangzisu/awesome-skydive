@@ -2,7 +2,7 @@
 
 [← All cases](README.md) · [简体中文](FIELDWORK.zh-CN.md) · [Filter fieldwork ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=field)
 
-30 tasks with an identified practitioner, a real work assignment and a documented result. This includes failures and human handoffs. Footage supports visible steps only. A public output confirms its existence. Other claims are attributed to the practitioner.
+31 tasks with an identified practitioner, a real work assignment and a documented result. This includes failures and human handoffs. Footage supports visible steps only. A public output confirms its existence. Other claims are attributed to the practitioner.
 
 ## Dictation and translation · 1
 
@@ -124,7 +124,17 @@ The author says Skydive found the invoice and proof of payment in Feishu. At 2:0
 
 **Recorded steps**　At 4:18 the new claim is pending. The approval shown belongs to an earlier purchase request. No payment is confirmed.
 
-## Sales, ads and hiring · 5
+## Sales, ads and hiring · 6
+
+<a name="sd-1026"></a>
+
+**[Check the figures in a demo video before sending a proposal](https://www.reddit.com/r/AI_Agents/comments/1ym9cta/openai_skydive_gives_us_jarvis_no_kidding/)** · Reported done
+
+Proposal author · *Reddit · leebase65* · 2026-12-16 · [`SD-1026`](data/CASES-1001-1250.md#sd-1026)
+
+While finishing an RFP response, leebase65 says they used Skydive on a Mac to direct AI tools on Linux through a terminal. They watched the work and gave additional instructions as the tools made a demonstration video, checked its data and revised it. The author reports sending the response to a prospective client.
+
+**Firsthand report**　The author reports sending their own proposal. The post does not include the video, the underlying figures or a delivery record. Receipt and contract award are unconfirmed.
 
 <a name="sd-890"></a>
 

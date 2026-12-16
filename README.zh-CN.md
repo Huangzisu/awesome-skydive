@@ -4,9 +4,9 @@
 
 [OpenAI Skydive](https://openai.com/index/meet-skydive/) 社区案例库。按应用、场景和结果筛选原片与一手记录，看大家尝试了什么、何时接手、最后做到了哪一步。
 
-**[案例 1025](#topics)** · **[视频 390](VIDEOS.zh-CN.md)** · **[文章 38](READING.zh-CN.md)** · [遇阻 43](#blocked) · [最新收录](data/CASES-1001-1250.zh-CN.md) · [🤖 具身](#robotics) · [🔎 查图与审查](#find-and-check)
+**[案例 1026](#topics)** · **[视频 390](VIDEOS.zh-CN.md)** · **[文章 38](READING.zh-CN.md)** · [遇阻 43](#blocked) · [最新收录](data/CASES-1001-1250.zh-CN.md) · [🤖 具身](#robotics) · [🔎 查图与审查](#find-and-check)
 
-**[公开 Demo · 888](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=demo)** · **[真实业务实测 · 30](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=field)** · [实测证据说明](FIELDWORK.zh-CN.md) · [待核记录 · 107](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=archive)
+**[公开 Demo · 888](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=demo)** · **[真实业务实测 · 31](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=field)** · [实测证据说明](FIELDWORK.zh-CN.md) · [待核记录 · 107](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=archive)
 
 公开 Demo 收录可照着尝试的操作，允许测试数据。业务实测要求本人经办、任务真实、结果明确。每项任务只计一次，证据不足的记录保留在待核区。
 
@@ -59,7 +59,7 @@ X · <code>0:37</code>
 
 **生活服务**<br>[差旅出行 22](#travel) · [购物与退换 22](#shopping) · [餐饮与食谱 11](#food) · [票务与客服 12](#services) · [家庭与照护 5](#care) · [政务与公共服务 6](#civic)
 
-**办公与经营**<br>[沟通与日程 47](#office) · [文档与表单 25](#documents) · [财务与行情 33](#finance) · [销售、广告与招聘 15](#business) · [编辑与发布 37](#publishing) · [房产与建筑 10](#property)
+**办公与经营**<br>[沟通与日程 47](#office) · [文档与表单 25](#documents) · [财务与行情 33](#finance) · [销售、广告与招聘 16](#business) · [编辑与发布 37](#publishing) · [房产与建筑 10](#property)
 
 **学习与研究**<br>[教育学习 11](#education) · [检索与核实 43](#research) · [查图与审片 15](#visual) · [数据分析 31](#data)
 
@@ -903,7 +903,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 <a name="business"></a>
 
-## 销售、广告与招聘 · 15
+## 销售、广告与招聘 · 16
 
 [▶ 看本类的 11 条原片](VIDEOS.zh-CN.md#watch-business) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=business) · [返回分类](#topics)
 
@@ -912,8 +912,9 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 - **[用语音在领英发布 OpenAI 韩国团队的招聘帖](https://kr.linkedin.com/posts/yongwoo-kevin-kim-3875836a_manager-applied-ai-architects-activity-7538579728664870912-K2bj)** · 🟢 自述完成<br>Kim 说自己全程用语音让 Skydive 发布了这条领英动态。帖子列出应用 AI 架构师团队经理一职，并附有申请链接。Kim 只明确提到了发帖这一步。<br>LinkedIn · *LinkedIn · Yongwoo (Kevin) Kim* · [`SD-748`](data/CASES-0501-0750.zh-CN.md#sd-748) · [首尔岗位](https://openai.com/careers/manager-applied-ai-architects-seoul-south-korea/)
 
 <details>
-<summary><strong>客户开发与报价 · 另 5 条</strong></summary>
+<summary><strong>客户开发与报价 · 另 6 条</strong></summary>
 
+- **[边看边改投标演示视频，核对数据后发出答复](https://www.reddit.com/r/AI_Agents/comments/1ym9cta/openai_skydive_gives_us_jarvis_no_kidding/)** · 🟢 自述完成 · *Reddit · leebase65* · [`SD-1026`](data/CASES-1001-1250.zh-CN.md#sd-1026)
 - **[▶ 从地图查到暖通商家，再建 GoHighLevel 子账户](https://www.youtube.com/watch?v=Gpf4VRoFqdE&t=605s)** · 🟢 自述完成 · *YouTube · Jasper Aiken* · [`SD-944`](data/CASES-0751-1000.zh-CN.md#sd-944)
 - **[▶ 客户临时转介绍，电话还没挂就备好下一通话术](https://www.linkedin.com/posts/alexandernewiger_openais-skydive-is-insane-i-asked-it-to-activity-7538408420136214528-yYhf)** · 🟢 自述完成 · *LinkedIn · Alex Newiger* · [`SD-884`](data/CASES-0751-1000.zh-CN.md#sd-884)
 - **[▶ 在 Google 表格里搭一张报价单](https://www.youtube.com/watch?v=wO_1vvuKN6U&t=200s)** · 🟢 自述完成 · *YouTube · 스티브의 파도타기 ｜ AI 시대 일하는 법* · [`SD-854`](data/CASES-0751-1000.zh-CN.md#sd-854)

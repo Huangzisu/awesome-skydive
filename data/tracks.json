@@ -329,6 +329,17 @@
         "The founder describes handing off his own corrections after approval. The handoff is self-reported. Its contents and the team’s review are not public.",
         "创始人自述确认后已将本次修订交给自己的团队。交接内容与团队后续审核均未公开。"
       ]
+    },
+    "SD-1026": {
+      "role": [
+        "Proposal author",
+        "投标答复撰写人"
+      ],
+      "basis": "account",
+      "scope": [
+        "The author reports sending their own proposal. The post does not include the video, the underlying figures or a delivery record. Receipt and contract award are unconfirmed.",
+        "本人自述已发出自己准备的答复。原帖未公开演示视频、数据或发送凭据，未核实客户签收或中标。"
+      ]
     }
   },
   "sample": [
