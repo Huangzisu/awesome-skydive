@@ -49,6 +49,7 @@
   const platform = video => video.platform === "Blog" ? t("In article", "文内录屏") :
     (video.platform === "Bilibili" ? t("Bilibili", "B 站") : video.platform);
   const watchLabel = video => video.platform === "Blog" ? t("Watch in the original post", "打开原文看录屏") :
+    video.platform === "X" ? t("Open post on X", "打开 X 原帖") :
     t(`Watch on ${platform(video)}`, `去 ${platform(video)} 观看`);
   const env = row => row.environment ? txt(label(data.environments[row.environment])) : "";
   const posted = row => row.source.unavailable
@@ -90,14 +91,16 @@
     theme();
   }
 
-  function cue(row) {
+  function cue(row, spotlight = false) {
     const video = data.videos[row.parent];
     if (!video) return "";
     const tokens = [];
     if (video.attachment) tokens.push(t(`Clip ${video.attachment}`, `第 ${video.attachment} 段`));
     const {start} = moment(row);
     if (start) {
-      const at = time(start);
+      // The spotlight can highlight a later exchange. Keep the full chapter in the case notes.
+      const focus = spotlight && video.platform === "X" && data.guides[row.id];
+      const at = time(focus ? focus.steps[0][0] : start);
       if (video.platform === "X" || video.platform === "Blog") tokens.push(t(`Seek to ${at}`, `手动定位 ${at}`));
       else if (video.timing === "transcript") tokens.push(t(`Around ${at}`, `约 ${at}`));
       else tokens.push(t(`From ${at}`, `从 ${at} 开始`));
@@ -105,19 +108,36 @@
     return tokens.join(" · ");
   }
 
+  // A post can open on an unrelated desktop, or show a different task in its preview.
+  // In those cases show a labeled, time-coded guide and keep the original link.
+  function sceneGuide(guide, video) {
+    const steps = guide.steps.map(([second, en, zh]) => {
+      const mark = video.timing === "transcript" ? "≈" : "";
+      return `<span class="guide-step"><time>${mark}${time(second)}</time>${txt(t(en, zh))}</span>`;
+    }).join("");
+    return `<span class="scene-guide"><strong>${txt(label(guide.title))}</strong>${steps}</span>`;
+  }
+
   function artwork(row, featured = false) {
     const video = data.videos[row.parent];
     const host = video.platform === "Blog" && row.source.platform !== "Blog"
       ? row.source.platform : platform(video);
-    const picture = video.poster
+    const guide = data.guides[row.id];
+    const picture = !guide && video.poster
       ? `<img src="${txt(video.poster)}" alt="" width="480" height="270" ${featured ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">` : "";
-    return `<a class="art" ${sourceLink(moment(row).watch)}>
+    const preview = guide ? sceneGuide(guide, video) :
+      `<span class="fallback" aria-hidden="true">${icon("video")}<b>${txt(row.tags[0])}</b></span>${picture}`;
+    const source = video.platform === "Blog" && row.source.platform === "Blog"
+      ? platform(video) : t(`From ${host}`, `来源 ${host}`);
+    return `<a class="art${guide ? ' guided' : ''}" ${sourceLink(moment(row).watch)}>
       <span class="sr">${t("Watch", "观看")} ${title(row)} · </span>
-      <span class="fallback">${icon("video")}<b>${txt(row.tags[0])}</b></span>
-      ${picture}
-      <span class="brand-tag">${txt(host)}</span>
-      <span class="play-circle">${icon("play")}</span>
-      <span class="runtime">${time(video.seconds)}</span></a>`;
+      ${preview}
+      <span class="art-labels">
+        <span class="brand-tag">${txt(source)}</span>
+        ${guide ? `<span class="guide-label">${t("Clip guide", "片段导览")}</span>` : ""}
+        <span class="runtime">${t("Length", "全长")} ${time(video.seconds)}</span>
+      </span>
+      ${guide ? "" : `<span class="play-circle">${icon("play")}</span>`}</a>`;
   }
 
   // Leave the original link usable when an external host declines the preview.
@@ -127,14 +147,18 @@
 
   function featured() {
     const spot = data.spotlights[slide], row = idx.byID.get(spot.id);
-    const [name, intro] = spot[state.lang];
+    // Stack inactive copy in the same grid cell. The pager stays put when a title wraps.
+    const descriptions = data.spotlights.map((item, index) => {
+      const [name, intro] = item[state.lang];
+      return `<div${index === slide ? "" : ' aria-hidden="true"'}><h2>${txt(name)}</h2><p>${txt(intro)}</p></div>`;
+    }).join("");
     const video = data.videos[row.parent];
     const prev = t("Previous demo", "上一条演示"), next = t("Next demo", "下一条演示");
     $("featured").hidden = false;
     $("featured").setAttribute("aria-label", t("Featured demos", "精选演示"));
     $("featured").innerHTML = `<div class="feature-copy">
-      <div class="eyebrow"><i></i>${t("COMMUNITY SPOTLIGHT", "社区精选")} <span> / </span> OPENAI SKYDIVE</div>
-      <h2>${txt(name)}</h2><p>${txt(intro)}</p>
+      <div class="eyebrow"><i></i>${t("COMMUNITY SPOTLIGHT", "社区精选")} <span> / </span> ${txt(cue(row, true) || "OpenAI Skydive")}</div>
+      <div class="feature-descriptions">${descriptions}</div>
       <div class="feature-actions">
         <a class="primary" ${sourceLink(moment(row).watch)}>${icon("play")}${txt(watchLabel(video))}</a>
         <button class="feature-info" data-case="${row.id}">${t("Case notes", "实测详情")} ${icon("arrow")}</button>
@@ -320,6 +344,8 @@
     const videoBy = video && video.url !== row.source.url ? `<p class="muted">${t("Recording by", "录屏作者")} ${txt(video.credit)}</p>` : "";
     const topic = label(data.categories[row.category].topics[row.topic]);
     const timing = video ? [time(video.seconds), cue(row)].filter(Boolean).join(" · ") : "";
+    const posterLink = data.guides[row.id] && video?.poster ?
+      ` · <a class="text" ${sourceLink(video.poster)}>${t("Original thumbnail", "原片封面")} ↗</a>` : "";
     dialog.innerHTML = `<div class="modal-top">
         <span>${row.id} <span class="slash">/</span> ${txt(categoryName(row))}</span>
         <button data-copy class="icon" aria-label="${t("Copy case link", "复制案例链接")}">${icon("link")}</button>
@@ -329,7 +355,7 @@
         <h2 id="case-title">${title(row)}</h2>
         <div class="author">${txt(row.source.credit)} · ${txt(row.source.platform)} · ${txt(row.source.date)}</div>
         ${video ? artwork(row, true) : ""}
-        ${video ? `<div class="timing">${t("Length", "片长")} ${txt(timing)}</div>` : ""}
+        ${video ? `<div class="timing">${t("Length", "片长")} ${txt(timing)}${posterLink}</div>` : ""}
         ${videoBy}
         <p class="summary">${txt(row[state.lang].summary)}</p>
         <div class="tags">${row.tags.map(tag => `<button data-use-app="${txt(tag)}">${txt(tag)} ${icon("arrow")}</button>`).join("")}</div>

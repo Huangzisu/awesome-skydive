@@ -11,34 +11,34 @@
 <td width="33%" valign="top">
 <a href="https://x.com/DaichiBeatboxer/status/2132806569326936331" title="@DaichiBeatboxer"><img src="https://pbs.twimg.com/amplify_video_thumb/2132806519083429888/img/1Hw1mnWlk8lsoXOY.jpg" alt="听口技画音响 · @DaichiBeatboxer" width="300"></a><br>
 <a href="https://x.com/DaichiBeatboxer/status/2132806569326936331" title="@DaichiBeatboxer"><strong>▶ 听口技画音响</strong></a><br>
-<code>0:30</code> X
+X · 全长 <code>0:30</code>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/_julianschiavo/status/2132605618137727013" title="@_julianschiavo"><img src="https://pbs.twimg.com/amplify_video_thumb/2132605426957250560/img/d4ZSqeWYwNh5VgUa.jpg" alt="共用 DJ 台混音 · @_julianschiavo" width="300"></a><br>
 <a href="https://x.com/_julianschiavo/status/2132605618137727013" title="@_julianschiavo"><strong>▶ 共用 DJ 台混音</strong></a><br>
-<code>2:50</code> X
+X · 全长 <code>2:50</code>
 </td>
 <td width="33%" valign="top">
 <a href="https://www.youtube.com/watch?v=2lDQHLyMngI&amp;t=40s" title="Peter Yang"><img src="https://i.ytimg.com/vi/2lDQHLyMngI/mqdefault.jpg" alt="打星际争霸 II · Peter Yang" width="300"></a><br>
 <a href="https://www.youtube.com/watch?v=2lDQHLyMngI&amp;t=40s" title="Peter Yang"><strong>↗ 打星际争霸 II</strong></a><br>
-<code>0:40</code>
+YouTube · 全长 <code>11:36</code><br>从 <code>0:40</code> 开始
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 <a href="https://x.com/xiang_rou67389/status/2132892583198347608" title="@xiang_rou67389"><img src="https://pbs.twimg.com/amplify_video_thumb/2132892406282661888/img/4IqfF_MSiRu4Qwou.jpg" alt="夹空两次再抓 · @xiang_rou67389" width="300"></a><br>
 <a href="https://x.com/xiang_rou67389/status/2132892583198347608" title="@xiang_rou67389"><strong>▶ 夹空两次再抓</strong></a><br>
-<code>0:36</code> X · 真机
+X · 全长 <code>0:36</code> · 真机
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/hm0429/status/2132888993708818762" title="@hm0429"><img src="https://pbs.twimg.com/amplify_video_thumb/2132888345407803392/img/spYO1MVEZDPcvpEm.jpg" alt="小车找书架 · @hm0429" width="300"></a><br>
 <a href="https://x.com/hm0429/status/2132888993708818762" title="@hm0429"><strong>▶ 小车找书架</strong></a><br>
-<code>1:40</code> X · 仿真
+X · 全长 <code>1:40</code> · 仿真
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/oasisdevices/status/2132872044274389009" title="@oasisdevices"><img src="https://pbs.twimg.com/amplify_video_thumb/2132871517906100224/img/H2uvN45EDVZDqkk-.jpg" alt="对着戒指切应用 · @oasisdevices" width="300"></a><br>
 <a href="https://x.com/oasisdevices/status/2132872044274389009" title="@oasisdevices"><strong>▶ 对着戒指切应用</strong></a><br>
-<code>0:37</code> X
+X · 全长 <code>0:37</code>
 </td>
 </tr>
 </table>
@@ -92,10 +92,10 @@
 
 | 实时演示 | 现场发生了什么 |
 |---|---|
-| **[✋ 张手暂停，握拳继续](https://x.com/AlchainHust/status/2132725733269348396)**<br>X · 0:40 | 0:29 张开手掌，夜景停住。握拳后，0:32 画面继续。再过三秒，播放器又退出了全屏。 |
+| **[✋ 手势控制 B 站](https://x.com/AlchainHust/status/2132725733269348396)**<br>X · 0:40 | 0:15 列出四种手势，双指张开进入全屏，捏合退出。留意右下角的小窗，0:29 张掌后夜景停住，握拳后 0:32 画面继续播放。 |
 | **[🪶 跟着折纸鹤](https://x.com/annietma/status/2132561445179314680)**<br>X · 1:53 | 上面教折红鹤，下面是真人在折白鹤。OpenAI 员工 Annie Ma 在[回复](https://x.com/annietma/status/2132596864444928159)里确认，跟不上时助手多次主动暂停。最后半秒，成品得了 8 分。 |
-| **[🎙️ 抓口头禅](https://x.com/altryne/status/2132623111292145728)**<br>X · 0:45 | 首次标错人。Alex 说，玩过一轮游戏后，助手还在转写 Peter 说的话，同时又抓到了自己的一声“嗯”。 |
-| **[🎥 弹幕互动](https://x.com/altryne/status/2132623132573958642)**<br>X · 0:35 | 观众发弹幕质疑它能不能用。Skydive 读到这条评论，借助 ElevenLabs 当场语音回应。 |
+| **[🎙️ 抓口头禅](https://x.com/altryne/status/2132623111292145728)**<br>X · 0:45 | 0:11 标错人。0:30 剪辑跳到 13 分钟后。Alex 说，玩过一轮游戏后，助手在转写 Peter 的话时又抓到了自己的一声“嗯”。 |
+| **[🎥 弹幕互动](https://x.com/altryne/status/2132623132573958642)**<br>X · 0:35 | 0:16 观众发弹幕质疑它能不能用。Skydive 读到这条评论，借助 ElevenLabs 语音回应。 |
 | **[💬 两个人，两种字幕](https://x.com/mosesxu/status/2132764943862911130)**<br>X · 3:09 | 0:52 标出 Sam 和 Han。1:16 右侧出现中文，1:52 左侧冒出聊火锅的英文气泡。未核对逐句翻译。 |
 | **[🏈 边看比赛边标注](https://www.youtube.com/watch?v=8V-f9Eka0rM&t=1301s)**<br>YT ↗ 21:41 | Finn 要求逐回合标注。22:02 画面上已经出现防守方怎样堵住跑动路线的解释。战术判断是否正确仍待核实。 |
 
@@ -113,8 +113,8 @@
 | **[🪟 四窗切换](https://www.youtube.com/watch?v=xPQhHj4Gprw&t=1419s)**<br>YT ↗ 23:39 | 留意顶部提示从猜地点变成刷 Shorts。到 24:36，右下角的街景有了结果，左下角的跑酷仍在继续。片子有剪辑。 |
 | **[🌐 维基竞速](https://x.com/gabrielchua/status/2132633890502447170)**<br>X · 3:01 | Gabriel 边翻词条边追问。2:05 屏幕上算起了多少块鸡块能排满长城，旁边的秒表还在走。 |
 | **[✊ 实时裁判](https://www.macstories.net/stories/openais-skydive-redefines-computer-use-again/)**<br>MacStories 报道 | OpenAI 演示中，两人对着镜头玩石头剪刀布，画面上逐轮显示比分和判定理由。 [DLO 公开发布会回看 · 13:07](https://www.youtube.com/watch?v=1vI-rvDVx7o&t=787s) |
-| **[🤖 临时换黄块](https://x.com/aravindr93/status/2132662449820336511)**<br>X · 1:56 | 1:17 仿真机械臂已经夹住红块，操作者改口要黄色。1:23 它放回红块，1:43 黄块已在塔上。 |
-| **[🎧 人机打碟](https://x.com/_julianschiavo/status/2132605618137727013)**<br>X · 2:50 | DJ 和 Skydive 共用一套打碟台，音乐不停。留意两边的波形和曲名变化。 |
+| **[🤖 临时换黄块](https://x.com/aravindr93/status/2132662449820336511)**<br>X · 1:56 | 1:17 仿真机械臂已夹住红块，1:18 出现换黄色的指令。1:23 它放下红块，1:43 黄块已在塔上。部分画面为两倍速。 |
+| **[🎧 人机打碟](https://x.com/_julianschiavo/status/2132605618137727013)**<br>X · 2:50 | Julian 和 Skydive 共用一套 DJ 台。对比 0:08、1:18 和 2:31 两侧的曲名和波形。 |
 | **[🎮 星际争霸](https://www.youtube.com/watch?v=2lDQHLyMngI&t=40s)**<br>YT ↗ 0:40 | Peter Yang 展示了《星际争霸 II》的胜局。他说困难难度下，微操仍然吃亏。 |
 
 </details>
@@ -215,9 +215,9 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 [▶ 看本类的 21 条原片](VIDEOS.zh-CN.md#watch-live) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=live) · [返回分类](#topics)
 
-- **[▶ 人没折完，教程先停下来等她](https://x.com/annietma/status/2132561445179314680)** · 🟢 自述完成<br>上半屏教折红鹤，下半屏是 OpenAI 员工 Annie Ma 折的白鹤。0:17 教程暂停。她说跟不上时助手多次主动暂停。1:53 成品获 8 分，评语说中间略不对称。原片有 2 倍速片段。<br>YouTube + Camera · *X · annietma* · [`SD-268`](data/CASES-0251-0500.zh-CN.md#sd-268) · [Annie Ma 说明暂停时机](https://x.com/annietma/status/2132596864444928159)
+- **[▶ 人没折完，教程先停下来等她](https://x.com/annietma/status/2132561445179314680)** · 🟢 自述完成<br>上半屏教折红鹤，下半屏是 OpenAI 员工 Annie Ma 折的白鹤。0:17 教程处于暂停状态。她说跟不上时助手多次主动暂停。片尾成品获 8 分，评语说中间略不对称。原片有 2 倍速片段。<br>YouTube + Camera · *X · annietma* · [`SD-268`](data/CASES-0251-0500.zh-CN.md#sd-268) · [Annie Ma 说明暂停时机](https://x.com/annietma/status/2132596864444928159)
 - **[▶ 两位主持人还在商量，助手已经开始找照片](https://www.youtube.com/watch?v=j7pXJoDDG88&t=116s)** · 🟢 自述完成<br>Nil 提议修一张 Tofi 的照片，Tarık 表示同意。两人说，他们还在彼此商量时，Skydive 已经在 Mac 上开始找这张照片。3:24 两人又聊到了助手听见这段对话的事。<br>Skydive + macOS · *YouTube · Nil Arkan & Tarık Gandur* · [`SD-844`](data/CASES-0751-1000.zh-CN.md#sd-844)
-- **[▶ 对着摄像头张掌暂停，握拳继续播放](https://x.com/AlchainHust/status/2132725733269348396)** · 🟢 自述完成<br>0:15 屏幕列出手势规则。0:29 作者张开手掌，夜景画面停住。握拳后，0:32 视频继续播放。0:35 播放器又退出全屏。作者说略有延迟，原因未确认。<br>Webcam + Bilibili · *X · AlchainHust* · [`SD-547`](data/CASES-0501-0750.zh-CN.md#sd-547)
+- **[▶ 用四种手势控制 B 站播放器](https://x.com/AlchainHust/status/2132725733269348396)** · 🟢 自述完成<br>0:15 屏幕列出四种手势。双指张开进入全屏，捏合退出。0:29 作者张掌，夜景停住。握拳后，0:32 画面继续播放。0:34 已回到窗口，约 0:38 又回到全屏。作者说略有延迟。<br>Webcam + Bilibili · *X · AlchainHust* · [`SD-547`](data/CASES-0501-0750.zh-CN.md#sd-547)
 
 <details>
 <summary><strong>声音触发与误听 · 另 12 条</strong></summary>
@@ -233,7 +233,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 - **[打嗝触发了发信指令？](https://news.ycombinator.com/item?id=50898361)** · ⚪ 结果未明 · *Hacker News · nerevarthelame* · [`SD-171`](data/CASES-0001-0250.zh-CN.md#sd-171)
 - **[▶ 用响指尝试确认邮件发送](https://www.youtube.com/watch?v=2o0pDll1Z3U&t=464s)** · 🟢 自述完成 · *YouTube · Copfy · Lucas Bernardes* · [`SD-119`](data/CASES-0001-0250.zh-CN.md#sd-119)
 - **[旁人的语音触发了会话](https://x.com/NosuKeno123/status/2132740056876241232)** · 🟡 部分完成 · *X · NosuKeno123* · [`SD-005`](data/CASES-0001-0250.zh-CN.md#sd-005)
-- **[▶ 给说“嗯”的人贴标签](https://x.com/altryne/status/2132623111292145728)** · 🟡 部分完成 · *X · altryne* · [`SD-001`](data/CASES-0001-0250.zh-CN.md#sd-001)
+- **[▶ 玩过一轮游戏，还记得给说“嗯”的人贴标签](https://x.com/altryne/status/2132623111292145728)** · 🟡 部分完成 · *X · altryne* · [`SD-001`](data/CASES-0001-0250.zh-CN.md#sd-001)
 
 </details>
 
@@ -243,9 +243,9 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 - **[▶ 给摄像头里的手指画一支指示箭头](https://www.youtube.com/watch?v=sGB_RwM2-mY)** · 🟢 自述完成 · *YouTube · แมวนูน* · [`SD-673`](data/CASES-0501-0750.zh-CN.md#sd-673)
 - **[打开摄像头后，拒绝上网查画面中人物的身份](https://www.nzz.ch/technologie/open-ai-kann-nun-auch-unsere-computer-steuern-ld.10092227)** · 🔴 遇阻 · *NZZ · Marie-Astrid Langer* · [`SD-609`](data/CASES-0501-0750.zh-CN.md#sd-609)
 - **[▶ 在客厅里用虚拟积木变魔术](https://x.com/h4nkdog/status/2132846356817485995)** · ⚪ 结果未明 · *X · h4nkdog* · [`SD-485`](data/CASES-0251-0500.zh-CN.md#sd-485)
-- **[▶ 真人打口技，桌面上画出音响](https://x.com/DaichiBeatboxer/status/2132806569326936331)** · 🟢 自述完成 · *X · DaichiBeatboxer* · [`SD-424`](data/CASES-0251-0500.zh-CN.md#sd-424)
+- **[▶ 真人表演口技，桌面上画出音响](https://x.com/DaichiBeatboxer/status/2132806569326936331)** · 🟢 自述完成 · *X · DaichiBeatboxer* · [`SD-424`](data/CASES-0251-0500.zh-CN.md#sd-424)
 - **[▶ 把二维点击变成客厅圣诞树上的虚拟挂饰](https://x.com/h4nkdog/status/2132846356817485995)** · 🟢 自述完成 · *X · h4nkdog* · [`SD-419`](data/CASES-0251-0500.zh-CN.md#sd-419)
-- **[▶ 助手在客厅搭积木，人伸手把塔推倒](https://x.com/h4nkdog/status/2132846356817485995)** · 🟢 自述完成 · *X · h4nkdog* · [`SD-417`](data/CASES-0251-0500.zh-CN.md#sd-417)
+- **[▶ 助手在客厅搭虚拟积木，人伸手把塔推倒](https://x.com/h4nkdog/status/2132846356817485995)** · 🟢 自述完成 · *X · h4nkdog* · [`SD-417`](data/CASES-0251-0500.zh-CN.md#sd-417)
 - **[▶ 不写字，轮流画图玩日语词尾接龙](https://x.com/mihilopps/status/2132843167657664845)** · 🟢 自述完成 · *X · mihilopps* · [`SD-414`](data/CASES-0251-0500.zh-CN.md#sd-414)
 - **[▶ 手势没看清，直接在桌面写字请人重比](https://www.bilibili.com/video/BV167UuzaEHN?t=6)** · 🟡 部分完成 · *Bilibili · Token杰-自然智群* · [`SD-398`](data/CASES-0251-0500.zh-CN.md#sd-398)
 - **[▶ 一个人出两只手，边猜拳边要求抓拍](https://www.youtube.com/watch?v=h9cjkIrU-CA&t=99s)** · 🟡 部分完成 · *YouTube · JM* · [`SD-334`](data/CASES-0251-0500.zh-CN.md#sd-334)
@@ -496,7 +496,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 [▶ 看本类的 8 条原片](VIDEOS.zh-CN.md#watch-shopping) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=shopping) · [返回分类](#topics)
 
-- **[▶ 临近下单改成货到付款，再把两包饼干都删掉](https://www.youtube.com/watch?v=ufDPeZyYPAo&t=1049s)** · 🟢 自述完成<br>作者用 iPhone 镜像操作 Blinkit。18:30 改成货到付款，18:49 要求删掉两包饼干。19:29 他说已下单。25:18 试画图时，他说这单已经送到了。<br>Blinkit + iPhone Mirroring · *YouTube · Ishan Sharma* · [`SD-381`](data/CASES-0251-0500.zh-CN.md#sd-381)
+- **[▶ 用 iPhone 镜像下单，改付款方式并要求删掉两包饼干](https://www.youtube.com/watch?v=ufDPeZyYPAo&t=1049s)** · 🟢 自述完成<br>Sharma 用 iPhone 镜像操作 Blinkit。18:30 他要求货到付款，18:49 又要求删掉两包饼干。19:29 他说已经下单，25:18 画图时说东西到了。未独立核对最终订单明细。<br>Blinkit + iPhone Mirroring · *YouTube · Ishan Sharma* · [`SD-381`](data/CASES-0251-0500.zh-CN.md#sd-381)
 - **[▶ 在 iPhone 上给 OLX 的皮划艇卖家出价](https://www.youtube.com/watch?v=xAqJqvHyglI&t=545s)** · 🟢 自述完成<br>Bernardes 让 Skydive 在手机上找皮划艇。卖家标出的 Pix 付款价是 6,150 雷亚尔，他让助手出价 5,000。作者说画面显示报价已发出，没提卖家是否接受，也没说付了款。<br>OLX + iPhone Mirroring · *YouTube · Copfy (Lucas Bernardes)* · [`SD-779`](data/CASES-0751-1000.zh-CN.md#sd-779)
 
 <details>
@@ -1369,7 +1369,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 [▶ 看本类的 15 条原片](VIDEOS.zh-CN.md#watch-music) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=music) · [返回分类](#topics)
 
-- **[▶ 和 Skydive 一起打碟](https://x.com/_julianschiavo/status/2132605618137727013)** · 🟢 自述完成<br>作者和 Skydive 共用一套 DJ 台。两边音轨的波形和曲名都在变，视频没有测量节拍对齐精度。<br>DJ decks · *X · \_julianschiavo* · [`SD-127`](data/CASES-0001-0250.zh-CN.md#sd-127)
+- **[▶ 和 Skydive 一起打碟](https://x.com/_julianschiavo/status/2132605618137727013)** · 🟢 自述完成<br>Julian 和 Skydive 共用一套 DJ 台。以 0:08 为参照，1:18 右侧已换曲，2:31 左侧也换了曲目。视频没有测量节拍对齐精度。<br>DJ decks · *X · \_julianschiavo* · [`SD-127`](data/CASES-0001-0250.zh-CN.md#sd-127)
 - **[▶ 把摇摆节奏唱给助手，让它编成 MIDI 鼓轨](https://www.youtube.com/watch?v=DwIkADNk6Uo&t=221s)** · 🟢 自述完成<br>Maines 说自己唱了一段带摇摆感的节奏，接着看 Skydive 在 REAPER 里编成鼓轨。作者把人声示范标在 3:41，MIDI 鼓轨标在 3:55。没有逐音核对两者是否一致。<br>REAPER + MIDI · *YouTube · Tim Maines* · [`SD-529`](data/CASES-0501-0750.zh-CN.md#sd-529)
 
 <details>
@@ -1418,7 +1418,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 [▶ 看本类的 9 条原片](VIDEOS.zh-CN.md#watch-streaming) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=streaming) · [返回分类](#topics)
 
-- **[▶ 直播中读评论并语音回应](https://x.com/altryne/status/2132623132573958642)** · 🟢 自述完成<br>它读到一条质疑功能是否可用的评论，并用合成语音回应。<br>Live chat + ElevenLabs · *X · altryne* · [`SD-003`](data/CASES-0001-0250.zh-CN.md#sd-003)
+- **[▶ 读到质疑它的弹幕，用语音回应](https://x.com/altryne/status/2132623132573958642)** · 🟢 自述完成<br>0:16 画面出现一条质疑功能是否可用的评论。0:19 回应画面标明语音通过 ElevenLabs 合成。Volkov 说，他们事先要求助手读弹幕并语音回答。<br>Live chat + ElevenLabs · *X · altryne* · [`SD-003`](data/CASES-0001-0250.zh-CN.md#sd-003)
 - **[▶ 自己停止 OBS 录制来结束视频](https://www.youtube.com/watch?v=mldRfElO4dA&t=126s)** · 🟢 自述完成<br>首日测试视频的结尾交给助手处理。它对观众说完话后，打开 OBS 并点击停止录制。<br>OBS · *YouTube · Terp Tech* · [`SD-201`](data/CASES-0001-0250.zh-CN.md#sd-201)
 
 <details>
@@ -1743,17 +1743,17 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 <td width="33%" valign="top">
 <a href="https://x.com/zhoudaquan21/status/2133024259069083917" title="@zhoudaquan21"><img src="https://pbs.twimg.com/amplify_video_thumb/2133023260287848448/img/7lpK5GF5PWBOaWig.jpg" alt="把笔放回笔筒 · @zhoudaquan21" width="300"></a><br>
 <a href="https://x.com/zhoudaquan21/status/2133024259069083917" title="@zhoudaquan21"><strong>▶ 把笔放回笔筒</strong></a><br>
-<code>1:11</code> X · 真机
+X · 全长 <code>1:11</code> · 真机
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/aravindr93/status/2132662449820336511" title="@aravindr93"><img src="https://pbs.twimg.com/amplify_video_thumb/2132662273659539456/img/kMQVcTLRrQF3yRQo.jpg" alt="改口换黄块 · @aravindr93" width="300"></a><br>
-<a href="https://x.com/aravindr93/status/2132662449820336511" title="@aravindr93"><strong>▶ 改口换黄块</strong></a><br>
-<code>1:56</code> X · 仿真
+<a href="https://x.com/aravindr93/status/2132662449820336511" title="@aravindr93"><img src="https://pbs.twimg.com/amplify_video_thumb/2132662273659539456/img/kMQVcTLRrQF3yRQo.jpg" alt="夹住红块后改口要黄色 · @aravindr93" width="300"></a><br>
+<a href="https://x.com/aravindr93/status/2132662449820336511" title="@aravindr93"><strong>▶ 夹住红块后改口要黄色</strong></a><br>
+X · 全长 <code>1:56</code> · 仿真<br>封面为开场，手动定位 <code>1:18</code>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/YusenTheBot/status/2132692381476753865" title="@YusenTheBot"><img src="https://pbs.twimg.com/amplify_video_thumb/2132691009842941952/img/klsT4dNJxVJTxLGY.jpg" alt="自检失败再重试 · @YusenTheBot" width="300"></a><br>
 <a href="https://x.com/YusenTheBot/status/2132692381476753865" title="@YusenTheBot"><strong>▶ 自检失败再重试</strong></a><br>
-<code>1:00</code> X · 仿真
+X · 全长 <code>1:00</code> · 仿真
 </td>
 </tr>
 </table>
@@ -1798,7 +1798,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 - **[机械臂移动中，把目标从红蓝两键换成黄绿](https://github.com/Roboparty/skydive-RUA/blob/5e46a81c79d4e45299a443f65b309224b4fd960b/docs/transport.md#development-evidence)** · 🟡 部分完成<br>RoboParty 用自建客户端接入 Skydive。在种子 77 的仿真中，机械臂移动途中接到改口，改按黄、绿两键。8 次决策共用 19.62 秒仿真时间。团队在两套布局和多个版本上共试 9 次，3 次通过，另一次按完黄色就停住了。<br>RUA 0.3 + MuJoCo · *GitHub · RoboParty* · [`SD-840`](data/CASES-0751-1000.zh-CN.md#sd-840) · [仿真回放文件](https://github.com/Roboparty/skydive-RUA/blob/5e46a81c79d4e45299a443f65b309224b4fd960b/docs/steer.mp4)
 - **[▶ 模拟遥控车先开到红球旁，再圈出远处的书架](https://x.com/hm0429/status/2132888993708818762)** · 🟢 自述完成<br>0:37，RoomPilot 里的车停在红球前，界面提示已到目标。接到找书架的指令后，0:56 切到车头视角。1:35 画面圈出了书架，车还停在餐桌旁。<br>RoomPilot · *X · hm0429* · [`SD-803`](data/CASES-0751-1000.zh-CN.md#sd-803)
-- **[▶ 红块已经夹起来了，临时改口要黄色](https://x.com/aravindr93/status/2132662449820336511)** · 🟢 自述完成<br>1:17 夹爪还拿着红块，操作者改口要黄色。1:23 红块被放回，1:43 黄块已经叠到塔上。作者说明语音交互段为原速，其余画面为两倍速。<br>Panda Bench · *X · aravindr93* · [`SD-228`](data/CASES-0001-0250.zh-CN.md#sd-228)
+- **[▶ 仿真机械臂夹住红块后，临时改口要黄色](https://x.com/aravindr93/status/2132662449820336511)** · 🟢 自述完成<br>1:17 仿真机械臂夹着红块，1:18 画面出现改用黄色的指令。1:23 夹爪放下红块，1:43 黄块已经叠到塔上。作者说明语音交互段为原速，其余画面为两倍速。<br>Panda Bench · *X · aravindr93* · [`SD-228`](data/CASES-0001-0250.zh-CN.md#sd-228)
 - **[▶ 装好服务器后，自检报错再重试](https://x.com/YusenTheBot/status/2132692381476753865)** · 🟢 自述完成<br>仿真器提供预设装配动作。0:50 开机自检提示 B 路电源断开，0:54 再检查时两路都已接通。0:59 全部 17 项检查通过，GPU 上线。<br>Robot Use · Server assembly · *X · YusenTheBot* · [`SD-229`](data/CASES-0001-0250.zh-CN.md#sd-229)
 
 <details>
@@ -1905,7 +1905,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 [▶ 看本类的 37 条原片](VIDEOS.zh-CN.md#watch-games) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=games) · [返回分类](#topics)
 
 - **[▶ 只剩两颗心，切水桶灭火](https://x.com/ValsAI/status/2132620448202637597)** · 🟢 自述完成<br>0:04 画面已起火，0:05 快捷栏切到水桶。还没到 0:06 水就铺开，火消失时只剩两颗心。0:09 血量开始恢复。这是片内时间，不能当作模型延迟。<br>Minecraft · *X · ValsAI* · [`SD-448`](data/CASES-0251-0500.zh-CN.md#sd-448)
-- **[分开看全局规划与局部操作](https://x.com/petergyang/status/2132709803478905193)** · [▶ 视频](https://www.youtube.com/watch?v=2lDQHLyMngI&t=40s) · 🟡 部分完成<br>用户报告能赢简单难度，打不过困难难度，自己判断宏观强于微操。<br>StarCraft II · *X · petergyang* · [`SD-074`](data/CASES-0001-0250.zh-CN.md#sd-074)
+- **[星际争霸 II，简单和困难难度表现如何](https://x.com/petergyang/status/2132709803478905193)** · [▶ 视频](https://www.youtube.com/watch?v=2lDQHLyMngI&t=40s) · 🟡 部分完成<br>Peter Yang 的视频从 0:40 开始演示《星际争霸 II》。他在后续对局后发帖说，Skydive 能赢简单难度的电脑，打不过困难难度，弱点是单个单位的微操。<br>StarCraft II · *X · petergyang* · [`SD-074`](data/CASES-0001-0250.zh-CN.md#sd-074)
 - **[▶ 穿过移动的蓝点阵](https://x.com/sir_lemmings/status/2132713458151903379)** · 🔴 遇阻<br>要把红色方块送到另一端。约 1:06，失败次数已到五次。作者说这次一直没过第一关。<br>The World’s Hardest Game · *X · sir\_lemmings* · [`SD-129`](data/CASES-0001-0250.zh-CN.md#sd-129)
 
 <details>
@@ -1995,7 +1995,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 [▶ 看本类的 2 条原片](VIDEOS.zh-CN.md#watch-sports) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=sports) · [返回分类](#topics)
 
 - **[▶ 边放美式橄榄球录像，边标注阵型和攻防](https://www.youtube.com/watch?v=8V-f9Eka0rM&t=1301s)** · 🟢 自述完成<br>21:41，Finn 要求在美式橄榄球录像上逐回合标注。他说话还没说完，助手已经开始分析。22:02，画面上的文字解释防守方怎样堵住跑动路线。战术解读的准确性未核实。<br>Football footage + screen annotations · *YouTube · Alex Finn* · [`SD-536`](data/CASES-0501-0750.zh-CN.md#sd-536) · [逐字稿](https://moderncreator.app/2026-12-15-alex-finn-chatgpt-skydive-is-agi)
-- **[▶ 看着迷你高尔夫比赛，给画面配现场音效](https://x.com/TheMoustafa_/status/2132682993068016069)** · 🟡 部分完成<br>1:09 左边是 YouTube 比赛，右边是 RallyFM 音效板。1:23 指针停在“Womp womp”按钮，状态栏也出现该音效名称。OpenAI 的 Moustafa Elhadary 称之为解说，未核实是否另有语音播报。<br>YouTube + RallyFM · *X · TheMoustafa\_* · [`SD-790`](data/CASES-0751-1000.zh-CN.md#sd-790)
+- **[▶ 看迷你高尔夫比赛，在 RallyFM 上选音效](https://x.com/TheMoustafa_/status/2132682993068016069)** · 🟡 部分完成<br>1:09 左边是 YouTube 比赛，右边是 RallyFM 音效板。1:23 指针停在“Womp womp”按钮，状态栏也出现该音效名称。OpenAI 的 Moustafa Elhadary 称之为解说，未核实是否另有语音播报。<br>YouTube + RallyFM · *X · TheMoustafa\_* · [`SD-790`](data/CASES-0751-1000.zh-CN.md#sd-790)
 
 <details>
 <summary><strong>赛果与赛程 · 另 2 条</strong></summary>

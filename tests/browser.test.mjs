@@ -5,6 +5,8 @@ import {readFileSync} from "node:fs";
 import {chromium} from "playwright-core";
 
 const html = readFileSync(new URL("../_site/index.html", import.meta.url), "utf8");
+const data = JSON.parse(html.match(/id="dataset">([^<]+)<\/script>/)[1]);
+const byID = new Map(data.cases.map(row => [row.id, row]));
 const base = "https://example.test/awesome-skydive/";
 let browser;
 
@@ -42,11 +44,42 @@ for (const width of [390, 1366]) {
     await find("#language").click();
     assert.equal(await find("html").getAttribute("lang"), width < 600 ? "en" : "zh-CN");
     // Missing cover images must not disable the original source link.
-    const original = await find("#featured a.art").getAttribute("href");
-    assert.equal(original, await find("#featured a.primary").getAttribute("href"));
-    assert.match(original, /^https:\/\//);
-    await find("#next").click();
-    assert.notEqual(await find("#featured a.art").getAttribute("href"), original);
+    const language = width < 600 ? "en" : "zh";
+    const pager = await find("#next").boundingBox();
+    for (const spot of data.spotlights) {
+      const row = byID.get(spot.id);
+      assert.equal(await find("#featured h2:visible").innerText(), spot[language][0]);
+      assert.equal(await find("#featured .feature-info").getAttribute("data-case"), row.id);
+      assert.equal(await find("#featured a.art").getAttribute("href"), row.watch);
+      assert.equal(await find("#featured a.primary").getAttribute("href"), row.watch);
+      assert.ok(Math.abs((await find("#next").boundingBox()).y - pager.y) < 1);
+      assert.match(await find("#featured .brand-tag").innerText(), /^(From |来源 )/);
+      assert.match(await find("#featured .runtime").innerText(), /^(Length |全长 )/);
+      if (row.id === "SD-547") {
+        assert.equal(await find("#featured .brand-tag").innerText(), language === "en" ? "From X" : "来源 X");
+        assert.match(await find("#featured .runtime").innerText(), /0:40$/);
+        assert.match(await find("#featured .eyebrow").innerText(), /0:15$/);
+        assert.deepEqual(await find("#featured .guide-step time").allTextContents(), ["0:15","0:29","0:32"]);
+        await find(".feature-info").click();
+        assert.equal(await find("#details .primary").getAttribute("href"), row.watch);
+        assert.equal(await find("#details .timing a").getAttribute("href"), data.videos[row.parent].poster);
+        await page.keyboard.press("Escape");
+        await find("#details").waitFor({state: "hidden"});
+      }
+      await fits();
+      await find("#next").click();
+    }
+    const firstCards = await find("#grid .card").evaluateAll(cards => cards.map(card => ({
+      id: card.dataset.row,
+      link: card.querySelector("a.art")?.getAttribute("href"),
+      guide: card.querySelector(".scene-guide strong")?.textContent,
+      steps: card.querySelectorAll(".guide-step").length
+    })));
+    for (const {id, link, guide, steps} of firstCards) {
+      assert.equal(link, byID.get(id).watch);
+      assert.equal(guide, data.guides[id]?.title[language === "en" ? 0 : 1]);
+      assert.equal(steps, data.guides[id]?.steps.length ?? 0);
+    }
     await find("#filters").click();
     assert.ok(await find("#library").evaluate(e => e.getBoundingClientRect().top < 75));
 

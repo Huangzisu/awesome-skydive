@@ -9,36 +9,36 @@ Community examples of [OpenAI Skydive](https://openai.com/index/meet-skydive/). 
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/DaichiBeatboxer/status/2132806569326936331" title="@DaichiBeatboxer"><img src="https://pbs.twimg.com/amplify_video_thumb/2132806519083429888/img/1Hw1mnWlk8lsoXOY.jpg" alt="Draw to a beatbox · @DaichiBeatboxer" width="300"></a><br>
-<a href="https://x.com/DaichiBeatboxer/status/2132806569326936331" title="@DaichiBeatboxer"><strong>▶ Draw to a beatbox</strong></a><br>
-<code>0:30</code> X
+<a href="https://x.com/DaichiBeatboxer/status/2132806569326936331" title="@DaichiBeatboxer"><img src="https://pbs.twimg.com/amplify_video_thumb/2132806519083429888/img/1Hw1mnWlk8lsoXOY.jpg" alt="Draw a boombox to the beat · @DaichiBeatboxer" width="300"></a><br>
+<a href="https://x.com/DaichiBeatboxer/status/2132806569326936331" title="@DaichiBeatboxer"><strong>▶ Draw a boombox to the beat</strong></a><br>
+X · Length <code>0:30</code>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/_julianschiavo/status/2132605618137727013" title="@_julianschiavo"><img src="https://pbs.twimg.com/amplify_video_thumb/2132605426957250560/img/d4ZSqeWYwNh5VgUa.jpg" alt="Share the DJ decks · @_julianschiavo" width="300"></a><br>
 <a href="https://x.com/_julianschiavo/status/2132605618137727013" title="@_julianschiavo"><strong>▶ Share the DJ decks</strong></a><br>
-<code>2:50</code> X
+X · Length <code>2:50</code>
 </td>
 <td width="33%" valign="top">
 <a href="https://www.youtube.com/watch?v=2lDQHLyMngI&amp;t=40s" title="Peter Yang"><img src="https://i.ytimg.com/vi/2lDQHLyMngI/mqdefault.jpg" alt="Play StarCraft II · Peter Yang" width="300"></a><br>
 <a href="https://www.youtube.com/watch?v=2lDQHLyMngI&amp;t=40s" title="Peter Yang"><strong>↗ Play StarCraft II</strong></a><br>
-<code>0:40</code>
+YouTube · Length <code>11:36</code><br>From <code>0:40</code>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 <a href="https://x.com/xiang_rou67389/status/2132892583198347608" title="@xiang_rou67389"><img src="https://pbs.twimg.com/amplify_video_thumb/2132892406282661888/img/4IqfF_MSiRu4Qwou.jpg" alt="Retry a missed grab · @xiang_rou67389" width="300"></a><br>
 <a href="https://x.com/xiang_rou67389/status/2132892583198347608" title="@xiang_rou67389"><strong>▶ Retry a missed grab</strong></a><br>
-<code>0:36</code> X · Real robots
+X · Length <code>0:36</code> · Real robots
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/hm0429/status/2132888993708818762" title="@hm0429"><img src="https://pbs.twimg.com/amplify_video_thumb/2132888345407803392/img/spYO1MVEZDPcvpEm.jpg" alt="Find the bookshelf · @hm0429" width="300"></a><br>
 <a href="https://x.com/hm0429/status/2132888993708818762" title="@hm0429"><strong>▶ Find the bookshelf</strong></a><br>
-<code>1:40</code> X · Simulation
+X · Length <code>1:40</code> · Simulation
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/oasisdevices/status/2132872044274389009" title="@oasisdevices"><img src="https://pbs.twimg.com/amplify_video_thumb/2132871517906100224/img/H2uvN45EDVZDqkk-.jpg" alt="Talk into a ring · @oasisdevices" width="300"></a><br>
 <a href="https://x.com/oasisdevices/status/2132872044274389009" title="@oasisdevices"><strong>▶ Talk into a ring</strong></a><br>
-<code>0:37</code> X
+X · Length <code>0:37</code>
 </td>
 </tr>
 </table>
@@ -92,10 +92,10 @@ Counts show cases by main goal. Open a title for the source or a case ID for the
 
 | Live demo | What to watch for |
 |---|---|
-| **[✋ Pause with a palm](https://x.com/AlchainHust/status/2132725733269348396)**<br>X · 0:40 | At 0:29 an open palm pauses the night scene. A fist resumes playback at 0:32. Watch for an extra exit from full screen three seconds later. |
+| **[✋ Bilibili by gesture](https://x.com/AlchainHust/status/2132725733269348396)**<br>X · 0:40 | At 0:15 the overlay lists four gestures, including how to enter and leave full screen. Watch the camera inset. An open palm pauses the scene at 0:29. After a fist, playback resumes by 0:32. |
 | **[🪶 Fold a crane](https://x.com/annietma/status/2132561445179314680)**<br>X · 1:53 | Red paper above, white paper below. OpenAI’s Annie Ma [confirms](https://x.com/annietma/status/2132596864444928159) Skydive paused the tutorial several times when she fell behind. Stay for the 8/10 verdict at 1:53. |
-| **[🎙️ Catch “um”](https://x.com/altryne/status/2132623111292145728)**<br>X · 0:45 | It tags the wrong speaker first. Alex says it caught his next “um” after a game, while it was also transcribing Peter. |
-| **[🎥 Live replies](https://x.com/altryne/status/2132623132573958642)**<br>X · 0:35 | A viewer doubts the demo works. Skydive spots that very comment and answers aloud through ElevenLabs. |
+| **[🎙️ Catch “um”](https://x.com/altryne/status/2132623111292145728)**<br>X · 0:45 | At 0:11 it tags the wrong person. At 0:30 the clip jumps ahead 13 minutes. Alex says it caught his next “um” after a game while transcribing Peter. |
+| **[🎥 Live replies](https://x.com/altryne/status/2132623132573958642)**<br>X · 0:35 | At 0:16 a viewer doubts the demo works. Skydive reads the comment and answers aloud through ElevenLabs. |
 | **[💬 Two speakers, two languages](https://x.com/mosesxu/status/2132764943862911130)**<br>X · 3:09 | At 0:52 the labels Sam and Han appear. Chinese text appears on the right at 1:16, then an English bubble about hot pot on the left at 1:52. Translation accuracy is unverified. |
 | **[🏈 Read a play](https://www.youtube.com/watch?v=8V-f9Eka0rM&t=1301s)**<br>YT ↗ 21:41 | Finn asks for play-by-play notes. By 22:02 an overlay explains how the defense closed a running lane. The tactical reading is unverified. |
 
@@ -107,14 +107,14 @@ Counts show cases by main goal. Open a title for the source or a case ID for the
 | **[🧱 Disrupt the build](https://x.com/h4nkdog/status/2132846356817485995)**<br>X · 0:54 | At 0:08 the blocks are stacked. By 0:12 they are scattered. The creator says he knocked them over in a shared simulation, using a Quest while Skydive used a Mac. |
 | **[⛳ Cue a sound effect](https://x.com/TheMoustafa_/status/2132682993068016069)**<br>X · 2:30 | A mini-golf video plays beside RallyFM. At 1:23 the pointer and status both show “Womp womp.” This OpenAI employee demo does not establish spoken commentary. |
 | **[✏️ Draw the next word](https://x.com/mihilopps/status/2132843167657664845)**<br>X · 0:48 | Why draw a watermelon after an eggplant? In Japanese, nasu ends where suika begins. Each player has to recognize the previous sketch before drawing a reply. |
-| **[🛒 Change an order](https://www.youtube.com/watch?v=ufDPeZyYPAo&t=1110s)**<br>YT ↗ 18:30 | On a mirrored phone, Sharma changes how to pay, then drops two packs of cookies. At 25:18, in the middle of drawing the Mona Lisa, he says the order has arrived. |
+| **[🛒 Change an order](https://www.youtube.com/watch?v=ufDPeZyYPAo&t=1110s)**<br>YT ↗ 18:30 | On a mirrored iPhone, Sharma asks to pay on delivery and then to drop two packs of cookies. At 25:18, in the middle of drawing the Mona Lisa, he says the order has arrived. |
 | **[↩️ Resume the table](https://www.youtube.com/watch?v=oNbantrpTJs&t=504s)**<br>YT ↗ 8:24 | Feras starts a league table at 2:37 and asks for an Illustrator lesson at 7:04. He labels 8:24 as a return to the table on Skydive’s own initiative. The chapter list cannot rule out another prompt. |
 | **[⏱️ Airbnb tic-tac-toe](https://www.youtube.com/watch?v=MBM7soMfkBs&t=1187s)**<br>YT ↗ 19:47 | At 20:10 the host is on photo 27 of 29. A six-move board stays on the left. On the right a two-second countdown has reached one. |
 | **[🪟 Four windows](https://www.youtube.com/watch?v=xPQhHj4Gprw&t=1419s)**<br>YT ↗ 23:39 | Watch the status switch from GeoGuessr to scrolling Shorts. At 24:36 the street-view guess is in. The runner is still on screen. The video is edited. |
 | **[🌐 Wiki race](https://x.com/gabrielchua/status/2132633890502447170)**<br>X · 3:01 | Gabriel keeps asking questions as the pages change. At 2:05 Skydive works out how many chicken nuggets would span the Great Wall. The stopwatch is still running. |
 | **[✊ Keep score](https://www.macstories.net/stories/openais-skydive-redefines-computer-use-again/)**<br>MacStories report | At an OpenAI demo, two people play rock-paper-scissors on camera. Skydive overlays the score and explains each round. [DLO launch replay · 13:07](https://www.youtube.com/watch?v=1vI-rvDVx7o&t=787s) |
-| **[🤖 Switch blocks](https://x.com/aravindr93/status/2132662449820336511)**<br>X · 1:56 | At 1:17 the simulated arm has the red block. The operator asks for yellow instead. Watch it put red back at 1:23 and add yellow to the tower by 1:43. |
-| **[🎧 DJ duet](https://x.com/_julianschiavo/status/2132605618137727013)**<br>X · 2:50 | The DJ and Skydive share the decks. Watch the two waveforms and track names change as the music plays. |
+| **[🤖 Switch blocks](https://x.com/aravindr93/status/2132662449820336511)**<br>X · 1:56 | At 1:17 the simulated arm holds red. At 1:18 the instruction changes to yellow. It releases red at 1:23. By 1:43 yellow is on the tower. Parts play at 2×. |
+| **[🎧 DJ duet](https://x.com/_julianschiavo/status/2132605618137727013)**<br>X · 2:50 | Julian and Skydive share the decks. Compare the track labels at 0:08, 1:18 and 2:31 as the mix changes. |
 | **[🎮 StarCraft II](https://www.youtube.com/watch?v=2lDQHLyMngI&t=40s)**<br>YT ↗ 0:40 | Peter Yang shows a win against the computer. He reports losses on hard difficulty and points to weak control of individual units. |
 
 </details>
@@ -215,9 +215,9 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 
 [▶ Watch 21 videos](VIDEOS.md#watch-live) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=live) · [All categories](#topics)
 
-- **[▶ Pause an origami lesson to let the learner catch up](https://x.com/annietma/status/2132561445179314680)** · 🟢 Reported done<br>OpenAI’s Annie Ma follows a red crane tutorial with white paper. At 0:17 the tutorial is paused. She says Skydive paused it several times to let her catch up. At 1:53 it scores her crane 8/10, noting an uneven center. Parts play at 2×.<br>YouTube + Camera · *X · annietma* · [`SD-268`](data/CASES-0251-0500.md#sd-268) · [Annie Ma on automatic pauses](https://x.com/annietma/status/2132596864444928159)
+- **[▶ Pause an origami lesson to let the learner catch up](https://x.com/annietma/status/2132561445179314680)** · 🟢 Reported done<br>OpenAI’s Annie Ma follows a red crane tutorial with white paper. At 0:17 the tutorial is paused. She says Skydive paused it several times to let her catch up. In the last frame it scores her crane 8/10, noting an uneven center. Parts play at 2×.<br>YouTube + Camera · *X · annietma* · [`SD-268`](data/CASES-0251-0500.md#sd-268) · [Annie Ma on automatic pauses](https://x.com/annietma/status/2132596864444928159)
 - **[▶ A conversation between two presenters starts a photo search](https://www.youtube.com/watch?v=j7pXJoDDG88&t=116s)** · 🟢 Reported done<br>Nil proposed editing a picture of Tofi and Tarık agreed. The presenters say that while they were still talking to each other, Skydive had already begun looking for the photo on the Mac. At 3:24 they return to what it overheard.<br>Skydive + macOS · *YouTube · Nil Arkan & Tarık Gandur* · [`SD-844`](data/CASES-0751-1000.md#sd-844)
-- **[▶ Pause a video with an open palm and resume with a fist](https://x.com/AlchainHust/status/2132725733269348396)** · 🟢 Reported done<br>The gesture rules appear at 0:15. At 0:29 the author holds up a palm and the night scene freezes. After a fist gesture the picture advances by 0:32. The player is out of full screen at 0:35. The author reports a slight lag.<br>Webcam + Bilibili · *X · AlchainHust* · [`SD-547`](data/CASES-0501-0750.md#sd-547)
+- **[▶ Control Bilibili playback with four hand gestures](https://x.com/AlchainHust/status/2132725733269348396)** · 🟢 Reported done<br>At 0:15 the overlay lists four gestures. Spread two fingers to enter full screen and pinch to exit. At 0:29 an open palm pauses the night scene. After a fist, it moves again by 0:32. The player is windowed at 0:34 and full screen again by 0:38. The creator reports a slight delay.<br>Webcam + Bilibili · *X · AlchainHust* · [`SD-547`](data/CASES-0501-0750.md#sd-547)
 
 <details>
 <summary><strong>Sound and speech cues · 12 more</strong></summary>
@@ -233,7 +233,7 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 - **[Did a hiccup trigger the send command?](https://news.ycombinator.com/item?id=50898361)** · ⚪ Unclear · *Hacker News · nerevarthelame* · [`SD-171`](data/CASES-0001-0250.md#sd-171)
 - **[▶ Try a finger snap while sending mail](https://www.youtube.com/watch?v=2o0pDll1Z3U&t=464s)** · 🟢 Reported done · *YouTube · Copfy · Lucas Bernardes* · [`SD-119`](data/CASES-0001-0250.md#sd-119)
 - **[Handle a bystander's voice](https://x.com/NosuKeno123/status/2132740056876241232)** · 🟡 Partial · *X · NosuKeno123* · [`SD-005`](data/CASES-0001-0250.md#sd-005)
-- **[▶ Tag a speaker's filler words](https://x.com/altryne/status/2132623111292145728)** · 🟡 Partial · *X · altryne* · [`SD-001`](data/CASES-0001-0250.md#sd-001)
+- **[▶ Catch “um” again after a game](https://x.com/altryne/status/2132623111292145728)** · 🟡 Partial · *X · altryne* · [`SD-001`](data/CASES-0001-0250.md#sd-001)
 
 </details>
 
@@ -245,7 +245,7 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 - **[▶ Stage a magic trick with virtual blocks in a living room](https://x.com/h4nkdog/status/2132846356817485995)** · ⚪ Unclear · *X · h4nkdog* · [`SD-485`](data/CASES-0251-0500.md#sd-485)
 - **[▶ Beatbox into the mic and watch a speaker take shape](https://x.com/DaichiBeatboxer/status/2132806569326936331)** · 🟢 Reported done · *X · DaichiBeatboxer* · [`SD-424`](data/CASES-0251-0500.md#sd-424)
 - **[▶ Place virtual decorations on a real tree](https://x.com/h4nkdog/status/2132846356817485995)** · 🟢 Reported done · *X · h4nkdog* · [`SD-419`](data/CASES-0251-0500.md#sd-419)
-- **[▶ Knock over a tower Skydive just built in the living room](https://x.com/h4nkdog/status/2132846356817485995)** · 🟢 Reported done · *X · h4nkdog* · [`SD-417`](data/CASES-0251-0500.md#sd-417)
+- **[▶ Knock over Skydive’s virtual tower in the living room](https://x.com/h4nkdog/status/2132846356817485995)** · 🟢 Reported done · *X · h4nkdog* · [`SD-417`](data/CASES-0251-0500.md#sd-417)
 - **[▶ Take turns in a Japanese word game played entirely in pictures](https://x.com/mihilopps/status/2132843167657664845)** · 🟢 Reported done · *X · mihilopps* · [`SD-414`](data/CASES-0251-0500.md#sd-414)
 - **[▶ Miss a hand signal and ask for a repeat on the desktop](https://www.bilibili.com/video/BV167UuzaEHN?t=6)** · 🟡 Partial · *Bilibili · Token杰-自然智群* · [`SD-398`](data/CASES-0251-0500.md#sd-398)
 - **[▶ Referee one person’s left and right hands](https://www.youtube.com/watch?v=h9cjkIrU-CA&t=99s)** · 🟡 Partial · *YouTube · JM* · [`SD-334`](data/CASES-0251-0500.md#sd-334)
@@ -496,7 +496,7 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 
 [▶ Watch 8 videos](VIDEOS.md#watch-shopping) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=shopping) · [All categories](#topics)
 
-- **[▶ Change how to pay and remove both packs of cookies mid-order](https://www.youtube.com/watch?v=ufDPeZyYPAo&t=1049s)** · 🟢 Reported done<br>On his mirrored iPhone, Sharma changes to payment on delivery at 18:30 and removes both cookie packs at 18:49. He says the order went through at 19:29. At 25:18, while testing a drawing app, he says it has arrived.<br>Blinkit + iPhone Mirroring · *YouTube · Ishan Sharma* · [`SD-381`](data/CASES-0251-0500.md#sd-381)
+- **[▶ Change payment and ask to drop two items in Blinkit](https://www.youtube.com/watch?v=ufDPeZyYPAo&t=1049s)** · 🟢 Reported done<br>At 18:30 Sharma asks for payment on delivery. At 18:49 he asks Skydive to remove both packs of cookies from Blinkit on his mirrored iPhone. He says the order went through at 19:29 and arrived at 25:18. The final contents weren’t independently checked.<br>Blinkit + iPhone Mirroring · *YouTube · Ishan Sharma* · [`SD-381`](data/CASES-0251-0500.md#sd-381)
 - **[▶ Make a lower offer for a kayak on OLX](https://www.youtube.com/watch?v=xAqJqvHyglI&t=545s)** · 🟢 Reported done<br>Bernardes asked Skydive to find a kayak on his iPhone and offer R$5,000 against a listed Pix price of R$6,150. He says the sent offer appears on screen. He reports neither a seller response nor a payment.<br>OLX + iPhone Mirroring · *YouTube · Copfy (Lucas Bernardes)* · [`SD-779`](data/CASES-0751-1000.md#sd-779)
 
 <details>
@@ -1369,7 +1369,7 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 
 [▶ Watch 15 videos](VIDEOS.md#watch-music) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=music) · [All categories](#topics)
 
-- **[▶ Share a DJ set with Skydive](https://x.com/_julianschiavo/status/2132605618137727013)** · 🟢 Reported done<br>The DJ plays alongside Skydive. Watch both waveforms and the track labels as the mix changes. The clip gives no measure of beat alignment.<br>DJ decks · *X · \_julianschiavo* · [`SD-127`](data/CASES-0001-0250.md#sd-127)
+- **[▶ Share a DJ set with Skydive](https://x.com/_julianschiavo/status/2132605618137727013)** · 🟢 Reported done<br>Julian shares the decks with Skydive. Compare the track labels at 0:08, 1:18 and 2:31. The right deck changes tracks, then the left. The footage gives no measure of beat alignment.<br>DJ decks · *X · \_julianschiavo* · [`SD-127`](data/CASES-0001-0250.md#sd-127)
 - **[▶ Sing a swing beat and watch it become MIDI drums](https://www.youtube.com/watch?v=DwIkADNk6Uo&t=221s)** · 🟢 Reported done<br>Maines says he sang the rhythm to Skydive and watched it program a drum part in REAPER. His voice demonstration begins at 3:41 and the MIDI chapter starts at 3:55. There is no note-by-note comparison.<br>REAPER + MIDI · *YouTube · Tim Maines* · [`SD-529`](data/CASES-0501-0750.md#sd-529)
 
 <details>
@@ -1418,7 +1418,7 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 
 [▶ Watch 9 videos](VIDEOS.md#watch-streaming) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=streaming) · [All categories](#topics)
 
-- **[▶ Answer a viewer aloud](https://x.com/altryne/status/2132623132573958642)** · 🟢 Reported done<br>A viewer doubted the demo was working. The agent spotted the comment and answered it through a speech synthesizer.<br>Live chat + ElevenLabs · *X · altryne* · [`SD-003`](data/CASES-0001-0250.md#sd-003)
+- **[▶ Read a skeptical live comment and answer aloud](https://x.com/altryne/status/2132623132573958642)** · 🟢 Reported done<br>At 0:16 a viewer’s skeptical comment appears. At 0:19 the clip shows the response labeled as Skydive via ElevenLabs. Volkov says the group had asked it to read the chat and reply aloud.<br>Live chat + ElevenLabs · *X · altryne* · [`SD-003`](data/CASES-0001-0250.md#sd-003)
 - **[▶ End the video by stopping OBS](https://www.youtube.com/watch?v=mldRfElO4dA&t=126s)** · 🟢 Reported done<br>At the end of a day-one test video, the creator handed it the closing. It delivered a message to viewers, opened OBS and stopped the recording.<br>OBS · *YouTube · Terp Tech* · [`SD-201`](data/CASES-0001-0250.md#sd-201)
 
 <details>
@@ -1743,17 +1743,17 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 <td width="33%" valign="top">
 <a href="https://x.com/zhoudaquan21/status/2133024259069083917" title="@zhoudaquan21"><img src="https://pbs.twimg.com/amplify_video_thumb/2133023260287848448/img/7lpK5GF5PWBOaWig.jpg" alt="Put away a pen · @zhoudaquan21" width="300"></a><br>
 <a href="https://x.com/zhoudaquan21/status/2133024259069083917" title="@zhoudaquan21"><strong>▶ Put away a pen</strong></a><br>
-<code>1:11</code> X · Real robots
+X · Length <code>1:11</code> · Real robots
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/aravindr93/status/2132662449820336511" title="@aravindr93"><img src="https://pbs.twimg.com/amplify_video_thumb/2132662273659539456/img/kMQVcTLRrQF3yRQo.jpg" alt="Switch to yellow · @aravindr93" width="300"></a><br>
-<a href="https://x.com/aravindr93/status/2132662449820336511" title="@aravindr93"><strong>▶ Switch to yellow</strong></a><br>
-<code>1:56</code> X · Simulation
+<a href="https://x.com/aravindr93/status/2132662449820336511" title="@aravindr93"><img src="https://pbs.twimg.com/amplify_video_thumb/2132662273659539456/img/kMQVcTLRrQF3yRQo.jpg" alt="Switch from red to yellow · @aravindr93" width="300"></a><br>
+<a href="https://x.com/aravindr93/status/2132662449820336511" title="@aravindr93"><strong>▶ Switch from red to yellow</strong></a><br>
+X · Length <code>1:56</code> · Simulation<br>Opening shot · Seek to <code>1:18</code>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/YusenTheBot/status/2132692381476753865" title="@YusenTheBot"><img src="https://pbs.twimg.com/amplify_video_thumb/2132691009842941952/img/klsT4dNJxVJTxLGY.jpg" alt="Retry a failed boot · @YusenTheBot" width="300"></a><br>
 <a href="https://x.com/YusenTheBot/status/2132692381476753865" title="@YusenTheBot"><strong>▶ Retry a failed boot</strong></a><br>
-<code>1:00</code> X · Simulation
+X · Length <code>1:00</code> · Simulation
 </td>
 </tr>
 </table>
@@ -1798,7 +1798,7 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 
 - **[Switch from red and blue to yellow and green mid-motion](https://github.com/Roboparty/skydive-RUA/blob/5e46a81c79d4e45299a443f65b309224b4fd960b/docs/transport.md#development-evidence)** · 🟡 Partial<br>RoboParty used a custom client. In seed 77 the simulated arm switched from red and blue to yellow and green mid-motion and pressed the new pair. Eight decisions took 19.62 seconds of simulation time. Three of nine development runs passed across two layouts and several versions. Another stalled after yellow.<br>RUA 0.3 + MuJoCo · *GitHub · RoboParty* · [`SD-840`](data/CASES-0751-1000.md#sd-840) · [Simulation replay file](https://github.com/Roboparty/skydive-RUA/blob/5e46a81c79d4e45299a443f65b309224b4fd960b/docs/steer.mp4)
 - **[▶ Drive to a red ball, then point out a bookshelf in RoomPilot](https://x.com/hm0429/status/2132888993708818762)** · 🟢 Reported done<br>At 0:37, the simulated car stops at the red ball and RoomPilot displays “Goal reached.” Asked to find a bookshelf, Skydive switches to the front camera at 0:56. At 1:35 the shelf is circled on screen while the car is still by the table.<br>RoomPilot · *X · hm0429* · [`SD-803`](data/CASES-0751-1000.md#sd-803)
-- **[▶ Switch from red to yellow mid-grasp](https://x.com/aravindr93/status/2132662449820336511)** · 🟢 Reported done<br>At 1:17 the operator asks for yellow while the arm is holding red. It puts red down at 1:23. By 1:43 yellow is on the tower. The author says voice exchanges play at normal speed and other footage at 2×.<br>Panda Bench · *X · aravindr93* · [`SD-228`](data/CASES-0001-0250.md#sd-228)
+- **[▶ Switch from red to yellow mid-grasp](https://x.com/aravindr93/status/2132662449820336511)** · 🟢 Reported done<br>At 1:17 the simulated arm is holding red. At 1:18 the instruction changes to yellow. The gripper releases red at 1:23. By 1:43 yellow is on the tower. The creator says only the voice exchanges play at normal speed. Other footage runs at 2×.<br>Panda Bench · *X · aravindr93* · [`SD-228`](data/CASES-0001-0250.md#sd-228)
 - **[▶ Recover from a failed server boot](https://x.com/YusenTheBot/status/2132692381476753865)** · 🟢 Reported done<br>The simulator offers preset assembly actions. At 0:50 the power-on test flags a disconnected lead. Both connections register at 0:54. At 0:59 all 17 checks pass and the GPU is online.<br>Robot Use · Server assembly · *X · YusenTheBot* · [`SD-229`](data/CASES-0001-0250.md#sd-229)
 
 <details>
@@ -1905,7 +1905,7 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 [▶ Watch 37 videos](VIDEOS.md#watch-games) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=games) · [All categories](#topics)
 
 - **[▶ Put out a lava fire with two hearts left](https://x.com/ValsAI/status/2132620448202637597)** · 🟢 Reported done<br>The screen is on fire by 0:04. At 0:05 the selected slot switches to a water bucket. Before 0:06 water spreads and the flames disappear with two hearts left. Health begins recovering by 0:09. These are timestamps in a clip, not a response-time measurement.<br>Minecraft · *X · ValsAI* · [`SD-448`](data/CASES-0251-0500.md#sd-448)
-- **[Compare performance by difficulty](https://x.com/petergyang/status/2132709803478905193)** · [▶ Watch](https://www.youtube.com/watch?v=2lDQHLyMngI&t=40s) · 🟡 Partial<br>The player reported wins against easy opponents and losses against hard ones, citing weaker control of individual units.<br>StarCraft II · *X · petergyang* · [`SD-074`](data/CASES-0001-0250.md#sd-074)
+- **[Play StarCraft II against the computer](https://x.com/petergyang/status/2132709803478905193)** · [▶ Watch](https://www.youtube.com/watch?v=2lDQHLyMngI&t=40s) · 🟡 Partial<br>Peter Yang’s StarCraft II chapter starts at 0:40. He reports beating Easy opponents and losing on Hard, where controlling individual units was a struggle. His comparison comes from follow-up matches.<br>StarCraft II · *X · petergyang* · [`SD-074`](data/CASES-0001-0250.md#sd-074)
 - **[▶ Cross a field of moving dots](https://x.com/sir_lemmings/status/2132713458151903379)** · 🔴 Blocked<br>The task is to steer the red square between moving obstacles. The failure count reaches five by 1:06. The creator says the agent never cleared level one.<br>The World’s Hardest Game · *X · sir\_lemmings* · [`SD-129`](data/CASES-0001-0250.md#sd-129)
 
 <details>
@@ -1995,7 +1995,7 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 [▶ Watch 2 videos](VIDEOS.md#watch-sports) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=sports) · [All categories](#topics)
 
 - **[▶ Break down a football play while the tape runs](https://www.youtube.com/watch?v=8V-f9Eka0rM&t=1301s)** · 🟢 Reported done<br>At 21:41 Finn asks for play-by-play notes over American football footage. He says the analysis starts before he finishes speaking. At 22:02 an overlay describes defenders closing a running lane. The analysis was not checked for accuracy.<br>Football footage + screen annotations · *YouTube · Alex Finn* · [`SD-536`](data/CASES-0501-0750.md#sd-536) · [Transcript](https://moderncreator.app/2026-12-15-alex-finn-chatgpt-skydive-is-agi)
-- **[▶ Add sound effects to a mini golf clip as it plays](https://x.com/TheMoustafa_/status/2132682993068016069)** · 🟡 Partial<br>At 1:09 a YouTube match sits beside RallyFM. At 1:23 the pointer is on “Womp womp” and the effect appears in the activity line. OpenAI’s Moustafa Elhadary describes this as commentary. Spoken play-by-play was not verified.<br>YouTube + RallyFM · *X · TheMoustafa\_* · [`SD-790`](data/CASES-0751-1000.md#sd-790)
+- **[▶ Choose a RallyFM sound effect for a mini-golf shot](https://x.com/TheMoustafa_/status/2132682993068016069)** · 🟡 Partial<br>At 1:09 a YouTube match sits beside RallyFM. At 1:23 the pointer is on “Womp womp” and the effect appears in the activity line. OpenAI’s Moustafa Elhadary describes this as commentary. Spoken play-by-play was not verified.<br>YouTube + RallyFM · *X · TheMoustafa\_* · [`SD-790`](data/CASES-0751-1000.md#sd-790)
 
 <details>
 <summary><strong>Scores and schedules · 2 more</strong></summary>

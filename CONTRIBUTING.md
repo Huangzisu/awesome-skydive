@@ -110,6 +110,8 @@ If the original is confirmed gone, keep its ID, credit and URL. Record the check
 
 Run `python3 tools/build_site.py` and open `_site/index.html` locally. The page reads from the same catalog as the Markdown indexes. Edit [spotlights](site/spotlights.json) for the opening carousel and [site](site/) for layout or behavior. Leave `_site/` untracked.
 
+Check the thumbnail against the **specific task**. A creator’s cover can show a different chapter. In that case, maintainers can add a bilingual [clip guide](site/guides.json) with two or three moments from the original recording. Use whole seconds from the beginning of the video, in order and within the task’s chapter. Keep the original poster URL. Check the full frame on mobile and desktop, distinguish runtime from start time, and flag any edits, speed changes or outcomes known only from the creator’s account.
+
 For browser changes, run the following after building. The tests use Node.js 20+ and an installed Chrome. They block external requests and check both desktop and mobile layouts.
 
 ```sh

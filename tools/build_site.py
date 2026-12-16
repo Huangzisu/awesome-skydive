@@ -16,6 +16,26 @@ SOURCE = render.ROOT / "site"
 OUTPUT = render.ROOT / "_site" / "index.html"
 
 
+def check_guides(guides, chapters, recordings):
+    """Each guide describes a single task in its own original recording."""
+    for code, guide in guides.items():
+        require = catalog.require
+        require(code in chapters, f"No recording for guide {code}")
+        chapter = chapters[code]
+        parent = chapter["parent"]
+        end = min((c["start"] for c in chapters.values()
+                   if c["parent"] == parent and c["start"] > chapter["start"]),
+                  default=recordings[parent]["seconds"])
+        require(set(guide) == {"title", "steps"} and len(guide["title"]) == 2
+                and all(catalog.plain(s) for s in guide["title"]), f"Check guide title for {code}")
+        require(2 <= len(guide["steps"]) <= 3, f"Use two or three moments for {code}")
+        previous = chapter["start"] - 1
+        for second, en, zh in guide["steps"]:
+            require(type(second) is int and previous < second < end, f"Check guide time for {code}")
+            require(catalog.plain(en) and catalog.plain(zh), f"Check guide labels for {code}")
+            previous = second
+
+
 def data():
     records = render.load()
     videos = render.load_videos(records)
@@ -48,6 +68,8 @@ def data():
                 for key, group in render.NAVIGATION.items()]
     categories = {key: {field: spec[field] for field in ("en", "zh", "topics")}
                   for key, spec in render.CATEGORIES.items()}
+    guides = render.GUIDES
+    check_guides(guides, chapters, recordings)
     spotlights = catalog.read_json(SOURCE / "spotlights.json")
     seen = set()
     for spot in spotlights:
@@ -79,7 +101,7 @@ def data():
         "status": render.OUTCOMES, "environments": render.ENVIRONMENTS, "aliases": render.APP_ALIASES,
         "appGroups": [{"id": key, "en": en, "zh": zh, "items": labels}
                       for key, (en, zh, labels) in render.app_sections(apps).items()],
-        "picks": list(dict.fromkeys(picks)), "spotlights": spotlights,
+        "picks": list(dict.fromkeys(picks)), "spotlights": spotlights, "guides": guides,
         "collections": {"live": list(render.REALTIME), "review": list(render.REVIEW), "work": list(render.WORK_PICKS)},
         "cues": cues, "issue": catalog.ISSUE, "site": render.SITE,
     }

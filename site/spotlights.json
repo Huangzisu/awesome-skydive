@@ -1,32 +1,32 @@
 [
   {
     "id": "SD-424",
-    "en": ["Draw to a beatbox", "At 0:05, as Daichi beatboxes, Skydive sketches a speaker on his desktop. The clip is edited, so the timing is hard to judge."],
-    "zh": ["他打着节拍，屏幕上画出了音响", "0:05，Daichi 正在打口技，Skydive 用几笔彩线画出音响。短片经过剪辑，无法据此判断每一拍是否同步。"]
+    "en": ["A boombox drawn to a beat", "Daichi starts beatboxing. At 0:05 a boombox takes shape beside him. The clip cuts between shots, so it’s hard to tell how closely the drawing follows the beat."],
+    "zh": ["听着节拍，画出一台音响", "0:05，Daichi 正在表演口技，Skydive 在旁边用几笔彩线勾出一台音响。短片经过剪辑，无法据此判断每一拍是否同步。"]
   },
   {
     "id": "SD-268",
-    "en": ["A tutorial that waits for you", "Watch the white paper below the red crane. At 0:17 the video pauses. OpenAI’s Annie Ma says Skydive stopped the tutorial when she fell behind."],
-    "zh": ["纸鹤没折完，教程停下来等她", "上面教折红鹤，下面是真人折白鹤。0:17 教程暂停了。OpenAI 员工 Annie Ma 说，自己跟不上时，助手多次主动等她。"]
+    "en": ["A tutorial that waits for you", "At 0:17 the red crane tutorial is paused while Annie keeps folding the white paper below. OpenAI’s Annie Ma says Skydive paused it several times to let her catch up."],
+    "zh": ["纸鹤没折完，教程停下来等她", "0:17，上方折红鹤的教程已暂停，下方的白纸还没折好。OpenAI 员工 Annie Ma 说，自己跟不上时，Skydive 多次暂停等她。"]
   },
   {
     "id": "SD-228",
-    "en": ["Change the target mid-grab", "At 1:17 a simulated arm is holding a red block when the operator asks for yellow. It puts the red one back. By 1:43 the yellow block is on the tower."],
-    "zh": ["红块已夹起，临时改口要黄色", "1:17 仿真机械臂还夹着红块，操作者说要黄色。1:23 红块被放回原处，到 1:43 黄块已经叠上了塔。"]
+    "en": ["Change the target mid-grab", "The simulated arm already holds a red block when the operator asks for yellow. It puts the red one down and adds yellow to the tower. Parts of the recording play at 2×."],
+    "zh": ["红块已夹起，临时改口要黄色", "仿真机械臂已经夹住红块，操作者临时改口。它放下红块，把黄块叠上了塔。作者说明，语音交互以外的片段为两倍速。"]
   },
   {
     "id": "SD-127",
-    "en": ["Two DJs, one mixer", "Julian shares the decks with Skydive. Keep an eye on both waveforms and the track names as the mix changes."],
-    "zh": ["人和 AI 共用一台混音器", "Julian 和 Skydive 一起打碟。音乐还在放，两边的音轨波形和曲名在变。原片没有测量节拍对齐精度。"]
+    "en": ["Two DJs, one mixer", "Julian and Skydive share the decks. Watch the right deck switch tracks by 1:18, then the left by 2:31. The clip doesn’t measure how precisely the beats line up."],
+    "zh": ["人和 AI 共用一台混音器", "Julian 和 Skydive 共用一套 DJ 台。对比开头，1:18 右侧已经换曲，2:31 左侧也换了曲目。原片没有测量节拍对齐精度。"]
   },
   {
     "id": "SD-547",
-    "en": ["A palm to pause, a fist to play", "At 0:29 an open palm freezes the scene. A fist brings it back three seconds later. Keep watching for an unexpected exit from full screen."],
-    "zh": ["张手暂停，握拳继续", "0:29 手掌张开，夜景停住。三秒后，握拳让画面动了起来。再看三秒，播放器却意外退出了全屏。"]
+    "en": ["Control Bilibili with a gesture", "Two fingers toggle full screen. Watch the camera inset at the bottom right. An open palm pauses the night scene, then a fist gets it moving again. The creator reports a slight lag."],
+    "zh": ["用手势控制 B 站播放器", "双指张开进入全屏，捏合退出。留意右下角的小窗，作者张开手掌，夜景画面停住。握拳后，视频继续播放。作者说有一点延迟。"]
   },
   {
     "id": "SD-074",
-    "en": ["Can it keep up in StarCraft II?", "Peter Yang shows a win against the computer. He also reports losses on hard difficulty, where controlling individual units was a struggle."],
-    "zh": ["打星际争霸 II，能跟上节奏吗？", "Peter Yang 展示了一场对电脑的胜局。他说，困难模式下仍会输，尤其是需要逐个控制单位的时候。"]
+    "en": ["Can it keep up in StarCraft II?", "Peter Yang’s StarCraft II match starts at 0:40. He reports wins on Easy and losses on Hard, where controlling individual units was a struggle."],
+    "zh": ["能打赢《星际争霸 II》吗？", "Peter Yang 从 0:40 开始演示对战。他在原帖里说，Skydive 能赢简单难度的电脑，打不过困难难度，尤其吃亏在单个单位的微操上。"]
   }
 ]

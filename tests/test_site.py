@@ -83,6 +83,30 @@ class BrowserTests(unittest.TestCase):
             self.assertTrue(set(collection) <= self.cards.keys())
         self.assertTrue(set(self.data["picks"]) <= self.cards.keys())
 
+    def test_guides_stay_within_their_own_chapter(self):
+        chapters = {"A": {"parent": "V", "start": 10}, "B": {"parent": "V", "start": 30}}
+        videos = {"V": {"seconds": 40}}
+
+        def check(code, *seconds):
+            guide = {"title": ["A guide", "导览"], "steps": [[t, "Step", "步骤"] for t in seconds]}
+            build_site.check_guides({code: guide}, chapters, videos)
+
+        check("A", 10, 29)
+        check("B", 30, 34, 39)
+        for args in [("A", 9, 12), ("A", 10, 30), ("B", 32, 40), ("B", 36, 35),
+                     ("A", 19, 19), ("A", True, 13), ("A", 10), ("missing", 0, 1)]:
+            with self.subTest(args=args), self.assertRaises(ValueError):
+                check(*args)
+
+    def test_bilibili_gestures_use_the_original_x_clip(self):
+        case = self.cards["SD-547"]
+        video = self.data["videos"][case["parent"]]
+        self.assertEqual(video["platform"], "X")
+        self.assertIn("Bilibili", case["tags"])
+        self.assertEqual(case["watch"], "https://x.com/AlchainHust/status/2132725733269348396")
+        self.assertEqual((case["start"], video["seconds"]), (15, 40))
+        self.assertEqual([step[0] for step in self.data["guides"][case["id"]]["steps"]], [15, 29, 32])
+
 
 if __name__ == "__main__":
     unittest.main()

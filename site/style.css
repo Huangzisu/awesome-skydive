@@ -107,6 +107,9 @@ noscript a { color: var(--accent); text-decoration: underline; }
 .eyebrow i, .status::before { display: inline-block; width: 7px; height: 7px; border-radius: 100%; flex: none; }
 .eyebrow i { background: var(--mint); box-shadow: 0 0 0 4px #6ff3dd1c; }
 .eyebrow span { color: #729097; }
+.feature-descriptions { display: grid; width: 100%; }
+.feature-descriptions > div { grid-area: 1 / 1; }
+.feature-descriptions [aria-hidden] { visibility: hidden; }
 .feature-copy h2 {
   font-size: clamp(28px, 2.95vw, 43px); font-weight: 720; letter-spacing: -.038em;
   line-height: 1.12; margin: 16px 0 10px; text-wrap: balance;
@@ -126,10 +129,11 @@ noscript a { color: var(--accent); text-decoration: underline; }
 .pager small { color: #b7cbd8; margin-left: 5px; font-size: 13px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .art {
   position: relative; isolation: isolate; display: block; aspect-ratio: 16 / 9; overflow: hidden;
-  background: #0a1d30; color: white;
+  background: radial-gradient(ellipse at top left, #20445b, #071624 80%); color: white;
 }
 .art:focus-visible { outline-offset: -3px; }
-.art img, .fallback { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+/* A vertical recording can need both halves of the frame to explain the task. */
+.art img, .fallback { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
 .fallback {
   background: radial-gradient(ellipse at 73% 105%, #266371, transparent 62%),
               repeating-linear-gradient(133deg, #18384a 0 1px, #122b41 1px 20px);
@@ -144,18 +148,61 @@ noscript a { color: var(--accent); text-decoration: underline; }
 .brand-tag { top: 10px; left: 10px; }
 .runtime { bottom: 10px; right: 10px; font-variant-numeric: tabular-nums; }
 .play-circle {
-  width: 46px; height: 46px; display: grid; place-items: center; border-radius: 50%;
+  width: 36px; height: 36px; display: grid; place-items: center; border-radius: 50%;
   background: #0a1c2dcc; color: #fff; border: 1px solid #fffc;
-  position: absolute; z-index: 1; top: 50%; left: 50%; transform: translate(-50%, -50%);
+  position: absolute; z-index: 1; left: 10px; bottom: 10px;
   transition: opacity .15s, transform .15s, background-color .15s;
 }
 .art:not(:has(img)) .play-circle { display: none; }
 .play-circle .glyph { width: 45%; height: 45%; margin-left: 4%; }
-.art:hover .play-circle, .art:focus-visible .play-circle { background: var(--mint); color: #061e2b; transform: translate(-50%, -50%) scale(1.08); }
+.art:hover .play-circle, .art:focus-visible .play-circle { background: var(--mint); color: #061e2b; transform: scale(1.06); }
 #featured .art { aspect-ratio: auto; min-height: clamp(300px, 24vw, 342px); }
-#featured .play-circle, .case-body .play-circle { width: 64px; height: 64px; }
+#featured .play-circle, .case-body .play-circle { width: 44px; height: 44px; left: 16px; bottom: 16px; }
 #featured .runtime, #featured .brand-tag { font-size: 13px; margin: 6px; padding: 4px 9px; }
-#featured img { object-position: 50% 48%; }
+
+/* Editorial guides are visibly distinct from an original video thumbnail. */
+.guided {
+  --guide-ink: #8eecd9;
+  --guide-tone: #215860;
+  container-type: inline-size;
+  background: radial-gradient(ellipse at top right, var(--guide-tone), transparent 81%), #0c1d32;
+}
+.card:has(.partial) .guided { --guide-ink: #ffda9c; --guide-tone: #71402e; }
+.guided[href*="youtube.com"] { --guide-ink: #bed5ff; --guide-tone: #324880; }
+.guided::after {
+  background: radial-gradient(circle, #ffffff20 1px, transparent 1.2px) 0 0 / 12px 12px;
+  mask-image: linear-gradient(65deg, transparent 48%, black);
+}
+.guided .art-labels {
+  position: absolute; inset: 10px 10px auto; z-index: 1; display: flex; align-items: center;
+  justify-content: space-between; gap: 4px; white-space: nowrap;
+}
+.guided .brand-tag, .guided .runtime { position: static; }
+.scene-guide {
+  position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center;
+  padding: clamp(33px, 12cqw, 56px) 5.5% 2%; gap: clamp(3px, 1.4cqw, 9px);
+  font-size: clamp(12px, 4.25cqw, 18px); line-height: 1.33; font-weight: 500;
+}
+.guide-label { font-size: 11px; font-weight: 600; color: var(--guide-ink); }
+#featured .guide-label { font-size: 13px; }
+@container (max-width: 284px) {
+  .guided .art-labels { inset-inline: 6px; }
+  .guided .brand-tag, .guided .runtime { padding-inline: 4px; }
+}
+.scene-guide strong {
+  font-size: 1.2em; line-height: 1.2; letter-spacing: -.02em; margin-bottom: .24em;
+  padding-left: 1.55em;
+}
+.guide-step { display: flex; align-items: center; gap: .7em; }
+.guide-step time {
+  min-width: 4.6em; padding: .13em .35em; text-align: center; border-radius: .35em; color: var(--guide-ink);
+  font-size: .94em; font-variant-numeric: tabular-nums; font-weight: 600; background: #ffffff12;
+}
+.guided .scene-guide strong::before {
+  content: ""; display: inline-block; width: 0; height: 0; margin: 0 .79em -.01em -1.45em;
+  border-width: .4em 0 .4em .66em; border-style: solid; border-color: transparent transparent transparent var(--guide-ink);
+}
+.guided:is(:hover, :focus-visible) .scene-guide strong { text-decoration: underline; text-underline-offset: .18em; }
 
 /* Browsing. The two tabs count unique recordings and individual tasks separately. */
 #library { padding-top: 26px; outline: none; scroll-margin-top: 69px; min-height: calc(100svh - 69px); }
@@ -333,10 +380,12 @@ dialog::backdrop { background: #061928a3; backdrop-filter: blur(4px); }
   .brand svg { width: 32px; height: 32px; }
   #theme { margin-left: -9px; margin-right: -7px; }
   #featured { display: flex; flex-direction: column-reverse; margin-top: 16px; border-radius: 16px; }
-  #featured .art { min-height: 0; aspect-ratio: 2; max-height: 245px; }
-  #featured img { object-position: center bottom; }
-  #featured .play-circle, .case-body .play-circle { width: 45px; height: 45px; }
+  #featured .art { min-height: 0; aspect-ratio: 16 / 9; max-height: 284px; }
   #featured .runtime, #featured .brand-tag { font-size: 11px; margin: 0; padding: 2px 7px; }
+  #featured .guide-label { font-size: 11px; }
+  #featured .play-circle, .case-body .play-circle {
+    width: 36px; height: 36px; left: 10px; bottom: 10px;
+  }
   .feature-copy { padding: 18px 20px; }
   .feature-copy h2, :lang(zh) .feature-copy h2 { font-size: clamp(23px, 5vw, 29px); margin: 9px 0 6px; }
   .feature-copy p { max-width: none; line-height: 1.5; }

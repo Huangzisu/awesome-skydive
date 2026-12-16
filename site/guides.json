@@ -1,0 +1,57 @@
+{
+  "SD-228": {
+    "title": ["Panda Bench · simulation", "Panda Bench · 仿真"],
+    "steps": [
+      [78, "Switch to yellow", "夹着红块，改口要黄色"],
+      [83, "Release the red block", "放回红块"],
+      [103, "Yellow is on the tower", "黄块已叠上塔"]
+    ]
+  },
+  "SD-381": {
+    "title": ["Blinkit · iPhone Mirroring", "Blinkit · iPhone 镜像"],
+    "steps": [
+      [1049, "Start the order", "开始选购零食"],
+      [1110, "Ask to pay on delivery", "改口要货到付款"],
+      [1129, "Ask to drop both packs", "要求删掉两包饼干"]
+    ]
+  },
+  "SD-417": {
+    "title": ["Quest + Mac · shared VR", "Quest + Mac · 共享场景"],
+    "steps": [
+      [8, "A tower of blue blocks", "蓝色积木叠成塔"],
+      [11, "A hand comes into view", "画面里出现一只手"],
+      [12, "The tower falls apart", "积木散开"]
+    ]
+  },
+  "SD-536": {
+    "title": ["Football · film review", "美式橄榄球 · 录像分析"],
+    "steps": [
+      [1301, "Ask for live analysis", "要求逐回合标注"],
+      [1322, "Notes on a running lane", "标注防守方如何封堵"],
+      [1338, "Notes on the pursuit", "标注边路追防"]
+    ]
+  },
+  "SD-547": {
+    "title": ["Bilibili · hand gestures", "B 站播放器 · 手势控制"],
+    "steps": [
+      [15, "Set four gesture rules", "列出四种手势规则"],
+      [29, "Open palm to pause", "张开手掌，暂停"],
+      [32, "Make a fist to play", "握拳后，继续播放"]
+    ]
+  },
+  "SD-789": {
+    "title": ["Two-way translation", "双人对话 · 双语字幕"],
+    "steps": [
+      [52, "Identify Sam and Han", "区分 Sam 和 Han"],
+      [76, "Chinese on the right", "右侧出现中文"],
+      [112, "English on the left", "左侧出现英文"]
+    ]
+  },
+  "SD-790": {
+    "title": ["YouTube + RallyFM", "YouTube + RallyFM"],
+    "steps": [
+      [69, "Mini golf beside the pad", "迷你高尔夫和音效板并排"],
+      [83, "Cue “Womp womp”", "指针移到 Womp womp"]
+    ]
+  }
+}

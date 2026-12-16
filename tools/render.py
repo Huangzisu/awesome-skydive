@@ -15,6 +15,7 @@ else:
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = "https://wanli-lee.github.io/awesome-skydive/"
+GUIDES = catalog.read_json(ROOT / "site" / "guides.json")
 CATEGORIES = catalog.load_topics()
 NAVIGATION = catalog.load_navigation(CATEGORIES)
 LEADS = {key: picks for section in NAVIGATION.values() for key, picks in section["categories"].items()}
@@ -118,7 +119,7 @@ def validate_records(items):
 
 # Keep featured titles short enough for a three-column GitHub gallery.
 PICKS = {
-    "SD-424": ("Draw to a beatbox", "听口技画音响"),
+    "SD-424": ("Draw a boombox to the beat", "听口技画音响"),
     "SD-127": ("Share the DJ decks", "共用 DJ 台混音"),
     "SD-074": ("Play StarCraft II", "打星际争霸 II"),
     "SD-559": ("Retry a missed grab", "夹空两次再抓"),
@@ -127,7 +128,7 @@ PICKS = {
 }
 ROBOT_PICKS = {
     "SD-558": ("Put away a pen", "把笔放回笔筒"),
-    "SD-228": ("Switch to yellow", "改口换黄块"),
+    "SD-228": ("Switch from red to yellow", "夹住红块后改口要黄色"),
     "SD-229": ("Retry a failed boot", "自检失败再重试"),
 }
 MOMENTS = {
@@ -137,10 +138,10 @@ MOMENTS = {
 }
 REALTIME = {
     "SD-547": (
-        "✋ Pause with a palm",
-        "✋ 张手暂停，握拳继续",
-        "At 0:29 an open palm pauses the night scene. A fist resumes playback at 0:32. Watch for an extra exit from full screen three seconds later.",
-        "0:29 张开手掌，夜景停住。握拳后，0:32 画面继续。再过三秒，播放器又退出了全屏。",
+        "✋ Bilibili by gesture",
+        "✋ 手势控制 B 站",
+        "At 0:15 the overlay lists four gestures, including how to enter and leave full screen. Watch the camera inset. An open palm pauses the scene at 0:29. After a fist, playback resumes by 0:32.",
+        "0:15 列出四种手势，双指张开进入全屏，捏合退出。留意右下角的小窗，0:29 张掌后夜景停住，握拳后 0:32 画面继续播放。",
     ),
     "SD-268": (
         "🪶 Fold a crane",
@@ -151,14 +152,14 @@ REALTIME = {
     "SD-001": (
         "🎙️ Catch “um”",
         "🎙️ 抓口头禅",
-        "It tags the wrong speaker first. Alex says it caught his next “um” after a game, while it was also transcribing Peter.",
-        "首次标错人。Alex 说，玩过一轮游戏后，助手还在转写 Peter 说的话，同时又抓到了自己的一声“嗯”。",
+        "At 0:11 it tags the wrong person. At 0:30 the clip jumps ahead 13 minutes. Alex says it caught his next “um” after a game while transcribing Peter.",
+        "0:11 标错人。0:30 剪辑跳到 13 分钟后。Alex 说，玩过一轮游戏后，助手在转写 Peter 的话时又抓到了自己的一声“嗯”。",
     ),
     "SD-003": (
         "🎥 Live replies",
         "🎥 弹幕互动",
-        "A viewer doubts the demo works. Skydive spots that very comment and answers aloud through ElevenLabs.",
-        "观众发弹幕质疑它能不能用。Skydive 读到这条评论，借助 ElevenLabs 当场语音回应。",
+        "At 0:16 a viewer doubts the demo works. Skydive reads the comment and answers aloud through ElevenLabs.",
+        "0:16 观众发弹幕质疑它能不能用。Skydive 读到这条评论，借助 ElevenLabs 语音回应。",
     ),
     "SD-789": (
         "💬 Two speakers, two languages",
@@ -193,7 +194,7 @@ REALTIME = {
     "SD-381": (
         "🛒 Change an order",
         "🛒 下单前改口",
-        "On a mirrored phone, Sharma changes how to pay, then drops two packs of cookies. At 25:18, in the middle of drawing the Mona Lisa, he says the order has arrived.",
+        "On a mirrored iPhone, Sharma asks to pay on delivery and then to drop two packs of cookies. At 25:18, in the middle of drawing the Mona Lisa, he says the order has arrived.",
         "手机镜像里的订单快结账了，作者改成货到付款，又让它删两包饼干。到 25:18，正画着蒙娜丽莎，作者说东西到了。",
     ),
     "SD-461": (
@@ -229,14 +230,14 @@ REALTIME = {
     "SD-228": (
         "🤖 Switch blocks",
         "🤖 临时换黄块",
-        "At 1:17 the simulated arm has the red block. The operator asks for yellow instead. Watch it put red back at 1:23 and add yellow to the tower by 1:43.",
-        "1:17 仿真机械臂已经夹住红块，操作者改口要黄色。1:23 它放回红块，1:43 黄块已在塔上。",
+        "At 1:17 the simulated arm holds red. At 1:18 the instruction changes to yellow. It releases red at 1:23. By 1:43 yellow is on the tower. Parts play at 2×.",
+        "1:17 仿真机械臂已夹住红块，1:18 出现换黄色的指令。1:23 它放下红块，1:43 黄块已在塔上。部分画面为两倍速。",
     ),
     "SD-127": (
         "🎧 DJ duet",
         "🎧 人机打碟",
-        "The DJ and Skydive share the decks. Watch the two waveforms and track names change as the music plays.",
-        "DJ 和 Skydive 共用一套打碟台，音乐不停。留意两边的波形和曲名变化。",
+        "Julian and Skydive share the decks. Compare the track labels at 0:08, 1:18 and 2:31 as the mix changes.",
+        "Julian 和 Skydive 共用一套 DJ 台。对比 0:08、1:18 和 2:31 两侧的曲名和波形。",
     ),
     "SD-074": (
         "🎮 StarCraft II",
@@ -515,17 +516,24 @@ def gallery(records, videos, n, picks=PICKS):
             credit = escape(video.get("credit", records[code]["source"]["credit"]))
             poster = escape(video["poster"])
             seek = start and video_platform(url) == "YouTube"
-            runtime = length(start if seek else video["seconds"])
+            runtime = length(video["seconds"])
             icon = "↗" if seek else "▶"
-            label = "" if seek else " " + video_platform(url)
+            label = video_platform(url) + (" · 全长 " if n else " · Length ") + f"<code>{runtime}</code>"
             if records[code]["category"] == "robotics":
                 label += " · " + ENVIRONMENTS[records[code]["environment"]][n]
+            if seek:
+                label += f"<br>从 <code>{length(start)}</code> 开始" if n else f"<br>From <code>{length(start)}</code>"
+            elif code in GUIDES:
+                focus = length(GUIDES[code]["steps"][0][0])
+                label += ("<br>封面为开场，手动定位 " if n else "<br>Opening shot · Seek to ") + f"<code>{focus}</code>"
+            elif start:
+                label += ("<br>手动定位 " if n else "<br>Seek to ") + f"<code>{length(start)}</code>"
             result.extend(
                 [
                     '<td width="33%" valign="top">',
                     f'<a href="{href}" title="{credit}"><img src="{poster}" alt="{title} · {credit}" width="300"></a><br>',
                     f'<a href="{href}" title="{credit}"><strong>{icon} {title}</strong></a><br>',
-                    f"<code>{runtime}</code>{label}",
+                    label,
                     "</td>",
                 ]
             )
