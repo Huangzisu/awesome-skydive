@@ -31,6 +31,14 @@
       [12, "The tower falls apart", "积木散开"]
     ]
   },
+  "SD-445": {
+    "title": ["Meeting files in WhatsApp and Claude", "合伙人会前材料审阅"],
+    "steps": [
+      [2, "WhatsApp and a PDF", "WhatsApp 和 PDF"],
+      [3, "Slide review in Claude", "在 Claude 中审阅幻灯片"],
+      [7, "WhatsApp and Claude on screen", "WhatsApp 和 Claude 同屏"]
+    ]
+  },
   "SD-536": {
     "title": ["Football · film review", "美式橄榄球 · 录像分析"],
     "steps": [

@@ -2,7 +2,7 @@
 
 **[▶ 打开视频筛选器 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh)** · [← 返回案例库](README.zh-CN.md) · **[按场景](#topics)** · [按应用](APPS.zh-CN.md) · [延伸阅读](READING.zh-CN.md) · [English](VIDEOS.md)
 
-**392 条原片** · [YouTube · 144](#youtube) · [B 站 · 50](#bilibili) · [X 短片 · 77](#short) · [X 长视频 · 93](#long) · [文内录屏 · 28](#embedded)
+**393 条原片** · [YouTube · 144](#youtube) · [B 站 · 50](#bilibili) · [X 短片 · 77](#short) · [X 长视频 · 93](#long) · [文内录屏 · 29](#embedded)
 
 [🤖 跨平台机器人演示 · 36](#robotics) · [实时互动](#realtime) · [查图与审查](#find-and-check)
 
@@ -14,7 +14,7 @@ YouTube 和 B 站链接有章节时可直达对应操作。X 和文内录屏请�
 
 数字为原片数。同一原片可以跨场景，每个场景只列相关片段，总数按原片去重。
 
-**人机互动**<br>[实时响应 24](#watch-live) · [听写与翻译 8](#watch-voice) · [多任务与接管 18](#watch-multitasking) · [指点与教学 17](#watch-guidance) · [辅助功能 5](#watch-accessibility)
+**人机互动**<br>[实时响应 24](#watch-live) · [听写与翻译 8](#watch-voice) · [多任务与接管 19](#watch-multitasking) · [指点与教学 17](#watch-guidance) · [辅助功能 5](#watch-accessibility)
 
 **生活服务**<br>[差旅出行 16](#watch-travel) · [购物与退换 12](#watch-shopping) · [餐饮与食谱 6](#watch-food) · [票务与客服 2](#watch-services) · [家庭与照护 1](#watch-care) · [政务与公共服务 4](#watch-civic)
 
@@ -1014,6 +1014,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 | 时长 | 视频与作者 |
 |---:|---|
 | 0:19 | [▶ 同一张透视表，先让人跟着箭头点，再让助手自己做](https://ai-data-base.com/archives/165339)<br>*AIDB編集部* · [`SD-360`](data/CASES-0251-0500.zh-CN.md#sd-360) · [指点与教学](README.zh-CN.md#guidance) |
+| 0:10 | [▶ Claude 还在审两份 PDF，人又追加了回信要求](https://www.learnwithmeai.com/p/skydive-and-claude-i-worked-on-a)<br>*Gencay · LearnAIWithMe* · [`SD-445`](data/CASES-0251-0500.zh-CN.md#sd-445) · [多任务与接管](README.zh-CN.md#multitasking) |
 | 0:40 | [▶ Gmail 和网盘都找不到，助手转向人要直链](https://prettycreativecompany.substack.com/p/chatgpt-now-drives-your-computer)<br>*Shane · Pretty Creative Company* · [`SD-453`](data/CASES-0251-0500.zh-CN.md#sd-453) · [检索与核实](README.zh-CN.md#research) |
 | 1:30 | [▶ 最后一处藏在哪？人给提示才找齐](https://gall.dcinside.com/mgallery/board/view/?id=ai_utilize&no=248167)<br>*Beatz* · 第 2 段 · [`SD-455`](data/CASES-0251-0500.zh-CN.md#sd-455) · [棋牌与解谜](README.zh-CN.md#tabletop) |
 | 0:26 | [▶ 同一段素材加美颜，核对 14 项结果](https://m.weibo.cn/2/detail/5376679832979431)<br>*小王同学\_DrEV* · [`SD-648`](data/CASES-0501-0750.zh-CN.md#sd-648) · [视频制作](README.zh-CN.md#media) |
@@ -1415,7 +1416,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 <a name="watch-multitasking"></a>
 
-## 多任务与接管 · 18
+## 多任务与接管 · 19
 
 [筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=multitasking) · [本类全部案例和结果](README.zh-CN.md#multitasking) · [↑ 按场景看视频](#topics)
 
@@ -1430,6 +1431,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 | 7:28 | [▶ 1:52 遮住窗口十秒，切回来没再说话，它从 4 接着点](https://www.bilibili.com/video/BV1JAUGzzEnG?t=112) · 🟡 [部分完成](data/CASES-0501-0750.zh-CN.md#sd-713)<br>[▶ 4:36 幻灯片做到一半喊停，改做网页并加上折线图](https://www.bilibili.com/video/BV1JAUGzzEnG?t=276) · 🟢 [自述完成](data/CASES-0501-0750.zh-CN.md#sd-589)<br>Bilibili · *Mike\_AI* |
 | 22:38 | [▶ 18:12 多任务跑了二十多分钟，变慢后重启会话](https://www.youtube.com/watch?v=eDxivJuAP6k&t=1092s) · 🟢 [自述完成](data/CASES-0501-0750.zh-CN.md#sd-512)<br>YouTube · *Nate Herk* |
 | 10:33 | [▶ 8:24 下完井字棋，教完渐变，又回去做联赛表](https://www.youtube.com/watch?v=oNbantrpTJs&t=504s) · 🟡 [部分完成](data/CASES-0251-0500.zh-CN.md#sd-461)<br>YouTube · *Feras Byte · RealFeras* |
+| 0:10 | [▶ Claude 还在审两份 PDF，人又追加了回信要求](https://www.learnwithmeai.com/p/skydive-and-claude-i-worked-on-a) · 🟢 [自述完成](data/CASES-0251-0500.zh-CN.md#sd-445)<br>Substack · *Gencay · LearnAIWithMe* |
 | 8:16 | [▶ 1:18 整理文件时突然要改照片，最后画面只留帆船](https://www.youtube.com/watch?v=J9_6NLCjITQ&t=78s) · 🟡 [部分完成](data/CASES-0251-0500.zh-CN.md#sd-391)<br>YouTube · *Marc De Fanti* |
 | 24:11 | [▶ 2:38 左边写井字棋，右边查航班，打开棋盘后又切回来](https://www.youtube.com/watch?v=Xq9wCSB9Mf8&t=158s) · 🟢 [自述完成](data/CASES-0251-0500.zh-CN.md#sd-388)<br>YouTube · *Akshay Saini* |
 | 4:59 | [▶ 1:16 分头交代两项检索，切走看别的，再回来收结果](https://x.com/fumanpnp/status/2132620358641713202) · 🟢 [自述完成](data/CASES-0251-0500.zh-CN.md#sd-325)<br>X · *fumanpnp* |

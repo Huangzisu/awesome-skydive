@@ -207,6 +207,19 @@ test("one LinkedIn recording can show real work and a sample task without mergin
   assert.ok(data.guides[demo.id].steps.every(([t]) => t >= demo.start));
 });
 
+test("a clip can support a work account without covering another task in the same post", () => {
+  const shared = {q: "skydive-and-claude-i-worked-on-a", view: "cases"};
+  const work = search({...shared, track: "field", basis: "account"});
+  const personal = search({...shared, track: "demo", basis: "reported"});
+  assert.deepEqual(ids(work.rows), ["SD-445"]);
+  assert.deepEqual(ids(personal.rows), ["SD-446"]);
+  assert.equal(work.videos.size, 1);
+  assert.equal(personal.videos.size, 0);
+  assert.equal(work.rows[0].watch, work.rows[0].source.url);
+  assert.equal(data.videos[work.rows[0].parent].seconds, 10);
+  assert.equal(search({...shared, track: "field", basis: "recording"}).rows.length, 0);
+});
+
 test("a shared post labels both tasks but searches and counts the recording only once", () => {
   const selection = {q: "7538438479849050112", track: "demo", view: "videos"};
   const all = search(selection);

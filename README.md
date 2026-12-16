@@ -4,9 +4,9 @@
 
 Community examples of [OpenAI Skydive](https://openai.com/index/meet-skydive/). Browse original demos and firsthand accounts by app, task and outcome. See where people stepped in and what happened next.
 
-**[1040 cases](#topics)** · **[392 videos](VIDEOS.md)** · **[38 reads](READING.md)** · [43 failures](#blocked) · [Latest](data/CASES-1001-1250.md) · [🤖 Robotics](#robotics) · [🔎 Visual review](#find-and-check)
+**[1040 cases](#topics)** · **[393 videos](VIDEOS.md)** · **[38 reads](READING.md)** · [43 failures](#blocked) · [Latest](data/CASES-1001-1250.md) · [🤖 Robotics](#robotics) · [🔎 Visual review](#find-and-check)
 
-**[Public demos · 900](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=demo)** · **[Fieldwork · 33](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=field)** · [Evidence notes](FIELDWORK.md) · [Archive · 107](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=archive)
+**[Public demos · 898](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=demo)** · **[Fieldwork · 35](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=field)** · [Evidence notes](FIELDWORK.md) · [Archive · 107](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=archive)
 
 Demos describe operations you can try, including tests with sample data. Fieldwork requires a practitioner doing real work with a concrete outcome. Each task counts once. Incomplete evidence stays in the archive.
 
@@ -365,7 +365,7 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 
 ## Task switching · 33
 
-[▶ Watch 18 videos](VIDEOS.md#watch-multitasking) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=multitasking) · [All categories](#topics)
+[▶ Watch 19 videos](VIDEOS.md#watch-multitasking) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=multitasking) · [All categories](#topics)
 
 - **[▶ Switch between four changing windows](https://www.youtube.com/watch?v=xPQhHj4Gprw&t=1315s)** · 🟢 Reported done<br>At 23:39 Max Blade has chess, Shorts, a running game and GeoGuessr open. At 24:01 Skydive switches to scrolling Shorts. At 24:36 GeoGuessr reports a guess 1,013 yards away. The edited clip shows switching between tasks. It cannot establish four simultaneous decisions.<br>Chess.com + YouTube Shorts + GeoGuessr · *YouTube · Max Blade* · [`SD-350`](data/CASES-0251-0500.md#sd-350)
 - **[▶ Move the mouse during a video edit](https://www.youtube.com/watch?v=p-o3cCNQhPc&t=449s)** · 🟡 Partial<br>Lennox Saint starts the edit at 6:52, moves the mouse at 7:29 and resumes at 8:58. The chapter list includes feedback and a second export. It gives no final quality check.<br>DaVinci Resolve · *YouTube · Lennox Saint* · [`SD-148`](data/CASES-0001-0250.md#sd-148)
@@ -380,7 +380,7 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 - **[▶ Dictate a community reply while waiting for a thumbnail](https://www.youtube.com/watch?v=9FVsNFxLh-E&t=196s)** · 🟡 Partial · *YouTube · Taha El Harti · Making AI Useful* · [`SD-628`](data/CASES-0501-0750.md#sd-628)
 - **[Ask for a recording while Muse is still rendering](https://note.com/kinu885/n/n6d2d2c62f433)** · 🟡 Partial · *note · Kinu｜AIイラストとAI副業* · [`SD-572`](data/CASES-0501-0750.md#sd-572)
 - **[Check terminal output in Codex while replying to email](https://x.com/TJ_Yasbee/status/2133038740859961722)** · 🟢 Reported done · *X · TJ\_Yasbee* · [`SD-478`](data/CASES-0251-0500.md#sd-478)
-- **[Ask for a reply while Claude is still checking two PDFs](https://www.learnwithmeai.com/p/skydive-and-claude-i-worked-on-a)** · 🟢 Reported done · *Substack · Gencay · LearnAIWithMe* · [`SD-445`](data/CASES-0251-0500.md#sd-445)
+- **[▶ Ask for a reply while Claude is still checking two PDFs](https://www.learnwithmeai.com/p/skydive-and-claude-i-worked-on-a)** · 🟢 Reported done · *Substack · Gencay · LearnAIWithMe* · [`SD-445`](data/CASES-0251-0500.md#sd-445)
 - **[▶ Switch from a fare search to a game in the editor and back](https://www.youtube.com/watch?v=Xq9wCSB9Mf8&t=158s)** · 🟢 Reported done · *YouTube · Akshay Saini* · [`SD-388`](data/CASES-0251-0500.md#sd-388)
 - **[▶ Come back to two assistants after checking another app](https://x.com/fumanpnp/status/2132620358641713202)** · 🟢 Reported done · *X · fumanpnp* · [`SD-325`](data/CASES-0251-0500.md#sd-325)
 - **[▶ Play tic-tac-toe around a listing photo](https://www.youtube.com/watch?v=MBM7soMfkBs&t=1187s)** · 🟢 Reported done · *YouTube · AI with Amit* · [`SD-313`](data/CASES-0251-0500.md#sd-313)

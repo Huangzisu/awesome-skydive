@@ -2,7 +2,7 @@
 
 [← 案例库](README.zh-CN.md) · [English](FIELDWORK.md) · [筛选实测 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=field)
 
-33 条任务。逐条核对经办者、实际工作和可描述的结果，包括遇阻或人工接手。画面只支持可见步骤，公开产物只能证明产物存在。未独立核实的环节以当事人自述为准。
+35 条任务。逐条核对经办者、实际工作和可描述的结果，包括遇阻或人工接手。画面只支持可见步骤，公开产物只能证明产物存在。未独立核实的环节以当事人自述为准。
 
 ## 听写与翻译 · 1
 
@@ -15,6 +15,18 @@
 Ina Fried 说她口述部分正文，让 AI 起草其余内容，期间还能跟旁人说话。编辑几次把产品名说成 Skydance，稿件里都写成了 Skydive。
 
 **公开产物**　Axios 专栏已刊出。Fried 自述口述了部分文稿，逐句分工无法核实。
+
+## 多任务与接管 · 1
+
+<a name="sd-445"></a>
+
+**[▶ Claude 还在审两份 PDF，人又追加了回信要求](https://www.learnwithmeai.com/p/skydive-and-claude-i-worked-on-a)** · 自述完成
+
+会前材料审核人 · *Substack · Gencay · LearnAIWithMe* · 2026-12-15 · [`SD-445`](data/CASES-0251-0500.zh-CN.md#sd-445)
+
+Gencay 要在合伙人开会前检查两份 PDF。文章里的 10 秒片段在 0:02 显示 WhatsApp 和 PDF，0:03 可见 Claude。作者说，审阅还在进行时，他让助手再拟一条回复，随后明确授权发给合伙人，最后自己又核对了文件。片段未展示完整往来。
+
+**本人自述**　作者自述已回复合伙人。录屏只佐证部分审阅操作，未核实客户收件或项目成交。
 
 ## 差旅出行 · 1
 
@@ -303,6 +315,18 @@ Hyeonji Hwang 说，在为 Latent Studio 新功能准备 Meta 广告时，Skydiv
 教堂视频编辑带助手做了一轮剪辑和封面。助手回答说能记住。发帖时还没到下一周，无法确认届时能否独立重做。
 
 **本人自述**　编辑自述带着助手走过一轮每周剪辑与封面流程。助手说可以记住，未验证下一周能否独立完成，也未核实发布。
+
+## 直播与播客 · 1
+
+<a name="sd-814"></a>
+
+**[▶ 口述进草稿，再搬到节目流程表里加粗](https://www.youtube.com/watch?v=hi9qzouwN4s&t=495s)** · 自述完成
+
+[播客主持人兼制作人](https://dailytechnewsshow.com/about/) · *YouTube · Tom Merritt · Daily Tech News Show* · 2026-12-15 · [`SD-814`](data/CASES-0751-1000.zh-CN.md#sd-814) · [节目逐字稿](https://podcasts.whipscribe.com/daily-tech-news-show/openai-launches-voice-control-for-the-mac-dtns-5414)
+
+在第 5414 期节目约 8:15，主持人 Tom Merritt 回忆，自己先口述到常用的文本文件，再让 Skydive 把这段话复制进 Google 文档里的节目流程表，随后要求加粗。约 8:54，他说后来又换回键盘，因为自己写更快。
+
+**本人自述**　主持人自述编辑了节目的流程表。节目收录了这段讲述，未展示编辑画面或定稿。
 
 ## 多助手协作 · 2
 

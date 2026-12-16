@@ -134,6 +134,17 @@
         "作者自述将出差收据转交行政。照片支持订票环节，未见行政签收或报销凭据。"
       ]
     },
+    "SD-445": {
+      "role": [
+        "Business partner reviewing meeting materials",
+        "会前材料审核人"
+      ],
+      "basis": "account",
+      "scope": [
+        "The author reports sending a reply to his partner. The recording shows part of the review. It does not establish delivery to a client or an outcome for the deal.",
+        "作者自述已回复合伙人。录屏只佐证部分审阅操作，未核实客户收件或项目成交。"
+      ]
+    },
     "SD-496": {
       "role": [
         "Tax accountant",
@@ -234,6 +245,18 @@
         "研究者自述在六条会话间分发资料、回收答复。只计研究材料流转，未核实科研成果或机构委托。"
       ],
       "role_url": "https://philpeople.org/profiles/shiho-yoshino"
+    },
+    "SD-814": {
+      "role": [
+        "Podcast host and producer",
+        "播客主持人兼制作人"
+      ],
+      "basis": "account",
+      "role_url": "https://dailytechnewsshow.com/about/",
+      "scope": [
+        "Merritt describes editing the rundown for his show. The episode captures his account. The screen edits and the final rundown are unavailable.",
+        "主持人自述编辑了节目的流程表。节目收录了这段讲述，未展示编辑画面或定稿。"
+      ]
     },
     "SD-879": {
       "role": [

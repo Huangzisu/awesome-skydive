@@ -2,7 +2,7 @@
 
 **[▶ Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en)** · [← All cases](README.md) · **[By task](#topics)** · [By app](APPS.md) · [Reading list](READING.md) · [简体中文](VIDEOS.zh-CN.md)
 
-**392 original videos** · [YouTube · 144](#youtube) · [Bilibili · 50](#bilibili) · [X shorts · 77](#short) · [Longer X clips · 93](#long) · [In posts · 28](#embedded)
+**393 original videos** · [YouTube · 144](#youtube) · [Bilibili · 50](#bilibili) · [X shorts · 77](#short) · [Longer X clips · 93](#long) · [In posts · 29](#embedded)
 
 [🤖 Robotics across platforms · 36](#robotics) · [Timing](#realtime) · [Visual review](#find-and-check)
 
@@ -14,7 +14,7 @@ YouTube and Bilibili links include chapter times where available. For X and embe
 
 Counts show original videos. A video can span several tasks. Each section shows only relevant chapters.
 
-**Interaction**<br>[Live reactions 24](#watch-live) · [Dictation and translation 8](#watch-voice) · [Task switching 18](#watch-multitasking) · [On-screen help 17](#watch-guidance) · [Accessibility 5](#watch-accessibility)
+**Interaction**<br>[Live reactions 24](#watch-live) · [Dictation and translation 8](#watch-voice) · [Task switching 19](#watch-multitasking) · [On-screen help 17](#watch-guidance) · [Accessibility 5](#watch-accessibility)
 
 **Daily life**<br>[Travel 16](#watch-travel) · [Shopping 12](#watch-shopping) · [Food and dining 6](#watch-food) · [Tickets and support 2](#watch-services) · [Family and care 1](#watch-care) · [Public services 4](#watch-civic)
 
@@ -1014,6 +1014,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 | Length | Video and creator |
 |---:|---|
 | 0:19 | [▶ Take turns at the controls for the same pivot table](https://ai-data-base.com/archives/165339)<br>*AIDB編集部* · [`SD-360`](data/CASES-0251-0500.md#sd-360) · [On-screen help](README.md#guidance) |
+| 0:10 | [▶ Ask for a reply while Claude is still checking two PDFs](https://www.learnwithmeai.com/p/skydive-and-claude-i-worked-on-a)<br>*Gencay · LearnAIWithMe* · [`SD-445`](data/CASES-0251-0500.md#sd-445) · [Task switching](README.md#multitasking) |
 | 0:40 | [▶ Ask for a direct link when the shared file is missing](https://prettycreativecompany.substack.com/p/chatgpt-now-drives-your-computer)<br>*Shane · Pretty Creative Company* · [`SD-453`](data/CASES-0251-0500.md#sd-453) · [Research](README.md#research) |
 | 1:30 | [▶ Find the last difference with help from the player](https://gall.dcinside.com/mgallery/board/view/?id=ai_utilize&no=248167)<br>*Beatz* · Clip 2 · [`SD-455`](data/CASES-0251-0500.md#sd-455) · [Boards and puzzles](README.md#tabletop) |
 | 0:26 | [▶ Compare two passes of the same beauty filter in Jianying](https://m.weibo.cn/2/detail/5376679832979431)<br>*小王同学\_DrEV* · [`SD-648`](data/CASES-0501-0750.md#sd-648) · [Video production](README.md#media) |
@@ -1415,7 +1416,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 <a name="watch-multitasking"></a>
 
-## Task switching · 18
+## Task switching · 19
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=multitasking) · [All cases and outcomes](README.md#multitasking) · [↑ Watch by task](#topics)
 
@@ -1430,6 +1431,7 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 | 7:28 | [▶ 1:52 Uncover the grid and watch it resume at four](https://www.bilibili.com/video/BV1JAUGzzEnG?t=112) · 🟡 [Partial](data/CASES-0501-0750.md#sd-713)<br>[▶ 4:36 Stop the slides and carry a chart into a web page](https://www.bilibili.com/video/BV1JAUGzzEnG?t=276) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-589)<br>Bilibili · *Mike\_AI* |
 | 22:38 | [▶ 18:12 Restart a session after 20 minutes of multitasking](https://www.youtube.com/watch?v=eDxivJuAP6k&t=1092s) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-512)<br>YouTube · *Nate Herk* |
 | 10:33 | [▶ 8:24 Return to league standings after an Illustrator lesson](https://www.youtube.com/watch?v=oNbantrpTJs&t=504s) · 🟡 [Partial](data/CASES-0251-0500.md#sd-461)<br>YouTube · *Feras Byte · RealFeras* |
+| 0:10 | [▶ Ask for a reply while Claude is still checking two PDFs](https://www.learnwithmeai.com/p/skydive-and-claude-i-worked-on-a) · 🟢 [Reported done](data/CASES-0251-0500.md#sd-445)<br>Substack · *Gencay · LearnAIWithMe* |
 | 8:16 | [▶ 1:18 Break into a file sort to crop a sailboat](https://www.youtube.com/watch?v=J9_6NLCjITQ&t=78s) · 🟡 [Partial](data/CASES-0251-0500.md#sd-391)<br>YouTube · *Marc De Fanti* |
 | 24:11 | [▶ 2:38 Switch from a fare search to a game in the editor and back](https://www.youtube.com/watch?v=Xq9wCSB9Mf8&t=158s) · 🟢 [Reported done](data/CASES-0251-0500.md#sd-388)<br>YouTube · *Akshay Saini* |
 | 4:59 | [▶ 1:16 Come back to two assistants after checking another app](https://x.com/fumanpnp/status/2132620358641713202) · 🟢 [Reported done](data/CASES-0251-0500.md#sd-325)<br>X · *fumanpnp* |

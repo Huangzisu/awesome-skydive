@@ -2,7 +2,7 @@
 
 [← All cases](README.md) · [简体中文](FIELDWORK.zh-CN.md) · [Filter fieldwork ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=field)
 
-33 tasks with an identified practitioner, a real work assignment and a documented result. This includes failures and human handoffs. Footage supports visible steps only. A public output confirms its existence. Other claims are attributed to the practitioner.
+35 tasks with an identified practitioner, a real work assignment and a documented result. This includes failures and human handoffs. Footage supports visible steps only. A public output confirms its existence. Other claims are attributed to the practitioner.
 
 ## Dictation and translation · 1
 
@@ -15,6 +15,18 @@
 Ina Fried says Skydive distinguished text for her column from commands and nearby conversation. She dictated some passages and had AI draft others. Her editor kept saying “Skydance,” yet the draft said “Skydive.”
 
 **Public result**　The Axios column is public. Fried describes dictating some passages and having the assistant draft others. Individual sentences cannot be attributed independently.
+
+## Task switching · 1
+
+<a name="sd-445"></a>
+
+**[▶ Ask for a reply while Claude is still checking two PDFs](https://www.learnwithmeai.com/p/skydive-and-claude-i-worked-on-a)** · Reported done
+
+Business partner reviewing meeting materials · *Substack · Gencay · LearnAIWithMe* · 2026-12-15 · [`SD-445`](data/CASES-0251-0500.md#sd-445)
+
+Gencay says he needed to check two PDFs before a business partner’s meeting. The 10-second excerpt shows WhatsApp and a PDF at 0:02, then Claude at 0:03. He says he asked for a reply mid-review, authorized sending it to his partner on WhatsApp and rechecked the files himself. The excerpt does not show the full exchange.
+
+**Firsthand report**　The author reports sending a reply to his partner. The recording shows part of the review. It does not establish delivery to a client or an outcome for the deal.
 
 ## Travel · 1
 
@@ -303,6 +315,18 @@ Church video editor · *Reddit · Firebirdflame* · 2026-12-15 · [`SD-285`](dat
 A church video editor walked Skydive through a weekly edit and thumbnail design. It said it could remember. A second week of independent work had yet to be tested.
 
 **Firsthand report**　The editor reports walking Skydive through a weekly edit and thumbnail. It acknowledged the routine, but no independent repeat the following week or public release is confirmed.
+
+## Streaming and podcasts · 1
+
+<a name="sd-814"></a>
+
+**[▶ Dictate notes, move them into the show rundown and add emphasis](https://www.youtube.com/watch?v=hi9qzouwN4s&t=495s)** · Reported done
+
+[Podcast host and producer](https://dailytechnewsshow.com/about/) · *YouTube · Tom Merritt · Daily Tech News Show* · 2026-12-15 · [`SD-814`](data/CASES-0751-1000.md#sd-814) · [Podcast transcript](https://podcasts.whipscribe.com/daily-tech-news-show/openai-launches-voice-control-for-the-mac-dtns-5414)
+
+In episode 5414, around 8:15, Tom Merritt describes dictating into his regular text file, then having Skydive copy the passage into the show’s rundown in Google Docs and make it bold. Around 8:54 he explains why he went back to typing. He was faster on his own.
+
+**Firsthand report**　Merritt describes editing the rundown for his show. The episode captures his account. The screen edits and the final rundown are unavailable.
 
 ## AI collaboration · 2
 
